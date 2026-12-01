@@ -360,6 +360,22 @@ input, textarea, select { font: inherit; color: inherit; }
 .link-btn { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: #fff; font-size: 13px; }
 .link-btn:hover { text-decoration: underline; }
 .link-btn.muted { color: var(--sub); font-weight: 600; }
+button.link-btn { padding: 0; }
+.ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.paper-row.other { grid-template-columns: 1fr auto auto; }
+.paper-row.other .link-btn { display: block; text-align: left; }
+.papers-drop { position: relative; min-height: 100%; }
+.drop-overlay { position: absolute; inset: 8px; z-index: 20; border: 3px dashed var(--accent); border-radius: 12px; background: rgba(18,18,18,.88); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: var(--sub); pointer-events: none; }
+.drop-overlay svg { color: var(--accent); }
+.drop-overlay b { color: #fff; font-size: 22px; }
+.import-progress { height: 4px; border-radius: 2px; background: #4d4d4d; overflow: hidden; }
+.import-progress i { display: block; height: 100%; background: var(--accent); transition: width .2s; }
+.report-list { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.pdf-viewer { position: fixed; inset: 0; z-index: 950; background: #121212; display: flex; flex-direction: column; }
+.pdf-bar { display: flex; align-items: center; gap: 10px; padding: 10px 16px; background: #181818; border-bottom: 1px solid #2a2a2a; min-width: 0; }
+.pdf-bar > b { font-size: 15px; margin-right: 8px; }
+.pdf-viewer iframe { flex: 1; width: 100%; border: 0; background: #525659; }
+@media (max-width: 700px) { .pdf-bar .pill-btn { padding: 0 10px; font-size: 12px; } .pdf-bar > b { display: none; } }
 
 /* ---------------------------------------------------------------- forms, menus, modals */
 .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }

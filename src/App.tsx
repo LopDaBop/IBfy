@@ -20,6 +20,7 @@ import { Onboarding, Settings, Wrapped } from './pages/Settings';
 import { NotFound } from './pages/NotFound';
 import { useLibrary } from './store/library';
 import { useImports } from './store/imports';
+import { usePaperFiles } from './store/paperFiles';
 import { restore } from './store/player';
 
 function MobileLibrary() {
@@ -36,6 +37,7 @@ export function App() {
   const loc = useLocation();
   useShortcuts();
   useEffect(() => {
+    usePaperFiles.getState().load();
     useImports
       .getState()
       .load()

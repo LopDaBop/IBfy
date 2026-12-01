@@ -1,9 +1,10 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ChangeEvent, type DragEvent } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { ChevronDown, ChevronRight, ExternalLink, Link2, ClipboardPaste, FileText } from 'lucide-react';
+import { ChevronDown, ChevronRight, ExternalLink, Link2, ClipboardPaste, FileText, FilePlus2, FolderPlus, Trash2, Upload, X } from 'lucide-react';
 import type { PastPaper, Question } from '../types';
 import { subjectMap, subjectQuestions, loadMoreQuestions, loadPastPapers, paperKey } from '../data/catalog';
 import { useImports } from '../store/imports';
+import { usePaperFiles, paperFileUrl, filesFromDataTransfer, filesFromList, type PaperFile, type ImportReport, type IncomingFile } from '../store/paperFiles';
 import { useLibrary } from '../store/library';
 import { useUI, toast } from '../store/ui';
 import { Page } from '../components/Page';
@@ -147,113 +148,385 @@ function BulkPaste({ papers, onDone }: { papers: PastPaper[]; onDone: () => void
   );
 }
 
+const SESSION_RANK: Record<string, number> = { November: 0, May: 1, Specimen: 2 };
+const byPaperOrder = (a: PastPaper, b: PastPaper) =>
+  b.year - a.year ||
+  (SESSION_RANK[a.session] ?? 3) - (SESSION_RANK[b.session] ?? 3) ||
+  (a.timezone ?? '').localeCompare(b.timezone ?? '') ||
+  a.paper.localeCompare(b.paper);
+
+function fmtSize(bytes: number) {
+  return bytes > 1e9 ? `${(bytes / 1e9).toFixed(1)} GB` : bytes > 1e6 ? `${(bytes / 1e6).toFixed(0)} MB` : `${Math.max(1, Math.round(bytes / 1e3))} KB`;
+}
+
+interface ViewerDoc {
+  id: string;
+  label: string;
+}
+
+/** Full-screen PDF viewer with Paper / Markscheme tabs. */
+function PdfViewer({ title, docs, initial, onClose }: { title: string; docs: ViewerDoc[]; initial: string; onClose: () => void }) {
+  const [current, setCurrent] = useState(initial);
+  const [src, setSrc] = useState<string | null>(null);
+  const remove = usePaperFiles((s) => s.remove);
+  const doc = docs.find((d) => d.id === current) ?? docs[0];
+  useEffect(() => {
+    setSrc(null);
+    paperFileUrl(doc.id).then(setSrc);
+  }, [doc.id]);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+  return (
+    <div className="pdf-viewer" role="dialog" aria-label={title}>
+      <div className="pdf-bar">
+        <b className="ellipsis">{title}</b>
+        {docs.length > 1 &&
+          docs.map((d) => (
+            <button key={d.id} className={`chip ${d.id === doc.id ? 'on' : ''}`} onClick={() => setCurrent(d.id)}>
+              {d.label}
+            </button>
+          ))}
+        <span className="grow" />
+        {src && (
+          <a className="pill-btn ghost" href={src} target="_blank" rel="noreferrer">
+            <ExternalLink size={14} /> New tab
+          </a>
+        )}
+        <button
+          className="pill-btn ghost"
+          onClick={async () => {
+            await remove(doc.id);
+            toast(`Removed ${doc.label.toLowerCase()} from this device`);
+            onClose();
+          }}
+        >
+          <Trash2 size={14} /> Remove
+        </button>
+        <button className="icon-btn" onClick={onClose} aria-label="Close viewer">
+          <X size={22} />
+        </button>
+      </div>
+      {src ? <iframe title={`${title}: ${doc.label}`} src={src} /> : <p className="pad muted">Opening…</p>}
+    </div>
+  );
+}
+
+function ImportReportView({ report, here }: { report: ImportReport; here: string }) {
+  const close = useUI((s) => s.closeModal);
+  const elsewhere = Object.entries(report.bySubject).filter(([sid]) => sid !== here);
+  const reasons = Object.entries(
+    report.skipped.reduce<Record<string, number>>((acc, s) => ({ ...acc, [s.reason]: (acc[s.reason] ?? 0) + 1 }), {}),
+  );
+  return (
+    <div>
+      <h2>Added {plural(report.added + report.replaced, 'file')}</h2>
+      <ul className="report-list">
+        <li>
+          <b>{report.bySubject[here] ?? 0}</b> filed into {subjectMap.get(here)?.short}
+          {report.replaced > 0 && <span className="muted"> ({report.replaced} replaced an older copy)</span>}
+        </li>
+        {elsewhere.map(([sid, n]) => (
+          <li key={sid}>
+            <b>{n}</b> recognised as{' '}
+            <Link to={`/subject/${sid}/papers`} onClick={close} style={{ textDecoration: 'underline' }}>
+              {subjectMap.get(sid)?.short ?? sid}
+            </Link>{' '}
+            and filed there
+          </li>
+        ))}
+        {report.unsorted > 0 && (
+          <li>
+            <b>{report.unsorted}</b> couldn’t be matched to a year and paper, so they’re under <b>Other files</b> at the bottom
+          </li>
+        )}
+        {reasons.map(([r, n]) => (
+          <li key={r} className="muted">
+            {n} skipped: {r}
+          </li>
+        ))}
+      </ul>
+      {report.skipped.length > 0 && (
+        <details className="muted small" style={{ marginTop: 8 }}>
+          <summary>Show skipped files</summary>
+          <div style={{ maxHeight: 180, overflow: 'auto', marginTop: 6 }}>
+            {report.skipped.slice(0, 300).map((s) => (
+              <div key={s.path}>{s.path}</div>
+            ))}
+          </div>
+        </details>
+      )}
+      <div className="row mt">
+        <button className="pill-btn white" onClick={close}>
+          Done
+        </button>
+      </div>
+    </div>
+  );
+}
+
 export function PapersPage() {
   const { id = '' } = useParams();
   const s = subjectMap.get(id);
   const links = useLibrary((x) => x.paperLinks);
   const setLink = useLibrary((x) => x.setPaperLink);
   const openModal = useUI((x) => x.openModal);
+  const allFiles = usePaperFiles((x) => x.files);
+  const addFiles = usePaperFiles((x) => x.addFiles);
+  const removeFile = usePaperFiles((x) => x.remove);
+  const removeSubject = usePaperFiles((x) => x.removeSubject);
   const [papers, setPapers] = useState<PastPaper[]>([]);
   const [open, setOpen] = useState<Record<number, boolean>>({});
   const [editing, setEditing] = useState<string | null>(null);
-  const [onlyLinked, setOnlyLinked] = useState(false);
+  const [onlyAvailable, setOnlyAvailable] = useState(false);
+  const [dragging, setDragging] = useState(false);
+  const [progress, setProgress] = useState<{ done: number; total: number } | null>(null);
+  const [viewer, setViewer] = useState<{ title: string; docs: ViewerDoc[]; initial: string } | null>(null);
   const [, force] = useState(0);
+  const fileInput = useRef<HTMLInputElement>(null);
+  const folderInput = useRef<HTMLInputElement>(null);
   useEffect(() => {
     if (s) loadPastPapers(s.id).then(setPapers);
   }, [s]);
+
+  const files = useMemo(() => Object.values(allFiles).filter((f) => f.subjectId === id), [allFiles, id]);
+  const fileFor = useMemo(() => {
+    const m = new Map<string, PaperFile>();
+    for (const f of files) if (f.key) m.set(`${f.key}#${f.kind}`, f);
+    return m;
+  }, [files]);
+  // papers from added files that aren't in the generated list (older years, specimen papers, no time zone…)
+  const rows = useMemo(() => {
+    const keys = new Set(papers.map((p) => p.key));
+    const extra = new Map<string, PastPaper>();
+    for (const f of files)
+      if (f.key && !keys.has(f.key) && !extra.has(f.key))
+        extra.set(f.key, { key: f.key, year: f.year!, session: f.session!, timezone: f.timezone, paper: f.paper! });
+    return [...papers, ...extra.values()].sort(byPaperOrder);
+  }, [papers, files]);
+  const others = files.filter((f) => !f.key).sort((a, b) => a.path.localeCompare(b.path));
+
   if (!s) return <NotFound />;
-  const years = [...new Set(papers.map((p) => p.year))];
+  const years = [...new Set(rows.map((p) => p.year))];
   const url = (p: PastPaper) => links[p.key]?.url ?? p.url;
   const ms = (p: PastPaper) => links[p.key]?.ms ?? p.markscheme;
-  const linked = papers.filter((p) => url(p) || ms(p)).length;
+  const pf = (p: PastPaper) => fileFor.get(`${p.key}#paper`);
+  const mf = (p: PastPaper) => fileFor.get(`${p.key}#ms`);
+  const has = (p: PastPaper) => !!(pf(p) || mf(p) || url(p) || ms(p));
+  const available = rows.filter(has).length;
+  const totalSize = files.reduce((a, f) => a + f.size, 0);
+
+  const importFiles = async (incoming: IncomingFile[]) => {
+    if (!incoming.length) return;
+    setProgress({ done: 0, total: incoming.length });
+    try {
+      const report = await addFiles(incoming, s.id, (done, total) => setProgress({ done, total }));
+      openModal(<ImportReportView report={report} here={s.id} />);
+    } catch (e) {
+      toast(`Import failed: ${(e as Error).message}`);
+    } finally {
+      setProgress(null);
+    }
+  };
+  const openPaper = (p: PastPaper, which: 'paper' | 'ms') => {
+    const docs = [pf(p) && { id: pf(p)!.id, label: 'Paper' }, mf(p) && { id: mf(p)!.id, label: 'Markscheme' }].filter(Boolean) as ViewerDoc[];
+    const start = which === 'ms' ? mf(p) : pf(p);
+    if (start) setViewer({ title: `${s.short} · ${p.session} ${p.year}${p.timezone ? ` ${p.timezone}` : ''} · ${p.paper}`, docs, initial: start.id });
+  };
+  const dragProps = {
+    onDragOver: (e: DragEvent) => {
+      if (![...e.dataTransfer.types].includes('Files')) return;
+      e.preventDefault();
+      setDragging(true);
+    },
+    onDragLeave: (e: DragEvent) => {
+      if (!e.currentTarget.contains(e.relatedTarget as Node)) setDragging(false);
+    },
+    onDrop: async (e: DragEvent) => {
+      e.preventDefault();
+      setDragging(false);
+      importFiles(await filesFromDataTransfer(e.dataTransfer));
+    },
+  };
+  const pickInput = async (e: ChangeEvent<HTMLInputElement>) => {
+    const list = [...(e.target.files ?? [])];
+    e.target.value = '';
+    importFiles(await filesFromList(list));
+  };
 
   return (
     <Page color={darken(s.color, 0.35)} title={`${s.short} past papers`}>
-      <div className="hero">
-        <Cover size={232} color={s.color} title="Past Papers" code={s.short} glyph="P1" background={`linear-gradient(135deg, #333, ${darken(s.color, 0.3)})`} />
-        <div>
-          <div className="kind">Archive</div>
-          <h1 className="long">{s.short} past papers</h1>
-          <div className="desc">
-            Every exam session newest first. Paste in links to papers and markschemes you have access to (your school's portal, the IB store, your own Drive) and
-            they open straight from here.
+      <div {...dragProps} className={`papers-drop ${dragging ? 'over' : ''}`}>
+        {dragging && (
+          <div className="drop-overlay">
+            <Upload size={40} />
+            <b>Drop PDFs, folders or .zip files</b>
+            <span>IBfy reads the names and files each paper under the right year</span>
           </div>
-          <div className="meta">
-            <b>{years.length} years</b>
-            <span className="dot" />
-            {plural(papers.length, 'paper')}
-            <span className="dot" />
-            {linked} linked
+        )}
+        <div className="hero">
+          <Cover size={232} color={s.color} title="Past Papers" code={s.short} glyph="P1" background={`linear-gradient(135deg, #333, ${darken(s.color, 0.3)})`} />
+          <div>
+            <div className="kind">Archive</div>
+            <h1 className="long">{s.short} past papers</h1>
+            <div className="desc">
+              Every exam session, newest first. Drop in the PDFs you have (single files, whole folders or .zip files) and IBfy reads the file names and
+              files each paper and markscheme under the right year, session and time zone. They open right here and are saved only on this device.
+            </div>
+            <div className="meta">
+              <b>{years.length} years</b>
+              <span className="dot" />
+              {plural(rows.length, 'paper')}
+              <span className="dot" />
+              {available} available
+              {files.length > 0 && (
+                <>
+                  <span className="dot" />
+                  {plural(files.length, 'file')} on this device ({fmtSize(totalSize)})
+                </>
+              )}
+            </div>
           </div>
         </div>
-      </div>
-      <div className="actionbar">
-        <button className="pill-btn accent" style={{ height: 40 }} onClick={() => openModal(<BulkPaste papers={papers} onDone={() => force((n) => n + 1)} />)}>
-          <ClipboardPaste size={16} /> Paste links in bulk
-        </button>
-        <button className={`chip ${onlyLinked ? 'on' : ''}`} onClick={() => setOnlyLinked(!onlyLinked)}>
-          Only show linked
-        </button>
-        <span className="grow" />
-        <button className="pill-btn ghost" onClick={() => setOpen(Object.fromEntries(years.map((y) => [y, !Object.values(open).some(Boolean)])))}>
-          {Object.values(open).some(Boolean) ? 'Collapse all' : 'Expand all'}
-        </button>
-      </div>
-      <div className="pad" style={{ paddingBottom: 48 }}>
-        {years.map((y, yi) => {
-          const list = papers.filter((p) => p.year === y && (!onlyLinked || url(p) || ms(p)));
-          if (!list.length) return null;
-          const isOpen = open[y] ?? yi < 2;
-          const n = list.filter((p) => url(p)).length;
-          return (
-            <div className="year-block" key={y}>
-              <h3 onClick={() => setOpen({ ...open, [y]: !isOpen })}>
-                {isOpen ? <ChevronDown size={20} /> : <ChevronRight size={20} />} {y}
+        <div className="actionbar" style={{ flexWrap: 'wrap' }}>
+          <button className="pill-btn accent" style={{ height: 40 }} onClick={() => fileInput.current?.click()} disabled={!!progress}>
+            <FilePlus2 size={16} /> Add PDFs
+          </button>
+          <button className="pill-btn ghost" style={{ height: 40 }} onClick={() => folderInput.current?.click()} disabled={!!progress}>
+            <FolderPlus size={16} /> Add a folder
+          </button>
+          <button className="pill-btn ghost" style={{ height: 40 }} onClick={() => openModal(<BulkPaste papers={rows} onDone={() => force((n) => n + 1)} />)}>
+            <ClipboardPaste size={16} /> Paste links
+          </button>
+          <input ref={fileInput} type="file" accept=".pdf,.zip,application/pdf,application/zip" multiple hidden onChange={pickInput} />
+          <input ref={folderInput} type="file" multiple hidden onChange={pickInput} {...({ webkitdirectory: '' } as object)} />
+          <button className={`chip ${onlyAvailable ? 'on' : ''}`} onClick={() => setOnlyAvailable(!onlyAvailable)}>
+            Only show available
+          </button>
+          <span className="grow" />
+          <button className="pill-btn ghost" onClick={() => setOpen(Object.fromEntries(years.map((y) => [y, !Object.values(open).some(Boolean)])))}>
+            {Object.values(open).some(Boolean) ? 'Collapse all' : 'Expand all'}
+          </button>
+        </div>
+        {progress && (
+          <div className="pad" style={{ marginTop: -8, marginBottom: 16 }}>
+            <div className="muted small" style={{ marginBottom: 6 }}>
+              Filing {progress.done} of {progress.total} files…
+            </div>
+            <div className="import-progress">
+              <i style={{ width: `${(progress.done / Math.max(1, progress.total)) * 100}%` }} />
+            </div>
+          </div>
+        )}
+        {!files.length && !progress && (
+          <div className="pad" style={{ marginBottom: 24 }}>
+            <div className="dropzone" onClick={() => fileInput.current?.click()}>
+              <Upload size={22} style={{ verticalAlign: -5, marginRight: 8 }} />
+              Drag PDFs, a folder or a .zip anywhere on this page. Names like <code>Physics_paper_1__TZ1_HL_markscheme.pdf</code> inside a{' '}
+              <code>2023 May</code> folder, or <code>M23 P1 TZ1 MS.pdf</code>, are filed automatically.
+            </div>
+          </div>
+        )}
+        <div className="pad" style={{ paddingBottom: 48 }}>
+          {years.map((y, yi) => {
+            const list = rows.filter((p) => p.year === y && (!onlyAvailable || has(p)));
+            if (!list.length) return null;
+            const isOpen = open[y] ?? yi < 2;
+            const n = list.filter(has).length;
+            return (
+              <div className="year-block" key={y}>
+                <h3 onClick={() => setOpen({ ...open, [y]: !isOpen })}>
+                  {isOpen ? <ChevronDown size={20} /> : <ChevronRight size={20} />} {y}
+                  <span className="muted small" style={{ fontWeight: 500 }}>
+                    {plural(list.length, 'paper')} · {n} available
+                  </span>
+                </h3>
+                {isOpen &&
+                  list.map((p) => (
+                    <div className="paper-row" key={p.key}>
+                      <span className="pname">{p.paper}</span>
+                      <span className="hide-sm">{p.session}</span>
+                      <span className="hide-sm">{p.timezone ?? '—'}</span>
+                      {editing === p.key ? (
+                        <div className="row" style={{ gridColumn: 'span 2' }}>
+                          <input defaultValue={url(p)} placeholder="Paper link (https://…)" onBlur={(e) => setLink(p.key, 'url', e.target.value)} autoFocus />
+                          <input defaultValue={ms(p)} placeholder="Markscheme link" onBlur={(e) => setLink(p.key, 'ms', e.target.value)} />
+                          <button className="pill-btn white" onClick={() => setEditing(null)}>
+                            Done
+                          </button>
+                        </div>
+                      ) : (
+                        <>
+                          <span className="row" style={{ gap: 16 }}>
+                            {pf(p) ? (
+                              <button className="link-btn" onClick={() => openPaper(p, 'paper')}>
+                                <FileText size={14} /> Paper
+                              </button>
+                            ) : url(p) ? (
+                              <a className="link-btn" href={url(p)} target="_blank" rel="noreferrer">
+                                <FileText size={14} /> Paper <ExternalLink size={12} />
+                              </a>
+                            ) : (
+                              <span className="link-btn muted">No paper yet</span>
+                            )}
+                            {mf(p) ? (
+                              <button className="link-btn" onClick={() => openPaper(p, 'ms')}>
+                                Markscheme
+                              </button>
+                            ) : (
+                              ms(p) && (
+                                <a className="link-btn" href={ms(p)} target="_blank" rel="noreferrer">
+                                  Markscheme <ExternalLink size={12} />
+                                </a>
+                              )
+                            )}
+                          </span>
+                          <button className="pill-btn ghost" onClick={() => setEditing(p.key)}>
+                            <Link2 size={14} /> {url(p) ? 'Edit link' : 'Add link'}
+                          </button>
+                        </>
+                      )}
+                    </div>
+                  ))}
+              </div>
+            );
+          })}
+          {others.length > 0 && (
+            <div className="year-block">
+              <h3 style={{ cursor: 'default' }}>
+                Other files
                 <span className="muted small" style={{ fontWeight: 500 }}>
-                  {plural(list.length, 'paper')} · {n} linked
+                  couldn’t tell the year or paper from the name
                 </span>
               </h3>
-              {isOpen &&
-                list.map((p) => (
-                  <div className="paper-row" key={p.key}>
-                    <span className="pname">{p.paper}</span>
-                    <span className="hide-sm">{p.session}</span>
-                    <span className="hide-sm">{p.timezone ?? '—'}</span>
-                    {editing === p.key ? (
-                      <div className="row" style={{ gridColumn: 'span 2' }}>
-                        <input defaultValue={url(p)} placeholder="Paper link (https://…)" onBlur={(e) => setLink(p.key, 'url', e.target.value)} autoFocus />
-                        <input defaultValue={ms(p)} placeholder="Markscheme link" onBlur={(e) => setLink(p.key, 'ms', e.target.value)} />
-                        <button className="pill-btn white" onClick={() => setEditing(null)}>
-                          Done
-                        </button>
-                      </div>
-                    ) : (
-                      <>
-                        <span className="row" style={{ gap: 16 }}>
-                          {url(p) ? (
-                            <a className="link-btn" href={url(p)} target="_blank" rel="noreferrer">
-                              <FileText size={14} /> Paper <ExternalLink size={12} />
-                            </a>
-                          ) : (
-                            <span className="link-btn muted">No link yet</span>
-                          )}
-                          {ms(p) && (
-                            <a className="link-btn" href={ms(p)} target="_blank" rel="noreferrer">
-                              Markscheme <ExternalLink size={12} />
-                            </a>
-                          )}
-                        </span>
-                        <button className="pill-btn ghost" onClick={() => setEditing(p.key)}>
-                          <Link2 size={14} /> {url(p) ? 'Edit' : 'Add link'}
-                        </button>
-                      </>
-                    )}
-                  </div>
-                ))}
+              {others.map((f) => (
+                <div className="paper-row other" key={f.id}>
+                  <button className="link-btn ellipsis" title={f.path} onClick={() => setViewer({ title: f.name, docs: [{ id: f.id, label: 'File' }], initial: f.id })}>
+                    <FileText size={14} /> {f.path}
+                  </button>
+                  <span className="muted small">{fmtSize(f.size)}</span>
+                  <button className="icon-btn" aria-label={`Remove ${f.name}`} onClick={() => removeFile(f.id)}>
+                    <Trash2 size={16} />
+                  </button>
+                </div>
+              ))}
             </div>
-          );
-        })}
+          )}
+          {files.length > 0 && (
+            <button
+              className="pill-btn ghost mt"
+              onClick={() => {
+                if (confirm(`Remove all ${files.length} ${s.short} files from this device?`)) removeSubject(s.id).then(() => toast('Removed'));
+              }}
+            >
+              <Trash2 size={14} /> Remove all {s.short} files from this device
+            </button>
+          )}
+        </div>
       </div>
+      {viewer && <PdfViewer {...viewer} onClose={() => setViewer(null)} />}
     </Page>
   );
 }

@@ -20,9 +20,11 @@ JONAH: That's great for mixing topics. A playlist called things I always forget,
 
 MAYA: Next, past papers. Each subject has a past papers page, with every exam session listed by year, newest first, split into papers and time zones.
 
-JONAH: Click add link on any paper and paste a link to the paper and its markscheme, for example from your school's portal or your own drive. After that it opens straight from IBfy.
+JONAH: If you have papers as PDFs, just drag them onto that page. Single files, a whole folder, or a zip all work. IBfy reads the file names, works out the subject, year, session, paper, time zone, and whether it's the markscheme, and files each one in the right place.
 
-MAYA: And if you have a whole list of links, use paste links in bulk. Put one per line, with the year, session, paper and time zone somewhere on the line, and IBfy files each one in the right place.
+MAYA: Then click paper or markscheme and it opens inside IBfy, with a tab to flip between the two. Anything it can't place goes under other files at the bottom.
+
+JONAH: And if your school gives you links instead of files, click add link on a paper, or paste a whole list at once with paste links.
 
 JONAH: You can import whole question banks too, on the question banks tab of the Import page. JSON, YAML or a spreadsheet saved as CSV all work, and maths written in LaTeX shows up properly.
 
