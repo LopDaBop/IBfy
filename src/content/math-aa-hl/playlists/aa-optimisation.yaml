@@ -1,0 +1,212 @@
+id: aa-optimisation
+title: Optimisation
+topic: aa-t5
+order: 5
+syllabus: "SL 5.8 · AHL 5.14"
+level: SL
+description: >-
+  Biggest box, cheapest can, shortest route. Learn to turn a word problem into a one-variable
+  function, find its best value with calculus, and prove it really is the best.
+tracks:
+  - id: aa-optimisation-01
+    title: "Optimisation: Calculus Finds the Best Deal"
+    description: "The five-step routine for every optimisation problem, walked through with a fence and a field."
+    style: podcast
+  - id: aa-optimisation-02
+    title: "Building the Function: From Words to One Variable"
+    description: "Using the constraint to eliminate a variable, the hardest and most important step."
+    style: podcast
+  - id: aa-optimisation-03
+    title: "Boxes, Cans and Cones: Classic Shapes"
+    description: "Open boxes, closed cylinders and shapes inscribed in spheres, all solved from scratch."
+    style: podcast
+  - id: aa-optimisation-04
+    title: "Proving It's a Maximum (and Checking the Endpoints)"
+    description: "Second derivative test, sign changes and why the edges of the domain sometimes win."
+    style: podcast
+  - id: aa-optimisation-05
+    title: "Exam Strategy: Constraints, Domains and Sensible Answers"
+    description: "Show-that setups, trig optimisation and answering the question that was actually asked."
+    style: podcast
+questions:
+  - id: aa-optimisation-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Two positive numbers $x$ and $y$ satisfy $x + y = 12$. Find the maximum possible value of $P = x^2 y$, and justify that it is a maximum.
+    answer: |
+      $256$ (when $x = 8$, $y = 4$)
+    explanation: |
+      Use the constraint to write $P$ in one variable: $y = 12 - x$, so
+      $$P = x^2(12 - x) = 12x^2 - x^3, \quad 0 < x < 12.$$
+
+      $P'(x) = 24x - 3x^2 = 3x(8 - x) = 0 \Rightarrow x = 8$ (reject $x = 0$).
+
+      $P''(x) = 24 - 6x$, so $P''(8) = -24 < 0$: a maximum.
+
+      $y = 4$ and $P = 64 \times 4 = 256$.
+  - id: aa-optimisation-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      A farmer has $60$ m of fencing to make a rectangular enclosure against a long straight wall, so only three sides need fencing. The sides perpendicular to the wall each have length $x$ m.
+
+      **(a)** Show that the area enclosed is $A = 60x - 2x^2$.
+
+      **(b)** Find the maximum area.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $450\text{ m}^2$
+    explanation: |
+      **(a)** Two sides of length $x$ use $2x$ m, leaving $60 - 2x$ m for the side parallel to the wall:
+      $$A = x(60 - 2x) = 60x - 2x^2.$$
+
+      **(b)** $A'(x) = 60 - 4x = 0 \Rightarrow x = 15$. $A''(x) = -4 < 0$, so this is a maximum.
+      $$A = 60(15) - 2(225) = 900 - 450 = 450\text{ m}^2.$$
+  - id: aa-optimisation-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      An open box is made from a square sheet of card of side $12$ cm by cutting a square of side $x$ cm from each corner and folding up the sides.
+
+      **(a)** Show that the volume of the box is $V = x(12 - 2x)^2$ and state the possible values of $x$.
+
+      **(b)** Find the value of $x$ that maximises $V$, and the maximum volume.
+    answer: |
+      **(a)** Shown; $0 < x < 6$
+
+      **(b)** $x = 2$, $V = 128\text{ cm}^3$
+    explanation: |
+      **(a)** The base is a square of side $12 - 2x$ and the height is $x$, so $V = x(12-2x)^2$. We need $x > 0$ and $12 - 2x > 0$, so $0 < x < 6$.
+
+      **(b)** Product rule with chain rule:
+      $$V'(x) = (12 - 2x)^2 + x\cdot2(12 - 2x)(-2) = (12 - 2x)\bigl[(12 - 2x) - 4x\bigr] = (12 - 2x)(12 - 6x).$$
+      $V' = 0 \Rightarrow x = 6$ (outside the domain) or $x = 2$.
+
+      $V'$ changes from positive to negative at $x = 2$ (e.g. $V'(1) = 60 > 0$, $V'(3) = -36 < 0$), so it is a maximum.
+      $$V = 2(8)^2 = 128\text{ cm}^3.$$
+  - id: aa-optimisation-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A closed cylindrical can has volume $500\text{ cm}^3$. Its radius is $r$ cm and its height is $h$ cm.
+
+      **(a)** Show that the total surface area is $S = 2\pi r^2 + \dfrac{1000}{r}$.
+
+      **(b)** Find the value of $r$ that minimises $S$, and the minimum surface area.
+
+      **(c)** Show that at the minimum, the height equals the diameter.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $r = \sqrt[3]{\dfrac{250}{\pi}} \approx 4.30$ cm; $S \approx 349\text{ cm}^2$
+
+      **(c)** Shown.
+    explanation: |
+      **(a)** Volume: $\pi r^2 h = 500 \Rightarrow h = \frac{500}{\pi r^2}$.
+
+      Surface area: $S = 2\pi r^2 + 2\pi r h = 2\pi r^2 + 2\pi r\cdot\frac{500}{\pi r^2} = 2\pi r^2 + \frac{1000}{r}$.
+
+      **(b)** $S'(r) = 4\pi r - \frac{1000}{r^2} = 0 \Rightarrow r^3 = \frac{250}{\pi} \Rightarrow r = 4.3013\ldots \approx 4.30$ cm.
+
+      $S''(r) = 4\pi + \frac{2000}{r^3} > 0$, so this is a minimum.
+
+      $S = 2\pi(4.3013)^2 + \frac{1000}{4.3013} \approx 348.73 \approx 349\text{ cm}^2$.
+
+      **(c)** $h = \frac{500}{\pi r^2}$. Using $\pi r^3 = 250$: $h = \frac{500 r}{\pi r^3} = \frac{500r}{250} = 2r$, the diameter.
+  - id: aa-optimisation-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Let $P(x, x^2)$ be a point on the parabola $y = x^2$ and let $A$ be the point $(0, 3)$.
+
+      **(a)** Show that $AP^2 = x^4 - 5x^2 + 9$.
+
+      **(b)** Find the minimum distance from $A$ to the parabola, and the coordinates of the closest points.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\dfrac{\sqrt{11}}{2}$, at $\left(\pm\sqrt{\tfrac52}, \tfrac52\right)$
+    explanation: |
+      **(a)** $AP^2 = (x - 0)^2 + (x^2 - 3)^2 = x^2 + x^4 - 6x^2 + 9 = x^4 - 5x^2 + 9$.
+
+      **(b)** Minimising $AP$ is the same as minimising $D = AP^2$ (the square root is increasing), which avoids differentiating a square root.
+
+      $D'(x) = 4x^3 - 10x = 2x(2x^2 - 5) = 0 \Rightarrow x = 0$ or $x^2 = \frac52$.
+
+      $D''(x) = 12x^2 - 10$: $D''(0) = -10 < 0$ (local max, $D = 9$); at $x^2 = \frac52$, $D'' = 20 > 0$ (minimum).
+
+      $D_{\min} = \frac{25}{4} - \frac{25}{2} + 9 = \frac{11}{4}$, so the minimum distance is $\frac{\sqrt{11}}{2}$, at $\left(\pm\sqrt{\frac52}, \frac52\right)$.
+
+      **Common mistake:** assuming the closest point is the vertex $(0,0)$. That point is actually a local *maximum* of the distance here.
+  - id: aa-optimisation-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Two corridors of widths $1$ m and $8$ m meet at right angles. A thin rod is carried horizontally around the corner. When the rod touches the inner corner and both outer walls, it makes an angle $\theta$ with the walls of the $1$ m corridor, and it can be shown that its length is
+      $$L(\theta) = \frac{1}{\sin\theta} + \frac{8}{\cos\theta}, \qquad 0 < \theta < \frac{\pi}{2}.$$
+
+      **(a)** Show that $L'(\theta) = 0$ when $\tan^3\theta = \dfrac18$.
+
+      **(b)** Find the exact minimum value of $L$, justifying that it is a minimum.
+
+      **(c)** Interpret your answer to (b) in context.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $5\sqrt5$ m
+
+      **(c)** The longest rod that can be carried horizontally around the corner is $5\sqrt5 \approx 11.2$ m.
+    explanation: |
+      **(a)** $L = (\sin\theta)^{-1} + 8(\cos\theta)^{-1}$, so
+      $$L'(\theta) = -\frac{\cos\theta}{\sin^2\theta} + \frac{8\sin\theta}{\cos^2\theta}.$$
+      Setting this to zero: $\frac{8\sin\theta}{\cos^2\theta} = \frac{\cos\theta}{\sin^2\theta} \Rightarrow 8\sin^3\theta = \cos^3\theta \Rightarrow \tan^3\theta = \frac18$.
+
+      **(b)** $\tan\theta = \frac12$. Using a right triangle with opposite $1$, adjacent $2$, hypotenuse $\sqrt5$: $\sin\theta = \frac{1}{\sqrt5}$, $\cos\theta = \frac{2}{\sqrt5}$.
+      $$L = \sqrt5 + \frac{8\sqrt5}{2} = 5\sqrt5.$$
+      Justification: as $\theta \to 0^+$ or $\theta\to\frac{\pi}{2}^-$, $L \to \infty$, and there is only one stationary point, so it must be the minimum. (Alternatively, $L'$ changes from negative to positive at $\tan\theta = \frac12$.)
+
+      **(c)** Every position of the rod as it turns must fit, so the rod fits only if its length is at most the *minimum* of $L$. The longest rod is $5\sqrt5$ m.
+
+      **Common mistake:** in (c), calling $5\sqrt5$ the *shortest* rod. The minimum of $L$ is the bottleneck, so it gives the maximum rod length.
+  - id: aa-optimisation-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A right circular cone is inscribed in a sphere of radius $6$ cm, so that the vertex and the circumference of the base lie on the sphere. The cone has height $h$ cm and base radius $r$ cm, where $6 \le h < 12$.
+
+      **(a)** Show that $r^2 = 12h - h^2$.
+
+      **(b)** Hence show that the volume of the cone is $V = \pi\left(4h^2 - \dfrac{h^3}{3}\right)$.
+
+      **(c)** Find the maximum volume of the cone, justifying that it is a maximum.
+    answer: |
+      **(a)**, **(b)** Shown.
+
+      **(c)** $\dfrac{256\pi}{3} \approx 268\text{ cm}^3$ (when $h = 8$, $r^2 = 32$)
+    explanation: |
+      **(a)** Place the vertex at the top of the sphere. The centre of the sphere is $6$ below the vertex, so the base of the cone is $h - 6$ below the centre. A radius of the sphere drawn to the rim of the base forms a right triangle with legs $r$ and $h - 6$:
+      $$r^2 + (h - 6)^2 = 36 \Rightarrow r^2 = 36 - h^2 + 12h - 36 = 12h - h^2.$$
+
+      **(b)** $V = \frac13\pi r^2 h = \frac13\pi(12h - h^2)h = \pi\left(4h^2 - \frac{h^3}{3}\right)$.
+
+      **(c)** $V'(h) = \pi(8h - h^2) = \pi h(8 - h) = 0 \Rightarrow h = 8$.
+
+      $V''(h) = \pi(8 - 2h)$, so $V''(8) = -8\pi < 0$: maximum.
+
+      $r^2 = 96 - 64 = 32$ and $V = \frac13\pi(32)(8) = \frac{256\pi}{3} \approx 268\text{ cm}^3$.

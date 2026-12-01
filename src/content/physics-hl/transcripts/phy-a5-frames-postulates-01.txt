@@ -1,0 +1,73 @@
+MAYA: Jonah, quick question. Right now, as you sit in that chair, how fast are you moving?
+
+JONAH: Zero. I'm sitting still. I'm very committed to sitting still.
+
+MAYA: Relative to the chair, sure. But the Earth spins, so relative to the Earth's axis you're doing a few hundred metres per second. The Earth orbits the Sun at about thirty kilometres per second. And the Sun is whipping round the galaxy even faster.
+
+JONAH: Okay, so "how fast am I moving" doesn't have one answer.
+
+MAYA: Exactly. And that's the doorway into relativity. Every measurement of position, velocity or time is made relative to something. That something is called a reference frame.
+
+JONAH: So what exactly is a reference frame? It sounds abstract.
+
+MAYA: Think of it as a set of rulers and synchronised clocks, all at rest relative to one observer. The rulers tell you where an event happens, the clocks tell you when. An event is something that happens at one place at one instant, like a camera flash or a ball hitting the floor. Every event gets four numbers: x, y, z and t.
+
+JONAH: And different observers can carry different sets of rulers and clocks.
+
+MAYA: Right. Classic picture: you're standing on a station platform. I'm on a train gliding past at a steady thirty metres per second. You have your frame, the platform frame. I have mine, the train frame.
+
+JONAH: And in my frame, you're moving. In yours, I'm moving backwards.
+
+MAYA: Yes. And here's the beautiful bit. If the train is perfectly smooth, moving in a straight line at constant speed, with the blinds down, is there any experiment I can do inside the carriage to tell that I'm moving?
+
+JONAH: Hmm. If I drop my keys, they fall straight down onto my feet. If I pour coffee, it lands in the cup. If I play table tennis, the ball behaves normally.
+
+MAYA: Everything works exactly as if you were parked. That's Galileo's insight, centuries old. The laws of mechanics are the same in every frame moving at constant velocity. There's no experiment that reveals absolute motion.
+
+JONAH: But what if the train brakes?
+
+MAYA: Then everything changes. Your coffee sloshes forward, you lurch in your seat. Objects seem to accelerate without any force pushing them. A frame like that, one that's accelerating, is called non-inertial. A frame where Newton's first law holds, where an object with no resultant force stays at rest or keeps moving in a straight line at constant speed, is called an inertial frame.
+
+JONAH: So the smooth train and the platform are both inertial frames. The braking train isn't.
+
+MAYA: Correct. And a rotating merry-go-round isn't either, even at constant spin, because it's constantly changing direction. That catches a lot of students out.
+
+JONAH: Let's do a worked example. How do we translate between frames?
+
+MAYA: In everyday physics, which we call Galilean relativity, it's common sense. Let's set it up. Your platform frame is S. My train frame is S prime. The train moves in the positive x direction at speed v. At the instant our origins line up, we both start our clocks at zero.
+
+JONAH: So for an event at position x and time t in my frame, where is it in yours?
+
+MAYA: During time t, my origin has moved forward a distance v t. So the position I measure is x prime equals x minus v t. And because Galileo assumed time is universal, t prime equals t.
+
+JONAH: Numbers please.
+
+MAYA: The train moves at thirty metres per second. Twenty seconds after the origins line up, a lamp flashes three hundred metres along the track in your frame, the platform frame. Where is it in the train frame?
+
+JONAH: x prime equals x minus v t. Three hundred minus thirty times twenty, which is three hundred minus six hundred. Minus three hundred metres.
+
+MAYA: Perfect. Minus three hundred metres: the flash happens three hundred metres behind the train's origin, because the train has already moved past it. And the time is still twenty seconds for both of us.
+
+JONAH: And velocities follow the same logic?
+
+MAYA: Yes. If a ball moves at u in your frame, I measure u prime equals u minus v. A ball rolling forward at thirty-five metres per second on the platform looks like five metres per second to me on the train.
+
+JONAH: That all seems totally reasonable. Where's the catch?
+
+MAYA: Light. In the eighteen-sixties, Maxwell showed that light is an electromagnetic wave, and his equations predict its speed in a vacuum, about three times ten to the eight metres per second, directly from two constants of nature. No mention of who's measuring or how the source is moving.
+
+JONAH: So if I'm on a train and switch on a torch, Galileo says someone on the platform should see the light go at c plus thirty?
+
+MAYA: That's what u equals u prime plus v predicts. But experiments kept finding the same value of c for everyone. Either Maxwell's equations are wrong, or the Galilean rules are wrong.
+
+JONAH: And Einstein chose to keep Maxwell.
+
+MAYA: He did, with two postulates. First, the laws of physics, all of them, mechanics and electromagnetism, are the same in every inertial frame. Second, the speed of light in a vacuum is the same for all inertial observers, regardless of how the source or the observer is moving.
+
+JONAH: And the price of keeping both is that time and space become relative.
+
+MAYA: That's the next few episodes. Exam tip before we go: if a question asks you to state the postulates, write both, and say "inertial" frames and "in a vacuum". Those words carry the marks.
+
+JONAH: Recap. A reference frame is a set of rulers and clocks. Inertial frames are not accelerating, and Newton's first law holds in them. Galilean transformations are x prime equals x minus v t, t prime equals t, and u prime equals u minus v. Those break for light. Einstein's two postulates fix it.
+
+MAYA: Beautifully summarised. See you in the next frame.

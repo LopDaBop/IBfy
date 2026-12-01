@@ -1,0 +1,230 @@
+id: phy-a5-length-contraction
+title: "Length Contraction & the Muon"
+topic: phy-a
+order: 13
+syllabus: "A.5"
+level: AHL
+description: >-
+  Moving rulers shrink, but only along the direction of motion. Proper length, the muon's
+  view of a squashed atmosphere, and the ladder that fits in a barn that is too small.
+tracks:
+  - id: phy-a5-length-contraction-01
+    title: "Shrinking Rulers: Length Contraction Explained"
+    description: "Why a moving object is measured shorter, and the formula L equals L naught over gamma."
+    style: podcast
+  - id: phy-a5-length-contraction-02
+    title: "Proper Length: Measuring Both Ends at Once"
+    description: "Who measures the proper length, and why measuring a moving object needs simultaneity."
+    style: podcast
+  - id: phy-a5-length-contraction-03
+    title: "The Muon's Point of View"
+    description: "A ten-kilometre atmosphere squashed to one kilometre, and two frames that agree on the outcome."
+    style: podcast
+  - id: phy-a5-length-contraction-04
+    title: "Ladders, Barns and Other Puzzles"
+    description: "Does the ladder fit? Resolving length contraction puzzles with the relativity of simultaneity."
+    style: podcast
+  - id: phy-a5-length-contraction-05
+    title: "Exam Strategy: Pairing Proper Time with Proper Length"
+    description: "A reliable checklist for questions that mix time dilation and length contraction."
+    style: podcast
+questions:
+  - id: phy-a5-length-contraction-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A rod has a proper length of $2.0\ \text{m}$. It moves along its length at $0.60c$ relative to an observer. What length does the observer measure?
+
+      **A.** $1.2\ \text{m}$
+      **B.** $1.6\ \text{m}$
+      **C.** $2.0\ \text{m}$
+      **D.** $2.5\ \text{m}$
+    answer: |
+      **B**
+    explanation: |
+      At $0.60c$, $\gamma = 1.25$.
+      $$L = \frac{L_0}{\gamma} = \frac{2.0}{1.25} = 1.6\ \text{m}.$$
+      **Common mistake:** multiplying by $\gamma$ (D). Moving objects are measured **shorter** than their proper length.
+  - id: phy-a5-length-contraction-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A square plate moves at a speed close to $c$ in a direction parallel to two of its sides. What shape does a stationary observer measure?
+
+      **A.** A smaller square
+      **B.** A rectangle, shorter in the direction of motion
+      **C.** A rectangle, shorter perpendicular to the direction of motion
+      **D.** A square of the same size
+    answer: |
+      **B**
+    explanation: |
+      Length contraction only occurs along the direction of relative motion. The sides parallel to the motion are contracted by $\gamma$; the sides perpendicular to the motion are unchanged. The square becomes a rectangle, shorter along the direction of motion.
+
+      **Common mistake:** contracting every dimension (A).
+  - id: phy-a5-length-contraction-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A train moves past a station platform. Which observer measures the proper length of the **train**, and which measures the proper length of the **platform**?
+
+      | | Proper length of train | Proper length of platform |
+      |---|---|---|
+      | **A.** | passenger on train | passenger on train |
+      | **B.** | passenger on train | observer on platform |
+      | **C.** | observer on platform | passenger on train |
+      | **D.** | observer on platform | observer on platform |
+    answer: |
+      **B**
+    explanation: |
+      Proper length is the length of an object measured in the frame in which the object is at rest. The train is at rest relative to the passenger; the platform is at rest relative to the platform observer. Each measures the other's object to be contracted.
+
+      **Common mistake:** thinking the "stationary" ground observer always measures proper lengths.
+  - id: phy-a5-length-contraction-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A spacecraft has a proper length of $120\ \text{m}$. It passes a space station at $0.75c$.
+
+      **(a)** Calculate the length of the spacecraft measured by an observer on the station. [2]
+
+      **(b)** Calculate the time taken for the spacecraft to pass a fixed point on the station, as measured by the station observer. [2]
+
+      **(c)** Calculate this time interval as measured by the crew, and identify which observer measures the proper time. [2]
+    answer: |
+      **(a)** $79\ \text{m}$
+
+      **(b)** $0.35\ \mu\text{s}$ ($3.5 \times 10^{-7}\ \text{s}$)
+
+      **(c)** $0.53\ \mu\text{s}$; the station observer measures the proper time.
+    explanation: |
+      **(a)** $\gamma = \dfrac{1}{\sqrt{1 - 0.5625}} = \dfrac{1}{\sqrt{0.4375}} = 1.512$.
+      $$L = \frac{120}{1.512} = 79.4\ \text{m}.$$
+
+      **(b)** The station observer sees a $79.4\ \text{m}$ spacecraft moving at $0.75c = 2.25 \times 10^8\ \text{m s}^{-1}$:
+      $$t = \frac{79.4}{2.25 \times 10^8} = 3.53 \times 10^{-7}\ \text{s}.$$
+
+      **(c)** For the crew, the point on the station moves $120\ \text{m}$ (the full proper length of their craft) at $0.75c$:
+      $$t' = \frac{120}{2.25 \times 10^8} = 5.33 \times 10^{-7}\ \text{s}.$$
+      The two events (front passes the point, back passes the point) occur at the same place for the station observer, so the station observer measures the proper time. Check: $3.53 \times 10^{-7} \times 1.512 = 5.33 \times 10^{-7}\ \text{s}$.
+
+      **Common mistake:** assuming the crew measures the proper time because "it is their spacecraft". Proper time depends on where the events happen, not who owns the object.
+  - id: phy-a5-length-contraction-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Muons are produced at the top of a layer of atmosphere $10\ \text{km}$ thick (measured in the Earth frame) and move vertically downwards at $0.995c$. The Lorentz factor is $10.0$.
+
+      **(a)** Calculate the thickness of the atmosphere in the rest frame of a muon. [2]
+
+      **(b)** Calculate the time for the ground to reach the muon, in the muon's rest frame. [2]
+
+      **(c)** State the significance of your answer to (b) when compared with the time-dilation calculation in the Earth frame. [1]
+    answer: |
+      **(a)** $1.0\ \text{km}$ ($999\ \text{m}$)
+
+      **(b)** $3.3\ \mu\text{s}$ ($3.35\ \mu\text{s}$)
+
+      **(c)** It equals the Earth-frame time ($33.5\ \mu\text{s}$) divided by $\gamma$, so both frames predict the same number of muons surviving.
+    explanation: |
+      **(a)** The atmosphere is at rest in the Earth frame, so $10\ \text{km}$ is its proper length. In the muon frame it moves and is contracted:
+      $$L = \frac{L_0}{\gamma} = \frac{10\,000}{10.0} = 1.0 \times 10^3\ \text{m}.$$
+
+      **(b)** The ground approaches at $0.995c$:
+      $$t = \frac{999}{0.995 \times 3.00 \times 10^8} = 3.35 \times 10^{-6}\ \text{s}.$$
+
+      **(c)** In the Earth frame the trip takes $\dfrac{10\,000}{0.995c} = 33.5\ \mu\text{s}$, and dividing by $\gamma = 10.0$ gives the same $3.35\ \mu\text{s}$ of muon proper time. Earth explains the survival of the muons by time dilation; the muon explains it by length contraction. Both agree on the physical outcome: the fraction that reaches the ground.
+
+      **Common mistake:** applying both time dilation **and** length contraction in the same frame. Each frame uses one effect.
+  - id: phy-a5-length-contraction-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A ladder has a proper length of $10\ \text{m}$. A barn has a proper length of $8.0\ \text{m}$, with a door at each end. The ladder moves through the barn along its length.
+
+      **(a)** Determine the speed at which the ladder must move so that, in the barn frame, it is exactly $8.0\ \text{m}$ long. [2]
+
+      **(b)** At this speed, calculate the length of the barn in the ladder frame. [1]
+
+      In the barn frame, both doors are closed simultaneously for an instant (and then opened again) when the ladder is exactly inside.
+
+      **(c)** Calculate the time between the closing of the two doors in the ladder frame, and state which door closes first. [3]
+
+      **(d)** Show that, in the ladder frame, the barn moves exactly far enough between the two door closings for neither door to strike the ladder while it is closed. [2]
+    answer: |
+      **(a)** $0.60c$
+
+      **(b)** $6.4\ \text{m}$
+
+      **(c)** $20\ \text{ns}$; the exit door (the one the front of the ladder reaches first) closes first.
+
+      **(d)** The barn moves $0.60c \times 20\ \text{ns} = 3.6\ \text{m}$, and $6.4 + 3.6 = 10\ \text{m}$, the ladder's length.
+    explanation: |
+      **(a)** Need $\gamma = \dfrac{10}{8.0} = 1.25$, so
+      $$\frac{v}{c} = \sqrt{1 - \frac{1}{1.25^2}} = \sqrt{1 - 0.64} = 0.60.$$
+
+      **(b)** The barn is now moving relative to the ladder: $L = \dfrac{8.0}{1.25} = 6.4\ \text{m}$.
+
+      **(c)** In the barn frame, take the entrance door at $x = 0$ and the exit door at $x = 8.0\ \text{m}$, with the ladder moving in $+x$. Both close at $t = 0$, so $\Delta t = 0$, $\Delta x = 8.0\ \text{m}$ (exit minus entrance).
+      $$\Delta t' = \gamma\left(\Delta t - \frac{v\Delta x}{c^2}\right) = 1.25\left(0 - \frac{0.60 \times 8.0}{3.00 \times 10^8}\right) = -2.0 \times 10^{-8}\ \text{s}.$$
+      The negative sign means the exit door closes $20\ \text{ns}$ **before** the entrance door in the ladder frame.
+
+      **(d)** In the ladder frame the barn moves backwards at $0.60c$. When the exit door closes, it is level with the front of the ladder, and the entrance door is $6.4\ \text{m}$ behind it. In the $20\ \text{ns}$ before the entrance door closes, the barn moves
+      $$0.60 \times 3.00 \times 10^8 \times 2.0 \times 10^{-8} = 3.6\ \text{m}.$$
+      So the entrance door is then $6.4 + 3.6 = 10\ \text{m}$ behind the front of the ladder, exactly at its back end. Neither door hits the ladder while closed: the two frames disagree about simultaneity, not about whether the ladder is struck.
+
+      **Common mistake:** concluding that one frame must be wrong. "The ladder is inside with both doors closed" depends on simultaneity, which is relative.
+  - id: phy-a5-length-contraction-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A beam of pions travels at $0.98c$ along an evacuated tube that is $30\ \text{m}$ long in the laboratory frame. The mean lifetime of pions at rest is $26\ \text{ns}$. The number of pions remaining after time $t$ in their rest frame is $N = N_0 e^{-t/\tau}$, where $\tau$ is the mean lifetime.
+
+      **(a)** Calculate the Lorentz factor. [1]
+
+      **(b)** Calculate the length of the tube in the pion rest frame. [1]
+
+      **(c)** Determine the time taken to travel the length of the tube in the pion rest frame. [2]
+
+      **(d)** Calculate the fraction of pions that reach the end of the tube. [2]
+
+      **(e)** Calculate the fraction that would be predicted if relativistic effects were ignored, and comment. [2]
+    answer: |
+      **(a)** $5.0$ ($5.03$)
+
+      **(b)** $6.0\ \text{m}$
+
+      **(c)** $20\ \text{ns}$ ($20.3\ \text{ns}$)
+
+      **(d)** $0.46$
+
+      **(e)** $0.020$; far fewer, showing relativistic effects strongly increase the number of pions that survive.
+    explanation: |
+      **(a)** $\gamma = \dfrac{1}{\sqrt{1 - 0.98^2}} = \dfrac{1}{\sqrt{0.0396}} = 5.03$.
+
+      **(b)** The tube is at rest in the lab, so $30\ \text{m}$ is its proper length:
+      $$L = \frac{30}{5.03} = 5.97\ \text{m} \approx 6.0\ \text{m}.$$
+
+      **(c)** $t = \dfrac{5.97}{0.98 \times 3.00 \times 10^8} = 2.03 \times 10^{-8}\ \text{s} = 20.3\ \text{ns}$.
+      (Check from the lab frame: $\dfrac{30}{2.94 \times 10^8} = 102\ \text{ns}$ and $102 / 5.03 = 20.3\ \text{ns}$.)
+
+      **(d)** $\dfrac{N}{N_0} = e^{-20.3/26} = e^{-0.781} = 0.46$.
+
+      **(e)** Ignoring relativity, the trip takes $102\ \text{ns}$ in pion time too:
+      $$\frac{N}{N_0} = e^{-102/26} = e^{-3.92} = 0.020.$$
+      Relativity predicts more than twenty times as many pions surviving; experiments with particle beams agree with the relativistic value.
+
+      **Common mistake:** using half-life methods with a mean lifetime. Use $e^{-t/\tau}$ when given $\tau$.

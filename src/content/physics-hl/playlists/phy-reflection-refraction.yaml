@@ -1,0 +1,199 @@
+id: phy-reflection-refraction
+title: Reflection, Refraction and Diffraction
+topic: phy-c
+order: 4
+syllabus: "C.3"
+level: SL
+description: >-
+  Wavefronts and rays, Snell's law, critical angles and optical fibres, plus how waves
+  bend round obstacles. The geometry of waves meeting boundaries.
+tracks:
+  - id: phy-reflection-refraction-01
+    title: Wavefronts, Rays and Why Waves Bend
+    description: "Reflection and refraction explained with marching soldiers and changing speeds."
+    style: podcast
+  - id: phy-reflection-refraction-02
+    title: "Snell's Law and the Refractive Index"
+    description: "n₁ sin θ₁ = n₂ sin θ₂, and the link between refractive index and wave speed."
+    style: podcast
+  - id: phy-reflection-refraction-03
+    title: Critical Angle and Total Internal Reflection
+    description: "Why diamonds sparkle and how optical fibres trap light."
+    style: podcast
+  - id: phy-reflection-refraction-04
+    title: "Diffraction: Waves Sneaking Round Corners"
+    description: "Why you can hear round a door but not see round it."
+    style: podcast
+  - id: phy-reflection-refraction-05
+    title: Ray Diagrams and Refraction Exam Tips
+    description: "Normals, angle conventions and the calculator traps in Snell's law questions."
+    style: podcast
+questions:
+  - id: phy-reflection-refraction-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Light travels from air into glass. What happens to its speed, frequency and wavelength?
+
+      | | Speed | Frequency | Wavelength |
+      |---|---|---|---|
+      | **A.** | decreases | unchanged | decreases |
+      | **B.** | decreases | decreases | unchanged |
+      | **C.** | unchanged | decreases | decreases |
+      | **D.** | increases | unchanged | increases |
+    answer: |
+      A
+    explanation: |
+      Glass has a higher refractive index, so light slows down. The frequency is set by the source and does not change at a boundary. Since $v = f\lambda$ with $f$ constant, the wavelength decreases in proportion to the speed.
+  - id: phy-reflection-refraction-q2
+    difficulty: easy
+    paper: 1
+    calculator: true
+    marks: 1
+    question: |
+      A glass block has refractive index $1.50$. What is the critical angle for light inside the glass meeting a glass–air boundary?
+
+      **A.** $34^\circ$
+
+      **B.** $42^\circ$
+
+      **C.** $48^\circ$
+
+      **D.** $56^\circ$
+    answer: |
+      B
+    explanation: |
+      At the critical angle the refracted angle is $90^\circ$:
+
+      $$1.50\sin c = 1.00\sin 90^\circ \Rightarrow \sin c = \frac{1}{1.50} = 0.667 \Rightarrow c = 41.8^\circ \approx 42^\circ$$
+  - id: phy-reflection-refraction-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A ray of light in air strikes the surface of water at an angle of incidence of $40^\circ$. The refractive index of water is $1.33$.
+
+      **(a)** Calculate the angle of refraction. [2]
+
+      **(b)** Calculate the speed of light in water. [2]
+    answer: |
+      **(a)** $29^\circ$
+
+      **(b)** $2.26\times10^{8}\ \text{m s}^{-1}$
+    explanation: |
+      **(a)** $n_1\sin\theta_1 = n_2\sin\theta_2$:
+
+      $$1.00\times\sin 40^\circ = 1.33\sin\theta_2 \Rightarrow \sin\theta_2 = \frac{0.643}{1.33} = 0.483 \Rightarrow \theta_2 = 28.9^\circ$$
+
+      **(b)** $\dfrac{n_1}{n_2} = \dfrac{v_2}{v_1}$, so $v_\text{water} = \dfrac{c}{n} = \dfrac{3.00\times10^{8}}{1.33} = 2.26\times10^{8}\ \text{m s}^{-1}$
+
+      **Common mistake:** measuring angles from the surface instead of from the normal.
+  - id: phy-reflection-refraction-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A person standing outside an open doorway can hear people talking in a room but cannot see them. Which statement best explains this?
+
+      **A.** Sound waves are reflected more than light waves.
+
+      **B.** The wavelength of sound is similar to the width of the doorway, but the wavelength of light is much smaller.
+
+      **C.** Sound travels more slowly than light, so it has more time to bend.
+
+      **D.** Sound waves are longitudinal, and only longitudinal waves diffract.
+    answer: |
+      B
+    explanation: |
+      Diffraction is significant when the wavelength is comparable to the size of the gap or obstacle. Speech has wavelengths of roughly $0.3$–$3\ \text{m}$, similar to a doorway, so it spreads round into the corridor. Light has wavelengths of about $5\times10^{-7}\ \text{m}$, far smaller than the doorway, so it barely diffracts.
+
+      All waves diffract (D is false), and the speed itself is not the reason (C).
+  - id: phy-reflection-refraction-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      An optical fibre has a core of refractive index $1.52$ surrounded by cladding of refractive index $1.48$.
+
+      **(a)** Calculate the critical angle at the core–cladding boundary. [2]
+
+      **(b)** Hence determine the largest angle that a ray inside the core can make with the axis of the fibre and still be totally internally reflected. [1]
+
+      **(c)** Suggest one reason why the fibre has a cladding rather than having the core surrounded by air. [2]
+    answer: |
+      **(a)** $76.8^\circ$
+
+      **(b)** $13.2^\circ$
+
+      **(c)** Protects the core surface from scratches/contamination that would let light escape; also limits the range of path angles, reducing dispersion (and prevents cross-talk between touching fibres).
+    explanation: |
+      **(a)** $1.52\sin c = 1.48\sin 90^\circ \Rightarrow \sin c = \dfrac{1.48}{1.52} = 0.974 \Rightarrow c = 76.8^\circ$
+
+      **(b)** The angle of incidence on the boundary is measured from the normal, which is perpendicular to the axis. For TIR the angle of incidence must exceed $76.8^\circ$, so the angle to the axis must be less than $90^\circ - 76.8^\circ = 13.2^\circ$.
+
+      **(c)** Without cladding, any dirt, grease or scratch on the core surface (or contact with another fibre) changes the boundary and allows light to leak out. The cladding keeps the boundary clean and protected. Because the critical angle is large, only rays nearly parallel to the axis are guided, so the spread in path lengths (and hence pulse broadening) is reduced.
+  - id: phy-reflection-refraction-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A glass block (refractive index $1.55$) sits under a layer of water (refractive index $1.33$). Light travels inside the glass towards the glass–water boundary.
+
+      **(a)** For an angle of incidence of $55^\circ$ in the glass, calculate the angle of refraction in the water. [2]
+
+      **(b)** Calculate the critical angle for the glass–water boundary. [2]
+
+      **(c)** The angle of incidence in the glass is increased to $62^\circ$. Describe and explain what happens to the light. [2]
+    answer: |
+      **(a)** $73^\circ$
+
+      **(b)** $59^\circ$
+
+      **(c)** Total internal reflection: $62^\circ$ exceeds the critical angle and the light travels from higher to lower refractive index.
+    explanation: |
+      **(a)** $1.55\sin 55^\circ = 1.33\sin\theta_2$
+
+      $$\sin\theta_2 = \frac{1.55 \times 0.819}{1.33} = \frac{1.270}{1.33} = 0.955 \Rightarrow \theta_2 = 72.7^\circ$$
+
+      **(b)** $1.55\sin c = 1.33 \Rightarrow \sin c = 0.858 \Rightarrow c = 59.1^\circ$
+
+      **(c)** Since $62^\circ > 59.1^\circ$ and the light is going from the optically denser medium (glass) to the less dense medium (water), Snell's law would require $\sin\theta_2 > 1$, which is impossible. No refracted ray exists, so all the light is reflected back into the glass (total internal reflection), obeying the law of reflection.
+
+      **Common mistake:** using $\sin c = 1/1.55$, the glass–air critical angle ($40^\circ$).
+  - id: phy-reflection-refraction-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      In a ripple tank, plane water waves travel from deep water into shallow water. In the deep water the wave speed is $0.30\ \text{m s}^{-1}$ and the wavelength is $1.5\ \text{cm}$. In the shallow water the wavelength is $1.0\ \text{cm}$.
+
+      **(a)** Calculate the frequency of the waves. [1]
+
+      **(b)** Calculate the wave speed in the shallow water. [2]
+
+      **(c)** The wavefronts in the deep water make an angle of $50^\circ$ with the straight boundary. Determine the angle the wavefronts make with the boundary in the shallow water. [3]
+    answer: |
+      **(a)** $20\ \text{Hz}$
+
+      **(b)** $0.20\ \text{m s}^{-1}$
+
+      **(c)** $31^\circ$
+    explanation: |
+      **(a)** $f = \dfrac{v}{\lambda} = \dfrac{0.30}{0.015} = 20\ \text{Hz}$
+
+      **(b)** The frequency is unchanged at the boundary: $v = f\lambda = 20 \times 0.010 = 0.20\ \text{m s}^{-1}$
+
+      **(c)** The angle between a wavefront and the boundary equals the angle between the ray and the normal. Snell's law in terms of speeds:
+
+      $$\frac{\sin\theta_1}{\sin\theta_2} = \frac{v_1}{v_2} = \frac{0.30}{0.20} = 1.5$$
+
+      $$\sin\theta_2 = \frac{\sin 50^\circ}{1.5} = \frac{0.766}{1.5} = 0.511 \Rightarrow \theta_2 = 30.7^\circ \approx 31^\circ$$
+
+      The waves bend towards the normal as they slow down.

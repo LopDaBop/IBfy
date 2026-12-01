@@ -1,0 +1,292 @@
+id: aa-averages-spread
+title: Averages & Spread
+topic: aa-t4
+order: 3
+syllabus: "SL 4.3"
+level: SL
+description: >-
+  Mean, median and mode, estimates from grouped data, variance and standard deviation,
+  quartiles of discrete data, and what happens when you add to or multiply every value.
+tracks:
+  - id: aa-averages-spread-01
+    title: "Mean, Median, Mode: Three Ways to Say 'Typical'"
+    description: "What each average really measures, and how to pick the right one for skewed data or outliers."
+    style: podcast
+  - id: aa-averages-spread-02
+    title: "Grouped Data: Estimating the Mean with Midpoints"
+    description: "Why midpoints give only an estimate, the modal class, and frequency tables on the GDC."
+    style: podcast
+  - id: aa-averages-spread-03
+    title: "Standard Deviation, the Typical Distance from Average"
+    description: "Variance and standard deviation explained from scratch, and what a big or small value tells you."
+    style: podcast
+  - id: aa-averages-spread-04
+    title: "Quartiles of Discrete Data Without Tears"
+    description: "Splitting a list or frequency table into halves, odd versus even n, and matching your GDC."
+    style: podcast
+  - id: aa-averages-spread-05
+    title: "Shift and Stretch: Adding and Multiplying Every Value"
+    description: "Adding a constant moves the centre but not the spread; multiplying scales both."
+    style: podcast
+  - id: aa-averages-spread-06
+    title: "Exam Strategy: Unknowns, Missing Values and Combined Groups"
+    description: "Setting up equations with sums, finding missing frequencies and merging two data sets."
+    style: podcast
+questions:
+  - id: aa-averages-spread-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      For the data set
+      $$5,\ 9,\ 2,\ 7,\ 9,\ 4,\ 6$$
+      find **(a)** the mean; **(b)** the median; **(c)** the mode.
+    answer: |
+      **(a)** 6 **(b)** 6 **(c)** 9
+    explanation: |
+      **(a)** Sum $= 5 + 9 + 2 + 7 + 9 + 4 + 6 = 42$, so the mean is $\dfrac{42}{7} = 6$.
+
+      **(b)** In order: $2, 4, 5, 6, 7, 9, 9$. With 7 values the median is the 4th value, $6$.
+
+      **(c)** 9 appears twice and every other value once, so the mode is $9$.
+
+      **Common mistake:** taking the middle value of the list *as given* (7) without ordering it first.
+  - id: aa-averages-spread-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      The mean of eight numbers is 12. When a ninth number, $k$, is added, the mean of the nine numbers is 13. Find $k$.
+    answer: |
+      $k = 21$
+    explanation: |
+      Work with **totals**, not means.
+
+      Sum of the eight numbers: $8 \times 12 = 96$.
+
+      Sum of the nine numbers: $9 \times 13 = 117$.
+
+      So $k = 117 - 96 = 21$.
+
+      **Common mistake:** thinking that because the mean went up by 1, the new number is $13$ or $14$. Adding $k$ must raise *all nine* values' average by 1, which needs $k$ to be well above the old mean.
+  - id: aa-averages-spread-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      50 students recorded the number of hours, $h$, they spent on a games console in one week.
+
+      | Hours | $0 \le h < 5$ | $5 \le h < 10$ | $10 \le h < 15$ | $15 \le h < 20$ | $20 \le h < 25$ |
+      |---|---|---|---|---|---|
+      | Frequency | 4 | 11 | 17 | 12 | 6 |
+
+      **(a)** Write down the modal class.
+
+      **(b)** Write down the mid-interval value of the class $10 \le h < 15$.
+
+      **(c)** Find an estimate of **(i)** the mean; **(ii)** the standard deviation.
+
+      **(d)** Explain why your answers to (c) are only estimates.
+    answer: |
+      **(a)** $10 \le h < 15$ **(b)** 12.5 **(c)(i)** 13 hours **(ii)** 5.59 hours (3 s.f.) **(d)** The exact values within each class are unknown; we assume every value equals the midpoint.
+    explanation: |
+      **(a)** The largest frequency is 17, so the modal class is $10 \le h < 15$.
+
+      **(b)** $\dfrac{10 + 15}{2} = 12.5$.
+
+      **(c)** Use the midpoints $2.5, 7.5, 12.5, 17.5, 22.5$ with the frequencies.
+
+      **GDC:** enter the midpoints in L1 and frequencies in L2, then run **1-Var Stats** with List L1, FreqList L2.
+
+      **(i)** $$\bar{x} = \frac{4(2.5) + 11(7.5) + 17(12.5) + 12(17.5) + 6(22.5)}{50} = \frac{650}{50} = 13 \text{ hours}.$$
+
+      **(ii)** The GDC gives $\sigma \approx 5.590$, so the standard deviation is about $5.59$ hours. (By hand: $\sum f x^2 = 10\,012.5$, so $\sigma^2 = \tfrac{10\,012.5}{50} - 13^2 = 200.25 - 169 = 31.25$.)
+
+      **(d)** The original data has been grouped, so the exact values are lost. The calculation assumes every value in a class is at its midpoint.
+
+      **Common mistake:** dividing by 5 (the number of classes) instead of 50 (the number of students), or reading the sample statistic $s_x$ from the GDC instead of $\sigma_x$. IB uses $\sigma$ with division by $n$.
+  - id: aa-averages-spread-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      The daily maximum temperatures, $C$ °C, in a city over a month have mean $18.5$ and standard deviation $4.2$.
+
+      The temperatures are converted to degrees Fahrenheit using $F = 1.8C + 32$.
+
+      **(a)** Find the mean of the temperatures in °F.
+
+      **(b)** Find the standard deviation of the temperatures in °F.
+
+      **(c)** Find the variance of the temperatures in °F.
+    answer: |
+      **(a)** $65.3$ °F **(b)** $7.56$ °F **(c)** $57.1536$ (°F)$^2$
+    explanation: |
+      **(a)** Every value is multiplied by $1.8$ and then increased by $32$, so the mean undergoes the same change:
+      $$\bar{F} = 1.8(18.5) + 32 = 33.3 + 32 = 65.3.$$
+
+      **(b)** Adding 32 shifts all values equally, so it does **not** change the spread. Multiplying by $1.8$ multiplies every distance from the mean by $1.8$:
+      $$\sigma_F = 1.8 \times 4.2 = 7.56.$$
+
+      **(c)** Variance is the square of the standard deviation, so it is multiplied by $1.8^2 = 3.24$:
+      $$\sigma_F^2 = 7.56^2 = 57.1536.$$
+
+      **Common mistake:** writing $\sigma_F = 1.8(4.2) + 32$. Adding a constant moves the data but never changes its spread.
+  - id: aa-averages-spread-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      30 students recorded how many books they read during the summer holiday.
+
+      | Number of books | 0 | 1 | 2 | 3 | 4 |
+      |---|---|---|---|---|---|
+      | Frequency | 3 | 8 | 10 | 6 | 3 |
+
+      **(a)** Find the mean number of books.
+
+      **(b)** Find the standard deviation.
+
+      **(c)** Find the median, lower quartile and upper quartile.
+
+      **(d)** Hence find the interquartile range.
+    answer: |
+      **(a)** $1.93$ (3 s.f.) **(b)** $1.12$ (3 s.f.) **(c)** Median 2, $Q_1 = 1$, $Q_3 = 3$ **(d)** 2
+    explanation: |
+      **GDC:** L1 $= \{0, 1, 2, 3, 4\}$, L2 $= \{3, 8, 10, 6, 3\}$, then **1-Var Stats** with FreqList L2.
+
+      **(a)** $$\bar{x} = \frac{0(3) + 1(8) + 2(10) + 3(6) + 4(3)}{30} = \frac{58}{30} \approx 1.93.$$
+
+      **(b)** The GDC gives $\sigma \approx 1.123$, so about $1.12$.
+
+      **(c)** Cumulative frequencies: $3, 11, 21, 27, 30$.
+
+      - $n = 30$ is even, so the median is the mean of the 15th and 16th values. Both are 2 (values 12 to 21 are all 2), so the median is $2$.
+      - The lower half is the first 15 values; its median is the 8th value. Values 4 to 11 are 1, so $Q_1 = 1$.
+      - The upper half is values 16 to 30; its median is the 23rd value. Values 22 to 27 are 3, so $Q_3 = 3$.
+
+      **(d)** $\text{IQR} = 3 - 1 = 2$.
+
+      **Common mistake:** using $\tfrac{30}{4} = 7.5$ to locate $Q_1$ as if it were a cumulative frequency graph. For a list of discrete data, split the ordered list into halves and find the median of each half.
+  - id: aa-averages-spread-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      The table shows the scores, $x$, of 40 players in a game.
+
+      | Score $x$ | 1 | 2 | 3 | 4 | 5 |
+      |---|---|---|---|---|---|
+      | Frequency | 6 | $p$ | 12 | $q$ | 3 |
+
+      The mean score is $2.925$.
+
+      **(a)** Show that $p + q = 19$.
+
+      **(b)** Write down a second equation in $p$ and $q$, and hence find the values of $p$ and $q$.
+
+      **(c)** Find the standard deviation of the scores.
+
+      **(d)** Find the median score.
+
+      The scores are converted into points using $y = 10 - 2x$.
+
+      **(e)** Find **(i)** the mean of $y$; **(ii)** the standard deviation of $y$.
+    answer: |
+      **(a)** $6 + p + 12 + q + 3 = 40$ **(b)** $2p + 4q = 60$; $p = 8$, $q = 11$ **(c)** $1.17$ (3 s.f.) **(d)** 3 **(e)(i)** $4.15$ **(ii)** $2.34$ (3 s.f.)
+    explanation: |
+      **(a)** The frequencies add to 40: $6 + p + 12 + q + 3 = 40$, so $p + q = 19$.
+
+      **(b)** The total of all scores is $40 \times 2.925 = 117$:
+      $$1(6) + 2p + 3(12) + 4q + 5(3) = 117 \;\Rightarrow\; 57 + 2p + 4q = 117 \;\Rightarrow\; 2p + 4q = 60,$$
+      i.e. $p + 2q = 30$. Subtracting $p + q = 19$ gives $q = 11$, and then $p = 8$.
+
+      **(c)** **GDC:** L1 $= \{1,2,3,4,5\}$, L2 $= \{6, 8, 12, 11, 3\}$, **1-Var Stats**: $\sigma \approx 1.170$.
+
+      **(d)** Cumulative frequencies: $6, 14, 26, 37, 40$. The median is the mean of the 20th and 21st values; both are 3 (values 15 to 26). Median $= 3$.
+
+      **(e)** Multiplying by $-2$ and adding 10 changes the mean in the same way, but the spread is only scaled by $|-2| = 2$.
+
+      **(i)** $\bar{y} = 10 - 2(2.925) = 4.15$.
+
+      **(ii)** $\sigma_y = 2 \times 1.170 \approx 2.34$.
+
+      **Common mistake:** writing $\sigma_y = -2\sigma_x$. A standard deviation can never be negative: multiplying by a negative number flips the data over, but the distances between values are only scaled by the absolute value.
+  - id: aa-averages-spread-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      In a test, class A (18 students) had a mean mark of 64 and a standard deviation of 8. Class B (12 students) had a mean mark of 71 and a standard deviation of 5.
+
+      **(a)** Find the mean mark of all 30 students.
+
+      **(b)** For class A, show that $\displaystyle\sum x^2 = 74\,880$.
+
+      **(c)** Hence find the standard deviation of the marks of all 30 students.
+
+      After marking, the teacher adds 5 marks to every student in class B only.
+
+      **(d)** Find the new mean mark of all 30 students.
+    answer: |
+      **(a)** $66.8$ **(b)** shown **(c)** $7.76$ (3 s.f.) **(d)** $68.8$
+    explanation: |
+      **(a)** Combine the **totals**: class A total $= 18 \times 64 = 1152$, class B total $= 12 \times 71 = 852$.
+      $$\bar{x} = \frac{1152 + 852}{30} = \frac{2004}{30} = 66.8.$$
+
+      **(b)** Rearranging $\sigma^2 = \dfrac{\sum x^2}{n} - \bar{x}^2$ gives $\sum x^2 = n(\sigma^2 + \bar{x}^2)$. For class A:
+      $$\sum x^2 = 18(8^2 + 64^2) = 18(64 + 4096) = 18 \times 4160 = 74\,880.$$
+
+      **(c)** For class B: $\sum x^2 = 12(5^2 + 71^2) = 12 \times 5066 = 60\,792$.
+
+      For all 30 students: $\sum x^2 = 74\,880 + 60\,792 = 135\,672$, so
+      $$\sigma^2 = \frac{135\,672}{30} - 66.8^2 = 4522.4 - 4462.24 = 60.16,\qquad \sigma = \sqrt{60.16} \approx 7.76.$$
+
+      Notice that the combined standard deviation is larger than either class's: the gap between the two class means adds extra spread.
+
+      **(d)** The total increases by $12 \times 5 = 60$, so the mean increases by $\dfrac{60}{30} = 2$: new mean $= 68.8$.
+
+      **Common mistake:** averaging the two standard deviations, or the two means without weighting. Always rebuild the totals $\sum x$ and $\sum x^2$.
+  - id: aa-averages-spread-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      For a set of 10 values, $\displaystyle\sum x = 120$ and $\displaystyle\sum x^2 = 1640$.
+
+      **(a)** Find the mean.
+
+      **(b)** Show that the standard deviation is $2\sqrt{5}$.
+
+      An eleventh value, equal to 12, is added to the set.
+
+      **(c)** Write down the new mean.
+
+      **(d)** Find the new variance, giving your answer as a fraction.
+
+      **(e)** Explain, without calculation, why adding a value equal to the mean must decrease the standard deviation.
+    answer: |
+      **(a)** 12 **(b)** shown **(c)** 12 **(d)** $\dfrac{200}{11}$ **(e)** It adds a deviation of 0 while increasing $n$, so the average squared deviation falls.
+    explanation: |
+      **(a)** $\bar{x} = \dfrac{120}{10} = 12$.
+
+      **(b)** $$\sigma^2 = \frac{\sum x^2}{n} - \bar{x}^2 = \frac{1640}{10} - 144 = 164 - 144 = 20,$$
+      so $\sigma = \sqrt{20} = \sqrt{4 \times 5} = 2\sqrt{5}$.
+
+      **(c)** The new total is $132$ and $n = 11$, so the mean is $\dfrac{132}{11} = 12$ (unchanged).
+
+      **(d)** New $\sum x^2 = 1640 + 144 = 1784$:
+      $$\sigma^2 = \frac{1784}{11} - 144 = \frac{1784 - 1584}{11} = \frac{200}{11}.$$
+      (Check: $\tfrac{200}{11} \approx 18.2 < 20$.)
+
+      **(e)** The variance is the mean of the squared deviations from the mean. The sum of squared deviations stays the same (the new value has deviation $0$), but it is now divided by $11$ instead of $10$. So the variance, and hence the standard deviation, decreases.
+
+      **Common mistake:** in (d), forgetting to update $\sum x^2$ and only changing $n$, or subtracting the *old* mean squared when the mean has changed (here it happens not to change, but in general it does).

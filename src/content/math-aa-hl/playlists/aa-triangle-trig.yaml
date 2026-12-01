@@ -1,0 +1,265 @@
+id: aa-triangle-trig
+title: Triangle Trigonometry
+topic: aa-t3
+order: 2
+syllabus: "SL 3.2 · SL 3.5"
+level: SL
+description: >-
+  From SOH CAH TOA to the sine rule, cosine rule and half a b sine C. Learn which
+  tool fits which triangle, and how to spot the sneaky ambiguous case where two
+  triangles fit the same data.
+tracks:
+  - id: aa-triangle-trig-01
+    title: "SOH CAH TOA Grows Up: Sine and Cosine Rules"
+    description: "What to do when your triangle has no right angle, and why the two rules exist."
+    style: podcast
+  - id: aa-triangle-trig-02
+    title: "Choosing Your Weapon: Sine Rule or Cosine Rule?"
+    description: "A quick decision test based on what you know: pairs, sandwiches and three sides."
+    style: podcast
+  - id: aa-triangle-trig-03
+    title: "Half a b Sine C: Area Without a Height"
+    description: "The area formula that only needs two sides and the angle between them."
+    style: podcast
+  - id: aa-triangle-trig-04
+    title: "The Ambiguous Case: When Two Triangles Fit"
+    description: "Why the sine rule can give two angles, and how to tell if both are valid."
+    style: podcast
+  - id: aa-triangle-trig-05
+    title: Multi-Step Triangle Problems and Exam Traps
+    description: "Chaining rules together, keeping accuracy, and avoiding the degree-radian disaster."
+    style: podcast
+questions:
+  - id: aa-triangle-trig-q1
+    difficulty: easy
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A ladder of length $6.5\text{ m}$ leans against a vertical wall. The ladder makes an angle of $72^\circ$ with the horizontal ground.
+
+      Find how far up the wall the ladder reaches.
+    answer: |
+      $6.18\text{ m}$
+    explanation: |
+      The ladder is the hypotenuse, and the height up the wall is opposite the $72^\circ$ angle:
+
+      $$h = 6.5\sin 72^\circ = 6.1818\ldots \approx 6.18\text{ m}$$
+
+      **Common mistake:** using cosine. The angle is with the ground, so the wall height is the **opposite** side.
+  - id: aa-triangle-trig-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      In triangle $PQR$, $PQ = 7\text{ cm}$, $PR = 10\text{ cm}$ and $Q\hat{P}R = 150^\circ$.
+
+      Find the area of triangle $PQR$.
+    answer: |
+      $17.5\text{ cm}^2$
+    explanation: |
+      Use $\text{Area} = \frac{1}{2}ab\sin C$ with the angle **between** the two given sides:
+
+      $$\text{Area} = \frac{1}{2}(7)(10)\sin 150^\circ = 35 \times \frac{1}{2} = 17.5$$
+
+      since $\sin 150^\circ = \sin 30^\circ = \frac{1}{2}$.
+
+      **Common mistake:** thinking $\sin 150^\circ$ is negative. Sine is positive in the second quadrant.
+  - id: aa-triangle-trig-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Triangle $ABC$ has $AB = 5$, $AC = 8$ and $BC = 7$.
+
+      **(a)** Show that $B\hat{A}C = 60^\circ$.
+
+      **(b)** Hence find the exact area of triangle $ABC$.
+    answer: |
+      **(a)** $\cos B\hat{A}C = \frac{1}{2}$, so $B\hat{A}C = 60^\circ$
+
+      **(b)** $10\sqrt{3}$
+    explanation: |
+      **(a)** The angle at $A$ is opposite $BC = 7$. Cosine rule:
+
+      $$\cos A = \frac{5^2 + 8^2 - 7^2}{2(5)(8)} = \frac{25+64-49}{80} = \frac{40}{80} = \frac{1}{2}$$
+
+      so $A = 60^\circ$.
+
+      **(b)** $\text{Area} = \frac{1}{2}(5)(8)\sin 60^\circ = 20 \times \frac{\sqrt{3}}{2} = 10\sqrt{3}$.
+
+      **Common mistake:** putting the wrong side in the "minus" position. The side subtracted is always the one **opposite** the angle you want.
+  - id: aa-triangle-trig-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      In triangle $ABC$, $AB = 8\text{ cm}$, $AC = 11\text{ cm}$ and $B\hat{A}C = 52^\circ$.
+
+      **(a)** Find $BC$.
+
+      **(b)** Find the size of the smallest angle in the triangle.
+    answer: |
+      **(a)** $8.75\text{ cm}$
+
+      **(b)** $46.1^\circ$
+    explanation: |
+      **(a)** Two sides and the included angle, so use the cosine rule:
+
+      $$BC^2 = 8^2 + 11^2 - 2(8)(11)\cos 52^\circ = 76.645\ldots$$
+
+      $BC = 8.7546\ldots \approx 8.75\text{ cm}$.
+
+      **(b)** The smallest angle is opposite the shortest side, $AB = 8$, i.e. angle $C$. Sine rule:
+
+      $$\sin C = \frac{8\sin 52^\circ}{8.7546\ldots} = 0.7201\ldots \Rightarrow C = 46.06\ldots^\circ \approx 46.1^\circ$$
+
+      (The smallest angle of a triangle must be acute, so there is no second solution.)
+
+      **Common mistake:** using the rounded $8.75$ in part (b). Use the stored value to keep 3 s.f. accuracy.
+  - id: aa-triangle-trig-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      In triangle $ABC$, $\hat{A} = 40^\circ$, $\hat{B} = 65^\circ$ and $BC = 12\text{ cm}$.
+
+      **(a)** Find $AC$.
+
+      **(b)** Find $AB$.
+    answer: |
+      **(a)** $16.9\text{ cm}$
+
+      **(b)** $18.0\text{ cm}$
+    explanation: |
+      $BC$ is opposite $\hat{A}$, so we have a complete "pair" $a = 12$, $A = 40^\circ$: use the sine rule.
+
+      **(a)** $AC$ is opposite $\hat{B}$:
+
+      $$AC = \frac{12\sin 65^\circ}{\sin 40^\circ} = 16.919\ldots \approx 16.9\text{ cm}$$
+
+      **(b)** $\hat{C} = 180^\circ - 40^\circ - 65^\circ = 75^\circ$, and $AB$ is opposite $\hat{C}$:
+
+      $$AB = \frac{12\sin 75^\circ}{\sin 40^\circ} = 18.032\ldots \approx 18.0\text{ cm}$$
+
+      **Common mistake:** matching sides with the wrong angles. Label each side with the angle it faces before substituting.
+  - id: aa-triangle-trig-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      In triangle $ABC$, $AB = 10\text{ cm}$, $BC = 7\text{ cm}$ and $B\hat{A}C = 40^\circ$.
+
+      **(a)** Show that there are two possible values of $A\hat{C}B$, and find them.
+
+      **(b)** Sketch the two possible triangles on one diagram.
+
+      **(c)** Find the difference between the areas of the two possible triangles.
+    answer: |
+      **(a)** $A\hat{C}B = 66.7^\circ$ or $113.3^\circ$
+
+      **(b)** Sketch showing $C_1$ and $C_2$ on the same ray from $A$, with $BC_1 = BC_2 = 7$
+
+      **(c)** $17.8\text{ cm}^2$
+    explanation: |
+      **(a)** Sine rule with the known pair $BC = 7$, $\hat{A} = 40^\circ$:
+
+      $$\sin C = \frac{10\sin 40^\circ}{7} = 0.91826\ldots$$
+
+      $C = 66.674\ldots^\circ$ or $C = 180^\circ - 66.674\ldots^\circ = 113.325\ldots^\circ$.
+
+      Both are valid because $40^\circ + 113.3^\circ < 180^\circ$, so the obtuse option still leaves room for angle $B$.
+
+      **(b)** Draw ray $AX$ at $40^\circ$ to $[AB]$. An arc of radius $7$ centred at $B$ cuts the ray twice, at $C_1$ (further from $A$) and $C_2$ (nearer $A$). Triangle $ABC_1$ has the acute angle at $C$; triangle $ABC_2$ has the obtuse angle.
+
+      **(c)** Find $\hat{B}$ in each case: $\hat{B}_1 = 180^\circ - 40^\circ - 66.674^\circ = 73.326^\circ$, $\hat{B}_2 = 180^\circ - 40^\circ - 113.326^\circ = 26.674^\circ$.
+
+      Area $= \frac{1}{2}(AB)(BC)\sin \hat{B} = 35\sin\hat{B}$:
+
+      $$\text{Area}_1 = 35\sin 73.326^\circ = 33.528\ldots,\quad \text{Area}_2 = 35\sin 26.674^\circ = 15.712\ldots$$
+
+      Difference $= 17.816\ldots \approx 17.8\text{ cm}^2$.
+
+      **Common mistake:** stopping at the calculator's arcsin value. Whenever you use the sine rule to find an **angle**, test whether $180^\circ$ minus that angle also fits.
+  - id: aa-triangle-trig-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      In triangle $PQR$, $PQ = x$, $PR = x+2$, $QR = 7$ and $Q\hat{P}R = 120^\circ$.
+
+      **(a)** Show that $x^2 + 2x - 15 = 0$.
+
+      **(b)** Hence find the value of $x$.
+
+      **(c)** Find the exact area of triangle $PQR$.
+
+      **(d)** Find the exact value of $\sin P\hat{Q}R$.
+    answer: |
+      **(a)** Shown
+
+      **(b)** $x = 3$
+
+      **(c)** $\dfrac{15\sqrt{3}}{4}$
+
+      **(d)** $\dfrac{5\sqrt{3}}{14}$
+    explanation: |
+      **(a)** Cosine rule with $\cos 120^\circ = -\frac{1}{2}$:
+
+      $$49 = x^2 + (x+2)^2 - 2x(x+2)\left(-\tfrac{1}{2}\right) = x^2 + x^2 + 4x + 4 + x^2 + 2x$$
+
+      $$49 = 3x^2 + 6x + 4 \Rightarrow 3x^2 + 6x - 45 = 0 \Rightarrow x^2 + 2x - 15 = 0$$
+
+      **(b)** $(x+5)(x-3) = 0$, so $x = 3$ (reject $x = -5$ since a length is positive).
+
+      **(c)** $PQ = 3$, $PR = 5$:
+
+      $$\text{Area} = \frac{1}{2}(3)(5)\sin 120^\circ = \frac{15}{2}\cdot\frac{\sqrt{3}}{2} = \frac{15\sqrt{3}}{4}$$
+
+      **(d)** $PR = 5$ is opposite $\hat{Q}$. Sine rule:
+
+      $$\frac{\sin Q}{5} = \frac{\sin 120^\circ}{7} \Rightarrow \sin Q = \frac{5}{7}\cdot\frac{\sqrt{3}}{2} = \frac{5\sqrt{3}}{14}$$
+
+      **Common mistake:** writing $\cos 120^\circ = +\frac{1}{2}$, which turns $+2x(x+2)\cdot\frac12$ into a subtraction and gives the wrong quadratic.
+  - id: aa-triangle-trig-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      In triangle $ABC$, $B\hat{A}C = 30^\circ$, $AB = 12\text{ cm}$ and $BC = k\text{ cm}$, where $k > 0$.
+
+      **(a)** For $k = 8$, show that $\sin A\hat{C}B = \frac{3}{4}$, and explain why two triangles are possible.
+
+      **(b)** Find the set of values of $k$ for which two different triangles $ABC$ can be drawn.
+
+      **(c)** Write down the value of $k$ for which exactly one triangle exists and it is right-angled.
+    answer: |
+      **(a)** $\sin C = \frac{3}{4}$; both $C$ and $180^\circ - C$ are valid
+
+      **(b)** $6 < k < 12$
+
+      **(c)** $k = 6$
+    explanation: |
+      **(a)** Sine rule: $\dfrac{\sin C}{12} = \dfrac{\sin 30^\circ}{8} \Rightarrow \sin C = \dfrac{12 \times \frac12}{8} = \dfrac{3}{4}$.
+
+      Let $C_1$ be the acute solution ($\approx 48.6^\circ$). The obtuse solution $180^\circ - C_1 \approx 131.4^\circ$ satisfies $30^\circ + 131.4^\circ < 180^\circ$, so both give a valid triangle.
+
+      **(b)** The perpendicular distance from $B$ to the line through $A$ at $30^\circ$ is $h = 12\sin 30^\circ = 6$.
+
+      - If $k < 6$, the side $BC$ is too short to reach the line: no triangle.
+      - If $k = 6$, it just touches: one right-angled triangle.
+      - If $6 < k < 12$, the arc of radius $k$ cuts the line twice on the same side of $A$: **two** triangles.
+      - If $k \geq 12$, the second intersection is behind $A$: one triangle.
+
+      So two triangles exist for $6 < k < 12$.
+
+      **(c)** $k = 6$.
+
+      **Common mistake:** writing $k > 6$ only. Once $k \ge AB = 12$, the "second" triangle would need $C$ on the wrong side of $A$, so only one triangle exists.

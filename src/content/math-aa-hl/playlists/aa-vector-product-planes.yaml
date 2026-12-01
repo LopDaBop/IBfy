@@ -1,0 +1,264 @@
+id: aa-vector-product-planes
+title: Vector Product and Planes
+topic: aa-t3
+order: 12
+syllabus: "AHL 3.16 · AHL 3.17"
+level: AHL
+description: >-
+  Multiply two vectors and get a third one standing perpendicular to both.
+  The cross product unlocks areas, normals and every form of the equation of a plane.
+tracks:
+  - id: aa-vector-product-planes-01
+    title: "The Cross Product: A Vector That Stands Up Straight"
+    description: "What v cross w is, how to compute it without tears, and why it is perpendicular to both."
+    style: podcast
+  - id: aa-vector-product-planes-02
+    title: "Right-Hand Rule, Properties and the Area Trick"
+    description: "Anticommutativity, parallel vectors giving zero, and the magnitude as the area of a parallelogram."
+    style: podcast
+  - id: aa-vector-product-planes-03
+    title: "Three Ways to Write a Plane"
+    description: "Vector form with two directions, normal form r dot n equals a dot n, and Cartesian ax plus by plus cz equals d."
+    style: podcast
+  - id: aa-vector-product-planes-04
+    title: "Building a Plane from Three Points (or a Line and a Point)"
+    description: "The standard recipe: two directions, one cross product, one dot product."
+    style: podcast
+  - id: aa-vector-product-planes-05
+    title: "Exam Strategy: Normals Everywhere"
+    description: "Checking your normal, choosing nice multiples, and spotting the hidden cross product in long questions."
+    style: podcast
+questions:
+  - id: aa-vector-product-planes-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $\mathbf{a}=\begin{pmatrix}2\\-1\\3\end{pmatrix}$ and $\mathbf{b}=\begin{pmatrix}1\\4\\-2\end{pmatrix}$.
+
+      **(a)** Find $\mathbf{a}\times\mathbf{b}$.
+
+      **(b)** Verify that $\mathbf{a}\times\mathbf{b}$ is perpendicular to $\mathbf{a}$.
+    answer: |
+      **(a)** $\begin{pmatrix}-10\\7\\9\end{pmatrix}$
+
+      **(b)** $\mathbf{a}\cdot(\mathbf{a}\times\mathbf{b})=-20-7+27=0$
+    explanation: |
+      **(a)** Use $\mathbf{a}\times\mathbf{b}=\begin{pmatrix}a_2b_3-a_3b_2\\a_3b_1-a_1b_3\\a_1b_2-a_2b_1\end{pmatrix}$:
+      $$\begin{pmatrix}(-1)(-2)-(3)(4)\\(3)(1)-(2)(-2)\\(2)(4)-(-1)(1)\end{pmatrix}=\begin{pmatrix}2-12\\3+4\\8+1\end{pmatrix}=\begin{pmatrix}-10\\7\\9\end{pmatrix}.$$
+
+      **(b)** $\begin{pmatrix}2\\-1\\3\end{pmatrix}\cdot\begin{pmatrix}-10\\7\\9\end{pmatrix}=-20-7+27=0$, so they are perpendicular. (Also $\mathbf{b}\cdot(\mathbf{a}\times\mathbf{b})=-10+28-18=0$.)
+
+      **Common mistake:** a sign slip in the middle component. A quick dot-product check against both original vectors catches it every time.
+  - id: aa-vector-product-planes-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The plane $\Pi$ passes through the point $(1,2,-1)$ and has normal vector $\begin{pmatrix}3\\-2\\4\end{pmatrix}$.
+
+      **(a)** Find the Cartesian equation of $\Pi$.
+
+      **(b)** Determine whether the point $(2,0,-3)$ lies in $\Pi$.
+    answer: |
+      **(a)** $3x-2y+4z=-5$
+
+      **(b)** No ($3(2)-0+4(-3)=-6\neq-5$).
+    explanation: |
+      **(a)** Use $\mathbf{r}\cdot\mathbf{n}=\mathbf{a}\cdot\mathbf{n}$:
+      $$\begin{pmatrix}x\\y\\z\end{pmatrix}\cdot\begin{pmatrix}3\\-2\\4\end{pmatrix}=\begin{pmatrix}1\\2\\-1\end{pmatrix}\cdot\begin{pmatrix}3\\-2\\4\end{pmatrix}=3-4-4=-5.$$
+      So $3x-2y+4z=-5$.
+
+      **(b)** Substitute: $3(2)-2(0)+4(-3)=6-12=-6\neq-5$, so the point is not in $\Pi$.
+
+      **Common mistake:** forgetting to compute the right-hand side, writing $3x-2y+4z=0$. That plane has the right orientation but passes through the origin instead.
+  - id: aa-vector-product-planes-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      The points $A(1,0,2)$, $B(3,1,0)$ and $C(0,2,3)$ are the vertices of a triangle.
+
+      **(a)** Find $\overrightarrow{AB}\times\overrightarrow{AC}$.
+
+      **(b)** Hence find the exact area of triangle $ABC$.
+    answer: |
+      **(a)** $\begin{pmatrix}5\\0\\5\end{pmatrix}$
+
+      **(b)** $\dfrac{5\sqrt2}{2}$
+    explanation: |
+      **(a)** $\overrightarrow{AB}=\begin{pmatrix}2\\1\\-2\end{pmatrix}$, $\overrightarrow{AC}=\begin{pmatrix}-1\\2\\1\end{pmatrix}$.
+      $$\overrightarrow{AB}\times\overrightarrow{AC}=\begin{pmatrix}(1)(1)-(-2)(2)\\(-2)(-1)-(2)(1)\\(2)(2)-(1)(-1)\end{pmatrix}=\begin{pmatrix}5\\0\\5\end{pmatrix}.$$
+
+      **(b)** The magnitude of the cross product is the area of the parallelogram on $AB$ and $AC$; the triangle is half of it:
+      $$\text{Area}=\tfrac12\left|\begin{pmatrix}5\\0\\5\end{pmatrix}\right|=\tfrac12\sqrt{50}=\tfrac12\cdot5\sqrt2=\frac{5\sqrt2}{2}.$$
+
+      **Common mistake:** forgetting the $\tfrac12$. The cross product gives the parallelogram, not the triangle.
+  - id: aa-vector-product-planes-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The plane $\Pi$ contains the points $A(1,1,0)$, $B(2,0,1)$ and $C(0,3,2)$.
+
+      **(a)** Find a vector normal to $\Pi$.
+
+      **(b)** Find the Cartesian equation of $\Pi$.
+
+      **(c)** Write down an equation of $\Pi$ in the form $\mathbf{r}\cdot\mathbf{n}=d$.
+    answer: |
+      **(a)** $\begin{pmatrix}4\\3\\-1\end{pmatrix}$ (or any non-zero multiple)
+
+      **(b)** $4x+3y-z=7$
+
+      **(c)** $\mathbf{r}\cdot\begin{pmatrix}4\\3\\-1\end{pmatrix}=7$
+    explanation: |
+      **(a)** Two directions in the plane: $\overrightarrow{AB}=\begin{pmatrix}1\\-1\\1\end{pmatrix}$, $\overrightarrow{AC}=\begin{pmatrix}-1\\2\\2\end{pmatrix}$.
+      $$\overrightarrow{AB}\times\overrightarrow{AC}=\begin{pmatrix}(-1)(2)-(1)(2)\\(1)(-1)-(1)(2)\\(1)(2)-(-1)(-1)\end{pmatrix}=\begin{pmatrix}-4\\-3\\1\end{pmatrix}.$$
+      Multiplying by $-1$ gives the tidier normal $\begin{pmatrix}4\\3\\-1\end{pmatrix}$.
+
+      **(b)** $4x+3y-z=d$ with $A$: $d=4+3-0=7$. So $4x+3y-z=7$.
+      Check $B$: $8+0-1=7$ ✓. Check $C$: $0+9-2=7$ ✓.
+
+      **(c)** $\mathbf{r}\cdot\begin{pmatrix}4\\3\\-1\end{pmatrix}=7$.
+
+      **Common mistake:** using position vectors $\mathbf{a}\times\mathbf{b}$ instead of the direction vectors $\overrightarrow{AB}\times\overrightarrow{AC}$. Always cross two vectors that lie **in** the plane.
+  - id: aa-vector-product-planes-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      The plane $\Pi$ has vector equation
+      $$\mathbf{r}=\begin{pmatrix}1\\0\\2\end{pmatrix}+\lambda\begin{pmatrix}1\\2\\0\end{pmatrix}+\mu\begin{pmatrix}0\\1\\-1\end{pmatrix}.$$
+      Find the Cartesian equation of $\Pi$, and verify that the point with $\lambda=1,\ \mu=2$ satisfies it.
+    answer: |
+      $2x-y-z=0$; the point $(2,4,0)$ gives $4-4-0=0$ ✓.
+    explanation: |
+      The normal is perpendicular to both direction vectors:
+      $$\begin{pmatrix}1\\2\\0\end{pmatrix}\times\begin{pmatrix}0\\1\\-1\end{pmatrix}=\begin{pmatrix}(2)(-1)-(0)(1)\\(0)(0)-(1)(-1)\\(1)(1)-(2)(0)\end{pmatrix}=\begin{pmatrix}-2\\1\\1\end{pmatrix}.$$
+      Then $-2x+y+z=d$ with the point $(1,0,2)$: $d=-2+0+2=0$. So $-2x+y+z=0$, or equivalently $2x-y-z=0$.
+
+      Check: $\lambda=1,\mu=2$ gives $\mathbf{r}=\begin{pmatrix}1+1+0\\0+2+2\\2+0-2\end{pmatrix}=\begin{pmatrix}2\\4\\0\end{pmatrix}$, and $2(2)-4-0=0$ ✓.
+
+      **Common mistake:** thinking $d=0$ means something went wrong. It just means the plane passes through the origin.
+  - id: aa-vector-product-planes-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      The vectors $\mathbf{a}$ and $\mathbf{b}$ satisfy $|\mathbf{a}|=3$, $|\mathbf{b}|=4$ and $\mathbf{a}\cdot\mathbf{b}=6$.
+
+      **(a)** Find the angle between $\mathbf{a}$ and $\mathbf{b}$.
+
+      **(b)** Find $|\mathbf{a}\times\mathbf{b}|$.
+
+      **(c)** Show that $(\mathbf{a}+\mathbf{b})\times(\mathbf{a}-\mathbf{b})=-2(\mathbf{a}\times\mathbf{b})$.
+
+      **(d)** Hence find $|(\mathbf{a}+\mathbf{b})\times(\mathbf{a}-\mathbf{b})|$.
+    answer: |
+      **(a)** $\dfrac{\pi}{3}$ ($60^\circ$)
+
+      **(b)** $6\sqrt3$
+
+      **(c)** Shown.
+
+      **(d)** $12\sqrt3$
+    explanation: |
+      **(a)** $\cos\theta=\dfrac{\mathbf{a}\cdot\mathbf{b}}{|\mathbf{a}||\mathbf{b}|}=\dfrac{6}{12}=\dfrac12$, so $\theta=\dfrac{\pi}{3}$.
+
+      **(b)** $|\mathbf{a}\times\mathbf{b}|=|\mathbf{a}||\mathbf{b}|\sin\theta=12\cdot\dfrac{\sqrt3}{2}=6\sqrt3$.
+
+      **(c)** Expand using the distributive property, remembering that order matters:
+      $$(\mathbf{a}+\mathbf{b})\times(\mathbf{a}-\mathbf{b})=\mathbf{a}\times\mathbf{a}-\mathbf{a}\times\mathbf{b}+\mathbf{b}\times\mathbf{a}-\mathbf{b}\times\mathbf{b}.$$
+      Since $\mathbf{v}\times\mathbf{v}=\mathbf{0}$ and $\mathbf{b}\times\mathbf{a}=-\mathbf{a}\times\mathbf{b}$:
+      $$=\mathbf{0}-\mathbf{a}\times\mathbf{b}-\mathbf{a}\times\mathbf{b}-\mathbf{0}=-2(\mathbf{a}\times\mathbf{b}).$$
+
+      **(d)** $|-2(\mathbf{a}\times\mathbf{b})|=2\cdot6\sqrt3=12\sqrt3$.
+
+      **Common mistake:** treating the cross product as commutative, which would wrongly give $\mathbf{b}\times\mathbf{a}-\mathbf{a}\times\mathbf{b}=\mathbf{0}$.
+  - id: aa-vector-product-planes-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      $ABCD$ is a parallelogram with $A(2,1,0)$, $B(4,0,3)$ and $D(1,3,1)$.
+
+      **(a)** Find the coordinates of $C$.
+
+      **(b)** Find $\overrightarrow{AB}\times\overrightarrow{AD}$.
+
+      **(c)** Hence find the exact area of $ABCD$.
+
+      **(d)** Find the Cartesian equation of the plane containing $ABCD$.
+
+      **(e)** The point $E(5,4,k)$ lies in the same plane. Find $k$.
+    answer: |
+      **(a)** $C(3,2,4)$
+
+      **(b)** $\begin{pmatrix}-7\\-5\\3\end{pmatrix}$
+
+      **(c)** $\sqrt{83}$
+
+      **(d)** $7x+5y-3z=19$
+
+      **(e)** $k=12$
+    explanation: |
+      **(a)** In a parallelogram $\overrightarrow{DC}=\overrightarrow{AB}$, so $C=D+(B-A)=(1,3,1)+(2,-1,3)=(3,2,4)$.
+
+      **(b)** $\overrightarrow{AB}=\begin{pmatrix}2\\-1\\3\end{pmatrix}$, $\overrightarrow{AD}=\begin{pmatrix}-1\\2\\1\end{pmatrix}$:
+      $$\begin{pmatrix}(-1)(1)-(3)(2)\\(3)(-1)-(2)(1)\\(2)(2)-(-1)(-1)\end{pmatrix}=\begin{pmatrix}-7\\-5\\3\end{pmatrix}.$$
+
+      **(c)** Area $=\sqrt{49+25+9}=\sqrt{83}$. (No half this time: it is a parallelogram.)
+
+      **(d)** Use normal $\begin{pmatrix}7\\5\\-3\end{pmatrix}$ and point $A$: $7(2)+5(1)-3(0)=19$, so $7x+5y-3z=19$.
+      Check $B$: $28+0-9=19$ ✓; $D$: $7+15-3=19$ ✓; $C$: $21+10-12=19$ ✓.
+
+      **(e)** $7(5)+5(4)-3k=19\Rightarrow 55-3k=19\Rightarrow k=12$.
+
+      **Common mistake:** in (a), using $C=A+B+D$ or labelling the vertices out of order. Going round $A\to B\to C\to D$, the side $DC$ must equal the side $AB$.
+  - id: aa-vector-product-planes-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      The line $L$ has equation $\mathbf{r}=\begin{pmatrix}1\\-1\\2\end{pmatrix}+t\begin{pmatrix}2\\1\\1\end{pmatrix}$ and the point $P$ has coordinates $(3,2,-1)$.
+
+      **(a)** Show that $P$ does not lie on $L$.
+
+      **(b)** Find the Cartesian equation of the plane $\Pi_1$ that contains both $L$ and $P$.
+
+      **(c)** Find the Cartesian equation of the plane $\Pi_2$ that passes through $P$ and is perpendicular to $L$.
+
+      **(d)** Find the coordinates of the point $F$ where $L$ meets $\Pi_2$, and hence find the shortest distance from $P$ to $L$.
+    answer: |
+      **(a)** $t=1$ from $x$ gives $y=0\neq2$.
+
+      **(b)** $3x-4y-2z=3$
+
+      **(c)** $2x+y+z=7$
+
+      **(d)** $F\left(\tfrac73,-\tfrac13,\tfrac83\right)$; distance $\dfrac{\sqrt{174}}{3}\approx4.40$
+    explanation: |
+      **(a)** $x$: $1+2t=3\Rightarrow t=1$, then $y=-1+1=0\neq2$. So $P$ is not on $L$.
+
+      **(b)** The plane contains the direction $\begin{pmatrix}2\\1\\1\end{pmatrix}$ and the vector from $A(1,-1,2)$ on $L$ to $P$: $\overrightarrow{AP}=\begin{pmatrix}2\\3\\-3\end{pmatrix}$.
+      $$\begin{pmatrix}2\\1\\1\end{pmatrix}\times\begin{pmatrix}2\\3\\-3\end{pmatrix}=\begin{pmatrix}(1)(-3)-(1)(3)\\(1)(2)-(2)(-3)\\(2)(3)-(1)(2)\end{pmatrix}=\begin{pmatrix}-6\\8\\4\end{pmatrix}=-2\begin{pmatrix}3\\-4\\-2\end{pmatrix}.$$
+      Using $\mathbf{n}=\begin{pmatrix}3\\-4\\-2\end{pmatrix}$ and $A$: $3+4-4=3$, so $3x-4y-2z=3$. Check $P$: $9-8+2=3$ ✓.
+
+      **(c)** A plane perpendicular to $L$ has the direction of $L$ as its normal: $2x+y+z=d$, and through $P$: $d=6+2-1=7$. So $2x+y+z=7$.
+
+      **(d)** Substitute the line into $\Pi_2$:
+      $$2(1+2t)+(-1+t)+(2+t)=7\Rightarrow 3+6t=7\Rightarrow t=\tfrac23.$$
+      $F=\left(1+\tfrac43,\,-1+\tfrac23,\,2+\tfrac23\right)=\left(\tfrac73,-\tfrac13,\tfrac83\right)$.
+      $F$ is the foot of the perpendicular from $P$ to $L$, so the distance is
+      $$|\overrightarrow{FP}|=\left|\begin{pmatrix}2/3\\7/3\\-11/3\end{pmatrix}\right|=\frac{\sqrt{4+49+121}}{3}=\frac{\sqrt{174}}{3}\approx4.40.$$
+
+      **Common mistake:** in (c), using the normal of $\Pi_1$. "Perpendicular to $L$" means the line's direction **is** the plane's normal.

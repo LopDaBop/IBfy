@@ -1,0 +1,275 @@
+id: aa-3d-solids
+title: 3D Geometry and Solids
+topic: aa-t3
+order: 1
+syllabus: "SL 3.1"
+level: SL
+description: >-
+  Step off the page and into space: distances and midpoints in three dimensions,
+  volumes and surface areas of every solid on the formula booklet, and the angle
+  between a line and a plane.
+tracks:
+  - id: aa-3d-solids-01
+    title: Stepping Into the Third Dimension
+    description: "Distance and midpoint in 3D are just Pythagoras and averaging, done one more time."
+    style: podcast
+  - id: aa-3d-solids-02
+    title: "Volumes: Prisms, Pyramids and the One-Third Mystery"
+    description: "Why a pyramid holds exactly a third of its prism, and how to use every volume formula."
+    style: podcast
+  - id: aa-3d-solids-03
+    title: Surface Area Without the Wrapping Paper Panic
+    description: "Nets, slant heights, curved surfaces and the faces students forget to count."
+    style: podcast
+  - id: aa-3d-solids-04
+    title: "Line Meets Plane: Find the Shadow"
+    description: "The angle between a line and a plane is the angle to its shadow, so build the right triangle."
+    style: podcast
+  - id: aa-3d-solids-05
+    title: Composite Solids and Exam Strategy
+    description: "Silos, ice creams and melted-down spheres: combining solids under exam pressure."
+    style: podcast
+questions:
+  - id: aa-3d-solids-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      The points $A(2,-1,3)$ and $B(5,3,-9)$ are given.
+
+      **(a)** Find the distance $AB$.
+
+      **(b)** Write down the coordinates of the midpoint of $[AB]$.
+    answer: |
+      **(a)** $AB = 13$
+
+      **(b)** $(3.5,\ 1,\ -3)$
+    explanation: |
+      **(a)** Subtract coordinates: $(5-2,\ 3-(-1),\ -9-3) = (3,\ 4,\ -12)$.
+
+      $$AB = \sqrt{3^2+4^2+(-12)^2} = \sqrt{9+16+144} = \sqrt{169} = 13$$
+
+      **(b)** Average each coordinate:
+
+      $$\left(\frac{2+5}{2},\ \frac{-1+3}{2},\ \frac{3+(-9)}{2}\right) = (3.5,\ 1,\ -3)$$
+
+      **Common mistake:** squaring $-12$ inside the root but forgetting the sign when subtracting, e.g. writing $-9-3 = -6$. Always write the differences out first.
+  - id: aa-3d-solids-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      A solid right circular cone has base radius $5\text{ cm}$ and height $12\text{ cm}$.
+
+      **(a)** Find the slant height of the cone.
+
+      **(b)** Find the volume of the cone, giving your answer in terms of $\pi$.
+
+      **(c)** Find the total surface area of the cone, giving your answer in terms of $\pi$.
+    answer: |
+      **(a)** $13\text{ cm}$
+
+      **(b)** $100\pi\text{ cm}^3$
+
+      **(c)** $90\pi\text{ cm}^2$
+    explanation: |
+      **(a)** The radius, height and slant height form a right-angled triangle:
+      $l = \sqrt{5^2+12^2} = \sqrt{169} = 13$.
+
+      **(b)** $V = \frac{1}{3}\pi r^2 h = \frac{1}{3}\pi (25)(12) = 100\pi$.
+
+      **(c)** Curved surface $= \pi r l = \pi(5)(13) = 65\pi$. Base $= \pi r^2 = 25\pi$.
+
+      Total $= 65\pi + 25\pi = 90\pi$.
+
+      **Common mistake:** using the height $12$ instead of the slant height $13$ in $\pi r l$. The curved surface formula needs the slant height.
+  - id: aa-3d-solids-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A grain silo is modelled as a closed cylinder of radius $3\text{ m}$ and height $10\text{ m}$, with a hemisphere of radius $3\text{ m}$ on top. The silo stands on the ground.
+
+      **(a)** Find the volume of the silo.
+
+      **(b)** The outside of the silo, excluding the base, is to be painted. Find the area to be painted.
+
+      **(c)** One litre of paint covers $8\text{ m}^2$. Find the minimum number of whole litres needed.
+    answer: |
+      **(a)** $108\pi \approx 339\text{ m}^3$
+
+      **(b)** $78\pi \approx 245\text{ m}^2$
+
+      **(c)** $31$ litres
+    explanation: |
+      **(a)** Cylinder: $\pi r^2 h = \pi(9)(10) = 90\pi$. Hemisphere: $\frac{2}{3}\pi r^3 = \frac{2}{3}\pi(27) = 18\pi$.
+
+      Total $= 108\pi = 339.29\ldots \approx 339\text{ m}^3$.
+
+      **(b)** Curved surface of cylinder: $2\pi r h = 2\pi(3)(10) = 60\pi$.
+      Curved surface of hemisphere: half of $4\pi r^2$, i.e. $2\pi r^2 = 18\pi$.
+      The circle where they join is inside the solid and the base is not painted.
+
+      Area $= 60\pi + 18\pi = 78\pi = 245.04\ldots \approx 245\text{ m}^2$.
+
+      **(c)** $245.04 \div 8 = 30.63\ldots$, so $31$ litres are needed (round **up**).
+
+      **Common mistake:** adding the circular top of the cylinder, which is hidden under the hemisphere, or rounding $30.6$ down to $30$.
+  - id: aa-3d-solids-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The point $M(3,2,2)$ is the midpoint of $[AB]$, where $A(1,4,-2)$ and $B(k,0,6)$.
+
+      **(a)** Find the value of $k$.
+
+      **(b)** Find the exact length of $[AB]$.
+
+      **(c)** The point $C(p,6,1)$ is such that $AC = 7$. Find the possible values of $p$.
+    answer: |
+      **(a)** $k = 5$
+
+      **(b)** $4\sqrt{6}$
+
+      **(c)** $p = 7$ or $p = -5$
+    explanation: |
+      **(a)** $\dfrac{1+k}{2} = 3 \Rightarrow k = 5$. (Check: $\frac{4+0}{2}=2$ and $\frac{-2+6}{2}=2$.)
+
+      **(b)** $B - A = (4,-4,8)$, so $AB = \sqrt{16+16+64} = \sqrt{96} = 4\sqrt{6}$.
+
+      **(c)** $AC^2 = (p-1)^2 + (6-4)^2 + (1-(-2))^2 = (p-1)^2 + 4 + 9$.
+
+      Set equal to $49$: $(p-1)^2 = 36 \Rightarrow p-1 = \pm 6 \Rightarrow p = 7$ or $p = -5$.
+
+      **Common mistake:** taking only the positive square root and losing $p=-5$.
+  - id: aa-3d-solids-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A cuboid $ABCDEFGH$ has base $ABCD$ with $AB = 8\text{ cm}$, $BC = 6\text{ cm}$, and vertical edges $AE = BF = CG = DH = 5\text{ cm}$.
+
+      **(a)** Find the length of the diagonal $[AC]$.
+
+      **(b)** Find the length of the space diagonal $[AG]$.
+
+      **(c)** Find the angle between $[AG]$ and the base $ABCD$.
+    answer: |
+      **(a)** $10\text{ cm}$
+
+      **(b)** $\sqrt{125} \approx 11.2\text{ cm}$
+
+      **(c)** $26.6^\circ$
+    explanation: |
+      **(a)** $AC = \sqrt{8^2+6^2} = 10$.
+
+      **(b)** $G$ is directly above $C$, so triangle $ACG$ is right-angled at $C$:
+      $AG = \sqrt{10^2+5^2} = \sqrt{125} = 11.18\ldots$
+
+      **(c)** The projection ("shadow") of $[AG]$ on the base is $[AC]$, so the required angle is $G\hat{A}C$:
+
+      $$\tan\theta = \frac{CG}{AC} = \frac{5}{10} \Rightarrow \theta = 26.565\ldots^\circ \approx 26.6^\circ$$
+
+      **Common mistake:** using an edge such as $[AB]$ as the projection. The projection of $G$ onto the base is $C$, so the projection of $[AG]$ is $[AC]$.
+  - id: aa-3d-solids-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 13
+    question: |
+      A right pyramid $VABCD$ has a square base $ABCD$ of side $10\text{ cm}$. The apex $V$ is vertically above the centre $M$ of the base, and each sloping edge has length $13\text{ cm}$.
+
+      **(a)** Find $AC$.
+
+      **(b)** Show that the height of the pyramid is $\sqrt{119}\text{ cm}$.
+
+      **(c)** Find the angle between the edge $[VA]$ and the base.
+
+      **(d)** Find the volume of the pyramid.
+
+      **(e)** Let $N$ be the midpoint of $[BC]$. Find the angle between the face $VBC$ and the base.
+
+      **(f)** Find the total surface area of the pyramid.
+    answer: |
+      **(a)** $10\sqrt{2} \approx 14.1\text{ cm}$
+
+      **(b)** Shown: $VM = \sqrt{169-50} = \sqrt{119}$
+
+      **(c)** $57.0^\circ$
+
+      **(d)** $364\text{ cm}^3$ (363.6)
+
+      **(e)** $65.4^\circ$
+
+      **(f)** $340\text{ cm}^2$
+    explanation: |
+      **(a)** $AC = \sqrt{10^2+10^2} = 10\sqrt{2} = 14.14\ldots$
+
+      **(b)** $AM = \frac{1}{2}AC = 5\sqrt{2}$. Triangle $VMA$ is right-angled at $M$:
+
+      $$VM = \sqrt{13^2 - (5\sqrt{2})^2} = \sqrt{169-50} = \sqrt{119}$$
+
+      **(c)** The projection of $[VA]$ onto the base is $[MA]$, so the angle is $V\hat{A}M$:
+
+      $$\cos\theta = \frac{5\sqrt{2}}{13} \Rightarrow \theta = 57.05\ldots^\circ \approx 57.0^\circ$$
+
+      **(d)** $V = \frac{1}{3}(\text{base area})(\text{height}) = \frac{1}{3}(100)\sqrt{119} = 363.62\ldots \approx 364\text{ cm}^3$.
+
+      **(e)** $MN = 5$ (half the side) and $VN \perp BC$, $MN \perp BC$, so the angle between the face and the base is $V\hat{N}M$:
+
+      $$\tan\phi = \frac{\sqrt{119}}{5} \Rightarrow \phi = 65.37\ldots^\circ \approx 65.4^\circ$$
+
+      **(f)** Slant height of each face: $VN = \sqrt{13^2 - 5^2} = 12$. Each triangular face has area $\frac{1}{2}(10)(12) = 60$.
+
+      Total $= 4(60) + 10^2 = 340\text{ cm}^2$.
+
+      **Common mistake:** in (e), using $[VB]$ instead of $[VN]$. The angle between two planes must be measured along lines that are both perpendicular to their common edge $[BC]$.
+  - id: aa-3d-solids-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A solid is made from a right circular cone of radius $r\text{ cm}$ and height $2r\text{ cm}$ attached to a hemisphere of radius $r\text{ cm}$, with the flat face of the hemisphere joined to the base of the cone.
+
+      **(a)** Show that the volume of the solid is $\frac{4}{3}\pi r^3$.
+
+      **(b)** The volume of the solid is $180\pi\text{ cm}^3$. Find the value of $r$.
+
+      **(c)** Find the total surface area of the solid.
+
+      **(d)** The solid is melted down and recast into small spheres of radius $1\text{ cm}$. Find the number of spheres that can be made.
+    answer: |
+      **(a)** Shown
+
+      **(b)** $r = \sqrt[3]{135} \approx 5.13$
+
+      **(c)** $350\text{ cm}^2$ (350.2)
+
+      **(d)** $135$
+    explanation: |
+      **(a)** Cone: $\frac{1}{3}\pi r^2(2r) = \frac{2}{3}\pi r^3$. Hemisphere: $\frac{2}{3}\pi r^3$.
+
+      Total: $\frac{2}{3}\pi r^3 + \frac{2}{3}\pi r^3 = \frac{4}{3}\pi r^3$.
+
+      **(b)** $\frac{4}{3}\pi r^3 = 180\pi \Rightarrow r^3 = 135 \Rightarrow r = 5.1299\ldots \approx 5.13$.
+
+      **(c)** Slant height $l = \sqrt{r^2 + (2r)^2} = r\sqrt{5}$.
+
+      Curved cone surface: $\pi r l = \sqrt{5}\,\pi r^2$. Hemisphere curved surface: $2\pi r^2$. The joining circle is internal, so it is not counted.
+
+      $$S = \pi r^2(\sqrt{5}+2) = \pi(5.1299\ldots)^2(4.2360\ldots) = 350.21\ldots \approx 350\text{ cm}^2$$
+
+      **(d)** Each small sphere has volume $\frac{4}{3}\pi(1)^3 = \frac{4}{3}\pi$.
+
+      $$\frac{180\pi}{\frac{4}{3}\pi} = 135$$
+
+      Volume is conserved on melting, so $135$ spheres.
+
+      **Common mistake:** keeping the rounded $r = 5.13$ for part (c). Store the exact value $\sqrt[3]{135}$ in your GDC to avoid rounding drift.

@@ -1,0 +1,266 @@
+id: chem-spectroscopy
+title: "Spectroscopy: IHD, Mass Spec, IR & NMR"
+topic: chem-s3
+order: 7
+syllabus: "S3.2 AHL"
+level: AHL
+description: >-
+  Become a molecular detective. Count rings and pi bonds from a formula, smash molecules in a
+  mass spectrometer, watch bonds wiggle in infrared, and read the proton map that NMR draws for you.
+tracks:
+  - id: chem-spectroscopy-01
+    title: "Detective Toolkit: How Chemists See Molecules"
+    description: "What each technique tells you, and how electromagnetic radiation and molecules interact."
+    style: podcast
+  - id: chem-spectroscopy-02
+    title: "Counting Rings and Pi Bonds: The Index of Hydrogen Deficiency"
+    description: "The IHD formula, how to handle halogens, nitrogen and oxygen, and what the number means."
+    style: podcast
+  - id: chem-spectroscopy-03
+    title: "Smash and Weigh: Mass Spectra of Organic Molecules"
+    description: "The molecular ion, fragmentation, common fragment masses and the losses that betray functional groups."
+    style: podcast
+  - id: chem-spectroscopy-04
+    title: "Molecules That Wiggle: Infrared Spectroscopy"
+    description: "Bond vibrations, wavenumbers, and reading the O–H, C=O and C–H regions with the data booklet."
+    style: podcast
+  - id: chem-spectroscopy-05
+    title: "Magnets and Protons: 1H NMR Basics"
+    description: "Hydrogen environments, chemical shift, TMS as the reference, and integration ratios."
+    style: podcast
+  - id: chem-spectroscopy-06
+    title: "Splitting Hairs: High-Resolution NMR and the n plus 1 Rule"
+    description: "Neighbouring protons split signals into doublets, triplets and quartets, and the ethyl group fingerprint."
+    style: podcast
+  - id: chem-spectroscopy-07
+    title: "Exam Strategy: Putting the Clues Together"
+    description: "A step-by-step routine for combined-technique questions, from IHD to final structure."
+    style: podcast
+questions:
+  - id: chem-spectroscopy-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the index of hydrogen deficiency (IHD) of benzene, $\ce{C6H6}$?
+
+      A. 1
+      B. 3
+      C. 4
+      D. 6
+    answer: |
+      C
+    explanation: |
+      $$\text{IHD} = \frac{2C + 2 + N - H - X}{2} = \frac{2(6) + 2 - 6}{2} = \frac{8}{2} = 4$$
+      This corresponds to one ring plus three C=C bonds (in a Kekulé structure).
+  - id: chem-spectroscopy-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      How many signals are seen in the low-resolution $^1$H NMR spectrum of propanone, $\ce{CH3COCH3}$?
+
+      A. 1
+      B. 2
+      C. 3
+      D. 6
+    answer: |
+      A
+    explanation: |
+      The molecule is symmetrical: both $\ce{CH3}$ groups are attached to the same carbonyl carbon, so all six hydrogen atoms are in the same chemical environment. One environment → one signal.
+
+      **Common mistake:** counting hydrogen atoms (6) instead of hydrogen **environments**.
+  - id: chem-spectroscopy-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      The IR spectrum of a compound with molecular formula $\ce{C3H6O2}$ shows a very broad absorption between $2500$ and $3000\ \text{cm}^{-1}$ and a strong, sharp absorption at $1715\ \text{cm}^{-1}$. What is the compound?
+
+      A. propan-1-ol
+      B. propanal
+      C. propanoic acid
+      D. methyl ethanoate
+    answer: |
+      C
+    explanation: |
+      - Broad absorption at $2500$–$3000\ \text{cm}^{-1}$: O–H in a **carboxylic acid** (broadened by hydrogen bonding).
+      - $1700$–$1750\ \text{cm}^{-1}$: C=O.
+
+      Both together → carboxylic acid. Propan-1-ol has no C=O (and is $\ce{C3H8O}$); propanal has C=O but no O–H; methyl ethanoate (also $\ce{C3H6O2}$) has C=O but no O–H.
+  - id: chem-spectroscopy-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Calculate the IHD of (i) $\ce{C5H8O2}$, (ii) $\ce{C4H9Br}$, (iii) $\ce{C6H5NO2}$. [3]
+
+      **(b)** Suggest what the IHD of $\ce{C4H9Br}$ tells you about its structure. [1]
+    answer: |
+      **(a)** (i) 2 (ii) 0 (iii) 5
+
+      **(b)** It contains no rings and no multiple bonds; it is a saturated, open-chain compound.
+    explanation: |
+      Use $\text{IHD} = \dfrac{2C + 2 + N - H - X}{2}$ (oxygen and other divalent atoms are ignored).
+
+      **(a)**
+      (i) $\dfrac{10 + 2 - 8}{2} = 2$ — e.g. two C=O, or one C=O and one ring/C=C.
+
+      (ii) Halogens count like hydrogen: $\dfrac{8 + 2 - 9 - 1}{2} = 0$.
+
+      (iii) Add 1 for nitrogen: $\dfrac{12 + 2 + 1 - 5}{2} = 5$ — benzene ring (4) + N=O (1) in nitrobenzene.
+
+      **Common mistake:** subtracting the oxygen atoms. Oxygen does not appear in the IHD formula.
+  - id: chem-spectroscopy-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      The mass spectrum of butanone, $\ce{CH3COCH2CH3}$, shows major peaks at the following $m/z$ values.
+
+      | $m/z$ | 72 | 57 | 43 | 29 |
+      |---|---|---|---|---|
+      | Relative abundance | medium | low | 100 (base peak) | medium |
+
+      Identify the species responsible for each peak, and state the fragment lost from the molecular ion to produce the peaks at $m/z = 57$ and $m/z = 43$.
+    answer: |
+      - 72: molecular ion $\ce{[CH3COCH2CH3]+}$ ($\ce{[C4H8O]+}$)
+      - 57: $\ce{[CH3CH2CO]+}$, from loss of $\ce{CH3}$ (15)
+      - 43: $\ce{[CH3CO]+}$, from loss of $\ce{C2H5}$ (29)
+      - 29: $\ce{[C2H5]+}$
+    explanation: |
+      Integer masses: C = 12, H = 1, O = 16.
+
+      - $M = 4(12) + 8(1) + 16 = 72$ → molecular ion.
+      - $72 - 57 = 15$ → loss of a methyl radical, leaving the propanoyl cation ($36 + 5 + 16 = 57$).
+      - $72 - 43 = 29$ → loss of an ethyl radical, leaving $\ce{CH3CO+}$ ($12 + 3 + 12 + 16 = 43$).
+      - 29 is the ethyl cation, $\ce{C2H5+}$ ($24 + 5$).
+
+      Fragments shown in the spectrum must carry a **positive charge**; the neutral fragment lost is not detected.
+
+      **Common mistake:** writing fragments without the $+$ charge, or giving the formula of the lost group as the species detected.
+  - id: chem-spectroscopy-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Ethyl ethanoate, $\ce{CH3COOCH2CH3}$, is a common solvent.
+
+      **(a)** Predict the number of signals in its high-resolution $^1$H NMR spectrum. For each signal, state the relative integration, the splitting pattern and an approximate chemical shift. [4]
+
+      Approximate chemical shift ranges / ppm:
+
+      | Environment | $\delta$ |
+      |---|---|
+      | $\ce{R-CH3}$ | 0.9–1.0 |
+      | $\ce{R-CH2-R}$ | 1.3–1.4 |
+      | $\ce{CH3-CO-O-R}$ (on the C=O side) | 2.0–2.5 |
+      | $\ce{R-CO-O-CH2-R}$ (on the O side) | 3.7–4.8 |
+
+      **(b)** State **two** absorptions expected in its IR spectrum and **one** absorption that is absent. [2]
+    answer: |
+      **(a)** Three signals:
+
+      | Protons | Integration | Splitting | $\delta$ / ppm |
+      |---|---|---|---|
+      | $\ce{CH3}$–CO | 3 | singlet | ≈ 2.0 |
+      | O–$\ce{CH2}$ | 2 | quartet | ≈ 4.1 |
+      | $\ce{CH2}$–$\ce{CH3}$ | 3 | triplet | ≈ 1.2 |
+
+      **(b)** Present: C=O at about $1735$–$1750\ \text{cm}^{-1}$; C–H at $2850$–$3090\ \text{cm}^{-1}$ (also C–O at $1050$–$1410\ \text{cm}^{-1}$). Absent: broad O–H at $2500$–$3600\ \text{cm}^{-1}$.
+    explanation: |
+      **(a)** Apply the $n + 1$ rule (n = number of H on **adjacent** carbon atoms):
+      - $\ce{CH3}$ attached to C=O: the neighbouring carbon is the carbonyl C, which has no H → $0 + 1$ = singlet.
+      - $\ce{O-CH2}$: neighbours a $\ce{CH3}$ (3 H) → $3 + 1$ = quartet; deshielded by the electronegative O → high shift ≈ 4.1 ppm.
+      - terminal $\ce{CH3}$: neighbours the $\ce{CH2}$ (2 H) → triplet; ≈ 1.2 ppm (slightly above a simple alkyl $\ce{CH3}$ because it is two bonds from O).
+
+      Integration ratio $3 : 2 : 3$ (total 8 H ✓).
+
+      **(b)** The absence of O–H distinguishes the ester from its isomer butanoic acid.
+
+      **Common mistake:** splitting the acyl $\ce{CH3}$ by the protons of the ethyl group. Protons separated by the C=O and O (more than three bonds) do not split each other.
+  - id: chem-spectroscopy-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 9
+    question: |
+      Compound X has the molecular formula $\ce{C4H8O2}$. The following data were obtained.
+
+      **IR:** very broad absorption from $2500$ to $3300\ \text{cm}^{-1}$; strong absorption at $1710\ \text{cm}^{-1}$.
+
+      **Mass spectrum:** peaks at $m/z$ = 88, 73, 45 and 43 (base peak).
+
+      **High-resolution $^1$H NMR:**
+
+      | $\delta$ / ppm | Integration | Splitting |
+      |---|---|---|
+      | 1.2 | 6 | doublet |
+      | 2.6 | 1 | septet (multiplet) |
+      | 11.8 | 1 | singlet |
+
+      **(a)** Calculate the IHD of X. [1]
+
+      **(b)** Deduce what the IR spectrum shows. [2]
+
+      **(c)** Identify the species responsible for the peaks at $m/z$ = 88, 45 and 43. [2]
+
+      **(d)** Interpret the NMR data and deduce the structure and IUPAC name of X. [4]
+    answer: |
+      **(a)** 1
+
+      **(b)** Broad absorption $2500$–$3300\ \text{cm}^{-1}$: O–H of a carboxylic acid (hydrogen bonded); $1710\ \text{cm}^{-1}$: C=O. X is a carboxylic acid.
+
+      **(c)** 88: $\ce{[C4H8O2]+}$ (molecular ion); 45: $\ce{[COOH]+}$; 43: $\ce{[C3H7]+}$, here $\ce{[(CH3)2CH]+}$.
+
+      **(d)** X is $\ce{(CH3)2CHCOOH}$, 2-methylpropanoic acid.
+    explanation: |
+      **(a)** $\text{IHD} = \dfrac{2(4) + 2 - 8}{2} = 1$ → one C=O (consistent with the acid).
+
+      **(c)** $88 - 45 = 43$: the molecule splits into $\ce{COOH}$ (45) and $\ce{C3H7}$ (43); the more abundant cation is $\ce{C3H7+}$. $88 - 73 = 15$: loss of $\ce{CH3}$.
+
+      **(d)** Three environments, ratio $6 : 1 : 1$ (total 8 H ✓).
+      - $\delta$ 11.8, 1H, singlet → COOH proton (very deshielded, no neighbours on O).
+      - $\delta$ 1.2, 6H, doublet → two equivalent $\ce{CH3}$ groups, each next to a carbon with **one** H ($1 + 1 = 2$).
+      - $\delta$ 2.6, 1H, septet → a CH next to **six** equivalent H ($6 + 1 = 7$), shifted downfield by the adjacent C=O.
+
+      Two $\ce{CH3}$ on a CH, attached to COOH: $\ce{(CH3)2CH-COOH}$.
+
+      **Why not butanoic acid?** $\ce{CH3CH2CH2COOH}$ would give four signals ($3:2:2:1$: triplet, sextet, triplet, singlet).
+
+      **Common mistake:** reading "doublet" as "two hydrogens nearby". A doublet means **one** neighbouring H ($n + 1 = 2$, so $n = 1$).
+  - id: chem-spectroscopy-q8
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Propanal, $\ce{CH3CH2CHO}$, and propanone, $\ce{CH3COCH3}$, are isomers.
+
+      **(a)** Explain why IR spectroscopy alone is of limited use in distinguishing them. [1]
+
+      **(b)** Describe how their low-resolution $^1$H NMR spectra differ. [2]
+
+      **(c)** Identify one fragment ion that would be prominent in the mass spectrum of propanone but not propanal, and one prominent in propanal but not propanone. [2]
+    answer: |
+      **(a)** Both contain a C=O group (absorption near $1700$–$1750\ \text{cm}^{-1}$) and C–H bonds, and neither has O–H, so their IR spectra are very similar.
+
+      **(b)** Propanone: one signal (all 6 H equivalent). Propanal: three signals in ratio $3 : 2 : 1$, including an aldehyde proton at very high chemical shift (about 9.4–10 ppm).
+
+      **(c)** Propanone: $\ce{[CH3CO]+}$ at $m/z = 43$. Propanal: $\ce{[CHO]+}$ or $\ce{[C2H5]+}$ at $m/z = 29$ (or $\ce{[M - H]+}$ at 57).
+    explanation: |
+      **(a)** IR identifies bond types, and both molecules have the same bond types (C=O, C–C, C–H). Subtle fingerprint differences exist but cannot be used reliably with the data booklet.
+
+      **(b)** Count environments: propanal has $\ce{CH3}$, $\ce{CH2}$ and CHO protons (3 environments, 3:2:1); propanone's symmetry makes both $\ce{CH3}$ groups equivalent (1 environment).
+
+      **(c)** Fragmentation happens next to the C=O:
+      - propanone: $\ce{CH3-CO-CH3}$ loses $\ce{CH3}$ (15) → $\ce{CH3CO+}$ (58 − 15 = 43).
+      - propanal: $\ce{CH3CH2-CHO}$ breaks to give $\ce{C2H5+}$ (29) or $\ce{CHO+}$ (29); propanal cannot give a $\ce{CH3CO+}$ fragment because there is no $\ce{CH3}$ directly attached to the C=O.
+
+      **Common mistake:** stating that propanal shows an O–H peak. Aldehydes have no O–H bond.

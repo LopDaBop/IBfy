@@ -1,0 +1,279 @@
+id: aa-trig-identities
+title: Trig Identities
+topic: aa-t3
+order: 6
+syllabus: "SL 3.6 · AHL 3.9 · AHL 3.10"
+level: SL
+description: >-
+  The flagship trig playlist. One circle, one triangle, and every identity you
+  need: Pythagorean, double angle, the HL compound angle formulas and the art of
+  proving that two things are secretly the same.
+tracks:
+  - id: aa-trig-identities-01
+    title: "The One Identity That Rules Them All"
+    description: "Why sine squared plus cosine squared equals one, and how to use it to find one ratio from another without ever finding the angle."
+    style: podcast
+  - id: aa-trig-identities-02
+    title: "Double Angle, Double Trouble"
+    description: "sin 2x, and the three faces of cos 2x. How to pick the right version every time."
+    style: podcast
+  - id: aa-trig-identities-03
+    title: "The Hidden Cousins: Secant, Cosecant and 1 + tan² = sec² (HL)"
+    description: "Divide the Pythagorean identity by the right thing and two new identities fall out for free."
+    style: podcast
+  - id: aa-trig-identities-04
+    title: "Compound Angles: sin(A + B) Is Not sin A + sin B (HL)"
+    description: "The addition formulas, where they come from, and how they give exact values like sin 75 degrees."
+    style: podcast
+  - id: aa-trig-identities-05
+    title: "Tangent Joins the Party: tan(A ± B) and tan 2A (HL)"
+    description: "The tangent addition formula, the double angle for tan, and building triple angle identities from scratch."
+    style: podcast
+  - id: aa-trig-identities-06
+    title: "Proving Identities Like a Lawyer"
+    description: "A courtroom-style strategy for 'show that' questions: start from the messy side, never cross the line, and finish cleanly."
+    style: podcast
+  - id: aa-trig-identities-07
+    title: "Exam Strategy: Identities on Paper 1"
+    description: "'Hence' chains, exact value questions, quadrant signs, and the mistakes that cost marks year after year."
+    style: podcast
+questions:
+  - id: aa-trig-identities-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Given that $\sin\theta = \dfrac{5}{13}$ and $\dfrac{\pi}{2} < \theta < \pi$, find the exact value of
+
+      **(a)** $\cos\theta$;
+
+      **(b)** $\tan\theta$.
+    answer: |
+      **(a)** $\cos\theta = -\dfrac{12}{13}$
+
+      **(b)** $\tan\theta = -\dfrac{5}{12}$
+    explanation: |
+      **(a)** Use $\sin^2\theta + \cos^2\theta = 1$:
+      $$\cos^2\theta = 1 - \frac{25}{169} = \frac{144}{169} \quad\Rightarrow\quad \cos\theta = \pm\frac{12}{13}.$$
+      Since $\theta$ is in the second quadrant, cosine is negative, so $\cos\theta = -\dfrac{12}{13}$.
+
+      **(b)** $\tan\theta = \dfrac{\sin\theta}{\cos\theta} = \dfrac{5/13}{-12/13} = -\dfrac{5}{12}$.
+
+      **Common mistake:** writing $\cos\theta = \dfrac{12}{13}$ because the 5–12–13 triangle "looks" positive. The identity only gives you the size; the quadrant gives you the sign.
+  - id: aa-trig-identities-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Given that $\cos x = \dfrac{1}{3}$, find the exact value of
+
+      **(a)** $\cos 2x$;
+
+      **(b)** $\sin^2 x$.
+    answer: |
+      **(a)** $\cos 2x = -\dfrac{7}{9}$
+
+      **(b)** $\sin^2 x = \dfrac{8}{9}$
+    explanation: |
+      **(a)** The form of $\cos 2x$ that uses only cosine is $\cos 2x = 2\cos^2 x - 1$:
+      $$\cos 2x = 2\left(\frac{1}{9}\right) - 1 = \frac{2}{9} - 1 = -\frac{7}{9}.$$
+
+      **(b)** $\sin^2 x = 1 - \cos^2 x = 1 - \dfrac{1}{9} = \dfrac{8}{9}$.
+
+      Notice that you never needed to know which quadrant $x$ is in: both answers involve only $\cos^2 x$, which is the same either way.
+
+      **Common mistake:** writing $\cos 2x = 2\cos x = \dfrac{2}{3}$. The "2" is inside the cosine, not a multiplier.
+  - id: aa-trig-identities-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Let $\tan\alpha = -\dfrac{3}{4}$, where $\dfrac{3\pi}{2} < \alpha < 2\pi$.
+
+      **(a)** Find the exact value of $\sin\alpha$ and of $\cos\alpha$.
+
+      **(b)** Hence find the exact value of $\sin 2\alpha$.
+
+      **(c)** Find the exact value of $\cos 2\alpha$.
+    answer: |
+      **(a)** $\sin\alpha = -\dfrac{3}{5}$, $\cos\alpha = \dfrac{4}{5}$
+
+      **(b)** $\sin 2\alpha = -\dfrac{24}{25}$
+
+      **(c)** $\cos 2\alpha = \dfrac{7}{25}$
+    explanation: |
+      **(a)** A right triangle with opposite $3$ and adjacent $4$ has hypotenuse $5$. In the fourth quadrant sine is negative and cosine positive, so
+      $$\sin\alpha = -\frac{3}{5}, \qquad \cos\alpha = \frac{4}{5}.$$
+      (Check: $\tan\alpha = \dfrac{-3/5}{4/5} = -\dfrac{3}{4}$. ✓)
+
+      **(b)** $\sin 2\alpha = 2\sin\alpha\cos\alpha = 2\left(-\dfrac{3}{5}\right)\left(\dfrac{4}{5}\right) = -\dfrac{24}{25}$.
+
+      **(c)** $\cos 2\alpha = \cos^2\alpha - \sin^2\alpha = \dfrac{16}{25} - \dfrac{9}{25} = \dfrac{7}{25}$.
+
+      Sanity check: $\sin^2 2\alpha + \cos^2 2\alpha = \dfrac{576 + 49}{625} = 1$. ✓
+
+      **Common mistake:** taking $\sin\alpha = \dfrac{3}{5}$ and $\cos\alpha = -\dfrac{4}{5}$. That pair also gives $\tan\alpha = -\dfrac34$, but it belongs to the second quadrant. Always read the interval before attaching signs.
+  - id: aa-trig-identities-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      **(a)** Show that $\dfrac{\sin 2x}{1 + \cos 2x} \equiv \tan x$, for $\cos x \neq 0$.
+
+      **(b)** Hence find the exact value of $\tan\dfrac{\pi}{8}$, given that $\sin\dfrac{\pi}{4} = \cos\dfrac{\pi}{4} = \dfrac{\sqrt{2}}{2}$.
+    answer: |
+      **(a)** Proof (see explanation).
+
+      **(b)** $\tan\dfrac{\pi}{8} = \sqrt{2} - 1$
+    explanation: |
+      **(a)** Start from the left-hand side and use $\sin 2x = 2\sin x\cos x$ and the form $\cos 2x = 2\cos^2 x - 1$ (chosen because it cancels the $1$):
+      $$\frac{\sin 2x}{1+\cos 2x} = \frac{2\sin x\cos x}{1 + 2\cos^2 x - 1} = \frac{2\sin x\cos x}{2\cos^2 x} = \frac{\sin x}{\cos x} = \tan x.$$
+
+      **(b)** Put $x = \dfrac{\pi}{8}$, so $2x = \dfrac{\pi}{4}$:
+      $$\tan\frac{\pi}{8} = \frac{\sin\frac{\pi}{4}}{1 + \cos\frac{\pi}{4}} = \frac{\frac{\sqrt2}{2}}{1 + \frac{\sqrt2}{2}} = \frac{\sqrt2}{2 + \sqrt2}.$$
+      Rationalise: multiply top and bottom by $2 - \sqrt2$:
+      $$\frac{\sqrt2(2-\sqrt2)}{4 - 2} = \frac{2\sqrt2 - 2}{2} = \sqrt2 - 1.$$
+      (Check: $\sqrt2 - 1 \approx 0.4142$ and $\tan 22.5^\circ \approx 0.4142$. ✓)
+
+      **Common mistake:** in a "show that", working on both sides at once and meeting in the middle with an equals sign you have not yet earned. Transform one side until it *becomes* the other.
+  - id: aa-trig-identities-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      *(HL)* **(a)** Use the compound angle formula to find the exact value of $\cos 15^\circ$.
+
+      **(b)** Given that $\sin A = \dfrac{3}{5}$ and $\cos B = \dfrac{5}{13}$, where $A$ and $B$ are both acute, find the exact value of $\sin(A + B)$.
+    answer: |
+      **(a)** $\cos 15^\circ = \dfrac{\sqrt6 + \sqrt2}{4}$
+
+      **(b)** $\sin(A+B) = \dfrac{63}{65}$
+    explanation: |
+      **(a)** Write $15^\circ = 45^\circ - 30^\circ$ and use $\cos(A - B) = \cos A\cos B + \sin A\sin B$:
+      $$\cos 15^\circ = \frac{\sqrt2}{2}\cdot\frac{\sqrt3}{2} + \frac{\sqrt2}{2}\cdot\frac12 = \frac{\sqrt6}{4} + \frac{\sqrt2}{4} = \frac{\sqrt6 + \sqrt2}{4}.$$
+      (Check: $\approx 0.9659$. ✓)
+
+      **(b)** Both angles are acute, so all ratios are positive:
+      $\cos A = \dfrac45$ (3–4–5 triangle) and $\sin B = \dfrac{12}{13}$ (5–12–13 triangle).
+      $$\sin(A+B) = \sin A\cos B + \cos A\sin B = \frac35\cdot\frac{5}{13} + \frac45\cdot\frac{12}{13} = \frac{15 + 48}{65} = \frac{63}{65}.$$
+
+      **Common mistake:** writing $\cos(45^\circ - 30^\circ) = \cos 45^\circ - \cos 30^\circ$. Trig functions do not distribute over addition. Also watch the sign: for cosine, a minus inside becomes a **plus** in the expansion.
+  - id: aa-trig-identities-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 11
+    question: |
+      *(HL)* **(a)** Show that $\tan\left(x + \dfrac{\pi}{4}\right) \equiv \dfrac{1 + \tan x}{1 - \tan x}$, where $\tan x \neq 1$.
+
+      **(b)** Hence solve $\tan\left(x + \dfrac{\pi}{4}\right) = 6\tan x$ for $0 < x < \dfrac{\pi}{4}$, giving your answers in the form $\arctan k$.
+
+      **(c)** Show that $\dfrac{1 + \tan x}{1 - \tan x} \equiv \dfrac{1 + \sin 2x}{\cos 2x}$.
+
+      **(d)** Hence find the exact value of $\tan\dfrac{5\pi}{12}$.
+    answer: |
+      **(a)** Proof.
+
+      **(b)** $x = \arctan\dfrac{1}{3}$ or $x = \arctan\dfrac{1}{2}$
+
+      **(c)** Proof.
+
+      **(d)** $\tan\dfrac{5\pi}{12} = 2 + \sqrt{3}$
+    explanation: |
+      **(a)** Use $\tan(A + B) = \dfrac{\tan A + \tan B}{1 - \tan A\tan B}$ with $\tan\dfrac{\pi}{4} = 1$:
+      $$\tan\left(x + \frac{\pi}{4}\right) = \frac{\tan x + 1}{1 - \tan x \cdot 1} = \frac{1 + \tan x}{1 - \tan x}.$$
+
+      **(b)** Let $t = \tan x$. Then
+      $$\frac{1 + t}{1 - t} = 6t \;\Rightarrow\; 1 + t = 6t - 6t^2 \;\Rightarrow\; 6t^2 - 5t + 1 = 0 \;\Rightarrow\; (3t - 1)(2t - 1) = 0.$$
+      So $t = \dfrac13$ or $t = \dfrac12$. Both are positive and less than $1$, so both give angles in $0 < x < \dfrac{\pi}{4}$:
+      $$x = \arctan\frac13 \quad\text{or}\quad x = \arctan\frac12.$$
+
+      **(c)** Multiply numerator and denominator by $\cos x$:
+      $$\frac{1 + \tan x}{1 - \tan x} = \frac{\cos x + \sin x}{\cos x - \sin x}.$$
+      Now multiply numerator and denominator by $(\cos x + \sin x)$:
+      $$= \frac{(\cos x + \sin x)^2}{\cos^2 x - \sin^2 x} = \frac{\cos^2 x + 2\sin x\cos x + \sin^2 x}{\cos 2x} = \frac{1 + \sin 2x}{\cos 2x}.$$
+
+      **(d)** $\dfrac{5\pi}{12} = \dfrac{\pi}{6} + \dfrac{\pi}{4}$, so take $x = \dfrac{\pi}{6}$ in parts (a) and (c):
+      $$\tan\frac{5\pi}{12} = \frac{1 + \sin\frac{\pi}{3}}{\cos\frac{\pi}{3}} = \frac{1 + \frac{\sqrt3}{2}}{\frac12} = 2 + \sqrt3.$$
+      (Check: $\tan 75^\circ \approx 3.732$. ✓)
+
+      **Common mistake:** in (b), cross-multiplying and forgetting to bring everything to one side, or dividing by $t$ and losing a root. Always rearrange to a quadratic equal to zero.
+  - id: aa-trig-identities-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      *(HL)* **(a)** By writing $3x = 2x + x$, show that $\cos 3x \equiv 4\cos^3 x - 3\cos x$.
+
+      **(b)** Hence solve $8\cos^3 x - 6\cos x - 1 = 0$ for $0 \le x \le \pi$.
+
+      **(c)** Hence find the exact value of $\cos\dfrac{\pi}{9}\cos\dfrac{5\pi}{9}\cos\dfrac{7\pi}{9}$.
+    answer: |
+      **(a)** Proof.
+
+      **(b)** $x = \dfrac{\pi}{9}, \dfrac{5\pi}{9}, \dfrac{7\pi}{9}$
+
+      **(c)** $\dfrac{1}{8}$
+    explanation: |
+      **(a)** Using $\cos(A + B) = \cos A\cos B - \sin A\sin B$:
+      $$\cos 3x = \cos 2x\cos x - \sin 2x\sin x.$$
+      Substitute $\cos 2x = 2\cos^2 x - 1$ and $\sin 2x = 2\sin x\cos x$:
+      $$= (2\cos^2 x - 1)\cos x - 2\sin^2 x\cos x = 2\cos^3 x - \cos x - 2(1 - \cos^2 x)\cos x$$
+      $$= 2\cos^3 x - \cos x - 2\cos x + 2\cos^3 x = 4\cos^3 x - 3\cos x.$$
+
+      **(b)** $8\cos^3 x - 6\cos x = 2(4\cos^3 x - 3\cos x) = 2\cos 3x$, so the equation is
+      $$2\cos 3x = 1 \;\Rightarrow\; \cos 3x = \frac12.$$
+      Since $0 \le x \le \pi$, we need $0 \le 3x \le 3\pi$. In this interval, $\cos\theta = \frac12$ at
+      $$3x = \frac{\pi}{3},\; \frac{5\pi}{3},\; \frac{7\pi}{3} \quad\Rightarrow\quad x = \frac{\pi}{9},\; \frac{5\pi}{9},\; \frac{7\pi}{9}.$$
+
+      **(c)** Let $c = \cos x$. The equation $8c^3 - 6c - 1 = 0$ is a cubic in $c$, and part (b) shows its three roots are $\cos\frac{\pi}{9}$, $\cos\frac{5\pi}{9}$, $\cos\frac{7\pi}{9}$ (these are three different values because cosine is one-to-one on $[0, \pi]$).
+
+      For a cubic $ac^3 + bc^2 + dc + e = 0$, the product of the roots is $-\dfrac{e}{a}$, so
+      $$\cos\frac{\pi}{9}\cos\frac{5\pi}{9}\cos\frac{7\pi}{9} = -\frac{-1}{8} = \frac18.$$
+
+      **Common mistake:** in (b), solving $\cos 3x = \frac12$ only on $[0, \pi]$ instead of the stretched interval $[0, 3\pi]$, which finds just one of the three solutions.
+  - id: aa-trig-identities-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 12
+    question: |
+      Let $f(x) = 6\sin x\cos x + 8\cos^2 x - 4$, for $0 \le x \le \pi$.
+
+      **(a)** Show that $f(x) = 3\sin 2x + 4\cos 2x$.
+
+      **(b)** *(HL)* Express $f(x)$ in the form $R\sin(2x + \alpha)$, where $R > 0$ and $0 < \alpha < \dfrac{\pi}{2}$. Give the exact value of $R$ and the value of $\alpha$ correct to 4 significant figures.
+
+      **(c)** Write down the maximum value of $f(x)$ and find the value of $x$ at which it occurs.
+
+      **(d)** Solve $f(x) = 2.5$.
+    answer: |
+      **(a)** Proof.
+
+      **(b)** $f(x) = 5\sin(2x + 0.9273)$
+
+      **(c)** Maximum $5$, at $x = 0.322$ (3 s.f.)
+
+      **(d)** $x = 0.845$ or $x = 2.94$ (3 s.f.)
+    explanation: |
+      **(a)** $6\sin x\cos x = 3(2\sin x\cos x) = 3\sin 2x$, and $8\cos^2 x - 4 = 4(2\cos^2 x - 1) = 4\cos 2x$. So $f(x) = 3\sin 2x + 4\cos 2x$.
+
+      **(b)** Expand: $R\sin(2x + \alpha) = R\cos\alpha\sin 2x + R\sin\alpha\cos 2x$. Matching coefficients:
+      $$R\cos\alpha = 3, \qquad R\sin\alpha = 4.$$
+      Squaring and adding: $R^2 = 9 + 16 = 25$, so $R = 5$. Dividing: $\tan\alpha = \dfrac43$, so $\alpha = \arctan\dfrac43 = 0.9273$ (4 s.f.).
+
+      **(c)** The maximum of $5\sin(\ldots)$ is $5$, when $2x + \alpha = \dfrac{\pi}{2}$:
+      $$x = \frac{1}{2}\left(\frac{\pi}{2} - 0.92730\right) = 0.32175 \approx 0.322.$$
+
+      **(d)** $\sin(2x + \alpha) = 0.5$. With $0 \le x \le \pi$, the argument $2x + \alpha$ runs over $[0.9273,\; 2\pi + 0.9273]$. Solutions of $\sin\theta = 0.5$ in that interval: $\theta = \dfrac{5\pi}{6}$ and $\theta = \dfrac{13\pi}{6}$ (note $\dfrac{\pi}{6} = 0.524$ is below the start of the interval).
+      $$2x = \frac{5\pi}{6} - 0.9273 \Rightarrow x = 0.845, \qquad 2x = \frac{13\pi}{6} - 0.9273 \Rightarrow x = 2.94.$$
+
+      **GDC check:** graph $Y_1 = 3\sin(2X) + 4\cos(2X)$ and $Y_2 = 2.5$ on $0 \le X \le \pi$ (radian mode) and use *intersect*: $X = 0.84535$ and $X = 2.93974$.
+
+      **Common mistake:** forgetting to shift the interval for $2x + \alpha$, which either keeps the impossible root from $\dfrac{\pi}{6}$ or misses the one from $\dfrac{13\pi}{6}$. Also make sure the GDC is in **radian** mode.

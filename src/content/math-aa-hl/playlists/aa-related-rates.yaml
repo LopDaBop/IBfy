@@ -1,0 +1,184 @@
+id: aa-related-rates
+title: Related Rates of Change
+topic: aa-t5
+order: 9
+syllabus: "AHL 5.14"
+level: AHL
+description: >-
+  Balloons inflating, ladders sliding, cones filling up. When quantities are linked, so are
+  their rates. Learn the four-step recipe that cracks every related rates question.
+tracks:
+  - id: aa-related-rates-01
+    title: "Related Rates: Everything Changes Together"
+    description: "The chain rule as a currency converter, with a melting snowball as the worked example."
+    style: podcast
+  - id: aa-related-rates-02
+    title: "The Recipe: Draw, Relate, Differentiate, Substitute"
+    description: "A four-step routine and why the order of the last two steps matters so much."
+    style: podcast
+  - id: aa-related-rates-03
+    title: "Ladders, Shadows and Similar Triangles"
+    description: "Pythagoras and similar triangles as the hidden link between rates."
+    style: podcast
+  - id: aa-related-rates-04
+    title: "Cones, Bowls and Tanks: Filling Problems"
+    description: "Eliminating the extra variable before you differentiate."
+    style: podcast
+  - id: aa-related-rates-05
+    title: "Angles and Exam Traps"
+    description: "Trig related rates in radians, signs of rates and units in the final answer."
+    style: podcast
+questions:
+  - id: aa-related-rates-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The radius of a spherical balloon is increasing at $0.5$ cm s$^{-1}$. Find the rate at which its volume is increasing when the radius is $10$ cm. Give your answer in terms of $\pi$.
+    answer: |
+      $200\pi$ cm$^3$ s$^{-1}$
+    explanation: |
+      $V = \frac43\pi r^3$, so $\frac{dV}{dr} = 4\pi r^2$.
+
+      Chain rule:
+      $$\frac{dV}{dt} = \frac{dV}{dr}\cdot\frac{dr}{dt} = 4\pi(10)^2(0.5) = 200\pi \text{ cm}^3\text{ s}^{-1}.$$
+  - id: aa-related-rates-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      The side length of a square is increasing at $3$ cm s$^{-1}$. Find the rate of increase of its area when the side length is $5$ cm.
+    answer: |
+      $30$ cm$^2$ s$^{-1}$
+    explanation: |
+      $A = x^2$, so $\frac{dA}{dt} = 2x\frac{dx}{dt} = 2(5)(3) = 30$ cm$^2$ s$^{-1}$.
+  - id: aa-related-rates-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      A ladder of length $5$ m leans against a vertical wall. The foot of the ladder slides away from the wall along horizontal ground at $0.6$ m s$^{-1}$.
+
+      Find the speed at which the top of the ladder is sliding down the wall at the instant when the foot is $3$ m from the wall.
+    answer: |
+      $0.45$ m s$^{-1}$
+    explanation: |
+      Let $x$ be the distance of the foot from the wall and $y$ the height of the top. Then $x^2 + y^2 = 25$.
+
+      Differentiate with respect to $t$:
+      $$2x\frac{dx}{dt} + 2y\frac{dy}{dt} = 0 \Rightarrow \frac{dy}{dt} = -\frac{x}{y}\frac{dx}{dt}.$$
+
+      When $x = 3$: $y = 4$. So
+      $$\frac{dy}{dt} = -\frac34(0.6) = -0.45.$$
+      The negative sign means $y$ is decreasing: the top slides down at $0.45$ m s$^{-1}$.
+
+      **Common mistake:** substituting $x = 3$ *before* differentiating. Then $x$ is a constant and its rate disappears.
+  - id: aa-related-rates-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Water is poured at $2$ cm$^3$ s$^{-1}$ into an inverted cone with height $12$ cm and top radius $4$ cm. When the depth of water is $h$ cm, the volume of water is $V$ cm$^3$.
+
+      **(a)** Show that $V = \dfrac{\pi h^3}{27}$.
+
+      **(b)** Find the rate at which the depth is increasing when $h = 6$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\dfrac{1}{2\pi} \approx 0.159$ cm s$^{-1}$
+    explanation: |
+      **(a)** By similar triangles, the radius $r$ of the water surface satisfies $\frac{r}{h} = \frac{4}{12}$, so $r = \frac h3$.
+      $$V = \frac13\pi r^2 h = \frac13\pi\frac{h^2}{9}h = \frac{\pi h^3}{27}.$$
+
+      **(b)** $\frac{dV}{dh} = \frac{\pi h^2}{9}$. At $h = 6$: $\frac{36\pi}{9} = 4\pi$.
+      $$\frac{dh}{dt} = \frac{dV/dt}{dV/dh} = \frac{2}{4\pi} = \frac{1}{2\pi} \approx 0.159 \text{ cm s}^{-1}.$$
+
+      **Common mistake:** keeping both $r$ and $h$ in the volume formula. Eliminate $r$ with similar triangles first, so $V$ depends on one variable.
+  - id: aa-related-rates-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      A person of height $1.8$ m walks directly away from a lamppost of height $6$ m at a speed of $1.4$ m s$^{-1}$. Let $x$ be the person's distance from the lamppost and $s$ the length of their shadow.
+
+      **(a)** Show that $s = \dfrac{3x}{7}$.
+
+      **(b)** Find the rate at which the shadow is lengthening.
+
+      **(c)** Find the speed at which the tip of the shadow is moving.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $0.6$ m s$^{-1}$
+
+      **(c)** $2$ m s$^{-1}$
+    explanation: |
+      **(a)** The light ray from the top of the lamppost to the tip of the shadow passes over the person's head. Similar triangles give
+      $$\frac{6}{x + s} = \frac{1.8}{s} \Rightarrow 6s = 1.8x + 1.8s \Rightarrow 4.2s = 1.8x \Rightarrow s = \frac{3x}{7}.$$
+
+      **(b)** $\frac{ds}{dt} = \frac37\frac{dx}{dt} = \frac37(1.4) = 0.6$ m s$^{-1}$. (Constant: it does not depend on where the person is.)
+
+      **(c)** The tip is at distance $x + s$ from the post: $\frac{d}{dt}(x + s) = 1.4 + 0.6 = 2$ m s$^{-1}$.
+  - id: aa-related-rates-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      An aircraft flies horizontally at a constant altitude of $3$ km and a constant speed of $10$ km per minute, directly towards and then over an observer on the ground. Let $x$ km be the horizontal distance from the observer to the aircraft, and $\theta$ the angle of elevation of the aircraft from the observer.
+
+      **(a)** Show that $\dfrac{d\theta}{dt} = -\dfrac{3}{x^2 + 9}\dfrac{dx}{dt}$.
+
+      **(b)** Find the rate of change of $\theta$ when the aircraft is approaching and $x = 4$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\theta$ is increasing at $1.2$ radians per minute.
+    explanation: |
+      **(a)** $\tan\theta = \frac{3}{x}$. Differentiate with respect to $t$:
+      $$\sec^2\theta\frac{d\theta}{dt} = -\frac{3}{x^2}\frac{dx}{dt}.$$
+      Since $\sec^2\theta = 1 + \tan^2\theta = 1 + \frac{9}{x^2} = \frac{x^2 + 9}{x^2}$,
+      $$\frac{d\theta}{dt} = -\frac{3}{x^2}\cdot\frac{x^2}{x^2 + 9}\frac{dx}{dt} = -\frac{3}{x^2 + 9}\frac{dx}{dt}.$$
+
+      **(b)** Approaching means $x$ is decreasing: $\frac{dx}{dt} = -10$.
+      $$\frac{d\theta}{dt} = -\frac{3}{16 + 9}(-10) = \frac{30}{25} = 1.2 \text{ rad min}^{-1}.$$
+
+      **Common mistake:** using $\frac{dx}{dt} = +10$, which gives the wrong sign. Decide the sign of every given rate from the physical situation.
+  - id: aa-related-rates-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      A hemispherical bowl has radius $10$ cm. When the water in it has depth $h$ cm, the volume of water is
+      $$V = \frac{\pi h^2(30 - h)}{3}\ \text{cm}^3.$$
+      Water is poured in at a constant rate of $5$ cm$^3$ s$^{-1}$.
+
+      **(a)** Find the rate at which the depth is increasing when $h = 4$.
+
+      **(b)** Show that the area of the circular water surface is $A = \pi(20h - h^2)$.
+
+      **(c)** Find the rate at which the surface area is increasing when $h = 4$.
+    answer: |
+      **(a)** $\dfrac{5}{64\pi} \approx 0.0249$ cm s$^{-1}$
+
+      **(b)** Shown.
+
+      **(c)** $\dfrac{15}{16}$ cm$^2$ s$^{-1}$
+    explanation: |
+      **(a)** $V = \frac{\pi}{3}(30h^2 - h^3)$, so $\frac{dV}{dh} = \frac{\pi}{3}(60h - 3h^2) = \pi(20h - h^2)$.
+      At $h = 4$: $\frac{dV}{dh} = \pi(80 - 16) = 64\pi$.
+      $$\frac{dh}{dt} = \frac{5}{64\pi}\text{ cm s}^{-1}.$$
+
+      **(b)** The centre of the sphere is $10$ cm above the bottom of the bowl, so the water surface is $10 - h$ below the centre. If $\rho$ is the surface radius, $\rho^2 + (10 - h)^2 = 100$, so $\rho^2 = 20h - h^2$ and $A = \pi(20h - h^2)$.
+
+      **(c)** $\frac{dA}{dh} = \pi(20 - 2h) = 12\pi$ at $h = 4$.
+      $$\frac{dA}{dt} = \frac{dA}{dh}\cdot\frac{dh}{dt} = 12\pi\cdot\frac{5}{64\pi} = \frac{60}{64} = \frac{15}{16}\text{ cm}^2\text{ s}^{-1}.$$
+
+      Notice $\frac{dV}{dh} = A$: the extra volume for a small rise in depth is the surface area times that rise.

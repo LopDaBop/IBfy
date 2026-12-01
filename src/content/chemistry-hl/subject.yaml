@@ -1,0 +1,40 @@
+id: chemistry-hl
+name: Chemistry HL
+short: Chemistry HL
+group: 4
+color: "#2f9e44"
+symbol: "⚗"
+description: >-
+  Chemistry HL (2025 syllabus) as podcasts: structure, bonding, energetics,
+  kinetics, equilibrium and reaction mechanisms.
+topics:
+  - id: chem-s1
+    code: Structure 1
+    name: Models of the Particulate Nature of Matter
+    color: "#2b8a3e"
+    description: Particles, the nuclear atom, electron configurations, the mole, ideal gases.
+  - id: chem-s2
+    code: Structure 2
+    name: Models of Bonding and Structure
+    color: "#1864ab"
+    description: Ionic, covalent and metallic models; from models to materials.
+  - id: chem-s3
+    code: Structure 3
+    name: Classification of Matter
+    color: "#862e9c"
+    description: The periodic table and organic functional groups.
+  - id: chem-r1
+    code: Reactivity 1
+    name: What Drives Chemical Reactions?
+    color: "#d9480f"
+    description: Enthalpy, energy cycles, fuels, entropy and spontaneity.
+  - id: chem-r2
+    code: Reactivity 2
+    name: How Much, How Fast and How Far?
+    color: "#c92a2a"
+    description: Stoichiometry, rates of reaction and equilibrium.
+  - id: chem-r3
+    code: Reactivity 3
+    name: What Are the Mechanisms of Chemical Change?
+    color: "#5f3dc4"
+    description: Acids and bases, redox, radicals, nucleophiles and electrophiles.

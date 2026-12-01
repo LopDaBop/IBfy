@@ -1,0 +1,189 @@
+id: chem-ionic-model
+title: The Ionic Model
+topic: chem-s2
+order: 1
+syllabus: "S2.1"
+level: SL
+description: >-
+  Electrons change hands, opposite charges lock into a giant lattice, and suddenly
+  you have salt that melts at 800 degrees. Ions, formulas, lattice enthalpy and why
+  ionic solids behave the way they do.
+tracks:
+  - id: chem-ionic-model-01
+    title: "The Great Electron Handover"
+    description: "How atoms become ions, why the charge follows from the group number, and what actually holds an ionic solid together."
+    style: podcast
+  - id: chem-ionic-model-02
+    title: "Naming and Formula-Writing Without Tears"
+    description: "Binary ionic compounds, Roman numerals for transition metals, and the polyatomic ions you must know by heart."
+    style: podcast
+  - id: chem-ionic-model-03
+    title: "Inside the Lattice"
+    description: "Why there is no such thing as one sodium chloride molecule, and how lattice enthalpy measures bond strength."
+    style: podcast
+  - id: chem-ionic-model-04
+    title: "Charge Beats Size (Usually)"
+    description: "Predicting which ionic compound has the larger lattice enthalpy from ionic charge and ionic radius."
+    style: podcast
+  - id: chem-ionic-model-05
+    title: "Melting, Conducting, Dissolving, Shattering"
+    description: "Explaining the physical properties of ionic compounds the way the mark scheme wants it."
+    style: podcast
+questions:
+  - id: chem-ionic-model-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the formula of aluminium sulfate?
+
+      A. $\ce{AlSO4}$
+
+      B. $\ce{Al2SO4}$
+
+      C. $\ce{Al2(SO4)3}$
+
+      D. $\ce{Al3(SO4)2}$
+    answer: |
+      C
+    explanation: |
+      Aluminium is in group 13 and forms $\ce{Al^3+}$; sulfate is $\ce{SO4^2-}$.
+      The lowest whole-number ratio that makes the total charge zero is 2 : 3, because $2(+3) + 3(-2) = 0$.
+      So the formula is $\ce{Al2(SO4)3}$ — brackets are needed because there is more than one polyatomic ion.
+
+      **Common mistake:** choosing B by balancing atoms instead of charges. $\ce{Al2SO4}$ would have a total charge of $2(+3) + (-2) = +4$. Always balance the charges, and bracket a polyatomic ion when it needs a subscript.
+  - id: chem-ionic-model-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which pair of elements is most likely to form an ionic compound?
+
+      A. carbon and oxygen
+
+      B. calcium and fluorine
+
+      C. nitrogen and hydrogen
+
+      D. sulfur and chlorine
+    answer: |
+      B
+    explanation: |
+      Ionic bonding occurs between a metal with low ionization energy and a non-metal with high electron affinity / electronegativity.
+      Calcium (group 2 metal) loses two electrons to form $\ce{Ca^2+}$; fluorine gains one to form $\ce{F-}$, giving $\ce{CaF2}$.
+      All the other pairs are two non-metals and bond covalently.
+  - id: chem-ionic-model-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      **(a)** Deduce the formulas of the ions present in iron(III) hydrogencarbonate and hence write its formula. [2]
+
+      **(b)** State the name of the compound $\ce{Cu2O}$. [1]
+    answer: |
+      **(a)** $\ce{Fe^3+}$ and $\ce{HCO3-}$; formula $\ce{Fe(HCO3)3}$
+
+      **(b)** copper(I) oxide
+    explanation: |
+      **(a)** The Roman numeral (III) gives the charge on iron: $\ce{Fe^3+}$. Hydrogencarbonate is $\ce{HCO3-}$. Three $\ce{HCO3-}$ ions balance one $\ce{Fe^3+}$, so the formula is $\ce{Fe(HCO3)3}$.
+
+      **(b)** Oxide is $\ce{O^2-}$. Two copper ions must supply $+2$ in total, so each copper ion is $\ce{Cu+}$: copper(I) oxide.
+
+      **Common mistake:** confusing hydrogencarbonate ($\ce{HCO3-}$, charge $-1$) with carbonate ($\ce{CO3^2-}$, charge $-2$).
+  - id: chem-ionic-model-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      Magnesium oxide melts at about $2850\ ^\circ\text{C}$ whereas sodium chloride melts at about $800\ ^\circ\text{C}$. Both have the same lattice arrangement.
+
+      Explain this difference in melting point in terms of the ionic model.
+    answer: |
+      $\ce{Mg^2+}$ and $\ce{O^2-}$ carry double the charges of $\ce{Na+}$ and $\ce{Cl-}$ and are smaller, so the electrostatic attraction between ions in MgO is much stronger (larger lattice enthalpy); more energy is needed to overcome it, so MgO has the higher melting point.
+    explanation: |
+      Award marks for:
+
+      1. Ions in MgO have charges $2+$ and $2-$, compared with $1+$ and $1-$ in NaCl. ✔
+      2. The ions in MgO are smaller (shorter distance between ion centres) — $\ce{Mg^2+}$ is smaller than $\ce{Na+}$ and $\ce{O^2-}$ is smaller than $\ce{Cl-}$. ✔
+      3. Therefore the electrostatic attraction between oppositely charged ions is stronger / lattice enthalpy is greater, so more energy is required to separate the ions. ✔
+
+      **Common mistake:** talking about "breaking bonds between molecules" or "intermolecular forces". Ionic compounds have no molecules: melting means overcoming ionic bonding in the lattice.
+  - id: chem-ionic-model-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which compound has the largest lattice enthalpy?
+
+      A. $\ce{KCl}$
+
+      B. $\ce{NaF}$
+
+      C. $\ce{CaO}$
+
+      D. $\ce{BaO}$
+    answer: |
+      C
+    explanation: |
+      Lattice enthalpy increases with ionic charge and decreases with ionic radius.
+      CaO and BaO contain $2+$/$2-$ ions, so they beat KCl and NaF (which have $1+$/$1-$ ions).
+      $\ce{Ca^2+}$ is smaller than $\ce{Ba^2+}$ (Ca is higher in group 2), so the ions in CaO are closer together and attract more strongly: CaO has the largest lattice enthalpy.
+  - id: chem-ionic-model-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A student dissolves $2.00\ \text{g}$ of anhydrous calcium chloride in water.
+
+      **(a)** Calculate the total number of ions present in the sample. [3]
+
+      **(b)** Solid calcium chloride does not conduct electricity, but the solution does. Explain why. [1]
+    answer: |
+      **(a)** $3.25 \times 10^{22}$ ions
+
+      **(b)** In the solid the ions are fixed in the lattice; in solution the ions are free to move and carry charge.
+    explanation: |
+      **(a)** $M(\ce{CaCl2}) = 40.08 + 2(35.45) = 110.98\ \text{g mol}^{-1}$
+
+      $n(\ce{CaCl2}) = \dfrac{2.00}{110.98} = 0.01802\ \text{mol}$
+
+      Each formula unit contains 3 ions ($\ce{Ca^2+}$ + $2\ce{Cl-}$):
+
+      $N = 3 \times 0.01802 \times 6.02 \times 10^{23} = 3.25 \times 10^{22}$
+
+      **(b)** Electrical conduction needs mobile charged particles. In solid $\ce{CaCl2}$ the ions can only vibrate about fixed lattice positions. When dissolved, the lattice breaks up and hydrated ions move freely towards the electrodes.
+
+      **Common mistake:** forgetting the factor of 3 and counting formula units ($1.08 \times 10^{22}$) instead of ions; or saying "electrons move" in the solution — in electrolytes it is the ions that move.
+  - id: chem-ionic-model-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Consider the ionic compounds lithium fluoride, $\ce{LiF}$, and potassium iodide, $\ce{KI}$.
+
+      **(a)** Define the term *lattice enthalpy*, and state whether the process is endothermic or exothermic. [2]
+
+      **(b)** Predict, with a reason, which compound has the larger lattice enthalpy. [2]
+
+      **(c)** Ionic solids are brittle. Explain this property in terms of the structure of the lattice. [1]
+    answer: |
+      **(a)** The enthalpy change when one mole of a solid ionic compound is separated into its gaseous ions; endothermic.
+
+      **(b)** LiF; same charges ($1+$, $1-$) but $\ce{Li+}$ and $\ce{F-}$ are much smaller than $\ce{K+}$ and $\ce{I-}$, so the attraction is stronger.
+
+      **(c)** A force shifts layers so that ions of the same charge become adjacent; the resulting repulsion splits the crystal.
+    explanation: |
+      **(a)** For example $\ce{LiF(s) -> Li+(g) + F-(g)}$. Energy must be supplied to pull oppositely charged ions apart, so $\Delta H_{\text{latt}}$ is positive (endothermic) in the IB convention. ✔✔
+
+      **(b)** Both compounds have ions of charge magnitude 1, so the deciding factor is ionic radius. Li and F are in period 2; K and I are in periods 4 and 5. Smaller ions sit closer together, the electrostatic attraction ($\propto \frac{q_1 q_2}{r}$) is greater, so LiF has the larger lattice enthalpy. ✔✔
+
+      **(c)** In a lattice each ion is surrounded by ions of opposite charge. A sharp blow displaces one layer relative to the next by one ion position, putting like charges next to each other; repulsion forces the layers apart and the crystal cleaves. ✔
+
+      **Common mistake:** describing lattice enthalpy as the energy *released* when the lattice forms. That is the reverse process; IB defines lattice enthalpy as the endothermic separation into gaseous ions.

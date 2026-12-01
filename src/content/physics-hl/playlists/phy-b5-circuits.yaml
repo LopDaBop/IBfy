@@ -1,0 +1,254 @@
+id: phy-b5-circuits
+title: Circuits, Kirchhoff & Internal Resistance
+topic: phy-b
+order: 8
+syllabus: "B.5"
+level: SL
+description: >-
+  Series, parallel and everything in between. Kirchhoff's rules, potential dividers with sensors,
+  and the hidden resistance inside every battery you own.
+tracks:
+  - id: phy-b5-circuits-01
+    title: Series, Parallel and the Rules of the Road
+    description: "How current and voltage share out in series and parallel, and combining resistors without panic."
+    style: podcast
+  - id: phy-b5-circuits-02
+    title: "Kirchhoff's Laws: Junctions and Loops"
+    description: "Charge conservation at junctions, energy conservation round loops, and solving two-cell networks."
+    style: podcast
+  - id: phy-b5-circuits-03
+    title: Ideal Meters and Potential Dividers
+    description: "Why ammeters want zero resistance and voltmeters infinite, and splitting a voltage on purpose."
+    style: podcast
+  - id: phy-b5-circuits-04
+    title: "Sensors: LDRs, Thermistors and Variable Resistors"
+    description: "Turning light and temperature into a voltage signal for automatic lights and thermostats."
+    style: podcast
+  - id: phy-b5-circuits-05
+    title: Cells, emf and Internal Resistance
+    description: "Primary and secondary cells, emf versus terminal pd, discharge curves, and finding r from a graph."
+    style: podcast
+  - id: phy-b5-circuits-06
+    title: "Exam Strategy: Circuit Problems Step by Step"
+    description: "Redrawing messy circuits, choosing the right power equation and checking answers with Kirchhoff."
+    style: podcast
+questions:
+  - id: phy-b5-circuits-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A $4.0\ \Omega$ resistor and a $12\ \Omega$ resistor are connected in parallel. What is their combined resistance?
+
+      **A.** $0.33\ \Omega$
+
+      **B.** $3.0\ \Omega$
+
+      **C.** $8.0\ \Omega$
+
+      **D.** $16\ \Omega$
+    answer: |
+      **B**
+    explanation: |
+      $$\frac{1}{R} = \frac{1}{4.0} + \frac{1}{12} = \frac{3 + 1}{12} = \frac{4}{12} \Rightarrow R = 3.0\ \Omega.$$
+      A useful check: the combined resistance of a parallel combination is always less than the smallest individual resistor. Option A is $1/R$, not $R$.
+  - id: phy-b5-circuits-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which row describes an ideal ammeter and an ideal voltmeter?
+
+      | | Ideal ammeter resistance | Ideal voltmeter resistance |
+      |---|---|---|
+      | **A.** | zero | zero |
+      | **B.** | zero | infinite |
+      | **C.** | infinite | zero |
+      | **D.** | infinite | infinite |
+    answer: |
+      **B**
+    explanation: |
+      An ammeter is placed in series, so it must have zero resistance to avoid reducing the current it measures. A voltmeter is placed in parallel, so it must have infinite resistance to avoid drawing current from the component and changing the pd it measures.
+  - id: phy-b5-circuits-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A potential divider consists of a fixed resistor of $2.2\ \text{k}\Omega$ in series with a thermistor, connected to a $9.0\ \text{V}$ supply of negligible internal resistance. The output voltage is measured across the fixed resistor. The thermistor's resistance is $4.7\ \text{k}\Omega$ at $20\ ^\circ\text{C}$ and $1.1\ \text{k}\Omega$ at $60\ ^\circ\text{C}$.
+
+      **(a)** Calculate the output voltage at $20\ ^\circ\text{C}$. [2]
+
+      **(b)** Calculate the output voltage at $60\ ^\circ\text{C}$. [1]
+
+      **(c)** Explain how this circuit could be used to switch on a cooling fan when the temperature becomes too high. [2]
+    answer: |
+      **(a)** $2.9\ \text{V}$
+
+      **(b)** $6.0\ \text{V}$
+
+      **(c)** As temperature rises, thermistor resistance falls, so the output across the fixed resistor rises; when it exceeds a threshold, it triggers a switch (e.g. transistor/relay) that turns on the fan.
+    explanation: |
+      **(a)** The current is the same in both resistors, so the pd divides in proportion to resistance:
+      $$V_\text{out} = 9.0 \times \frac{2.2}{2.2 + 4.7} = 9.0 \times \frac{2.2}{6.9} = 2.9\ \text{V}.$$
+
+      **(b)** $$V_\text{out} = 9.0 \times \frac{2.2}{2.2 + 1.1} = 6.0\ \text{V}.$$
+
+      **(c)** The thermistor here is an NTC thermistor: its resistance decreases as temperature increases. The thermistor then takes a smaller share of the 9.0 V, so the pd across the fixed resistor increases. Connecting this output to a switching circuit set to operate above a chosen voltage turns the fan on automatically when the temperature is high. Replacing the fixed resistor with a variable resistor allows the switching temperature to be adjusted.
+  - id: phy-b5-circuits-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A cell of emf $1.5\ \text{V}$ and internal resistance $0.50\ \Omega$ is connected to a $2.5\ \Omega$ resistor.
+
+      **(a)** Calculate the current in the circuit. [1]
+
+      **(b)** Calculate the terminal potential difference of the cell. [1]
+
+      **(c)** Calculate the power dissipated inside the cell. [1]
+
+      **(d)** Determine the fraction of the cell's energy output that is delivered to the resistor. [2]
+    answer: |
+      **(a)** $0.50\ \text{A}$
+
+      **(b)** $1.25\ \text{V}$
+
+      **(c)** $0.13\ \text{W}$
+
+      **(d)** $0.83$ (83%)
+    explanation: |
+      **(a)** $\varepsilon = I(R + r) \Rightarrow I = \dfrac{1.5}{2.5 + 0.50} = 0.50\ \text{A}$.
+
+      **(b)** $V = IR = 0.50 \times 2.5 = 1.25\ \text{V}$ (or $\varepsilon - Ir = 1.5 - 0.25$).
+
+      **(c)** $P = I^2r = 0.50^2 \times 0.50 = 0.125\ \text{W}$.
+
+      **(d)** Total power $= \varepsilon I = 0.75\ \text{W}$; useful power $= VI = 0.625\ \text{W}$. Fraction $= \dfrac{0.625}{0.75} = \dfrac{1.25}{1.5} = 0.83$.
+      **Common mistake:** confusing emf and terminal pd. The emf is the energy per coulomb given by the cell; the terminal pd is what is left for the external circuit after the "lost volts" $Ir$.
+  - id: phy-b5-circuits-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Three identical resistors, each of resistance $R$, are connected so that two of them are in parallel and this combination is in series with the third. What is the total resistance?
+
+      **A.** $\tfrac{R}{3}$
+
+      **B.** $\tfrac{2R}{3}$
+
+      **C.** $1.5R$
+
+      **D.** $3R$
+    answer: |
+      **C**
+    explanation: |
+      Two equal resistors in parallel give $\tfrac{R}{2}$. Adding the third in series: $\tfrac{R}{2} + R = 1.5R$.
+  - id: phy-b5-circuits-q6
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two $10\ \text{k}\Omega$ resistors are connected in series across a $6.0\ \text{V}$ supply of negligible internal resistance. A voltmeter of resistance $10\ \text{k}\Omega$ is connected across one of the resistors. What does the voltmeter read?
+
+      **A.** $1.5\ \text{V}$
+
+      **B.** $2.0\ \text{V}$
+
+      **C.** $3.0\ \text{V}$
+
+      **D.** $4.0\ \text{V}$
+    answer: |
+      **B**
+    explanation: |
+      The voltmeter in parallel with one $10\ \text{k}\Omega$ resistor gives a combination of $5.0\ \text{k}\Omega$. The divider is now $5.0\ \text{k}\Omega$ and $10\ \text{k}\Omega$:
+      $$V = 6.0 \times \frac{5.0}{15} = 2.0\ \text{V}.$$
+      An ideal voltmeter would read 3.0 V. A real voltmeter whose resistance is comparable with the component's resistance changes the circuit it is measuring.
+  - id: phy-b5-circuits-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A circuit has a top wire and a bottom wire joined by three parallel branches:
+
+      - Branch 1: a cell of emf $12\ \text{V}$ in series with a $4.0\ \Omega$ resistor, positive terminal towards the top wire.
+      - Branch 2: a resistor of $6.0\ \Omega$.
+      - Branch 3: a cell of emf $6.0\ \text{V}$ in series with a $2.0\ \Omega$ resistor, positive terminal towards the top wire.
+
+      The cells have negligible internal resistance. Let $I_1$ and $I_3$ be the currents up through branches 1 and 3, and $I_2$ the current down through the $6.0\ \Omega$ resistor.
+
+      **(a)** Apply Kirchhoff's junction rule to the top wire. [1]
+
+      **(b)** Apply Kirchhoff's loop rule to the loop containing branches 1 and 2, and to the loop containing branches 2 and 3. [2]
+
+      **(c)** Determine $I_1$, $I_2$ and $I_3$. [3]
+
+      **(d)** Comment on the sign of $I_3$ and its physical meaning. [2]
+    answer: |
+      **(a)** $I_2 = I_1 + I_3$
+
+      **(b)** $12 = 4.0I_1 + 6.0I_2$ and $6.0 = 2.0I_3 + 6.0I_2$
+
+      **(c)** $I_1 = 1.36\ \text{A}$, $I_2 = 1.09\ \text{A}$, $I_3 = -0.27\ \text{A}$
+
+      **(d)** Negative: current actually flows down through the 6.0 V cell, entering its positive terminal, so this cell is being charged by the 12 V cell.
+    explanation: |
+      **(a)** Charge is conserved: current into the top wire = current out, so $I_1 + I_3 = I_2$.
+
+      **(b)** Sum of emfs = sum of pds round each loop.
+      Loop 1–2: $12 = 4.0I_1 + 6.0I_2$.
+      Loop 3–2: $6.0 = 2.0I_3 + 6.0I_2$.
+
+      **(c)** From the loop equations: $I_1 = \dfrac{12 - 6.0I_2}{4.0} = 3.0 - 1.5I_2$ and $I_3 = \dfrac{6.0 - 6.0I_2}{2.0} = 3.0 - 3.0I_2$.
+      Substitute into the junction equation:
+      $$I_2 = (3.0 - 1.5I_2) + (3.0 - 3.0I_2) \Rightarrow 5.5I_2 = 6.0 \Rightarrow I_2 = 1.09\ \text{A}.$$
+      Then $I_1 = 3.0 - 1.5 \times 1.091 = 1.36\ \text{A}$ and $I_3 = 3.0 - 3.0 \times 1.091 = -0.27\ \text{A}$.
+      Check: $1.36 + (-0.27) = 1.09$. ✓
+
+      **(d)** A negative answer means the current flows opposite to the assumed direction: downwards through branch 3, into the positive terminal of the 6.0 V cell. The 12 V cell is driving current backwards through the smaller cell, which would charge it if it were a rechargeable (secondary) cell. The pd across the 6.0 Ω resistor is $6.0 \times 1.09 = 6.5\ \text{V}$, which is larger than the 6.0 V emf, confirming this.
+      **Common mistake:** rejecting a negative current as an error. Kirchhoff's rules work with assumed directions; a negative value simply reverses the direction.
+  - id: phy-b5-circuits-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      To find the emf $\varepsilon$ and internal resistance $r$ of a battery, a student connects it to a variable resistor and records the terminal pd $V$ and current $I$.
+
+      | $I$ / A | 0.10 | 0.20 | 0.30 | 0.40 | 0.50 |
+      |---|---|---|---|---|---|
+      | $V$ / V | 2.84 | 2.68 | 2.52 | 2.36 | 2.20 |
+
+      **(a)** Show that $V = \varepsilon - Ir$, and explain how a graph of $V$ against $I$ gives $\varepsilon$ and $r$. [2]
+
+      **(b)** Use the data to determine $\varepsilon$ and $r$. [3]
+
+      **(c)** The power delivered to an external resistor is greatest when its resistance equals $r$. Calculate this maximum power. [2]
+
+      **(d)** The battery is a secondary cell. State what this means. [1]
+    answer: |
+      **(a)** $\varepsilon = I(R + r) = V + Ir$; gradient $= -r$, $V$-intercept $= \varepsilon$.
+
+      **(b)** $\varepsilon = 3.0\ \text{V}$, $r = 1.6\ \Omega$
+
+      **(c)** $1.4\ \text{W}$
+
+      **(d)** It is rechargeable: the chemical reaction can be reversed by driving a current through it in the opposite direction.
+    explanation: |
+      **(a)** The emf equals the total energy per coulomb, shared between the external circuit and the internal resistance: $\varepsilon = IR + Ir = V + Ir$, so $V = \varepsilon - rI$. This has the form $y = c + mx$: plotting $V$ against $I$ gives a straight line with gradient $-r$ and vertical intercept $\varepsilon$.
+
+      **(b)** Gradient:
+      $$\frac{2.20 - 2.84}{0.50 - 0.10} = \frac{-0.64}{0.40} = -1.6\ \Omega \Rightarrow r = 1.6\ \Omega.$$
+      Intercept: $\varepsilon = V + Ir = 2.84 + 0.10 \times 1.6 = 3.0\ \text{V}$.
+
+      **(c)** With $R = r = 1.6\ \Omega$: $I = \dfrac{3.0}{3.2} = 0.9375\ \text{A}$ and
+      $$P = I^2R = 0.9375^2 \times 1.6 = 1.4\ \text{W}.$$
+
+      **(d)** A secondary cell can be recharged; a primary cell is used once and then discarded. During discharge, a secondary cell's terminal pd stays almost constant for most of its life, then falls sharply near the end.
+      **Common mistake:** taking the gradient as $+1.6$ and reporting a negative internal resistance, or reading $\varepsilon$ from the first data point instead of extrapolating to $I = 0$.

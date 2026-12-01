@@ -1,0 +1,188 @@
+id: chem-r2-arrhenius
+title: The Arrhenius Equation
+topic: chem-r2
+order: 5
+syllabus: "R2.2 (AHL)"
+level: AHL
+description: >-
+  Temperature's exponential grip on the rate constant. Use the Arrhenius equation and ln k
+  versus 1/T graphs to find activation energies and frequency factors.
+tracks:
+  - id: chem-r2-arrhenius-01
+    title: "The Arrhenius Equation: Temperature's Exponential Superpower"
+    description: "What each symbol in k equals A e to the minus Ea over RT means, and why the exponent matters so much."
+    style: podcast
+  - id: chem-r2-arrhenius-02
+    title: "The Frequency Factor: Collisions With the Right Orientation"
+    description: "What A represents and why it is not affected much by temperature."
+    style: podcast
+  - id: chem-r2-arrhenius-03
+    title: "ln k Versus 1/T: Getting Ea From a Straight Line"
+    description: "Turning an exponential into a straight-line graph and reading off the gradient."
+    style: podcast
+  - id: chem-r2-arrhenius-04
+    title: "Two-Temperature Problems"
+    description: "Using the data booklet's two-point form to find Ea or a new rate constant."
+    style: podcast
+  - id: chem-r2-arrhenius-05
+    title: "Exam Clinic: Kelvin, Joules and the Data Booklet"
+    description: "Unit traps and graph-reading habits that save marks in Arrhenius questions."
+    style: podcast
+questions:
+  - id: chem-r2-arrhenius-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A graph of $\ln k$ against $\dfrac{1}{T}$ is a straight line. What is its gradient?
+
+      **A.** $-\dfrac{E_a}{R}$
+
+      **B.** $\dfrac{E_a}{R}$
+
+      **C.** $-\dfrac{E_a}{RT}$
+
+      **D.** $\ln A$
+    answer: |
+      **A**
+    explanation: |
+      $\ln k = -\dfrac{E_a}{R}\left(\dfrac{1}{T}\right) + \ln A$ has the form $y = mx + c$, so the gradient $m = -\dfrac{E_a}{R}$ and the intercept is $\ln A$.
+  - id: chem-r2-arrhenius-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which changes the value of the rate constant, $k$, for a reaction?
+
+      **A.** Concentration only
+
+      **B.** Temperature only
+
+      **C.** Temperature and adding a catalyst
+
+      **D.** Pressure and concentration
+    answer: |
+      **C**
+    explanation: |
+      $k = Ae^{-E_a/RT}$ depends on $T$ and $E_a$. A catalyst lowers $E_a$; raising $T$ increases $k$. Concentration and pressure change the *rate* but not $k$.
+  - id: chem-r2-arrhenius-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 2
+    question: |
+      The gradient of a graph of $\ln k$ against $\dfrac{1}{T}$ for a reaction is $-6.20 \times 10^{3}\ \text{K}$. Calculate the activation energy in $\text{kJ mol}^{-1}$.
+    answer: |
+      $51.5\ \text{kJ mol}^{-1}$
+    explanation: |
+      $$-\frac{E_a}{R} = -6.20 \times 10^3 \Rightarrow E_a = 6.20 \times 10^3 \times 8.31 = 51\,522\ \text{J mol}^{-1} = 51.5\ \text{kJ mol}^{-1}$$
+
+      **Common mistake:** forgetting to divide by 1000 to convert J to kJ, or leaving a negative sign on $E_a$.
+  - id: chem-r2-arrhenius-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      The rate constant of a reaction is $2.4 \times 10^{-3}\ \text{s}^{-1}$ at $300\ \text{K}$ and $9.6 \times 10^{-3}\ \text{s}^{-1}$ at $320\ \text{K}$. Calculate the activation energy.
+    answer: |
+      $55.3\ \text{kJ mol}^{-1}$
+    explanation: |
+      Using $\ln\dfrac{k_2}{k_1} = \dfrac{E_a}{R}\left(\dfrac{1}{T_1} - \dfrac{1}{T_2}\right)$:
+
+      $$\ln\frac{9.6 \times 10^{-3}}{2.4 \times 10^{-3}} = \ln 4 = 1.386$$
+
+      $$\frac{1}{300} - \frac{1}{320} = 2.083 \times 10^{-4}\ \text{K}^{-1}$$
+
+      $$E_a = \frac{8.31 \times 1.386}{2.083 \times 10^{-4}} = 5.53 \times 10^4\ \text{J mol}^{-1} = 55.3\ \text{kJ mol}^{-1}$$
+  - id: chem-r2-arrhenius-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A reaction has $E_a = 75.0\ \text{kJ mol}^{-1}$. Calculate the factor by which the rate constant increases when the temperature rises from $25\ ^{\circ}\text{C}$ to $35\ ^{\circ}\text{C}$.
+    answer: |
+      $2.67$
+    explanation: |
+      Convert to kelvin: $T_1 = 298\ \text{K}$, $T_2 = 308\ \text{K}$.
+
+      $$\ln\frac{k_2}{k_1} = \frac{75\,000}{8.31}\left(\frac{1}{298} - \frac{1}{308}\right) = 9025 \times 1.0895 \times 10^{-4} = 0.983$$
+
+      $$\frac{k_2}{k_1} = e^{0.983} = 2.67$$
+
+      This is the origin of the rough rule "rate doubles for every 10 °C" — for many reactions with $E_a$ around 50–80 kJ mol⁻¹.
+
+      **Common mistake:** using 25 and 35 instead of 298 and 308 K.
+  - id: chem-r2-arrhenius-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The rate constant of a first-order decomposition was measured at five temperatures.
+
+      | $T$ / K | 300 | 310 | 320 | 330 | 340 |
+      |---|---|---|---|---|---|
+      | $k$ / $\text{s}^{-1}$ | $2.34 \times 10^{-4}$ | $7.30 \times 10^{-4}$ | $2.12 \times 10^{-3}$ | $5.79 \times 10^{-3}$ | $1.49 \times 10^{-2}$ |
+
+      **(a)** Calculate $\dfrac{1}{T}$ and $\ln k$ for each temperature.
+
+      **(b)** Plot (or describe) the graph and determine the activation energy.
+
+      **(c)** Determine the frequency factor, $A$.
+
+      **(d)** Explain why a graph is more reliable than using just two of the points.
+    answer: |
+      **(a)** $1/T$ (×10⁻³ K⁻¹): 3.333, 3.226, 3.125, 3.030, 2.941; $\ln k$: −8.36, −7.22, −6.16, −5.15, −4.21
+
+      **(b)** Gradient ≈ $-1.06 \times 10^4\ \text{K}$; $E_a \approx 88\ \text{kJ mol}^{-1}$
+
+      **(c)** $A \approx 5 \times 10^{11}\ \text{s}^{-1}$
+
+      **(d)** A line of best fit uses all the data, averaging out random errors and revealing anomalous points.
+    explanation: |
+      **(b)** Gradient using the extreme points:
+
+      $$m = \frac{-4.206 - (-8.360)}{2.941 \times 10^{-3} - 3.333 \times 10^{-3}} = \frac{4.154}{-3.92 \times 10^{-4}} = -1.06 \times 10^{4}\ \text{K}$$
+
+      $$E_a = -mR = 1.06 \times 10^4 \times 8.31 = 8.8 \times 10^4\ \text{J mol}^{-1} = 88\ \text{kJ mol}^{-1}$$
+
+      **(c)** $\ln A = \ln k + \dfrac{E_a}{RT}$. Using 300 K:
+
+      $$\ln A = -8.360 + \frac{88\,000}{8.31 \times 300} = -8.360 + 35.30 = 26.94$$
+
+      $$A = e^{26.94} \approx 5.0 \times 10^{11}\ \text{s}^{-1}$$
+
+      $A$ has the same units as $k$. Because $\ln A$ is far from the plotted region, extrapolating to the $y$-intercept is impractical; calculating from a point on the line is better.
+  - id: chem-r2-arrhenius-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      An enzyme lowers the activation energy of a reaction from $120\ \text{kJ mol}^{-1}$ to $80\ \text{kJ mol}^{-1}$. Assume the frequency factor is unchanged.
+
+      **(a)** Calculate the factor by which the rate constant increases at body temperature, $310\ \text{K}$.
+
+      **(b)** Calculate the temperature at which the uncatalysed reaction would have the same rate constant as the catalysed reaction at $310\ \text{K}$.
+
+      **(c)** Suggest why living cells rely on catalysts rather than higher temperatures.
+    answer: |
+      **(a)** About $5.5 \times 10^{6}$
+
+      **(b)** $465\ \text{K}$
+
+      **(c)** High temperatures would denature proteins and damage cells; catalysts give large rate increases at a safe constant temperature and can be selective.
+    explanation: |
+      **(a)** With the same $A$:
+
+      $$\frac{k_{\text{cat}}}{k_{\text{uncat}}} = e^{(E_{a1} - E_{a2})/RT} = e^{40\,000/(8.31 \times 310)} = e^{15.53} = 5.5 \times 10^6$$
+
+      **(b)** Equal $k$ (same $A$) requires equal $\dfrac{E_a}{T}$:
+
+      $$\frac{120}{T} = \frac{80}{310} \Rightarrow T = \frac{120 \times 310}{80} = 465\ \text{K}$$
+
+      That is about 192 °C, far above any temperature a cell could survive.

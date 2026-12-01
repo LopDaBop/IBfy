@@ -1,0 +1,210 @@
+id: aa-proof
+title: "Proof: Deduction, Induction, Contradiction"
+topic: aa-t1
+order: 11
+syllabus: "SL 1.6 · AHL 1.15"
+level: AHL
+description: >-
+  From "left side equals right side" to falling dominoes and impossible assumptions.
+  Every proof technique in the course, and how to write them for full marks.
+tracks:
+  - id: aa-proof-01
+    title: "What Counts as a Proof?"
+    description: "Deductive proof, LHS to RHS, the identity symbol, and why examples are never enough."
+    style: podcast
+  - id: aa-proof-02
+    title: "Dominoes: Proof by Induction"
+    description: "The basis, the assumption and the inductive step, demonstrated on sums of series."
+    style: podcast
+  - id: aa-proof-03
+    title: "Induction Beyond Sums"
+    description: "Divisibility, derivatives and inequalities: the same structure with different algebra."
+    style: podcast
+  - id: aa-proof-04
+    title: "Proof by Contradiction"
+    description: "Assume the opposite and watch it fall apart. The classic proof that root two is irrational."
+    style: podcast
+  - id: aa-proof-05
+    title: "Counterexamples: One Is Enough"
+    description: "How to disprove a statement in a single line, and how to search for the right example."
+    style: podcast
+  - id: aa-proof-06
+    title: "Exam Strategy: Proofs That Earn Every Mark"
+    description: "Layout, key phrases and the concluding statements markschemes look for."
+    style: podcast
+questions:
+  - id: aa-proof-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Show that $(n + 3)^2 - (n - 3)^2$ is a multiple of 12 for all integers $n$.
+    answer: |
+      $(n + 3)^2 - (n - 3)^2 = 12n$, which is a multiple of 12.
+    explanation: |
+      Start from the left-hand side and simplify:
+      $$(n + 3)^2 - (n - 3)^2 = (n^2 + 6n + 9) - (n^2 - 6n + 9) = 12n.$$
+      Since $n$ is an integer, $12n$ is a multiple of 12. $\blacksquare$
+
+      (Or use the difference of two squares: $\left((n+3) - (n-3)\right)\left((n+3) + (n-3)\right) = 6 \times 2n = 12n$.)
+
+      **Common mistake:** checking $n = 1, 2, 3$ and concluding it is "always" true. Examples are not a proof.
+  - id: aa-proof-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 2
+    question: |
+      Consider the statement: "For every positive integer $n$, the number $n^2 + n + 41$ is prime."
+
+      Show that this statement is false.
+    answer: |
+      Counterexample: $n = 40$ gives $1681 = 41^2$, which is not prime.
+    explanation: |
+      One counterexample is enough to disprove a "for all" statement. Try a value that makes the expression factorise. With $n = 40$:
+      $$40^2 + 40 + 41 = 40(40 + 1) + 41 = 40 \times 41 + 41 = 41 \times 41 = 1681.$$
+      $1681 = 41^2$ is not prime, so the statement is false. ($n = 41$ also works: $41^2 + 41 + 41 = 41 \times 43$.)
+
+      **Note:** the expression is prime for $n = 1, 2, \dots, 39$, which is why testing small cases can be so misleading.
+  - id: aa-proof-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Prove that $(2n + 1)^2 - 1$ is divisible by 8 for all $n \in \mathbb{Z}^+$.
+    answer: |
+      Proof (see explanation).
+    explanation: |
+      $$(2n + 1)^2 - 1 = 4n^2 + 4n = 4n(n + 1).$$
+      $n$ and $n + 1$ are consecutive integers, so one of them is even. Hence $n(n + 1) = 2m$ for some integer $m$, and
+      $$(2n + 1)^2 - 1 = 4 \times 2m = 8m,$$
+      which is divisible by 8. $\blacksquare$
+
+      **Common mistake:** stopping at $4n(n+1)$ and claiming divisibility by 8 without justifying why $n(n+1)$ is even.
+  - id: aa-proof-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Prove by mathematical induction that
+      $$\sum_{r=1}^{n} r(r + 1) = \frac{n(n + 1)(n + 2)}{3} \quad \text{for all } n \in \mathbb{Z}^+.$$
+    answer: |
+      Proof by induction (see explanation).
+    explanation: |
+      Let $P(n)$ be the statement above.
+
+      **Basis:** $n = 1$: LHS $= 1 \times 2 = 2$; RHS $= \frac{1 \times 2 \times 3}{3} = 2$. So $P(1)$ is true.
+
+      **Assume** $P(k)$ is true for some $k \in \mathbb{Z}^+$: $\sum_{r=1}^{k} r(r + 1) = \frac{k(k + 1)(k + 2)}{3}$.
+
+      **Inductive step:**
+      $$\sum_{r=1}^{k+1} r(r + 1) = \frac{k(k + 1)(k + 2)}{3} + (k + 1)(k + 2) = \frac{(k + 1)(k + 2)}{3}(k + 3) = \frac{(k + 1)(k + 2)(k + 3)}{3},$$
+      which is the statement $P(k + 1)$.
+
+      **Conclusion:** $P(1)$ is true and $P(k) \Rightarrow P(k + 1)$, so by the principle of mathematical induction $P(n)$ is true for all $n \in \mathbb{Z}^+$.
+
+      **Tip:** factorise out $(k+1)(k+2)$ rather than expanding everything into a cubic.
+  - id: aa-proof-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Prove by contradiction that $\log_2 3$ is irrational.
+    answer: |
+      Proof (see explanation).
+    explanation: |
+      **Assume** the opposite: $\log_2 3$ is rational. Since $\log_2 3 > 0$ (as $3 > 1$), we can write $\log_2 3 = \frac{p}{q}$ with $p, q \in \mathbb{Z}^+$.
+
+      Then $2^{p/q} = 3$, and raising both sides to the power $q$:
+      $$2^{p} = 3^{q}.$$
+      The left-hand side is even (since $p \ge 1$) and the right-hand side is odd (a product of odd numbers). An even number cannot equal an odd number, which is a **contradiction**.
+
+      Hence the assumption is false, and $\log_2 3$ is irrational. $\blacksquare$
+
+      **Common mistake:** forgetting to justify that $p \ge 1$; if $p$ were $0$, $2^p = 1$ would be odd.
+  - id: aa-proof-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Prove by mathematical induction that $3^{2n+2} - 8n - 9$ is divisible by $64$ for all $n \in \mathbb{Z}^+$.
+    answer: |
+      Proof by induction (see explanation).
+    explanation: |
+      **Basis:** $n = 1$: $3^4 - 8 - 9 = 81 - 17 = 64$, which is divisible by 64. True.
+
+      **Assume** true for $n = k$: $3^{2k+2} - 8k - 9 = 64m$ for some $m \in \mathbb{Z}$, i.e. $3^{2k+2} = 64m + 8k + 9$.
+
+      **Inductive step:** for $n = k + 1$,
+      $$3^{2k+4} - 8(k + 1) - 9 = 9 \cdot 3^{2k+2} - 8k - 17$$
+      $$= 9(64m + 8k + 9) - 8k - 17 = 576m + 72k + 81 - 8k - 17$$
+      $$= 576m + 64k + 64 = 64(9m + k + 1),$$
+      which is divisible by 64 since $9m + k + 1 \in \mathbb{Z}$.
+
+      **Conclusion:** true for $n = 1$, and true for $n = k$ implies true for $n = k + 1$; hence true for all $n \in \mathbb{Z}^+$ by mathematical induction.
+
+      **Common mistake:** writing $3^{2(k+1)+2}$ as $3^{2k+2} + 3^2$. It is $3^{2k+2} \times 3^2$.
+  - id: aa-proof-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Let $f(x) = xe^{2x}$.
+
+      **(a)** Find $f'(x)$ and $f''(x)$.
+
+      **(b)** Prove by mathematical induction that $f^{(n)}(x) = 2^{n-1}(2x + n)e^{2x}$ for all $n \in \mathbb{Z}^+$.
+    answer: |
+      **(a)** $f'(x) = (2x + 1)e^{2x}$, $f''(x) = (4x + 4)e^{2x}$
+
+      **(b)** Proof (see explanation).
+    explanation: |
+      **(a)** Product rule: $f'(x) = e^{2x} + 2xe^{2x} = (2x + 1)e^{2x}$.
+
+      $f''(x) = 2e^{2x} + 2(2x + 1)e^{2x} = (4x + 4)e^{2x}$.
+
+      **(b)** **Basis:** $n = 1$: $2^0(2x + 1)e^{2x} = (2x + 1)e^{2x} = f'(x)$ ✓
+
+      **Assume** $f^{(k)}(x) = 2^{k-1}(2x + k)e^{2x}$ for some $k \in \mathbb{Z}^+$.
+
+      **Inductive step:**
+      $$f^{(k+1)}(x) = \frac{d}{dx}\left[2^{k-1}(2x + k)e^{2x}\right] = 2^{k-1}\left[2e^{2x} + 2(2x + k)e^{2x}\right]$$
+      $$= 2^{k}(1 + 2x + k)e^{2x} = 2^{(k+1)-1}\left(2x + (k + 1)\right)e^{2x}.$$
+      This is the formula with $n = k + 1$.
+
+      **Conclusion:** true for $n = 1$ and $P(k) \Rightarrow P(k+1)$, so true for all $n \in \mathbb{Z}^+$ by induction.
+
+      (Check with (a): $n = 2$ gives $2(2x + 2)e^{2x} = (4x + 4)e^{2x}$ ✓)
+  - id: aa-proof-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Show that $k^2 - 2k - 1 > 0$ for all integers $k \ge 3$.
+
+      **(b)** Hence prove by mathematical induction that $2^{n} > n^{2}$ for all integers $n \ge 5$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** Proof (see explanation).
+    explanation: |
+      **(a)** $k^2 - 2k - 1 = (k - 1)^2 - 2$. For $k \ge 3$, $(k - 1)^2 \ge 4 > 2$, so the expression is positive.
+
+      **(b)** **Basis:** $n = 5$: $2^5 = 32 > 25 = 5^2$ ✓
+
+      **Assume** $2^{k} > k^{2}$ for some integer $k \ge 5$.
+
+      **Inductive step:**
+      $$2^{k+1} = 2 \cdot 2^{k} > 2k^{2} = (k + 1)^2 + (k^2 - 2k - 1) > (k + 1)^2,$$
+      using part (a), since $k \ge 5 \ge 3$. So $2^{k+1} > (k + 1)^2$.
+
+      **Conclusion:** true for $n = 5$, and true for $n = k$ implies true for $n = k + 1$; hence $2^n > n^2$ for all integers $n \ge 5$.
+
+      **Common mistake:** starting the basis at $n = 1$. The statement is false for $n = 2, 3, 4$ (e.g. $2^3 = 8 < 9$), which is why the question starts at 5.

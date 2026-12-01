@@ -1,0 +1,56 @@
+# Every IB subject shown in the library. Subjects with a folder in src/content/<id>/ have real content;
+# the rest are empty placeholders until content is added.
+groups:
+  - id: g1
+    name: "Group 1: Studies in Language and Literature"
+    subjects:
+      - { id: english-a-lang-lit, name: English A Language and Literature, short: English A L&L, color: "#c2255c", symbol: "Aa" }
+      - { id: english-a-lit, name: English A Literature, short: English A Lit, color: "#a61e4d", symbol: "¶" }
+  - id: g2
+    name: "Group 2: Language Acquisition"
+    subjects:
+      - { id: spanish-b, name: Spanish B, short: Spanish B, color: "#f08c00", symbol: "ñ" }
+      - { id: french-b, name: French B, short: French B, color: "#1864ab", symbol: "é" }
+      - { id: german-b, name: German B, short: German B, color: "#495057", symbol: "ß" }
+      - { id: mandarin-b, name: Mandarin B, short: Mandarin B, color: "#c92a2a", symbol: "中" }
+      - { id: spanish-ab, name: Spanish ab initio, short: Spanish ab initio, color: "#e67700", symbol: "¿" }
+  - id: g3
+    name: "Group 3: Individuals and Societies"
+    subjects:
+      - { id: economics, name: Economics, short: Economics, color: "#2b8a3e", symbol: "€" }
+      - { id: business, name: Business Management, short: Business, color: "#0b7285", symbol: "B" }
+      - { id: history, name: History, short: History, color: "#862e9c", symbol: "⌛" }
+      - { id: psychology, name: Psychology, short: Psychology, color: "#d6336c", symbol: "Ψ" }
+      - { id: geography, name: Geography, short: Geography, color: "#5c940d", symbol: "◍" }
+      - { id: global-politics, name: Global Politics, short: Global Politics, color: "#364fc7", symbol: "⚖" }
+      - { id: philosophy, name: Philosophy, short: Philosophy, color: "#5f3dc4", symbol: "?" }
+      - { id: digital-society, name: Digital Society, short: Digital Society, color: "#1098ad", symbol: "#" }
+  - id: g4
+    name: "Group 4: Sciences"
+    subjects:
+      - { id: physics-hl, name: Physics HL, short: Physics HL, color: "#1c7ed6", symbol: "⚛", main: true }
+      - { id: chemistry-hl, name: Chemistry HL, short: Chemistry HL, color: "#2f9e44", symbol: "⚗", main: true }
+      - { id: biology, name: Biology, short: Biology, color: "#37b24d", symbol: "❦" }
+      - { id: computer-science, name: Computer Science, short: Computer Science, color: "#4263eb", symbol: "</>" }
+      - { id: ess, name: Environmental Systems and Societies, short: ESS, color: "#74b816", symbol: "♺" }
+      - { id: sehs, name: Sports, Exercise and Health Science, short: SEHS, color: "#f76707", symbol: "♥" }
+      - { id: design-tech, name: Design Technology, short: Design Tech, color: "#868e96", symbol: "△" }
+  - id: g5
+    name: "Group 5: Mathematics"
+    subjects:
+      - { id: math-aa-hl, name: "Mathematics: Analysis and Approaches HL", short: Math AA HL, color: "#e8590c", symbol: "∑", main: true }
+      - { id: math-aa-sl, name: "Mathematics: Analysis and Approaches SL", short: Math AA SL, color: "#f76707", symbol: "∫" }
+      - { id: math-ai-hl, name: "Mathematics: Applications and Interpretation HL", short: Math AI HL, color: "#d9480f", symbol: "≈" }
+      - { id: math-ai-sl, name: "Mathematics: Applications and Interpretation SL", short: Math AI SL, color: "#fd7e14", symbol: "%" }
+  - id: g6
+    name: "Group 6: The Arts"
+    subjects:
+      - { id: visual-arts, name: Visual Arts, short: Visual Arts, color: "#e64980", symbol: "✎" }
+      - { id: music, name: Music, short: Music, color: "#7048e8", symbol: "♪" }
+      - { id: film, name: Film, short: Film, color: "#212529", symbol: "▶" }
+      - { id: theatre, name: Theatre, short: Theatre, color: "#9c36b5", symbol: "☺" }
+  - id: core
+    name: The Core
+    subjects:
+      - { id: tok, name: Theory of Knowledge, short: TOK, color: "#495057", symbol: "?!" }
+      - { id: ee, name: Extended Essay, short: Extended Essay, color: "#5c7cfa", symbol: "EE" }

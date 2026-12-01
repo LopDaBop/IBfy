@@ -1,0 +1,191 @@
+id: chem-sigma-pi-hybridization
+title: Sigma, Pi & Hybridization
+topic: chem-s2
+order: 6
+syllabus: "S2.2 AHL"
+level: AHL
+description: >-
+  Zoom into the bond itself. Head-on sigma overlap, sideways pi overlap, and the
+  orbital mixing (sp, sp2, sp3) that explains why methane is a tetrahedron and
+  ethene is flat.
+tracks:
+  - id: chem-sigma-pi-hybridization-01
+    title: "Head-On or Side-By-Side"
+    description: "How sigma and pi bonds form from overlapping orbitals, and why every multiple bond has exactly one sigma bond."
+    style: podcast
+  - id: chem-sigma-pi-hybridization-02
+    title: "Counting Sigma and Pi Like a Pro"
+    description: "A fast, reliable method for counting sigma and pi bonds in any molecule, from ethyne to aspirin-sized structures."
+    style: podcast
+  - id: chem-sigma-pi-hybridization-03
+    title: "Hybridization: Mixing Orbitals to Fit the Shape"
+    description: "sp3, sp2 and sp hybrid orbitals, and the direct link to electron domains and VSEPR."
+    style: podcast
+  - id: chem-sigma-pi-hybridization-04
+    title: "Why Double Bonds Don't Twist"
+    description: "Restricted rotation about pi bonds, rigid molecules and the origin of cis-trans isomerism."
+    style: podcast
+  - id: chem-sigma-pi-hybridization-05
+    title: "Hybridization Exam Drills"
+    description: "Identifying hybridization of C, N and O atoms in organic molecules, with the classic traps."
+    style: podcast
+questions:
+  - id: chem-sigma-pi-hybridization-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      How many sigma ($\sigma$) and pi ($\pi$) bonds are present in a molecule of ethyne, $\ce{HC#CH}$?
+
+      | | $\sigma$ | $\pi$ |
+      |---|---|---|
+      | A. | 2 | 3 |
+      | B. | 3 | 2 |
+      | C. | 4 | 1 |
+      | D. | 5 | 0 |
+    answer: |
+      B
+    explanation: |
+      Every single bond is one $\sigma$ bond; a triple bond is one $\sigma$ + two $\pi$.
+      Two C–H bonds: 2 $\sigma$. C≡C: 1 $\sigma$ + 2 $\pi$. Total: 3 $\sigma$, 2 $\pi$.
+  - id: chem-sigma-pi-hybridization-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the hybridization of the carbon atom in methanal, $\ce{HCHO}$?
+
+      A. $sp$
+
+      B. $sp^2$
+
+      C. $sp^3$
+
+      D. no hybridization
+    answer: |
+      B
+    explanation: |
+      The carbon has three electron domains (two C–H single bonds and one C=O double bond), giving a trigonal planar arrangement. Three domains → $sp^2$ hybridization; the unhybridized $p$ orbital forms the $\pi$ bond to O.
+  - id: chem-sigma-pi-hybridization-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Propenenitrile, $\ce{CH2=CH-C#N}$, is used to make acrylic fibres.
+
+      **(a)** Determine the number of $\sigma$ and $\pi$ bonds in one molecule. [2]
+
+      **(b)** Identify the hybridization of each of the three carbon atoms. [2]
+    answer: |
+      **(a)** 6 $\sigma$ and 3 $\pi$
+
+      **(b)** $\ce{CH2}$ carbon: $sp^2$; $\ce{CH}$ carbon: $sp^2$; nitrile carbon: $sp$
+    explanation: |
+      **(a)** Bonds: 3 C–H (3 $\sigma$); C=C (1 $\sigma$ + 1 $\pi$); C–C (1 $\sigma$); C≡N (1 $\sigma$ + 2 $\pi$).
+      $\sigma = 3 + 1 + 1 + 1 = 6$ ✔; $\pi = 1 + 2 = 3$ ✔.
+
+      **(b)** Count electron domains on each C:
+      - $\ce{CH2}$ carbon: 2 C–H + C=C → 3 domains → $sp^2$ ✔
+      - CH carbon: C–H + C=C + C–C → 3 domains → $sp^2$
+      - nitrile carbon: C–C + C≡N → 2 domains → $sp$ ✔
+
+      **Common mistake:** counting a double bond as two $\sigma$ bonds. Only one bond between any two atoms can be $\sigma$.
+  - id: chem-sigma-pi-hybridization-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Describe, with reference to atomic orbitals, how the $\sigma$ bond and the $\pi$ bond form between the two carbon atoms in ethene, $\ce{C2H4}$. [3]
+
+      **(b)** Explain why there is no free rotation about the C=C bond. [1]
+    answer: |
+      **(a)** $\sigma$: head-on (axial) overlap of $sp^2$ hybrid orbitals, electron density on the internuclear axis. $\pi$: sideways overlap of the unhybridized $p$ orbitals, electron density above and below the internuclear axis.
+
+      **(b)** Rotation would twist the $p$ orbitals out of alignment and break the $\pi$ bond.
+    explanation: |
+      **(a)** Each C is $sp^2$ hybridized ✔. One $sp^2$ orbital from each C overlaps end-on to form the $\sigma$ bond, with electron density concentrated between the nuclei ✔. The remaining $p$ orbitals (perpendicular to the molecular plane) overlap side-by-side to form the $\pi$ bond, with two lobes of electron density above and below the plane ✔.
+
+      **(b)** The $\pi$ bond requires parallel $p$ orbitals; rotating one end destroys the overlap, which costs a lot of energy ✔.
+  - id: chem-sigma-pi-hybridization-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which atom has $sp^3$ hybridization?
+
+      A. B in $\ce{BF3}$
+
+      B. C in $\ce{CO2}$
+
+      C. N in $\ce{NH3}$
+
+      D. C in $\ce{C2H4}$
+    answer: |
+      C
+    explanation: |
+      N in $\ce{NH3}$ has 4 electron domains (3 bonding pairs + 1 lone pair) → $sp^3$.
+      B in $\ce{BF3}$: 3 domains → $sp^2$. C in $\ce{CO2}$: 2 domains → $sp$. C in $\ce{C2H4}$: 3 domains → $sp^2$.
+
+      **Common mistake:** ignoring lone pairs. Hybridization follows the number of electron domains, not the number of atoms attached.
+  - id: chem-sigma-pi-hybridization-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Ethanoic acid has the structure $\ce{CH3-C(=O)-O-H}$.
+
+      **(a)** Deduce the total number of $\sigma$ and $\pi$ bonds in the molecule. [2]
+
+      **(b)** State the hybridization of the carbon atom in the $\ce{CH3}$ group, of the carbon atom in the $\ce{COOH}$ group, and of the oxygen atom in the O–H group. [2]
+
+      **(c)** Predict the C–C=O bond angle. [1]
+    answer: |
+      **(a)** 7 $\sigma$, 1 $\pi$
+
+      **(b)** $\ce{CH3}$ carbon: $sp^3$; carboxyl carbon: $sp^2$; hydroxyl oxygen: $sp^3$
+
+      **(c)** About $120^\circ$
+    explanation: |
+      **(a)** 3 C–H, 1 C–C, 1 C=O, 1 C–O, 1 O–H: that is 7 bonds between pairs of atoms, so 7 $\sigma$ ✔. Only the C=O contains a $\pi$ bond: 1 $\pi$ ✔.
+
+      **(b)**
+      - $\ce{CH3}$ carbon: 4 single bonds → 4 domains → $sp^3$
+      - Carboxyl carbon: C–C, C=O, C–O → 3 domains → $sp^2$
+      - Hydroxyl O: 2 bonds + 2 lone pairs → 4 domains → $sp^3$
+
+      ✔✔ (all three correct for 2 marks, two correct for 1)
+
+      **(c)** The carboxyl carbon has 3 domains, trigonal planar → about $120^\circ$ ✔.
+  - id: chem-sigma-pi-hybridization-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Bond enthalpies (kJ mol$^{-1}$): C–C $346$, C=C $614$, C≡C $839$.
+
+      **(a)** Use these data to estimate the bond enthalpy of a single C–C $\pi$ bond in ethene. [1]
+
+      **(b)** Explain why a $\pi$ bond is weaker than a $\sigma$ bond. [2]
+
+      **(c)** Carbon dioxide is linear. State the hybridization of the carbon atom in $\ce{CO2}$ and describe the bonding between C and each O in terms of $\sigma$ and $\pi$ bonds. [2]
+    answer: |
+      **(a)** $268\ \text{kJ mol}^{-1}$
+
+      **(b)** Sideways overlap of $p$ orbitals is less effective than head-on overlap, so the shared electrons are less concentrated between the nuclei and are attracted less strongly.
+
+      **(c)** $sp$; each C=O consists of one $\sigma$ bond (from an $sp$ hybrid on C) and one $\pi$ bond (from a $p$ orbital on C), with the two $\pi$ bonds in perpendicular planes.
+    explanation: |
+      **(a)** $\pi = 614 - 346 = 268\ \text{kJ mol}^{-1}$ ✔ (Note the second $\pi$ bond in C≡C is even smaller: $839 - 614 = 225\ \text{kJ mol}^{-1}$.)
+
+      **(b)** $\sigma$: electron density along the internuclear axis, maximum overlap ✔. $\pi$: electron density above and below the axis, poorer overlap, weaker attraction to the nuclei ✔.
+
+      **(c)** C has 2 electron domains → $sp$ ✔. Each C=O: 1 $\sigma$ (sp–O overlap) + 1 $\pi$; C uses its two unhybridized $p$ orbitals (at $90^\circ$ to each other) for the two $\pi$ bonds ✔.
+
+      **Common mistake:** assuming the $\pi$ bond energy equals the C–C single bond energy because "a double bond is two bonds".

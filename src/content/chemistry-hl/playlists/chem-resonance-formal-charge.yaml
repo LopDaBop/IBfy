@@ -1,0 +1,198 @@
+id: chem-resonance-formal-charge
+title: Resonance, Benzene & Formal Charge
+topic: chem-s2
+order: 5
+syllabus: "S2.2 AHL"
+level: AHL
+description: >-
+  When one Lewis formula isn't enough. Resonance structures, delocalized electrons,
+  the strange stability of benzene, and formal charge as the tie-breaker between
+  competing Lewis formulas.
+tracks:
+  - id: chem-resonance-formal-charge-01
+    title: "One Molecule, Many Drawings"
+    description: "Why ozone and nitrate need resonance structures, and what delocalization really means."
+    style: podcast
+  - id: chem-resonance-formal-charge-02
+    title: "Bond Order and the Halfway Bond"
+    description: "Using fractional bond orders to predict bond lengths and strengths in carbonate, nitrate and carboxylate ions."
+    style: podcast
+  - id: chem-resonance-formal-charge-03
+    title: "Benzene, the Ring That Refuses to Add"
+    description: "Equal bond lengths, enthalpy of hydrogenation and substitution reactions as evidence for delocalization."
+    style: podcast
+  - id: chem-resonance-formal-charge-04
+    title: "Formal Charge: The Lewis Formula Referee"
+    description: "Calculating formal charge and using it to choose the preferred Lewis formula."
+    style: podcast
+  - id: chem-resonance-formal-charge-05
+    title: "Sulfate, Thiocyanate and Other Exam Favourites"
+    description: "Worked examples combining expanded octets, formal charge and resonance."
+    style: podcast
+questions:
+  - id: chem-resonance-formal-charge-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the average carbon–oxygen bond order in the carbonate ion, $\ce{CO3^2-}$?
+
+      A. $1$
+
+      B. $1.33$
+
+      C. $1.5$
+
+      D. $2$
+    answer: |
+      B
+    explanation: |
+      There are three resonance structures, each with one C=O and two C–O bonds. Total bond order across the three C–O positions is $2 + 1 + 1 = 4$, shared equally over 3 bonds:
+      $$\text{bond order} = \frac{4}{3} \approx 1.33$$
+  - id: chem-resonance-formal-charge-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the formal charge on the nitrogen atom in the ammonium ion, $\ce{NH4+}$?
+
+      A. $-1$
+
+      B. $0$
+
+      C. $+1$
+
+      D. $+4$
+    answer: |
+      C
+    explanation: |
+      $\text{FC} = V - \tfrac{1}{2}B - N$, where $V$ = valence electrons, $B$ = bonding electrons, $N$ = non-bonding electrons.
+
+      For N: $V = 5$, $B = 8$ (four bonds), $N = 0$, so $\text{FC} = 5 - 4 - 0 = +1$. The sum of formal charges ($+1$ on N, $0$ on each H) equals the ion's charge.
+  - id: chem-resonance-formal-charge-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Two possible Lewis formulas for dinitrogen monoxide, $\ce{N2O}$, are shown (lone pairs omitted).
+
+      **Structure I:** $\ce{N=N=O}$  **Structure II:** $\ce{N#N-O}$
+
+      **(a)** Calculate the formal charge on each atom in both structures. [2]
+
+      **(b)** Deduce, with a reason, which structure is preferred. [2]
+    answer: |
+      **(a)** I: N $-1$, N $+1$, O $0$. II: N $0$, N $+1$, O $-1$.
+
+      **(b)** Structure II; both have the same magnitude of formal charges, but in II the negative formal charge is on the more electronegative atom (O).
+    explanation: |
+      Total valence electrons $= 5 + 5 + 6 = 16$.
+
+      **Structure I** (N=N=O): terminal N has 2 lone pairs: $5 - \tfrac{1}{2}(4) - 4 = -1$; central N: $5 - \tfrac{1}{2}(8) - 0 = +1$; O has 2 lone pairs: $6 - \tfrac{1}{2}(4) - 4 = 0$. ✔
+
+      **Structure II** (N≡N–O): terminal N has 1 lone pair: $5 - \tfrac{1}{2}(6) - 2 = 0$; central N: $5 - 4 - 0 = +1$; O has 3 lone pairs: $6 - \tfrac{1}{2}(2) - 6 = -1$. ✔
+
+      **(b)** Preferred structures have formal charges as close to zero as possible ✔; when these are equal, the negative formal charge should sit on the most electronegative atom ✔. O ($3.4$) is more electronegative than N ($3.0$), so II is preferred.
+
+      **Common mistake:** counting both electrons of each bond as belonging to the atom (using $B$ instead of $\tfrac{1}{2}B$).
+  - id: chem-resonance-formal-charge-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      The enthalpy change for the hydrogenation of cyclohexene to cyclohexane is $-119\ \text{kJ mol}^{-1}$. The enthalpy change for the complete hydrogenation of benzene to cyclohexane is $-207\ \text{kJ mol}^{-1}$.
+
+      **(a)** Calculate the expected enthalpy of hydrogenation of a hypothetical "cyclohexa-1,3,5-triene" with three separate C=C bonds. [1]
+
+      **(b)** Use your answer to comment on the stability of benzene. [2]
+    answer: |
+      **(a)** $-357\ \text{kJ mol}^{-1}$
+
+      **(b)** Benzene releases $150\ \text{kJ mol}^{-1}$ less energy than expected, so it is more stable than the structure with three localized double bonds; this extra stability comes from delocalization of the pi electrons.
+    explanation: |
+      **(a)** Three C=C bonds: $3 \times (-119) = -357\ \text{kJ mol}^{-1}$ ✔
+
+      **(b)** Difference: $-207 - (-357) = +150\ \text{kJ mol}^{-1}$. Less heat is released, so benzene is lower in energy than the Kekulé-type structure by about $150\ \text{kJ mol}^{-1}$ ✔. The 6 pi electrons are delocalized around the ring, which stabilizes the molecule (delocalization / resonance energy) ✔.
+
+      **Common mistake:** concluding that benzene is *less* stable because $207$ is "less than 357". Less energy released on hydrogenation means benzene started lower in energy.
+  - id: chem-resonance-formal-charge-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      The sulfate ion, $\ce{SO4^2-}$, can be represented by a Lewis formula with four S–O single bonds (Structure A) or one with two S=O and two S–O bonds (Structure B).
+
+      **(a)** Calculate the formal charge on the sulfur atom in each structure. [2]
+
+      **(b)** Deduce which structure is preferred according to formal charge, and state why sulfur can accommodate this structure. [2]
+    answer: |
+      **(a)** A: $+2$; B: $0$
+
+      **(b)** B, since its formal charges are closer to zero; sulfur is in period 3 and can expand its octet (12 electrons around S).
+    explanation: |
+      **(a)** A: S has 4 single bonds, no lone pairs: $6 - \tfrac{1}{2}(8) - 0 = +2$ (each O: $6 - 1 - 6 = -1$). ✔
+
+      B: S has 2 double + 2 single bonds: $6 - \tfrac{1}{2}(12) - 0 = 0$. Double-bonded O: $6 - 2 - 4 = 0$; single-bonded O: $-1$ each. ✔ (sum $= -2$ ✓)
+
+      **(b)** Structure B minimizes formal charges ✔. Sulfur (period 3) can exceed the octet ✔.
+  - id: chem-resonance-formal-charge-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Ozone, $\ce{O3}$, is a bent molecule.
+
+      Data: O–O single bond length $148\ \text{pm}$; O=O double bond length $121\ \text{pm}$.
+
+      **(a)** Draw the two resonance structures of ozone, including all lone pairs. [2]
+
+      **(b)** Calculate the formal charge on each oxygen atom in one of your structures. [2]
+
+      **(c)** Predict the oxygen–oxygen bond length in ozone and explain your prediction in terms of delocalization. [2]
+    answer: |
+      **(a)** $\ce{O=O-O}$ ↔ $\ce{O-O=O}$; central O has one lone pair; double-bonded terminal O has two lone pairs; single-bonded terminal O has three lone pairs.
+
+      **(b)** Double-bonded terminal O: $0$; central O: $+1$; single-bonded terminal O: $-1$.
+
+      **(c)** Both bonds are the same length, between $121$ and $148\ \text{pm}$ (about $128\ \text{pm}$); a pair of pi electrons is delocalized over all three atoms, giving a bond order of 1.5 for each bond.
+    explanation: |
+      **(a)** 18 valence electrons. Each structure has one O=O and one O–O; the double bond swaps position. Double-headed arrow between them. ✔✔
+
+      **(b)** Terminal O (double bond, 2 lone pairs): $6 - 2 - 4 = 0$ ✔. Central O (3 bonding pairs, 1 lone pair): $6 - 3 - 2 = +1$. Terminal O (single bond, 3 lone pairs): $6 - 1 - 6 = -1$ ✔.
+
+      **(c)** The real molecule is a resonance hybrid; the pi electrons are spread over both O–O bonds rather than localized in one ✔. Both bonds have order 1.5, so they are equal and intermediate in length between single and double bonds ✔.
+
+      **Common mistake:** describing resonance as the molecule "flipping" between the two structures. There is one real structure, the hybrid; the drawings are a limitation of Lewis formulas.
+  - id: chem-resonance-formal-charge-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Bromine reacts with cyclohexene at room temperature by addition. Benzene does not react with bromine under the same conditions; with a catalyst it undergoes substitution to form bromobenzene, $\ce{C6H5Br}$.
+
+      **(a)** Describe the bonding in benzene in terms of sigma and delocalized pi electrons. [2]
+
+      **(b)** Explain why benzene favours substitution rather than addition. [2]
+
+      **(c)** State one piece of physical evidence, other than enthalpy data, that supports the delocalized model of benzene. [1]
+    answer: |
+      **(a)** Each C forms three sigma bonds (two C–C, one C–H) in a planar hexagonal ring; the remaining p orbital on each C overlaps sideways to form a ring of six delocalized pi electrons above and below the plane.
+
+      **(b)** Addition would break the delocalized pi system and lose its extra stability; substitution replaces an H atom while keeping the delocalized ring intact.
+
+      **(c)** All six C–C bond lengths are equal (about 140 pm), intermediate between single and double C–C bond lengths.
+    explanation: |
+      **(a)** ✔ sigma framework / planar hexagon; ✔ sideways overlap of p orbitals giving 6 delocalized pi electrons.
+
+      **(b)** The delocalization energy (≈ $150\ \text{kJ mol}^{-1}$) would be lost on addition ✔; substitution retains the aromatic delocalized system, so the product is more stable ✔.
+
+      **(c)** X-ray diffraction shows one C–C bond length ✔ (alternatively: only one isomer of 1,2-dibromobenzene exists).
+
+      **Common mistake:** describing benzene as having "alternating single and double bonds". That is the Kekulé model, which the evidence contradicts.

@@ -1,0 +1,204 @@
+id: chem-intermolecular-forces
+title: Intermolecular Forces & Chromatography
+topic: chem-s2
+order: 4
+syllabus: "S2.2"
+level: SL
+description: >-
+  The weak handshakes between molecules decide what boils, what dissolves and what
+  climbs up a strip of chromatography paper. London forces, dipoles, hydrogen bonds
+  and R_F values, all explained.
+tracks:
+  - id: chem-intermolecular-forces-01
+    title: "The Forces Between, Not Within"
+    description: "London dispersion, dipole-induced dipole, dipole-dipole and hydrogen bonding, ranked and explained."
+    style: podcast
+  - id: chem-intermolecular-forces-02
+    title: "Hydrogen Bonding: The Strongest Handshake"
+    description: "Which molecules can hydrogen bond, and why water boils at 100 degrees instead of minus 80."
+    style: podcast
+  - id: chem-intermolecular-forces-03
+    title: "Boiling Point Battles"
+    description: "Comparing volatility of molecules with similar and different molar masses, step by step."
+    style: podcast
+  - id: chem-intermolecular-forces-04
+    title: "Like Dissolves Like"
+    description: "Solubility and electrical conductivity of molecular substances, and why sugar dissolves but does not conduct."
+    style: podcast
+  - id: chem-intermolecular-forces-05
+    title: "Molecules vs Networks"
+    description: "Why simple molecular substances melt easily while covalent network solids barely melt at all."
+    style: podcast
+  - id: chem-intermolecular-forces-06
+    title: "Chromatography and the R_F Race"
+    description: "Paper and thin-layer chromatography, stationary and mobile phases, and calculating retardation factors."
+    style: podcast
+questions:
+  - id: chem-intermolecular-forces-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which substance has hydrogen bonding between its molecules in the liquid state?
+
+      A. $\ce{CH3OCH3}$
+
+      B. $\ce{CH3CHO}$
+
+      C. $\ce{CH3NH2}$
+
+      D. $\ce{CH3F}$
+    answer: |
+      C
+    explanation: |
+      Hydrogen bonding requires an H atom bonded directly to N, O or F, and a lone pair on N, O or F on a neighbouring molecule.
+      Only methylamine, $\ce{CH3NH2}$, has an N–H bond. In A, B and D every H is bonded to carbon.
+
+      **Common mistake:** choosing D because it contains F. The F must be bonded to the H atom itself.
+  - id: chem-intermolecular-forces-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      In a paper chromatography experiment the solvent front moved $8.0\ \text{cm}$ and a dye spot moved $3.4\ \text{cm}$ from the baseline. What is the $R_F$ value of the dye?
+
+      A. $0.29$
+
+      B. $0.43$
+
+      C. $2.4$
+
+      D. $4.6$
+    answer: |
+      B
+    explanation: |
+      $$R_F = \frac{\text{distance moved by spot}}{\text{distance moved by solvent front}} = \frac{3.4}{8.0} = 0.43$$
+
+      $R_F$ is always between 0 and 1, so C and D are impossible.
+  - id: chem-intermolecular-forces-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Butane, propanone and propan-1-ol have similar molar masses.
+
+      | Compound | Formula | $M$ / g mol$^{-1}$ |
+      |---|---|---|
+      | butane | $\ce{CH3CH2CH2CH3}$ | 58.14 |
+      | propanone | $\ce{CH3COCH3}$ | 58.09 |
+      | propan-1-ol | $\ce{CH3CH2CH2OH}$ | 60.11 |
+
+      List the compounds in order of increasing boiling point and explain your order.
+    answer: |
+      butane < propanone < propan-1-ol
+    explanation: |
+      Similar molar masses (similar numbers of electrons) mean the London dispersion forces are similar, so the difference comes from the other intermolecular forces. ✔
+
+      - Butane is non-polar: London forces only → lowest boiling point. ✔
+      - Propanone has a polar C=O group: London + dipole–dipole forces. ✔
+      - Propan-1-ol has an O–H group: London + dipole–dipole + hydrogen bonding, the strongest → highest boiling point. ✔
+
+      **Common mistake:** saying propanone can hydrogen bond with itself. It has O but no H attached to O, so it cannot (it can only accept H bonds, e.g. from water).
+  - id: chem-intermolecular-forces-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      The boiling points of the hydrogen halides are: $\ce{HF}$ $20\ ^\circ\text{C}$, $\ce{HCl}$ $-85\ ^\circ\text{C}$, $\ce{HBr}$ $-67\ ^\circ\text{C}$, $\ce{HI}$ $-35\ ^\circ\text{C}$.
+
+      **(a)** Explain the increase in boiling point from $\ce{HCl}$ to $\ce{HI}$. [2]
+
+      **(b)** Explain why $\ce{HF}$ does not follow this trend. [1]
+    answer: |
+      **(a)** Molecules have more electrons/larger electron clouds down the group, so London dispersion forces become stronger and more energy is needed to separate the molecules.
+
+      **(b)** HF molecules form hydrogen bonds, which are much stronger than the intermolecular forces in the other hydrogen halides.
+    explanation: |
+      **(a)** From HCl to HI the number of electrons increases (18 → 54), so the electron cloud is more polarizable. ✔ Instantaneous and induced dipoles are larger, London forces are stronger, boiling point increases. ✔ (The dipole–dipole contribution actually decreases as the bonds become less polar, so London forces dominate the trend.)
+
+      **(b)** F is highly electronegative and small; H–F···H–F hydrogen bonds form between molecules. ✔
+
+      **Common mistake:** explaining the trend by "the H–X bond gets weaker". Boiling does not break covalent bonds.
+  - id: chem-intermolecular-forces-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      Ethanol, $\ce{C2H5OH}$, is completely miscible with water, but hexane, $\ce{C6H14}$, is almost insoluble.
+
+      **(a)** Explain these observations in terms of intermolecular forces. [2]
+
+      **(b)** Predict, with a reason, whether a solution of ethanol in water conducts electricity. [1]
+    answer: |
+      **(a)** Ethanol forms hydrogen bonds with water molecules; hexane is non-polar and can only form weak London forces with water, which do not compensate for breaking the hydrogen bonds between water molecules.
+
+      **(b)** No; ethanol is a molecular substance and does not produce ions in water, so there are no mobile charged particles.
+    explanation: |
+      **(a)** Ethanol's O–H group can donate and accept hydrogen bonds with water, so mixing replaces water–water hydrogen bonds with similar ethanol–water ones. ✔ Hexane only interacts through London forces; water molecules would lose hydrogen bonds to make room for it, which is energetically unfavourable, so the liquids separate. ✔
+
+      **(b)** Conduction needs mobile ions (or electrons); ethanol molecules are neutral and do not ionize. ✔
+  - id: chem-intermolecular-forces-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A student uses thin-layer chromatography (TLC) on a silica plate with a non-polar solvent to analyse a food dye. The solvent front travelled $7.5\ \text{cm}$. The dye gave two spots, X at $2.1\ \text{cm}$ and Y at $4.8\ \text{cm}$ from the baseline.
+
+      **(a)** Identify the stationary phase and the mobile phase. [1]
+
+      **(b)** Calculate the $R_F$ values of X and Y. [2]
+
+      **(c)** Silica is very polar. Deduce, with a reason, which component, X or Y, is more polar. [2]
+
+      **(d)** State why the baseline must be drawn in pencil, not ink. [1]
+    answer: |
+      **(a)** Stationary phase: silica (on the plate); mobile phase: the solvent.
+
+      **(b)** $R_F(\text{X}) = 0.28$; $R_F(\text{Y}) = 0.64$
+
+      **(c)** X; it has the lower $R_F$, so it is held more strongly by (adsorbs more to) the polar stationary phase.
+
+      **(d)** Ink would dissolve in the solvent and separate, interfering with the results; graphite does not dissolve.
+    explanation: |
+      **(b)** $R_F = \dfrac{\text{spot distance}}{\text{solvent front distance}}$
+
+      X: $\dfrac{2.1}{7.5} = 0.28$ ✔  Y: $\dfrac{4.8}{7.5} = 0.64$ ✔
+
+      **(c)** Separation depends on the balance between attraction to the stationary phase and solubility in the mobile phase. A polar component forms stronger intermolecular forces (e.g. dipole–dipole, hydrogen bonds) with polar silica and moves less with a non-polar solvent ✔, so it has a smaller $R_F$: X is more polar ✔.
+
+      **(d)** ✔
+
+      **Common mistake:** inverting the ratio (solvent ÷ spot), giving values greater than 1.
+  - id: chem-intermolecular-forces-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Consider the substances iodine, $\ce{I2}$, hydrogen chloride, $\ce{HCl}$, and diamond, $\ce{C}$.
+
+      **(a)** Iodine is a solid at room temperature, whereas hydrogen chloride is a gas, even though $\ce{HCl}$ is polar and $\ce{I2}$ is not. Explain this observation. [3]
+
+      **(b)** Describe what happens to the particles when iodine sublimes, and contrast this with what must happen for diamond to change state. [2]
+
+      **(c)** Identify the type of intermolecular force between an HCl molecule and an $\ce{I2}$ molecule. [1]
+    answer: |
+      **(a)** $\ce{I2}$ has many more electrons (106 vs 18), so its London dispersion forces are stronger than the combined London and dipole–dipole forces in HCl.
+
+      **(b)** In sublimation, London forces between $\ce{I2}$ molecules are overcome, but the I–I covalent bonds remain intact; diamond has no molecules, so strong C–C covalent bonds throughout the network must be broken.
+
+      **(c)** Dipole–induced dipole forces (as well as London forces).
+    explanation: |
+      **(a)** London forces increase with the number of electrons / size of electron cloud (polarizability). ✔ $\ce{I2}$: 106 electrons; HCl: 18 electrons. ✔ The very large London forces in $\ce{I2}$ outweigh the dipole–dipole contribution in HCl, so more energy is needed to separate $\ce{I2}$ molecules. ✔
+
+      **(b)** Iodine: only intermolecular forces are overcome; the $\ce{I2}$ molecules move apart unchanged. ✔ Diamond: covalent network; changing state requires breaking strong covalent bonds, hence its very high sublimation temperature. ✔
+
+      **(c)** The permanent dipole of HCl induces a temporary dipole in the polarizable $\ce{I2}$ molecule: dipole–induced dipole. ✔
+
+      **Common mistake:** assuming that polar molecules always have higher boiling points than non-polar ones. A large non-polar molecule can have stronger total intermolecular forces than a small polar one.

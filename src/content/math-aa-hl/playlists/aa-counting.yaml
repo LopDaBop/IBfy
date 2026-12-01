@@ -1,0 +1,186 @@
+id: aa-counting
+title: Counting, Permutations & Combinations
+topic: aa-t1
+order: 5
+syllabus: "AHL 1.10"
+level: AHL
+description: >-
+  How many ways? Outfits, passwords, committees and seating plans. Learn when order
+  matters, how to handle restrictions, and why n choose r is everywhere.
+tracks:
+  - id: aa-counting-01
+    title: "How Many Ways? The Counting Principle"
+    description: "Multiplying choices, factorials and the slot method that solves most counting problems."
+    style: podcast
+  - id: aa-counting-02
+    title: "Arrangements and Repeated Letters"
+    description: "Permutations of n objects, choosing r of them, and dividing out identical items."
+    style: podcast
+  - id: aa-counting-03
+    title: "Does Order Matter? Combinations"
+    description: "From nPr to nCr: teams, committees and handshakes."
+    style: podcast
+  - id: aa-counting-04
+    title: "Restrictions: Together, Apart and At Least One"
+    description: "Gluing objects together, the complement trick and splitting into cases."
+    style: podcast
+  - id: aa-counting-05
+    title: "Exam Strategy: Choosing the Right Count"
+    description: "A decision checklist for counting questions and how to avoid double counting."
+    style: podcast
+questions:
+  - id: aa-counting-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 2
+    question: |
+      A café offers 4 starters, 6 main courses and 3 desserts. A set meal consists of one starter, one main course and one dessert. Find the number of different set meals.
+    answer: |
+      $72$
+    explanation: |
+      By the multiplication (counting) principle, the choices are independent, so multiply:
+      $$4 \times 6 \times 3 = 72.$$
+  - id: aa-counting-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 2
+    question: |
+      Find the number of different arrangements of all the letters of the word ORANGE.
+    answer: |
+      $720$
+    explanation: |
+      The six letters are all different. There are 6 choices for the first position, 5 for the second, and so on:
+      $$6! = 6 \times 5 \times 4 \times 3 \times 2 \times 1 = 720.$$
+  - id: aa-counting-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      A committee of 5 people is to be chosen from 7 men and 6 women.
+
+      **(a)** Find the number of committees containing exactly 2 women.
+
+      **(b)** Find the number of committees containing at least one woman.
+    answer: |
+      **(a)** $525$
+
+      **(b)** $1266$
+    explanation: |
+      Order does not matter in a committee, so use combinations.
+
+      **(a)** Choose 2 of the 6 women and 3 of the 7 men:
+      $$\binom{6}{2}\binom{7}{3} = 15 \times 35 = 525.$$
+
+      **(b)** Use the complement: (all committees) $-$ (committees with no women).
+      $$\binom{13}{5} - \binom{7}{5} = 1287 - 21 = 1266.$$
+      **Common mistake:** in (b), choosing "one woman first" and then any 4 of the remaining 12, i.e. $6 \times \binom{12}{4}$. This counts committees with several women more than once.
+  - id: aa-counting-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Find the number of different arrangements of the letters of the word BALLOON.
+
+      **(b)** Find the number of these arrangements in which the two L's are next to each other.
+    answer: |
+      **(a)** $1260$
+
+      **(b)** $360$
+    explanation: |
+      **(a)** There are 7 letters, with L repeated twice and O repeated twice. Divide by the arrangements of identical letters:
+      $$\frac{7!}{2!\,2!} = \frac{5040}{4} = 1260.$$
+
+      **(b)** Glue the two L's into a single block "LL". Now arrange 6 items: B, A, (LL), O, O, N, where O still appears twice:
+      $$\frac{6!}{2!} = \frac{720}{2} = 360.$$
+      The L's inside the block are identical, so there is no extra factor of $2!$.
+
+      **Common mistake:** multiplying by $2!$ for the internal order of the block. That is only needed when the glued items are *different*.
+  - id: aa-counting-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Eight friends, including Mia and Leo, sit in a row of eight chairs. Find the number of seating arrangements in which Mia and Leo do **not** sit next to each other.
+    answer: |
+      $30\,240$
+    explanation: |
+      Total arrangements: $8! = 40\,320$.
+
+      Arrangements with Mia and Leo together: glue them into one block. That gives 7 items, arranged in $7!$ ways, and the block can be (Mia, Leo) or (Leo, Mia), so $2 \times 7! = 10\,080$.
+
+      Not together $= 40\,320 - 10\,080 = 30\,240$.
+
+      **Common mistake:** forgetting the factor of 2 for the order inside the block.
+  - id: aa-counting-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Find the value of $n$ for which ${}^{n}P_{3} = 12 \times \binom{n}{2}$, where $n \ge 3$.
+
+      A club has $n$ members, where $n$ is your answer to (a). A president, a secretary and a treasurer are to be chosen from the members, and nobody can hold more than one role.
+
+      **(b)** Find the number of ways the three roles can be filled.
+
+      Two of the members are Ana and Ben.
+
+      **(c)** Find the number of ways the roles can be filled if Ana holds one of the roles but Ben does not.
+    answer: |
+      **(a)** $n = 8$
+
+      **(b)** $336$
+
+      **(c)** $90$
+    explanation: |
+      **(a)** ${}^{n}P_{3} = n(n-1)(n-2)$ and $\binom{n}{2} = \frac{n(n-1)}{2}$. So
+      $$n(n-1)(n-2) = 12 \cdot \frac{n(n-1)}{2} = 6n(n-1).$$
+      Since $n \ge 3$, $n(n-1) \neq 0$, so divide: $n - 2 = 6 \Rightarrow n = 8$.
+
+      **(b)** The roles are different, so order matters: ${}^{8}P_{3} = 8 \times 7 \times 6 = 336$.
+
+      **(c)** Choose Ana's role: 3 ways. Fill the other two roles, in order, from the 6 members who are neither Ana nor Ben: $6 \times 5 = 30$ ways. Total $3 \times 30 = 90$.
+
+      **Common mistake:** in (b), using $\binom{8}{3} = 56$. Distinct roles make it a permutation.
+  - id: aa-counting-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Four-digit numbers are formed from the digits $0, 1, 2, \dots, 9$. No digit may be repeated, and the first digit cannot be $0$.
+
+      **(a)** Find how many such four-digit numbers can be formed.
+
+      **(b)** Find how many of these numbers are even.
+
+      **(c)** Find how many of these numbers are even and greater than $5000$.
+    answer: |
+      **(a)** $4536$
+
+      **(b)** $2296$
+
+      **(c)** $1288$
+    explanation: |
+      **(a)** First digit: 9 choices (not 0). Then 9, 8, 7 choices for the remaining positions: $9 \times 9 \times 8 \times 7 = 4536$.
+
+      **(b)** Fill the *restricted* positions first and split into cases on the last digit.
+
+      - Last digit $0$: first digit 9 choices, then $8 \times 7$: $9 \times 8 \times 7 = 504$.
+      - Last digit $2, 4, 6$ or $8$ (4 choices): first digit cannot be 0 or the last digit, so 8 choices; then $8 \times 7$: $4 \times 8 \times 8 \times 7 = 1792$.
+
+      Total even: $504 + 1792 = 2296$.
+
+      **(c)** The first digit must be $5, 6, 7, 8$ or $9$.
+
+      - First digit odd ($5, 7, 9$; 3 choices): last digit any of the 5 even digits; middle two $8 \times 7$: $3 \times 5 \times 56 = 840$.
+      - First digit even ($6, 8$; 2 choices): last digit is one of the 4 remaining even digits; middle $8 \times 7$: $2 \times 4 \times 56 = 448$.
+
+      Total: $840 + 448 = 1288$.
+
+      **Common mistake:** filling positions left to right without cases. The restriction on the first digit and the last digit interact, so cases are needed.

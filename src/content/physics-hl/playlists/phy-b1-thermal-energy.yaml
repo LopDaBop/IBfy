@@ -1,0 +1,230 @@
+id: phy-b1-thermal-energy
+title: Temperature, Heat Capacity & Phase Change
+topic: phy-b
+order: 1
+syllabus: "B.1"
+level: SL
+description: >-
+  Zoom in until matter turns into jiggling particles. Temperature, internal energy,
+  specific heat capacity and latent heat, with heating curves and calorimetry on repeat.
+tracks:
+  - id: phy-b1-thermal-energy-01
+    title: "Jiggling Particles: What Temperature Really Is"
+    description: "The particle model of solids, liquids and gases, the Kelvin scale and why temperature measures average kinetic energy."
+    style: podcast
+  - id: phy-b1-thermal-energy-02
+    title: "Specific Heat Capacity: Why the Beach Sand Burns"
+    description: "Q equals m c delta T, what makes water so stubborn to heat, and the electrical method for measuring c."
+    style: podcast
+  - id: phy-b1-thermal-energy-03
+    title: "Latent Heat: The Plateau on the Heating Curve"
+    description: "Why temperature stops rising while ice melts, and Q equals m L for fusion and vaporisation."
+    style: podcast
+  - id: phy-b1-thermal-energy-04
+    title: "Method of Mixtures: Calorimetry Worked Through"
+    description: "Energy lost equals energy gained, step by step, including ice dropped into a warm drink."
+    style: podcast
+  - id: phy-b1-thermal-energy-05
+    title: "Exam Traps: Kelvin, Units and Energy Losses"
+    description: "Celsius versus kelvin, grams versus kilograms, and how to discuss heat losses in an evaluation."
+    style: podcast
+questions:
+  - id: phy-b1-thermal-energy-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the average translational kinetic energy of the particles of an ideal gas at $27\ ^\circ\text{C}$?
+
+      **A.** $5.6 \times 10^{-22}\ \text{J}$
+
+      **B.** $6.2 \times 10^{-21}\ \text{J}$
+
+      **C.** $4.1 \times 10^{-21}\ \text{J}$
+
+      **D.** $6.2 \times 10^{-22}\ \text{J}$
+    answer: |
+      **B**
+    explanation: |
+      Convert to kelvin first: $T = 27 + 273 = 300\ \text{K}$. Then
+      $$\bar{E}_k = \tfrac{3}{2}k_B T = 1.5 \times 1.38 \times 10^{-23} \times 300 = 6.2 \times 10^{-21}\ \text{J}.$$
+      **Common mistake:** using $T = 27$ gives option A. Temperature in any kinetic-theory formula must be in kelvin.
+  - id: phy-b1-thermal-energy-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A pure solid is melting at its melting point. Which statement about the particles is correct?
+
+      **A.** Their average kinetic energy increases.
+
+      **B.** Their average potential energy increases while their average kinetic energy stays constant.
+
+      **C.** The internal energy of the substance stays constant.
+
+      **D.** The temperature increases because energy is being supplied.
+    answer: |
+      **B**
+    explanation: |
+      During a phase change the temperature is constant, so the average kinetic energy of the particles is constant. The energy supplied does work against the intermolecular forces, increasing the potential energy of the particles. Since internal energy is the total kinetic plus potential energy, the internal energy **increases**, so C is wrong.
+      **Common mistake:** thinking "no temperature rise" means "no energy change". The energy goes into potential energy, not kinetic energy.
+  - id: phy-b1-thermal-energy-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      An electric kettle of power $2.2\ \text{kW}$ contains $0.80\ \text{kg}$ of water at $18\ ^\circ\text{C}$. The specific heat capacity of water is $4200\ \text{J kg}^{-1}\ \text{K}^{-1}$ and its specific latent heat of vaporisation is $2.26 \times 10^{6}\ \text{J kg}^{-1}$. Assume all the electrical energy is transferred to the water.
+
+      **(a)** Calculate the energy needed to bring the water to $100\ ^\circ\text{C}$. [2]
+
+      **(b)** Determine the time taken for the water to start boiling. [2]
+
+      **(c)** The kettle's switch fails and the water boils for a further $60\ \text{s}$. Calculate the mass of water that is converted to steam. [2]
+    answer: |
+      **(a)** $2.8 \times 10^{5}\ \text{J}$
+
+      **(b)** $1.3 \times 10^{2}\ \text{s}$ (about $125\ \text{s}$)
+
+      **(c)** $0.058\ \text{kg}$ (58 g)
+    explanation: |
+      **(a)** $\Delta T = 100 - 18 = 82\ \text{K}$ (a temperature *difference* is the same in K and °C).
+      $$Q = mc\Delta T = 0.80 \times 4200 \times 82 = 2.76 \times 10^{5}\ \text{J} \approx 2.8 \times 10^{5}\ \text{J}.$$
+
+      **(b)** $t = \dfrac{Q}{P} = \dfrac{2.76 \times 10^{5}}{2200} = 125\ \text{s}$.
+
+      **(c)** Energy supplied in $60\ \text{s}$: $E = 2200 \times 60 = 1.32 \times 10^{5}\ \text{J}$. All of this goes into vaporisation (the temperature stays at $100\ ^\circ\text{C}$):
+      $$m = \frac{E}{L_v} = \frac{1.32 \times 10^{5}}{2.26 \times 10^{6}} = 0.058\ \text{kg}.$$
+      **Common mistake:** writing power as 2.2 instead of 2200 W, giving a time 1000 times too large.
+  - id: phy-b1-thermal-energy-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A $0.25\ \text{kg}$ sample of a solid is heated by a $150\ \text{W}$ heater. All the energy from the heater is absorbed by the sample. The table summarises the heating curve.
+
+      | Stage | Temperature change | Time taken |
+      |---|---|---|
+      | Solid warming | $20\ ^\circ\text{C} \to 80\ ^\circ\text{C}$ | $120\ \text{s}$ |
+      | Melting | constant at $80\ ^\circ\text{C}$ | $400\ \text{s}$ |
+      | Liquid warming | $80\ ^\circ\text{C} \to 110\ ^\circ\text{C}$ | $50\ \text{s}$ |
+
+      **(a)** Determine the specific heat capacity of the solid. [2]
+
+      **(b)** Determine the specific latent heat of fusion of the substance. [2]
+
+      **(c)** Show that the specific heat capacity of the liquid is about $1000\ \text{J kg}^{-1}\ \text{K}^{-1}$. [1]
+
+      **(d)** Explain, in terms of particles, why the temperature stays constant during melting. [2]
+    answer: |
+      **(a)** $1.2 \times 10^{3}\ \text{J kg}^{-1}\ \text{K}^{-1}$
+
+      **(b)** $2.4 \times 10^{5}\ \text{J kg}^{-1}$
+
+      **(c)** $c = 1.0 \times 10^{3}\ \text{J kg}^{-1}\ \text{K}^{-1}$
+
+      **(d)** Energy breaks/weakens bonds, increasing particle potential energy; average kinetic energy (and so temperature) is unchanged.
+    explanation: |
+      **(a)** Energy supplied: $Q = Pt = 150 \times 120 = 1.8 \times 10^{4}\ \text{J}$.
+      $$c = \frac{Q}{m\Delta T} = \frac{1.8 \times 10^{4}}{0.25 \times 60} = 1200\ \text{J kg}^{-1}\ \text{K}^{-1}.$$
+
+      **(b)** $Q = 150 \times 400 = 6.0 \times 10^{4}\ \text{J}$, so
+      $$L_f = \frac{Q}{m} = \frac{6.0 \times 10^{4}}{0.25} = 2.4 \times 10^{5}\ \text{J kg}^{-1}.$$
+
+      **(c)** $Q = 150 \times 50 = 7500\ \text{J}$, and $c = \dfrac{7500}{0.25 \times 30} = 1000\ \text{J kg}^{-1}\ \text{K}^{-1}$.
+
+      **(d)** While melting, the energy supplied is used to do work against the intermolecular forces, separating particles from their fixed lattice positions. This raises their potential energy. The average kinetic energy of the particles does not change, and since temperature is a measure of average kinetic energy, the temperature stays constant.
+      **Common mistake:** saying the bonds are "broken completely" in melting. In a liquid the particles are still close together with significant forces between them; only in boiling are they almost completely separated.
+  - id: phy-b1-thermal-energy-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Blocks X and Y have the same mass. The specific heat capacity of X is twice that of Y. Each block receives the same amount of thermal energy and neither changes phase. What is $\dfrac{\text{temperature rise of X}}{\text{temperature rise of Y}}$?
+
+      **A.** $\tfrac{1}{4}$
+
+      **B.** $\tfrac{1}{2}$
+
+      **C.** $2$
+
+      **D.** $4$
+    answer: |
+      **B**
+    explanation: |
+      From $Q = mc\Delta T$, $\Delta T = \dfrac{Q}{mc}$. With $Q$ and $m$ equal, $\Delta T \propto \dfrac{1}{c}$. X has double the specific heat capacity, so its temperature rise is half that of Y.
+  - id: phy-b1-thermal-energy-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A student drops $0.040\ \text{kg}$ of ice at $-10\ ^\circ\text{C}$ into $0.30\ \text{kg}$ of water at $25\ ^\circ\text{C}$ in an insulated cup of negligible heat capacity.
+
+      Data: specific heat capacity of ice $= 2100\ \text{J kg}^{-1}\ \text{K}^{-1}$; specific heat capacity of water $= 4200\ \text{J kg}^{-1}\ \text{K}^{-1}$; specific latent heat of fusion of ice $= 3.34 \times 10^{5}\ \text{J kg}^{-1}$.
+
+      **(a)** Show that all of the ice melts. [3]
+
+      **(b)** Determine the final temperature of the water. [3]
+
+      **(c)** In a real experiment, the cup has a significant heat capacity and starts at $25\ ^\circ\text{C}$. State and explain whether the final temperature would be higher or lower than your answer to (b). [2]
+    answer: |
+      **(a)** Energy needed to warm and melt all the ice $= 1.42 \times 10^{4}\ \text{J}$, less than the $3.15 \times 10^{4}\ \text{J}$ the water releases cooling to $0\ ^\circ\text{C}$.
+
+      **(b)** $12\ ^\circ\text{C}$ (12.1 °C)
+
+      **(c)** Higher: the cup also cools and releases energy to the ice/water.
+    explanation: |
+      **(a)** Energy to warm the ice to $0\ ^\circ\text{C}$:
+      $$Q_1 = 0.040 \times 2100 \times 10 = 840\ \text{J}.$$
+      Energy to melt it:
+      $$Q_2 = 0.040 \times 3.34 \times 10^{5} = 13\,360\ \text{J}.$$
+      Total $= 1.42 \times 10^{4}\ \text{J}$. The maximum the water can release by cooling to $0\ ^\circ\text{C}$ is
+      $$Q_3 = 0.30 \times 4200 \times 25 = 31\,500\ \text{J},$$
+      which is larger, so all the ice melts and the mixture ends above $0\ ^\circ\text{C}$.
+
+      **(b)** Let the final temperature be $T$ (in °C). Energy lost by the warm water = energy gained by the ice (warming, melting, then the melted water warming from 0 to $T$):
+      $$0.30 \times 4200 \times (25 - T) = 840 + 13\,360 + 0.040 \times 4200 \times T$$
+      $$31\,500 - 1260T = 14\,200 + 168T$$
+      $$1428T = 17\,300 \Rightarrow T = 12.1\ ^\circ\text{C}.$$
+
+      **(c)** The cup starts at $25\ ^\circ\text{C}$ and cools along with the water, releasing extra energy to the ice. More energy is available, so the final temperature is higher.
+      **Common mistake:** forgetting the last term, the melted ice (now water at $0\ ^\circ\text{C}$) also has to warm up to the final temperature $T$.
+  - id: phy-b1-thermal-energy-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      At $100\ ^\circ\text{C}$ and atmospheric pressure, liquid water has density $1.0 \times 10^{3}\ \text{kg m}^{-3}$ and steam has density $0.59\ \text{kg m}^{-3}$.
+
+      **(a)** Estimate the ratio $\dfrac{\text{mean separation of molecules in steam}}{\text{mean separation of molecules in water}}$. [2]
+
+      **(b)** Use your answer to (a) to explain why the specific latent heat of vaporisation of water is much greater than its specific latent heat of fusion. [2]
+
+      **(c)** Calculate the average translational kinetic energy of a water molecule in the steam. [2]
+
+      **(d)** Outline why a molecule in the liquid at $100\ ^\circ\text{C}$ has the same average kinetic energy as one in the steam, but $1\ \text{kg}$ of steam has a greater internal energy than $1\ \text{kg}$ of liquid water at the same temperature. [2]
+    answer: |
+      **(a)** about 12
+
+      **(b)** Vaporising separates molecules ~12 times further apart (almost completely against intermolecular forces), requiring far more work than melting, where spacing hardly changes.
+
+      **(c)** $7.7 \times 10^{-21}\ \text{J}$
+
+      **(d)** Same temperature means same average KE; steam molecules have much higher potential energy (forces overcome), so internal energy is greater.
+    explanation: |
+      **(a)** The same mass occupies a volume inversely proportional to density. Volume per molecule scales as (separation)$^3$, so
+      $$\frac{d_\text{steam}}{d_\text{water}} = \left(\frac{\rho_\text{water}}{\rho_\text{steam}}\right)^{1/3} = \left(\frac{1000}{0.59}\right)^{1/3} \approx 12.$$
+
+      **(b)** In melting, the molecules stay roughly the same distance apart (ice and water have similar densities), so only a little work is done against intermolecular forces. In vaporisation the separation increases about twelvefold, so the molecules are pulled essentially free of each other's attraction. Much more work must be done per kilogram, so $L_v \gg L_f$ (for water, about $2.26 \times 10^6$ versus $3.34 \times 10^5\ \text{J kg}^{-1}$).
+
+      **(c)** $T = 373\ \text{K}$:
+      $$\bar{E}_k = \tfrac{3}{2}k_BT = 1.5 \times 1.38 \times 10^{-23} \times 373 = 7.7 \times 10^{-21}\ \text{J}.$$
+
+      **(d)** Average kinetic energy depends only on temperature, which is the same for both phases. Internal energy is the total kinetic **plus** potential energy of the molecules. The latent heat supplied during boiling has increased the potential energy of the steam molecules, so the steam has more internal energy.
+      **Common mistake:** in (a), taking the density ratio directly (about 1700) as the separation ratio. Density relates to volume, so you need the cube root.

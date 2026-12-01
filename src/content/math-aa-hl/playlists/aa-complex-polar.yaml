@@ -1,0 +1,190 @@
+id: aa-complex-polar
+title: Polar & Euler Form
+topic: aa-t1
+order: 9
+syllabus: "AHL 1.13"
+level: AHL
+description: >-
+  Describe a complex number by distance and direction. Modulus-argument form, Euler's
+  form, and the moment multiplication turns into rotation.
+tracks:
+  - id: aa-complex-polar-01
+    title: "Distance and Direction: Polar Form"
+    description: "Writing z as r cis theta, converting from Cartesian form, and why angles make life easier."
+    style: podcast
+  - id: aa-complex-polar-02
+    title: "Euler's Form and the Most Beautiful Equation"
+    description: "r e to the i theta, what it means, and why e to the i pi plus one is zero."
+    style: podcast
+  - id: aa-complex-polar-03
+    title: "Multiply Means Rotate"
+    description: "Multiply moduli, add arguments: the geometry of products and quotients."
+    style: podcast
+  - id: aa-complex-polar-04
+    title: "Exact Values from Two Forms"
+    description: "Computing a product in two ways to find exact trig values like cos of pi over twelve."
+    style: podcast
+  - id: aa-complex-polar-05
+    title: "Exam Strategy: Principal Arguments and Geometry"
+    description: "Keeping arguments in range, describing transformations and avoiding conversion slips."
+    style: podcast
+questions:
+  - id: aa-complex-polar-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 2
+    question: |
+      Write $z = 2\operatorname{cis}\dfrac{\pi}{3}$ in the form $a + bi$.
+    answer: |
+      $1 + \sqrt{3}\,i$
+    explanation: |
+      $\operatorname{cis}\theta = \cos\theta + i\sin\theta$, so
+      $$z = 2\left(\cos\frac{\pi}{3} + i\sin\frac{\pi}{3}\right) = 2\left(\frac{1}{2} + \frac{\sqrt{3}}{2}i\right) = 1 + \sqrt{3}\,i.$$
+  - id: aa-complex-polar-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Write $z = -3 + 3i$ in the form $re^{i\theta}$, where $r > 0$ and $-\pi < \theta \le \pi$.
+    answer: |
+      $3\sqrt{2}\,e^{\frac{3\pi}{4}i}$
+    explanation: |
+      $r = \sqrt{9 + 9} = 3\sqrt{2}$.
+
+      The point $(-3, 3)$ is in the second quadrant, with reference angle $\arctan 1 = \frac{\pi}{4}$, so $\theta = \pi - \frac{\pi}{4} = \frac{3\pi}{4}$.
+
+      **Common mistake:** giving $\theta = -\frac{\pi}{4}$ from a calculator's $\arctan\left(\frac{3}{-3}\right)$.
+  - id: aa-complex-polar-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $z = 4e^{\frac{\pi}{3}i}$ and $w = 2e^{-\frac{\pi}{4}i}$. Find, in the form $re^{i\theta}$ with $-\pi < \theta \le \pi$,
+
+      **(a)** $zw$
+
+      **(b)** $\dfrac{z}{w}$
+    answer: |
+      **(a)** $8e^{\frac{\pi}{12}i}$
+
+      **(b)** $2e^{\frac{7\pi}{12}i}$
+    explanation: |
+      **(a)** Multiply moduli and add arguments: $|zw| = 4 \times 2 = 8$ and $\arg(zw) = \frac{\pi}{3} - \frac{\pi}{4} = \frac{\pi}{12}$.
+
+      **(b)** Divide moduli and subtract arguments: $\left|\frac{z}{w}\right| = \frac{4}{2} = 2$ and $\arg\frac{z}{w} = \frac{\pi}{3} - \left(-\frac{\pi}{4}\right) = \frac{7\pi}{12}$.
+
+      **Common mistake:** in (b), computing $\frac{\pi}{3} - \frac{\pi}{4}$, ignoring the minus sign in $w$'s argument.
+  - id: aa-complex-polar-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $z = 3\operatorname{cis}\dfrac{5\pi}{6}$. Find $z^2$, giving your answer
+
+      **(a)** in the form $r\operatorname{cis}\theta$, where $-\pi < \theta \le \pi$
+
+      **(b)** in the form $a + bi$.
+    answer: |
+      **(a)** $9\operatorname{cis}\left(-\dfrac{\pi}{3}\right)$
+
+      **(b)** $\dfrac{9}{2} - \dfrac{9\sqrt{3}}{2}i$
+    explanation: |
+      **(a)** $z^2 = z \times z$: modulus $3 \times 3 = 9$ and argument $\frac{5\pi}{6} + \frac{5\pi}{6} = \frac{5\pi}{3}$.
+
+      $\frac{5\pi}{3}$ is outside $(-\pi, \pi]$, so subtract $2\pi$: $\frac{5\pi}{3} - 2\pi = -\frac{\pi}{3}$. So $z^2 = 9\operatorname{cis}\left(-\frac{\pi}{3}\right)$.
+
+      **(b)** $9\left(\cos\left(-\frac{\pi}{3}\right) + i\sin\left(-\frac{\pi}{3}\right)\right) = 9\left(\frac{1}{2} - \frac{\sqrt{3}}{2}i\right) = \frac{9}{2} - \frac{9\sqrt{3}}{2}i$.
+
+      **Common mistake:** leaving the argument as $\frac{5\pi}{3}$ when the question asks for the principal argument.
+  - id: aa-complex-polar-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      The point $A$ on an Argand diagram represents $z = 2 + i$.
+
+      **(a)** The point $B$ is obtained from $A$ by a rotation of $\frac{\pi}{2}$ anticlockwise about the origin, followed by an enlargement of scale factor 3 centred at the origin. Find the complex number represented by $B$.
+
+      **(b)** The point $C$ is obtained from $A$ by a rotation of $\frac{\pi}{3}$ clockwise about the origin. Find the complex number represented by $C$, in the form $a + bi$.
+    answer: |
+      **(a)** $-3 + 6i$
+
+      **(b)** $\left(1 + \dfrac{\sqrt{3}}{2}\right) + \left(\dfrac{1}{2} - \sqrt{3}\right)i$
+    explanation: |
+      **(a)** Rotation by $\frac{\pi}{2}$ anticlockwise is multiplication by $i$; enlargement by 3 is multiplication by 3. So multiply by $3i$:
+      $$3i(2 + i) = 6i + 3i^2 = -3 + 6i.$$
+
+      **(b)** Rotation by $\frac{\pi}{3}$ clockwise is multiplication by $e^{-\frac{\pi}{3}i} = \frac{1}{2} - \frac{\sqrt{3}}{2}i$:
+      $$(2 + i)\left(\frac{1}{2} - \frac{\sqrt{3}}{2}i\right) = 1 - \sqrt{3}\,i + \frac{1}{2}i - \frac{\sqrt{3}}{2}i^2 = \left(1 + \frac{\sqrt{3}}{2}\right) + \left(\frac{1}{2} - \sqrt{3}\right)i.$$
+      **Common mistake:** using $e^{\frac{\pi}{3}i}$ for a *clockwise* rotation. Clockwise means a negative angle.
+  - id: aa-complex-polar-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $z_1 = 1 + i$ and $z_2 = \sqrt{3} - i$.
+
+      **(a)** Write $z_1$ and $z_2$ in the form $r\operatorname{cis}\theta$, where $r > 0$ and $-\pi < \theta \le \pi$.
+
+      **(b)** Find $z_1 z_2$ in the form $r\operatorname{cis}\theta$.
+
+      **(c)** Find $z_1 z_2$ in the form $a + bi$.
+
+      **(d)** Hence show that $\cos\dfrac{\pi}{12} = \dfrac{\sqrt{6} + \sqrt{2}}{4}$.
+    answer: |
+      **(a)** $z_1 = \sqrt{2}\operatorname{cis}\frac{\pi}{4}$, $z_2 = 2\operatorname{cis}\left(-\frac{\pi}{6}\right)$
+
+      **(b)** $2\sqrt{2}\operatorname{cis}\frac{\pi}{12}$
+
+      **(c)** $(\sqrt{3} + 1) + (\sqrt{3} - 1)i$
+
+      **(d)** Shown.
+    explanation: |
+      **(a)** $|z_1| = \sqrt{2}$, $\arg z_1 = \frac{\pi}{4}$. $|z_2| = \sqrt{3 + 1} = 2$; $z_2$ is in the fourth quadrant with reference angle $\arctan\frac{1}{\sqrt{3}} = \frac{\pi}{6}$, so $\arg z_2 = -\frac{\pi}{6}$.
+
+      **(b)** Modulus $\sqrt{2} \times 2 = 2\sqrt{2}$; argument $\frac{\pi}{4} - \frac{\pi}{6} = \frac{\pi}{12}$.
+
+      **(c)** $(1 + i)(\sqrt{3} - i) = \sqrt{3} - i + \sqrt{3}\,i - i^2 = (\sqrt{3} + 1) + (\sqrt{3} - 1)i$.
+
+      **(d)** The two forms describe the same number, so their real parts are equal:
+      $$2\sqrt{2}\cos\frac{\pi}{12} = \sqrt{3} + 1 \Rightarrow \cos\frac{\pi}{12} = \frac{\sqrt{3} + 1}{2\sqrt{2}} = \frac{(\sqrt{3} + 1)\sqrt{2}}{4} = \frac{\sqrt{6} + \sqrt{2}}{4}.$$
+      (Equating imaginary parts similarly gives $\sin\frac{\pi}{12} = \frac{\sqrt{6} - \sqrt{2}}{4}$.)
+  - id: aa-complex-polar-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $z = e^{i\theta}$, where $0 < \theta < \pi$.
+
+      **(a)** Show that $z + \dfrac{1}{z} = 2\cos\theta$.
+
+      **(b)** Show that $1 + e^{i\theta} = 2\cos\left(\dfrac{\theta}{2}\right)e^{\frac{i\theta}{2}}$.
+
+      **(c)** Hence find the modulus and argument of $1 + e^{\frac{2\pi}{3}i}$, and verify your answer by working in Cartesian form.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** Shown.
+
+      **(c)** Modulus $1$, argument $\frac{\pi}{3}$.
+    explanation: |
+      **(a)** $\frac{1}{z} = e^{-i\theta} = \cos\theta - i\sin\theta$. So $z + \frac{1}{z} = (\cos\theta + i\sin\theta) + (\cos\theta - i\sin\theta) = 2\cos\theta$.
+
+      **(b)** Factor out $e^{\frac{i\theta}{2}}$:
+      $$1 + e^{i\theta} = e^{\frac{i\theta}{2}}\left(e^{-\frac{i\theta}{2}} + e^{\frac{i\theta}{2}}\right) = e^{\frac{i\theta}{2}} \cdot 2\cos\frac{\theta}{2},$$
+      using part (a) with $\frac{\theta}{2}$ in place of $\theta$.
+
+      **(c)** With $\theta = \frac{2\pi}{3}$: $1 + e^{\frac{2\pi}{3}i} = 2\cos\frac{\pi}{3}\,e^{\frac{\pi}{3}i} = 2 \cdot \frac{1}{2}\,e^{\frac{\pi}{3}i} = e^{\frac{\pi}{3}i}$.
+
+      Since $0 < \theta < \pi$, $\cos\frac{\theta}{2} > 0$, so this is a valid modulus-argument form: modulus $1$, argument $\frac{\pi}{3}$.
+
+      **Verify:** $1 + \left(-\frac{1}{2} + \frac{\sqrt{3}}{2}i\right) = \frac{1}{2} + \frac{\sqrt{3}}{2}i$, which has modulus $\sqrt{\frac{1}{4} + \frac{3}{4}} = 1$ and argument $\frac{\pi}{3}$ ✓
+
+      **Common mistake:** in (c), forgetting to check that $2\cos\frac{\theta}{2}$ is positive. A modulus can't be negative.

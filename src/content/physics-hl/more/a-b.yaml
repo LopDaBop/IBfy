@@ -1,0 +1,1298 @@
+questions:
+  - id: phy-ab-more-001
+    topic: phy-a
+    syllabus: "A.1 · A.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 12
+    question: |
+      A football of mass $0.45\ \text{kg}$ is kicked from the top of a vertical cliff, $18.0\ \text{m}$ above the sea. It leaves the foot with a speed of $15.0\ \text{m s}^{-1}$ at $35^\circ$ above the horizontal. Ignore air resistance unless told otherwise.
+
+      **(a)** Calculate the horizontal and vertical components of the initial velocity. [2]
+
+      **(b)** Determine the maximum height of the ball above the sea. [2]
+
+      **(c)** Show that the ball is in the air for about $3.0\ \text{s}$. [3]
+
+      **(d)** Use energy considerations to calculate the speed of the ball as it reaches the sea. [2]
+
+      **(e)** Calculate the horizontal distance from the foot of the cliff to where the ball lands. [1]
+
+      **(f)** In reality air resistance acts on the ball. Outline **two** ways in which the trajectory would differ. [2]
+    answer: |
+      **(a)** $u_x = 12.3\ \text{m s}^{-1}$, $u_y = 8.60\ \text{m s}^{-1}$
+
+      **(b)** $21.8\ \text{m}$
+
+      **(c)** $t \approx 2.98\ \text{s}$
+
+      **(d)** $24.0\ \text{m s}^{-1}$
+
+      **(e)** $36.7\ \text{m}$
+
+      **(f)** Lower maximum height; shorter range; trajectory no longer symmetric (descent steeper than ascent).
+    explanation: |
+      **(a)** Resolve the launch velocity:
+      $$u_x = 15.0\cos 35^\circ = 12.29\ \text{m s}^{-1},\qquad u_y = 15.0\sin 35^\circ = 8.604\ \text{m s}^{-1}.$$
+
+      **(b)** At the top $v_y = 0$, so the rise above the cliff is
+      $$\Delta h = \frac{u_y^2}{2g} = \frac{8.604^2}{2(9.81)} = 3.77\ \text{m}.$$
+      Height above the sea $= 18.0 + 3.77 = 21.8\ \text{m}$.
+
+      **(c)** Take up as positive. The ball ends $18.0\ \text{m}$ below the launch point:
+      $$-18.0 = 8.604\,t - 4.905\,t^2 \;\Rightarrow\; 4.905t^2 - 8.604t - 18.0 = 0.$$
+      $$t = \frac{8.604 + \sqrt{8.604^2 + 4(4.905)(18.0)}}{2(4.905)} = \frac{8.604 + 20.67}{9.81} = 2.98\ \text{s} \approx 3.0\ \text{s}.$$
+      (Check: $0.877\ \text{s}$ up, then a free fall of $21.77\ \text{m}$ taking $\sqrt{2(21.77)/9.81} = 2.107\ \text{s}$; total $2.98\ \text{s}$.)
+
+      **(d)** Energy is conserved, and the mass cancels:
+      $$\tfrac12 v^2 = \tfrac12 u^2 + g h \;\Rightarrow\; v = \sqrt{15.0^2 + 2(9.81)(18.0)} = \sqrt{578.2} = 24.0\ \text{m s}^{-1}.$$
+
+      **(e)** Horizontal velocity is constant: $s_x = 12.29 \times 2.984 = 36.7\ \text{m}$.
+
+      **(f)** Drag opposes the velocity, so both components are reduced: the ball reaches a lower maximum height and lands closer to the cliff. Because the horizontal speed keeps falling, the descending path is steeper than the ascending path, so the trajectory is no longer a symmetric parabola.
+
+      **Common mistake:** using $t = 2u_y/g$ (the time to return to the *launch* height) — the ball falls an extra $18.0\ \text{m}$ below the launch point.
+
+  - id: phy-ab-more-002
+    topic: phy-a
+    syllabus: "A.2 · A.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A bullet of mass $12.0\ \text{g}$ travelling horizontally at $380\ \text{m s}^{-1}$ embeds itself in a wooden block of mass $2.40\ \text{kg}$ resting on a rough horizontal bench. The coefficient of dynamic friction between block and bench is $0.35$.
+
+      **(a)** Calculate the speed of the block and bullet immediately after the impact. [2]
+
+      **(b)** Determine the fraction of the bullet's initial kinetic energy that is transferred to other forms during the impact. [2]
+
+      **(c)** Calculate the distance the block slides before coming to rest. [3]
+
+      **(d)** State, with a reason, whether the collision is elastic, and outline what happens to the "missing" energy. [2]
+    answer: |
+      **(a)** $1.89\ \text{m s}^{-1}$
+
+      **(b)** $0.995$ (99.5 %)
+
+      **(c)** $0.52\ \text{m}$
+
+      **(d)** Totally inelastic: kinetic energy is not conserved (objects stick together). It becomes internal energy (heating) of bullet and wood, deformation of the wood and sound.
+    explanation: |
+      **(a)** Momentum is conserved during the very short impact (friction's impulse is negligible over that time):
+      $$0.0120 \times 380 = (2.412)\,v \;\Rightarrow\; v = \frac{4.56}{2.412} = 1.89\ \text{m s}^{-1}.$$
+
+      **(b)** $E_{k,\text{before}} = \tfrac12(0.0120)(380)^2 = 866\ \text{J}$; $E_{k,\text{after}} = \tfrac12(2.412)(1.891)^2 = 4.31\ \text{J}$.
+      Fraction transferred $= 1 - \dfrac{4.31}{866} = 0.995$.
+
+      **(c)** Friction force $F_f = \mu_d N = 0.35 \times 2.412 \times 9.81 = 8.28\ \text{N}$. The work done by friction removes all the kinetic energy:
+      $$F_f\,d = E_k \;\Rightarrow\; d = \frac{4.31}{8.28} = 0.52\ \text{m}.$$
+      (Equivalently $d = v^2/(2\mu_d g)$.)
+
+      **(d)** The objects move off together, so the collision is totally inelastic and kinetic energy is not conserved; total energy is still conserved, with the 862 J going mainly into internal energy of the bullet and wood, plastic deformation of the wood and sound.
+
+      **Common mistake:** using conservation of kinetic energy for the impact. Only momentum is conserved in an inelastic collision.
+
+  - id: phy-ab-more-003
+    topic: phy-a
+    syllabus: "A.2 · A.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      A toy cart of mass $0.25\ \text{kg}$ is released from rest at height $h$ on a frictionless track that leads into a vertical circular loop of radius $0.40\ \text{m}$. Heights are measured from the bottom of the loop. Treat the cart as a point mass.
+
+      **(a)** Show that the minimum speed at the top of the loop for the cart to stay in contact with the track is $\sqrt{gr}$. [2]
+
+      **(b)** Hence show that the minimum release height is $h = 2.5r = 1.0\ \text{m}$. [3]
+
+      **(c)** The cart is instead released from $h = 1.30\ \text{m}$. Determine the normal force exerted by the track on the cart at the top of the loop. [3]
+
+      **(d)** Determine the normal force at the bottom of the loop for the release in (c). [2]
+    answer: |
+      **(a)** At minimum speed $N = 0$, so $mg = mv^2/r$, giving $v = \sqrt{gr}$.
+
+      **(b)** $mgh = mg(2r) + \tfrac12 m(gr)$ gives $h = 2.5r = 1.0\ \text{m}$.
+
+      **(c)** $3.7\ \text{N}$ (downwards)
+
+      **(d)** $18\ \text{N}$ (upwards)
+    explanation: |
+      **(a)** At the top, both weight and the normal force point down, toward the centre:
+      $$N + mg = \frac{mv^2}{r}.$$
+      The cart just keeps contact when $N = 0$, so $mg = mv^2/r$ and $v_{\min} = \sqrt{gr}$.
+
+      **(b)** Energy conservation from release to the top of the loop (height $2r$):
+      $$mgh = mg(2r) + \tfrac12 m v^2 = 2mgr + \tfrac12 mgr \;\Rightarrow\; h = 2.5r = 2.5(0.40) = 1.0\ \text{m}.$$
+
+      **(c)** Speed at the top: $v^2 = 2g(h - 2r) = 2(9.81)(1.30 - 0.80) = 9.81\ \text{m}^2\,\text{s}^{-2}$.
+      $$N = \frac{mv^2}{r} - mg = 0.25\left(\frac{9.81}{0.40} - 9.81\right) = 3.68\ \text{N} \approx 3.7\ \text{N}.$$
+
+      **(d)** At the bottom: $v^2 = 2gh = 2(9.81)(1.30) = 25.5\ \text{m}^2\,\text{s}^{-2}$. Now the normal force points up (toward the centre) and the weight points down:
+      $$N - mg = \frac{mv^2}{r} \;\Rightarrow\; N = 0.25\left(9.81 + \frac{25.5}{0.40}\right) = 18.4\ \text{N} \approx 18\ \text{N}.$$
+
+      **Common mistake:** treating "centripetal force" as an extra force on the free-body diagram. It is the *resultant* of the real forces (here weight and normal force).
+
+  - id: phy-ab-more-004
+    topic: phy-a
+    syllabus: "A.2"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A section of a race track is a horizontal circular arc of radius $120\ \text{m}$. The road surface is banked at $15^\circ$ to the horizontal.
+
+      **(a)** Assuming there is no friction between the tyres and the road, state the forces acting on a car on the bend and identify which provides the centripetal force. [2]
+
+      **(b)** Show that the speed at which the car can take the bend without friction is $v = \sqrt{rg\tan\theta}$. [2]
+
+      **(c)** Calculate this speed. [1]
+
+      **(d)** A car takes the bend at $25\ \text{m s}^{-1}$. Explain why it needs a friction force, and state its direction. [2]
+    answer: |
+      **(a)** Weight (vertically down) and normal reaction (perpendicular to the road). The horizontal component of the normal force provides the centripetal force.
+
+      **(b)** $N\cos\theta = mg$ and $N\sin\theta = mv^2/r$, so $\tan\theta = v^2/(rg)$.
+
+      **(c)** $17.8\ \text{m s}^{-1}$
+
+      **(d)** It needs a larger centripetal force than $N\sin\theta$ can provide; friction acts down the slope (toward the inside of the bend).
+    explanation: |
+      **(a)** Without friction only two forces act: weight $mg$ downward and the normal force $N$ perpendicular to the banked surface. $N$ tilts toward the centre of the circle, so its horizontal component supplies the centripetal force.
+
+      **(b)** Vertical equilibrium: $N\cos\theta = mg$. Horizontal (toward the centre): $N\sin\theta = \dfrac{mv^2}{r}$. Dividing,
+      $$\tan\theta = \frac{v^2}{rg} \;\Rightarrow\; v = \sqrt{rg\tan\theta}.$$
+
+      **(c)** $v = \sqrt{120 \times 9.81 \times \tan 15^\circ} = \sqrt{315.4} = 17.8\ \text{m s}^{-1}$ (about $64\ \text{km h}^{-1}$).
+
+      **(d)** At $25\ \text{m s}^{-1}$ the required centripetal force $mv^2/r$ is larger than the horizontal component of $N$ alone. The car tends to slide up and outward, so static friction acts **down the slope**; its horizontal component adds to the centripetal force.
+
+      **Common mistake:** writing $N = mg\cos\theta$ as on an inclined plane. On a banked curve the acceleration is horizontal, not along the slope, so the vertical components must balance instead.
+
+  - id: phy-ab-more-005
+    topic: phy-a
+    syllabus: "A.2 · A.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A car of mass $1350\ \text{kg}$ drives up a straight road inclined at $6.0^\circ$ to the horizontal at a constant speed of $22.0\ \text{m s}^{-1}$. The air resistance on the car is $F = kv^2$ where $k = 0.42\ \text{kg m}^{-1}$. Ignore all other resistive forces.
+
+      **(a)** Calculate the air resistance force. [1]
+
+      **(b)** Calculate the component of the car's weight acting down the slope. [1]
+
+      **(c)** Determine the useful power output of the engine. [2]
+
+      **(d)** The engine has an efficiency of 28 % and petrol has an energy density of $34\ \text{MJ L}^{-1}$. Determine the volume of petrol used for each kilometre travelled up the slope. [3]
+
+      **(e)** Explain why driving faster on a level road increases the fuel used per kilometre. [2]
+    answer: |
+      **(a)** $203\ \text{N}$
+
+      **(b)** $1.38 \times 10^{3}\ \text{N}$
+
+      **(c)** $3.5 \times 10^{4}\ \text{W}$ ($34.9\ \text{kW}$)
+
+      **(d)** $0.17\ \text{L}$
+
+      **(e)** Fuel per km is proportional to the driving force, which equals $kv^2$ on level ground; doubling speed quadruples the force and so the energy per km.
+    explanation: |
+      **(a)** $F_{\text{air}} = 0.42 \times 22.0^2 = 203\ \text{N}$.
+
+      **(b)** $mg\sin\theta = 1350 \times 9.81 \times \sin 6.0^\circ = 1384\ \text{N} \approx 1.38 \times 10^3\ \text{N}$.
+
+      **(c)** Constant velocity means zero resultant force, so the driving force is $F = 203 + 1384 = 1588\ \text{N}$.
+      $$P = Fv = 1588 \times 22.0 = 3.49 \times 10^4\ \text{W}.$$
+
+      **(d)** Useful work per km $= Fd = 1588 \times 1000 = 1.588 \times 10^6\ \text{J}$.
+      Energy from fuel $= \dfrac{1.588 \times 10^6}{0.28} = 5.67 \times 10^6\ \text{J}$.
+      Volume $= \dfrac{5.67 \times 10^6}{34 \times 10^6} = 0.167\ \text{L} \approx 0.17\ \text{L}$.
+
+      **(e)** At constant speed on a level road the driving force equals the drag $kv^2$. The energy needed per kilometre is $F \times 1000\ \text{m}$, so it grows with $v^2$ (and the power grows with $v^3$). More energy per km means more fuel per km.
+
+      **Common mistake:** dividing by the efficiency in the wrong direction. The fuel must supply *more* energy than the useful work, so divide useful energy by 0.28.
+
+  - id: phy-ab-more-006
+    topic: phy-a
+    syllabus: "A.2"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A small steel ball of radius $1.5\ \text{mm}$ and density $7800\ \text{kg m}^{-3}$ is released in a tall tube of glycerol. Glycerol has density $1260\ \text{kg m}^{-3}$ and viscosity $1.41\ \text{Pa s}$.
+
+      **(a)** Identify the three forces acting on the ball as it falls through the glycerol. [2]
+
+      **(b)** Show that the terminal speed is given by
+      $$v_t = \frac{2r^2 g(\rho_s - \rho_f)}{9\eta}.$$ [3]
+
+      **(c)** Calculate the terminal speed. [2]
+
+      **(d)** Predict the terminal speed of a ball of the same steel with radius $0.75\ \text{mm}$. [1]
+
+      **(e)** State one condition required for Stokes' law to apply. [1]
+    answer: |
+      **(a)** Weight (down), buoyancy/upthrust (up), viscous drag (up).
+
+      **(b)** $\tfrac43\pi r^3\rho_s g = \tfrac43\pi r^3\rho_f g + 6\pi\eta r v_t$, rearranged.
+
+      **(c)** $2.3 \times 10^{-2}\ \text{m s}^{-1}$
+
+      **(d)** $5.7 \times 10^{-3}\ \text{m s}^{-1}$
+
+      **(e)** Laminar (streamline) flow / small sphere at low speed; smooth spherical object in a fluid of infinite extent.
+    explanation: |
+      **(a)** Weight $mg$ acts down; buoyancy $\rho_f V g$ acts up (Archimedes: weight of displaced fluid); viscous drag $6\pi\eta r v$ acts opposite to the velocity, i.e. up.
+
+      **(b)** At terminal speed the resultant force is zero:
+      $$\tfrac43\pi r^3 \rho_s g = \tfrac43\pi r^3 \rho_f g + 6\pi\eta r v_t$$
+      $$6\pi\eta r v_t = \tfrac43\pi r^3 g(\rho_s - \rho_f) \;\Rightarrow\; v_t = \frac{2r^2 g(\rho_s - \rho_f)}{9\eta}.$$
+
+      **(c)**
+      $$v_t = \frac{2(1.5\times10^{-3})^2(9.81)(7800 - 1260)}{9(1.41)} = 2.28 \times 10^{-2}\ \text{m s}^{-1}.$$
+
+      **(d)** $v_t \propto r^2$: halving $r$ divides $v_t$ by 4, giving $5.7 \times 10^{-3}\ \text{m s}^{-1}$.
+
+      **(e)** The flow around the sphere must be laminar, which needs a small, smooth sphere moving slowly through a fluid far from the container walls.
+
+      **Common mistake:** forgetting buoyancy. In a dense liquid like glycerol the upthrust is about 16 % of the weight, so ignoring it overestimates $v_t$ noticeably.
+
+  - id: phy-ab-more-007
+    topic: phy-a
+    syllabus: "A.2"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A ball of mass $0.40\ \text{kg}$, initially at rest, is struck by a bat. The force on the ball rises uniformly from zero to $600\ \text{N}$ in $0.020\ \text{s}$ and then falls uniformly to zero at $t = 0.050\ \text{s}$. What is the speed of the ball as it leaves the bat?
+
+      - **A.** $6.0\ \text{m s}^{-1}$
+      - **B.** $15\ \text{m s}^{-1}$
+      - **C.** $38\ \text{m s}^{-1}$
+      - **D.** $75\ \text{m s}^{-1}$
+    answer: |
+      **C**
+    explanation: |
+      Impulse is the area under the force–time graph, a triangle of base $0.050\ \text{s}$ and height $600\ \text{N}$:
+      $$J = \tfrac12(0.050)(600) = 15\ \text{N s}.$$
+      $J = \Delta p = mv$, so $v = 15/0.40 = 37.5 \approx 38\ \text{m s}^{-1}$.
+
+      **Common mistake:** option B gives the impulse value, not the speed; option D uses the full rectangle $600 \times 0.050$.
+
+  - id: phy-ab-more-008
+    topic: phy-a
+    syllabus: "A.1"
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A stone is thrown with speed $20\ \text{m s}^{-1}$ at $30^\circ$ above the horizontal. Air resistance is negligible. Which row describes the stone at the highest point of its path?
+
+      | | Speed / $\text{m s}^{-1}$ | Acceleration |
+      |---|---|---|
+      | **A** | 0 | 0 |
+      | **B** | 10 | $9.81\ \text{m s}^{-2}$ downward |
+      | **C** | 17 | $9.81\ \text{m s}^{-2}$ downward |
+      | **D** | 17 | 0 |
+    answer: |
+      **C**
+    explanation: |
+      At the top the vertical velocity is zero but the horizontal component is unchanged: $20\cos 30^\circ = 17.3\ \text{m s}^{-1}$. The only force is gravity throughout the flight, so the acceleration is always $9.81\ \text{m s}^{-2}$ downward, even at the top.
+
+      **Common mistake:** thinking that the acceleration is zero when the vertical velocity is zero (option D), or using $\sin 30^\circ$ for the horizontal component (option B).
+
+  - id: phy-ab-more-009
+    topic: phy-a
+    syllabus: "A.4"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A uniform plank of length $4.0\ \text{m}$ and mass $25\ \text{kg}$ rests horizontally on two supports. Support A is at the left end; support B is $3.0\ \text{m}$ from A, so $1.0\ \text{m}$ of plank overhangs beyond B. A painter of mass $70\ \text{kg}$ stands $1.2\ \text{m}$ from A.
+
+      **(a)** State the two conditions for the plank to be in equilibrium. [2]
+
+      **(b)** Calculate the upward force exerted by support B. [2]
+
+      **(c)** Calculate the upward force exerted by support A. [1]
+
+      **(d)** The painter walks to the right, past B. Determine the maximum distance beyond B that the painter can stand before the plank starts to tip. [3]
+
+      **(e)** State whether the painter can safely reach the right-hand end of the plank. [1]
+    answer: |
+      **(a)** Resultant force is zero; resultant torque about any axis is zero.
+
+      **(b)** $438\ \text{N}$
+
+      **(c)** $494\ \text{N}$
+
+      **(d)** $0.36\ \text{m}$
+
+      **(e)** No — the end is $1.0\ \text{m}$ beyond B, well past $0.36\ \text{m}$.
+    explanation: |
+      **(a)** Translational equilibrium: $\sum F = 0$. Rotational equilibrium: $\sum \tau = 0$ about any axis.
+
+      **(b)** Take torques about A. The plank's weight acts at its centre, $2.0\ \text{m}$ from A:
+      $$R_B(3.0) = (25)(9.81)(2.0) + (70)(9.81)(1.2) \;\Rightarrow\; R_B = \frac{490.5 + 824.0}{3.0} = 438\ \text{N}.$$
+
+      **(c)** $R_A = (95)(9.81) - 438.2 = 932 - 438 = 494\ \text{N}$.
+
+      **(d)** The plank is about to tip about B when $R_A = 0$. Torques about B: the plank's weight acts $1.0\ \text{m}$ to the left of B, the painter at distance $x$ to the right of B:
+      $$70\,g\,x = 25\,g\,(1.0) \;\Rightarrow\; x = \frac{25}{70} = 0.357\ \text{m} \approx 0.36\ \text{m}.$$
+
+      **(e)** The overhang is $1.0\ \text{m}$, so the plank tips before the painter reaches the end.
+
+      **Common mistake:** taking torques about the centre and forgetting the unknown reaction there; choosing the pivot at an unknown force removes it from the equation and saves algebra.
+
+  - id: phy-ab-more-010
+    topic: phy-a
+    syllabus: "A.4 · A.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 11
+    question: |
+      A flywheel energy-storage unit is a uniform solid disc of mass $120\ \text{kg}$ and radius $0.50\ \text{m}$ (moment of inertia $I = \tfrac12 MR^2$). Starting from rest, a motor applies a constant torque of $45\ \text{N m}$. A constant frictional torque of $5.0\ \text{N m}$ acts at the bearings.
+
+      **(a)** Calculate the moment of inertia of the flywheel. [1]
+
+      **(b)** Calculate the angular acceleration. [2]
+
+      **(c)** Determine the time taken to reach $3000$ revolutions per minute. [2]
+
+      **(d)** Calculate the rotational kinetic energy stored at $3000$ rpm. [2]
+
+      **(e)** The motor is then disconnected. Determine the time for the flywheel to come to rest. [2]
+
+      **(f)** Calculate the number of revolutions the flywheel made while speeding up. [2]
+    answer: |
+      **(a)** $15\ \text{kg m}^2$
+
+      **(b)** $2.67\ \text{rad s}^{-2}$
+
+      **(c)** $118\ \text{s}$
+
+      **(d)** $7.40 \times 10^5\ \text{J}$
+
+      **(e)** $942\ \text{s}$ (about 16 minutes)
+
+      **(f)** $2.9 \times 10^3$ revolutions
+    explanation: |
+      **(a)** $I = \tfrac12(120)(0.50)^2 = 15.0\ \text{kg m}^2$.
+
+      **(b)** Net torque $= 45 - 5.0 = 40\ \text{N m}$. Using $\tau = I\alpha$: $\alpha = 40/15.0 = 2.67\ \text{rad s}^{-2}$.
+
+      **(c)** $\omega = 3000 \times \dfrac{2\pi}{60} = 314.2\ \text{rad s}^{-1}$. From $\omega = \omega_0 + \alpha t$: $t = 314.2/2.667 = 118\ \text{s}$.
+
+      **(d)** $E_k = \tfrac12 I\omega^2 = \tfrac12(15.0)(314.2)^2 = 7.40 \times 10^5\ \text{J}$.
+
+      **(e)** Now only friction acts. Angular momentum $L = I\omega = 15.0 \times 314.2 = 4712\ \text{kg m}^2\,\text{s}^{-1}$. Angular impulse: $\tau\Delta t = \Delta L$, so
+      $$\Delta t = \frac{4712}{5.0} = 942\ \text{s}.$$
+
+      **(f)** $\theta = \dfrac{\omega^2}{2\alpha} = \dfrac{314.2^2}{2(2.667)} = 1.85 \times 10^4\ \text{rad}$, which is $1.85\times10^4/2\pi = 2.9 \times 10^3$ revolutions.
+
+      Check with energy: motor work $= 45 \times 1.85\times10^4 = 8.33\times10^5\ \text{J}$ = stored $7.40\times10^5\ \text{J}$ + friction losses $5.0 \times 1.85\times10^4 = 0.93\times10^5\ \text{J}$. ✓
+
+      **Common mistake:** forgetting to convert rpm to $\text{rad s}^{-1}$, or using the motor torque alone instead of the net torque.
+
+  - id: phy-ab-more-011
+    topic: phy-a
+    syllabus: "A.4"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      A playground roundabout has a moment of inertia of $180\ \text{kg m}^2$ about its vertical axle and rotates freely at $1.20\ \text{rad s}^{-1}$. A child of mass $30\ \text{kg}$ drops vertically onto the edge of the roundabout, $1.6\ \text{m}$ from the axle. Treat the child as a point mass and ignore friction at the axle.
+
+      **(a)** State the condition under which the angular momentum of a system is conserved. [1]
+
+      **(b)** Calculate the new angular speed of the roundabout. [3]
+
+      **(c)** Determine the change in rotational kinetic energy and outline what has happened to this energy. [3]
+
+      **(d)** The child now walks slowly to the centre of the roundabout. Predict the final angular speed and explain why the kinetic energy increases. [3]
+    answer: |
+      **(a)** No external resultant torque acts on the system.
+
+      **(b)** $0.84\ \text{rad s}^{-1}$
+
+      **(c)** Decreases from $130\ \text{J}$ to $91\ \text{J}$ (loss of $39\ \text{J}$); transferred to internal energy/sound as the child's feet grip the surface (inelastic interaction).
+
+      **(d)** Back to $1.20\ \text{rad s}^{-1}$; the child does work pulling herself inward against the tendency to move outward, converting chemical energy into rotational kinetic energy.
+    explanation: |
+      **(a)** Angular momentum is constant when the resultant external torque on the system is zero.
+
+      **(b)** The child lands with no angular momentum about the axle. $I_{\text{child}} = mr^2 = 30(1.6)^2 = 76.8\ \text{kg m}^2$.
+      $$180(1.20) = (180 + 76.8)\,\omega \;\Rightarrow\; \omega = \frac{216}{256.8} = 0.841\ \text{rad s}^{-1}.$$
+
+      **(c)** Before: $\tfrac12(180)(1.20)^2 = 129.6\ \text{J}$. After: $\tfrac12(256.8)(0.841)^2 = 90.8\ \text{J}$ (or $L^2/2I = 216^2/513.6$). The loss of about $39\ \text{J}$ goes into internal energy (friction between shoes and surface while the child is brought up to speed) and sound — this is a rotational "inelastic collision".
+
+      **(d)** With the child at $r = 0$ her moment of inertia is (approximately) zero, so $I$ returns to $180\ \text{kg m}^2$ and $\omega = 216/180 = 1.20\ \text{rad s}^{-1}$. The kinetic energy rises back to $130\ \text{J}$. The extra energy comes from the child's muscles: to move inward she must pull on the roundabout with a force larger than the centripetal force needed to keep her on a circle, so she does positive work as she moves toward the centre (chemical energy → rotational kinetic energy).
+
+      **Common mistake:** assuming kinetic energy is conserved because angular momentum is. Angular momentum is conserved whenever there is no external torque; kinetic energy generally is not.
+
+  - id: phy-ab-more-012
+    topic: phy-a
+    syllabus: "A.4 · A.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      A solid cylinder ($I = \tfrac12 MR^2$) and a thin hoop ($I = MR^2$) are released together from rest at the top of a slope of vertical height $1.5\ \text{m}$. Both roll without slipping.
+
+      **(a)** Show that the speed of the cylinder at the bottom is $v = \sqrt{\tfrac43 gh}$. [3]
+
+      **(b)** Calculate the speed of the cylinder and of the hoop at the bottom. [2]
+
+      **(c)** Explain which object reaches the bottom first. [2]
+
+      **(d)** Explain why the static friction force at the contact point does no work on a body rolling without slipping. [2]
+
+      **(e)** Determine the fraction of the cylinder's total kinetic energy at the bottom that is rotational. [1]
+    answer: |
+      **(a)** $Mgh = \tfrac12Mv^2 + \tfrac12(\tfrac12MR^2)(v/R)^2 = \tfrac34Mv^2$.
+
+      **(b)** Cylinder $4.4\ \text{m s}^{-1}$; hoop $3.8\ \text{m s}^{-1}$
+
+      **(c)** The cylinder: it has a smaller moment of inertia relative to $MR^2$, so a smaller share of energy is rotational and its linear acceleration is larger at every point.
+
+      **(d)** The contact point is instantaneously at rest, so the friction force has zero displacement at its point of application.
+
+      **(e)** $\tfrac13$
+    explanation: |
+      **(a)** Rolling without slipping means $v = \omega R$. Energy conservation:
+      $$Mgh = \tfrac12 Mv^2 + \tfrac12\left(\tfrac12MR^2\right)\frac{v^2}{R^2} = \tfrac34 Mv^2 \;\Rightarrow\; v = \sqrt{\tfrac43 gh}.$$
+
+      **(b)** Cylinder: $v = \sqrt{\tfrac43(9.81)(1.5)} = 4.43\ \text{m s}^{-1}$.
+      Hoop: $Mgh = \tfrac12Mv^2 + \tfrac12MR^2(v/R)^2 = Mv^2$, so $v = \sqrt{gh} = \sqrt{14.7} = 3.84\ \text{m s}^{-1}$.
+
+      **(c)** The same potential energy is released by both. The hoop has all its mass at the rim, so half its kinetic energy is rotational, leaving less for translation. The cylinder is faster at every height, so it arrives first. Neither mass nor radius matters — only the shape factor $I/MR^2$.
+
+      **(d)** Work done is force × displacement of the point where the force acts. For rolling without slipping the contact point has zero instantaneous velocity, so friction transfers no energy; mechanical energy is conserved.
+
+      **(e)** $E_{\text{rot}} = \tfrac14Mv^2$ and $E_{\text{total}} = \tfrac34Mv^2$, so the fraction is $\tfrac13$.
+
+      **Common mistake:** using $v = \sqrt{2gh}$, which applies only to an object sliding without friction (here it would give $5.4\ \text{m s}^{-1}$).
+
+  - id: phy-ab-more-013
+    topic: phy-a
+    syllabus: "A.5"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      Muons are created by cosmic rays at a height of $10.0\ \text{km}$ above the ground and travel straight down at $0.995c$. The half-life of muons in their rest frame is $1.56\ \mu\text{s}$.
+
+      **(a)** Calculate the Lorentz factor $\gamma$. [1]
+
+      **(b)** In the Earth frame, determine the fraction of muons that reach the ground. [3]
+
+      **(c)** In the muon frame, calculate the distance between the point of creation and the ground, and hence show that the same fraction reaches the ground. [3]
+
+      **(d)** Determine the fraction that would reach the ground if relativistic effects were ignored, and comment on the result. [3]
+    answer: |
+      **(a)** $\gamma = 10.0$
+
+      **(b)** $0.23$
+
+      **(c)** $999\ \text{m}$ (about $1.0\ \text{km}$); time $3.35\ \mu\text{s}$ = $2.15$ half-lives, fraction $0.23$
+
+      **(d)** $3.4 \times 10^{-7}$; far more muons are detected at the ground than this, which is experimental evidence for time dilation/length contraction.
+    explanation: |
+      **(a)** $\gamma = \dfrac{1}{\sqrt{1 - 0.995^2}} = 10.01$.
+
+      **(b)** Earth frame: travel time $t = \dfrac{1.00\times10^4}{0.995 \times 3.00\times10^8} = 33.5\ \mu\text{s}$. The muon's clock is moving, so its half-life is dilated: $\gamma \times 1.56 = 15.6\ \mu\text{s}$.
+      Number of half-lives $= 33.5/15.6 = 2.15$; fraction remaining $= (\tfrac12)^{2.15} = 0.23$.
+
+      **(c)** Muon frame: the atmosphere moves past, and the $10.0\ \text{km}$ is a proper length in the Earth frame, so it is contracted:
+      $$L = \frac{L_0}{\gamma} = \frac{10\,000}{10.01} = 999\ \text{m}.$$
+      Time for the ground to arrive $= \dfrac{999}{0.995 \times 3.00\times10^8} = 3.35\ \mu\text{s}$, which is $3.35/1.56 = 2.15$ proper half-lives, so again fraction $= 0.23$. Both frames agree on the physical outcome.
+
+      **(d)** Classically: $33.5/1.56 = 21.5$ half-lives, fraction $= (\tfrac12)^{21.5} = 3.4\times10^{-7}$. The measured flux at sea level is vastly greater, confirming special relativity.
+
+      **Common mistake:** applying both time dilation *and* length contraction in the same frame. In the Earth frame use dilated half-life with the full 10 km; in the muon frame use the proper half-life with the contracted distance.
+
+  - id: phy-ab-more-014
+    topic: phy-a
+    syllabus: "A.5"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 11
+    question: |
+      Frame S′ moves at $0.60c$ relative to frame S in the positive $x$-direction. The origins coincide at $t = t' = 0$ (event A). In frame S, event B occurs at $x = 900\ \text{m}$, $t = 2.0\ \mu\text{s}$.
+
+      **(a)** Calculate $\gamma$. [1]
+
+      **(b)** Determine the coordinates $x'$ and $t'$ of event B in S′. [4]
+
+      **(c)** Show that the spacetime interval between A and B is the same in both frames. [2]
+
+      **(d)** Determine whether event A could have caused event B. [2]
+
+      **(e)** Calculate the speed, relative to S, of a frame in which A and B are simultaneous. [2]
+    answer: |
+      **(a)** $1.25$
+
+      **(b)** $x' = 675\ \text{m}$, $t' = 0.25\ \mu\text{s}$
+
+      **(c)** $(ct)^2 - x^2 = -4.5 \times 10^5\ \text{m}^2$ in both frames.
+
+      **(d)** No: light could only travel $600\ \text{m}$ in $2.0\ \mu\text{s}$, but the events are $900\ \text{m}$ apart (spacelike interval).
+
+      **(e)** $0.67c$
+    explanation: |
+      **(a)** $\gamma = 1/\sqrt{1 - 0.60^2} = 1/0.80 = 1.25$.
+
+      **(b)** $vt = 0.60 \times 3.00\times10^8 \times 2.0\times10^{-6} = 360\ \text{m}$.
+      $$x' = \gamma(x - vt) = 1.25(900 - 360) = 675\ \text{m}.$$
+      $$\frac{vx}{c^2} = \frac{0.60 \times 900}{3.00\times10^8} = 1.8\ \mu\text{s},\qquad t' = \gamma\left(t - \frac{vx}{c^2}\right) = 1.25(2.0 - 1.8) = 0.25\ \mu\text{s}.$$
+
+      **(c)** In S: $ct = 600\ \text{m}$, so $(ct)^2 - x^2 = 3.6\times10^5 - 8.1\times10^5 = -4.5\times10^5\ \text{m}^2$.
+      In S′: $ct' = 75\ \text{m}$, so $(ct')^2 - x'^2 = 5625 - 455\,625 = -4.5\times10^5\ \text{m}^2$. ✓
+
+      **(d)** The interval is negative ($x > ct$): the events are spacelike separated. No signal, even light, could get from A to B, so A cannot cause B.
+
+      **(e)** Require $t' = 0$: $t - vx/c^2 = 0$, so $v = \dfrac{c^2 t}{x} = c\,\dfrac{ct}{x} = c \times \dfrac{600}{900} = 0.67c$. Since this is less than $c$, such a frame exists — consistent with the events being spacelike.
+
+      **Common mistake:** mixing units — keep $t$ in seconds when multiplying by $v$, and remember $vx/c^2$ has units of time.
+
+  - id: phy-ab-more-015
+    topic: phy-a
+    syllabus: "A.5"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A spaceship moves away from Earth at $0.70c$. It launches a probe straight ahead at $0.50c$ relative to the ship.
+
+      **(a)** Calculate the speed of the probe relative to Earth predicted by Galilean relativity, and state why this cannot be correct. [2]
+
+      **(b)** Determine the speed of the probe relative to Earth using special relativity. [2]
+
+      **(c)** The ship also fires a laser pulse forward. State the speed of the pulse measured on Earth and identify the postulate involved. [1]
+
+      **(d)** Two other rockets approach each other head-on, each moving at $0.80c$ relative to Earth. Determine the speed of one rocket measured by an observer in the other. [3]
+    answer: |
+      **(a)** $1.2c$; no material object can travel faster than $c$.
+
+      **(b)** $0.89c$
+
+      **(c)** $c$; the speed of light in a vacuum is the same in all inertial frames.
+
+      **(d)** $0.98c$
+    explanation: |
+      **(a)** Galilean addition: $0.70c + 0.50c = 1.2c$. This exceeds the speed of light, which special relativity forbids for any object with mass.
+
+      **(b)** Let Earth be S and the ship be S′ ($v = 0.70c$). The probe has $u' = 0.50c$ in S′. Inverting $u' = \dfrac{u - v}{1 - uv/c^2}$ gives
+      $$u = \frac{u' + v}{1 + u'v/c^2} = \frac{0.50c + 0.70c}{1 + 0.35} = \frac{1.20c}{1.35} = 0.889c.$$
+
+      **(c)** Exactly $c$ — Einstein's second postulate.
+
+      **(d)** Take Earth as S and rocket A (moving at $+0.80c$) as S′. Rocket B has $u = -0.80c$ in S:
+      $$u' = \frac{u - v}{1 - uv/c^2} = \frac{-0.80c - 0.80c}{1 - (-0.80)(0.80)} = \frac{-1.60c}{1.64} = -0.976c.$$
+      So each sees the other approaching at $0.98c$.
+
+      **Common mistake:** a sign error in the denominator. For objects moving in *opposite* directions $uv$ is negative, so the denominator is $1 + 0.64$, not $1 - 0.64$.
+
+  - id: phy-ab-more-016
+    topic: phy-a
+    syllabus: "A.5"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A spacetime diagram is drawn for frame S (axes $x$ and $ct$). Frame S′ moves at $0.50c$ in the $+x$ direction relative to S, with origins coinciding at $t = t' = 0$. Two lamps are at rest in S at $x = -300\ \text{m}$ and $x = +300\ \text{m}$. Both flash at $t = 0$ according to S.
+
+      **(a)** Calculate the angle between the $ct'$ axis and the $ct$ axis on the diagram. [2]
+
+      **(b)** Describe how the $x'$ axis is drawn, and explain how it is used to identify events that are simultaneous in S′. [2]
+
+      **(c)** Determine which lamp flashes first according to S′ and the time interval between the flashes in S′. [4]
+
+      **(d)** Explain why this disagreement does not violate causality. [1]
+    answer: |
+      **(a)** $26.6^\circ$
+
+      **(b)** At $26.6^\circ$ above the $x$ axis (mirror image of $ct'$ in the $45^\circ$ light line); lines parallel to the $x'$ axis join events simultaneous in S′.
+
+      **(c)** The lamp at $x = +300\ \text{m}$ flashes first; interval $1.15\ \mu\text{s}$.
+
+      **(d)** The flashes are spacelike separated (600 m apart, zero time in S), so neither can cause the other; their order is not fixed.
+    explanation: |
+      **(a)** The $ct'$ axis is the worldline of the S′ origin, $x = vt$. Its angle to the $ct$ axis satisfies
+      $$\tan\theta = \frac{v}{c} = 0.50 \;\Rightarrow\; \theta = 26.6^\circ.$$
+
+      **(b)** The $x'$ axis (all events with $t' = 0$) is tilted by the same $26.6^\circ$ *above* the $x$ axis, so that the $ct'$ and $x'$ axes are symmetric about the light line $x = ct$. Any line drawn parallel to the $x'$ axis is a line of simultaneity in S′.
+
+      **(c)** $\gamma = 1/\sqrt{1 - 0.25} = 1.155$. Using $t' = \gamma(t - vx/c^2)$ with $t = 0$:
+      $$x = +300\ \text{m}:\ t' = -1.155 \times \frac{0.50 \times 300}{3.00\times10^8} = -0.577\ \mu\text{s}$$
+      $$x = -300\ \text{m}:\ t' = +0.577\ \mu\text{s}$$
+      The lamp ahead (in the direction S′ moves, $x = +300\ \text{m}$) flashes first; the interval is $1.15\ \mu\text{s}$.
+      On the diagram: the line through the right-hand flash parallel to $x'$ lies below the one through the left-hand flash.
+
+      **(d)** Light would need $2\ \mu\text{s}$ to cross 600 m, so no signal links the flashes. Only spacelike-separated events can have their time order reversed; for timelike events all observers agree on the order.
+
+      **Common mistake:** drawing the $x'$ axis tilted *below* the $x$ axis. Both primed axes close in toward the light line.
+
+  - id: phy-ab-more-017
+    topic: phy-a
+    syllabus: "A.5"
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A spacecraft passes Earth at $0.80c$. A clock at rest in the spacecraft measures $6.0\ \text{s}$ between two events that occur at the same place in the spacecraft. What time interval between these events is measured by an observer on Earth?
+
+      - **A.** $3.6\ \text{s}$
+      - **B.** $6.0\ \text{s}$
+      - **C.** $10\ \text{s}$
+      - **D.** $17\ \text{s}$
+    answer: |
+      **C**
+    explanation: |
+      The spacecraft clock measures the proper time because the events occur at the same place in its frame. $\gamma = 1/\sqrt{1 - 0.64} = 1/0.60 = 1.67$.
+      $$\Delta t = \gamma\Delta t_0 = 1.67 \times 6.0 = 10\ \text{s}.$$
+
+      **Common mistake:** dividing by $\gamma$ (option A). The proper time is always the *shortest* measured interval.
+
+  - id: phy-ab-more-018
+    topic: phy-a
+    syllabus: "A.1 · A.2 · A.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      A spring launcher with spring constant $450\ \text{N m}^{-1}$ is compressed by $8.0\ \text{cm}$ and fires a ball of mass $50\ \text{g}$ horizontally from the edge of a table $1.25\ \text{m}$ high.
+
+      **(a)** Calculate the elastic potential energy stored in the spring. [1]
+
+      **(b)** Assuming all of this energy becomes kinetic energy of the ball, calculate the launch speed. [2]
+
+      **(c)** Predict the horizontal distance from the table edge to where the ball lands. [3]
+
+      **(d)** The measured landing distance is $3.40\ \text{m}$. Determine the fraction of the stored elastic energy that became kinetic energy of the ball. [3]
+
+      **(e)** Suggest **one** reason for the difference. [1]
+    answer: |
+      **(a)** $1.44\ \text{J}$
+
+      **(b)** $7.59\ \text{m s}^{-1}$
+
+      **(c)** $3.83\ \text{m}$
+
+      **(d)** $0.79$
+
+      **(e)** Friction in the launcher barrel; kinetic energy of the spring itself; energy dissipated as sound/vibration; air resistance.
+    explanation: |
+      **(a)** $E_H = \tfrac12 k\Delta x^2 = \tfrac12(450)(0.080)^2 = 1.44\ \text{J}$.
+
+      **(b)** $\tfrac12(0.050)v^2 = 1.44 \Rightarrow v = \sqrt{57.6} = 7.59\ \text{m s}^{-1}$.
+
+      **(c)** Vertical motion starts from zero vertical velocity: $t = \sqrt{2h/g} = \sqrt{2(1.25)/9.81} = 0.505\ \text{s}$.
+      Range $= 7.59 \times 0.505 = 3.83\ \text{m}$.
+
+      **(d)** The flight time is unchanged (it depends only on the height), so the actual launch speed is $3.40/0.505 = 6.74\ \text{m s}^{-1}$.
+      $E_k = \tfrac12(0.050)(6.74)^2 = 1.13\ \text{J}$; fraction $= 1.13/1.44 = 0.79$.
+
+      **(e)** Any sensible dissipation mechanism, e.g. friction between ball and barrel, or some energy remaining as kinetic energy/oscillation of the spring.
+
+      **Common mistake:** using the 8.0 cm in centimetres; the compression must be in metres in $\tfrac12 kx^2$.
+
+  - id: phy-ab-more-019
+    topic: phy-b
+    syllabus: "B.1 · B.5"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A student measures the specific heat capacity of a $1.00\ \text{kg}$ aluminium block. A $12.0\ \text{V}$ immersion heater in a hole in the block draws a current of $4.20\ \text{A}$. The temperature is recorded every minute.
+
+      | $t$ / s | 0 | 60 | 120 | 180 | 240 | 300 |
+      |---|---|---|---|---|---|---|
+      | $T$ / °C | 20.0 | 23.0 | 26.1 | 29.1 | 32.2 | 35.2 |
+
+      **(a)** Calculate the electrical power of the heater and its resistance. [2]
+
+      **(b)** Determine, using the data, the specific heat capacity of aluminium. [3]
+
+      **(c)** The accepted value is $900\ \text{J kg}^{-1}\,\text{K}^{-1}$. Explain why the experimental value is higher. [2]
+
+      **(d)** Estimate the average rate at which energy was lost to the surroundings. [2]
+    answer: |
+      **(a)** $50.4\ \text{W}$; $2.86\ \Omega$
+
+      **(b)** $\approx 990\ \text{J kg}^{-1}\,\text{K}^{-1}$
+
+      **(c)** Some energy is lost to the surroundings, so the measured $\Delta T$ is smaller than if all energy heated the block.
+
+      **(d)** $\approx 4.8\ \text{W}$
+    explanation: |
+      **(a)** $P = VI = 12.0 \times 4.20 = 50.4\ \text{W}$; $R = V/I = 12.0/4.20 = 2.86\ \Omega$.
+
+      **(b)** In $300\ \text{s}$: energy supplied $= 50.4 \times 300 = 15\,120\ \text{J}$; temperature rise $= 35.2 - 20.0 = 15.2\ \text{K}$ (the data are linear, gradient $0.0507\ \text{K s}^{-1}$).
+      $$c = \frac{Q}{m\Delta T} = \frac{15\,120}{1.00 \times 15.2} = 995 \approx 990\ \text{J kg}^{-1}\,\text{K}^{-1}.$$
+
+      **(c)** The calculation assumes all electrical energy heats the block. Some is lost to the air and bench (and heats the heater itself), so $\Delta T$ is smaller than it should be; dividing by a smaller $\Delta T$ overestimates $c$.
+
+      **(d)** Energy actually needed $= mc\Delta T = 1.00 \times 900 \times 15.2 = 13\,680\ \text{J}$. Energy lost $= 15\,120 - 13\,680 = 1440\ \text{J}$, over $300\ \text{s}$: $1440/300 = 4.8\ \text{W}$.
+
+      **Common mistake:** converting the temperature change to kelvin by adding 273. A *change* of 15.2 °C is a change of 15.2 K.
+
+  - id: phy-ab-more-020
+    topic: phy-b
+    syllabus: "B.1 · B.5"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      An electric kettle rated at $2.2\ \text{kW}$, $230\ \text{V}$ contains $1.5\ \text{kg}$ of water at $18\ ^\circ\text{C}$. 85 % of the electrical energy is transferred to the water.
+      (Specific heat capacity of water $= 4180\ \text{J kg}^{-1}\,\text{K}^{-1}$; specific latent heat of vaporization $= 2.26 \times 10^6\ \text{J kg}^{-1}$.)
+
+      **(a)** Calculate the current in the heating element and its resistance. [2]
+
+      **(b)** Determine the time taken for the water to reach $100\ ^\circ\text{C}$. [3]
+
+      **(c)** The automatic switch fails and the kettle stays on for a further $120\ \text{s}$. Calculate the mass of water boiled away. [2]
+
+      **(d)** Explain, in terms of molecules, why the temperature stays at $100\ ^\circ\text{C}$ while the water boils. [2]
+    answer: |
+      **(a)** $9.6\ \text{A}$; $24\ \Omega$
+
+      **(b)** $275\ \text{s}$
+
+      **(c)** $0.099\ \text{kg}$
+
+      **(d)** Energy supplied increases the intermolecular potential energy (separating molecules) rather than their mean kinetic energy, so temperature is constant.
+    explanation: |
+      **(a)** $I = P/V = 2200/230 = 9.57\ \text{A}$; $R = V^2/P = 230^2/2200 = 24.0\ \Omega$.
+
+      **(b)** Energy needed $= mc\Delta T = 1.5 \times 4180 \times 82 = 5.14 \times 10^5\ \text{J}$.
+      Useful power $= 0.85 \times 2200 = 1870\ \text{W}$.
+      $$t = \frac{5.14\times10^5}{1870} = 275\ \text{s}.$$
+
+      **(c)** Energy to water $= 1870 \times 120 = 2.24\times10^5\ \text{J}$; $m = \dfrac{2.24\times10^5}{2.26\times10^6} = 0.099\ \text{kg}$.
+
+      **(d)** Temperature measures the mean random kinetic energy of the molecules. During boiling the energy breaks intermolecular bonds and does work against the atmosphere as vapour forms, increasing the potential energy of the molecules, so the mean kinetic energy, and therefore the temperature, does not change.
+
+      **Common mistake:** forgetting the efficiency, giving $234\ \text{s}$.
+
+  - id: phy-ab-more-021
+    topic: phy-b
+    syllabus: "B.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      The outside wall of a room is solid brick of thickness $0.22\ \text{m}$ and area $12\ \text{m}^2$. The thermal conductivity of brick is $0.72\ \text{W m}^{-1}\,\text{K}^{-1}$. The inside surface is at $20\ ^\circ\text{C}$ and the outside surface at $2.0\ ^\circ\text{C}$.
+
+      **(a)** Calculate the rate of thermal energy transfer through the wall. [2]
+
+      **(b)** Calculate the energy lost through the wall in one day. [1]
+
+      **(c)** A layer of polystyrene, $0.050\ \text{m}$ thick with thermal conductivity $0.035\ \text{W m}^{-1}\,\text{K}^{-1}$, is fixed to the inside of the wall. The surface temperatures stay at $20\ ^\circ\text{C}$ and $2.0\ ^\circ\text{C}$. Determine the new rate of energy transfer. [4]
+
+      **(d)** Determine the temperature difference across the brick layer in (c). [1]
+    answer: |
+      **(a)** $710\ \text{W}$
+
+      **(b)** $6.1 \times 10^7\ \text{J}$
+
+      **(c)** $125\ \text{W}$
+
+      **(d)** $3.2\ \text{K}$
+    explanation: |
+      **(a)**
+      $$\frac{\Delta Q}{\Delta t} = kA\frac{\Delta T}{\Delta x} = 0.72 \times 12 \times \frac{18}{0.22} = 707\ \text{W} \approx 710\ \text{W}.$$
+
+      **(b)** $707 \times 86\,400 = 6.1\times10^7\ \text{J}$.
+
+      **(c)** In the steady state the same power $P$ flows through both layers, and the temperature drops add up to 18 K. For each layer $\Delta T = P\,\dfrac{\Delta x}{kA}$:
+      $$\frac{\Delta x}{kA}\bigg|_{\text{brick}} = \frac{0.22}{0.72 \times 12} = 0.0255\ \text{K W}^{-1},\qquad \frac{\Delta x}{kA}\bigg|_{\text{poly}} = \frac{0.050}{0.035 \times 12} = 0.119\ \text{K W}^{-1}.$$
+      $$18 = P(0.0255 + 0.119) \;\Rightarrow\; P = \frac{18}{0.1445} = 125\ \text{W}.$$
+
+      **(d)** $\Delta T_{\text{brick}} = 125 \times 0.0255 = 3.2\ \text{K}$ (the remaining $14.8\ \text{K}$ is across the polystyrene).
+
+      **Common mistake:** adding the two conduction rates as if the layers were side by side. Layers in series carry the *same* energy flow; it is the temperature differences that add.
+
+  - id: phy-ab-more-022
+    topic: phy-b
+    syllabus: "B.1"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The spectrum of a main-sequence star peaks at a wavelength of $380\ \text{nm}$. Its radius is $1.8$ times that of the Sun ($R_\odot = 6.96 \times 10^8\ \text{m}$). The apparent brightness of the star measured at Earth is $4.2 \times 10^{-9}\ \text{W m}^{-2}$.
+
+      **(a)** Determine the surface temperature of the star. [2]
+
+      **(b)** Calculate the luminosity of the star. [2]
+
+      **(c)** Determine the distance to the star in light-years ($1\ \text{ly} = 9.46\times10^{15}\ \text{m}$). [2]
+
+      **(d)** State one assumption made in your calculations. [1]
+    answer: |
+      **(a)** $7.6 \times 10^3\ \text{K}$
+
+      **(b)** $3.8 \times 10^{27}\ \text{W}$
+
+      **(c)** $2.7 \times 10^{17}\ \text{m} \approx 28\ \text{ly}$
+
+      **(d)** The star radiates as a black body / radiates equally in all directions / no absorption between star and Earth.
+    explanation: |
+      **(a)** Wien's law: $T = \dfrac{2.9\times10^{-3}}{\lambda_{\max}} = \dfrac{2.9\times10^{-3}}{380\times10^{-9}} = 7630\ \text{K}$.
+
+      **(b)** $R = 1.8 \times 6.96\times10^8 = 1.253\times10^9\ \text{m}$.
+      $$L = \sigma (4\pi R^2) T^4 = 5.67\times10^{-8} \times 4\pi(1.253\times10^9)^2 \times 7632^4 = 3.8\times10^{27}\ \text{W}.$$
+
+      **(c)** $b = \dfrac{L}{4\pi d^2} \Rightarrow d = \sqrt{\dfrac{L}{4\pi b}} = \sqrt{\dfrac{3.79\times10^{27}}{4\pi \times 4.2\times10^{-9}}} = 2.68\times10^{17}\ \text{m}$, which is $2.68\times10^{17}/9.46\times10^{15} = 28\ \text{ly}$.
+
+      **(d)** E.g. the star is a perfect black body (emissivity 1), and none of its radiation is absorbed by interstellar dust.
+
+      **Common mistake:** using the surface area of the star as $\pi R^2$ instead of $4\pi R^2$, or forgetting to convert nm to m.
+
+  - id: phy-ab-more-023
+    topic: phy-b
+    syllabus: "B.2"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      The solar constant is $1361\ \text{W m}^{-2}$ and the mean albedo of Earth is $0.30$.
+
+      **(a)** Explain why the mean intensity of solar radiation incident on Earth's surface, averaged over the whole globe, is one quarter of the solar constant. [2]
+
+      **(b)** Show that the mean intensity absorbed by Earth is about $240\ \text{W m}^{-2}$. [1]
+
+      **(c)** Calculate the equilibrium surface temperature if Earth radiated as a black body. [2]
+
+      **(d)** Using an effective emissivity of $0.61$ for the Earth–atmosphere system, calculate the equilibrium surface temperature. [2]
+
+      **(e)** Outline, with reference to molecular behaviour, how greenhouse gases reduce the effective emissivity. [2]
+
+      **(f)** Melting ice reduces the albedo to $0.28$. Determine the change in equilibrium temperature using the model in (d). [1]
+    answer: |
+      **(a)** Earth intercepts sunlight over a disc of area $\pi R^2$ but radiates (and spreads the energy) over a sphere of area $4\pi R^2$.
+
+      **(b)** $1361 \times 0.70/4 = 238\ \text{W m}^{-2}$
+
+      **(c)** $255\ \text{K}$
+
+      **(d)** $288\ \text{K}$
+
+      **(e)** Infrared photons emitted by the surface have frequencies matching vibrational modes of $\text{CO}_2$, $\text{H}_2\text{O}$, $\text{CH}_4$ molecules; they are absorbed (resonance) and re-emitted in all directions, some back toward the surface.
+
+      **(f)** Increase of about $2\ \text{K}$ (to $290\ \text{K}$).
+    explanation: |
+      **(a)** Power received $= S \times \pi R^2$ (cross-sectional disc facing the Sun). This energy is spread over the whole surface $4\pi R^2$ as Earth rotates, so the mean intensity is $S\pi R^2/4\pi R^2 = S/4$.
+
+      **(b)** Absorbed fraction $= 1 - \alpha = 0.70$: $\dfrac{1361 \times 0.70}{4} = 238\ \text{W m}^{-2} \approx 240\ \text{W m}^{-2}$.
+
+      **(c)** Equilibrium: $\sigma T^4 = 238.2$, so $T = \left(\dfrac{238.2}{5.67\times10^{-8}}\right)^{1/4} = 255\ \text{K}$.
+
+      **(d)** $e\sigma T^4 = 238.2$: $T = \left(\dfrac{238.2}{0.61 \times 5.67\times10^{-8}}\right)^{1/4} = 288\ \text{K}$.
+
+      **(e)** The surface (about 288 K) emits mostly infrared. Greenhouse-gas molecules have natural frequencies of vibration in the infrared; photons at these frequencies are absorbed by resonance and later re-emitted in random directions. Part of this radiation returns to the surface, so less escapes to space for a given surface temperature — the system behaves as if its emissivity were less than 1.
+
+      **(f)** Absorbed intensity $= 1361 \times 0.72/4 = 245.0\ \text{W m}^{-2}$; $T = \left(\dfrac{245.0}{0.61\times5.67\times10^{-8}}\right)^{1/4} = 290\ \text{K}$. Increase $\approx 2\ \text{K}$ — a positive feedback (less ice → lower albedo → warmer → less ice).
+
+      **Common mistake:** using the full solar constant (no factor of 4) or forgetting to multiply by $(1 - \alpha)$.
+
+  - id: phy-ab-more-024
+    topic: phy-b
+    syllabus: "B.3 · B.4"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 11
+    question: |
+      A vertical cylinder is sealed by a frictionless piston of mass $8.0\ \text{kg}$ and cross-sectional area $4.0 \times 10^{-3}\ \text{m}^2$. Atmospheric pressure is $1.01 \times 10^5\ \text{Pa}$. The cylinder contains $1.20 \times 10^{-3}\ \text{m}^3$ of a monatomic ideal gas at $290\ \text{K}$.
+
+      **(a)** Show that the pressure of the gas is about $1.2 \times 10^5\ \text{Pa}$. [2]
+
+      **(b)** Calculate the number of moles of gas and the number of molecules. [2]
+
+      **(c)** The gas is heated slowly to $370\ \text{K}$. Calculate the distance the piston rises. [2]
+
+      **(d)** Determine the work done by the gas, the change in internal energy and the thermal energy supplied. [4]
+
+      **(e)** State why the process can be considered isobaric. [1]
+    answer: |
+      **(a)** $p = 1.21 \times 10^5\ \text{Pa}$
+
+      **(b)** $0.0601\ \text{mol}$; $3.6 \times 10^{22}$ molecules
+
+      **(c)** $0.083\ \text{m}$
+
+      **(d)** $W = 40\ \text{J}$; $\Delta U = 60\ \text{J}$; $Q = 100\ \text{J}$
+
+      **(e)** The piston's weight and the atmospheric pressure do not change, so the gas pressure needed for equilibrium stays constant.
+    explanation: |
+      **(a)** For the piston in equilibrium, $pA = p_{\text{atm}}A + mg$:
+      $$p = 1.01\times10^5 + \frac{8.0 \times 9.81}{4.0\times10^{-3}} = 1.01\times10^5 + 1.96\times10^4 = 1.21\times10^5\ \text{Pa}.$$
+
+      **(b)** $n = \dfrac{pV}{RT} = \dfrac{1.206\times10^5 \times 1.20\times10^{-3}}{8.31 \times 290} = 0.0601\ \text{mol}$; $N = nN_A = 0.0601 \times 6.02\times10^{23} = 3.6\times10^{22}$.
+
+      **(c)** At constant pressure $V \propto T$: $V_2 = 1.20\times10^{-3} \times \dfrac{370}{290} = 1.531\times10^{-3}\ \text{m}^3$.
+      $\Delta V = 3.31\times10^{-4}\ \text{m}^3$, so the rise is $\dfrac{3.31\times10^{-4}}{4.0\times10^{-3}} = 0.083\ \text{m}$.
+
+      **(d)** $W = p\Delta V = 1.206\times10^5 \times 3.31\times10^{-4} = 39.9\ \text{J}$.
+      $\Delta U = \tfrac32 nR\Delta T = 1.5 \times 0.0601 \times 8.31 \times 80 = 59.9\ \text{J}$.
+      First law: $Q = \Delta U + W = 59.9 + 39.9 = 99.8\ \text{J} \approx 100\ \text{J}$.
+
+      **(e)** Heating slowly keeps the piston in equilibrium at every stage; the forces on it (weight and atmospheric push) are constant, so the gas pressure is constant.
+
+      **Common mistake:** using only atmospheric pressure and ignoring the weight of the piston.
+
+  - id: phy-ab-more-025
+    topic: phy-b
+    syllabus: "B.4"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 11
+    question: |
+      A fixed mass of monatomic ideal gas is taken round the cycle A → B → C → D → A.
+
+      | State | $p$ / kPa | $V$ / $10^{-3}\ \text{m}^3$ |
+      |---|---|---|
+      | A | 100 | 2.0 |
+      | B | 300 | 2.0 |
+      | C | 300 | 5.0 |
+      | D | 100 | 5.0 |
+
+      The temperature at A is $200\ \text{K}$.
+
+      **(a)** Determine the temperatures at B, C and D. [2]
+
+      **(b)** Calculate the net work done by the gas in one cycle. [2]
+
+      **(c)** Determine the thermal energy supplied to the gas in one cycle. [3]
+
+      **(d)** Calculate the efficiency of the cycle. [1]
+
+      **(e)** Calculate the efficiency of a Carnot engine operating between the highest and lowest temperatures of this cycle, and suggest why the actual cycle is so much less efficient. [3]
+    answer: |
+      **(a)** $T_B = 600\ \text{K}$, $T_C = 1500\ \text{K}$, $T_D = 500\ \text{K}$
+
+      **(b)** $600\ \text{J}$
+
+      **(c)** $2850\ \text{J}$
+
+      **(d)** $0.21$
+
+      **(e)** $0.87$; heat is absorbed and rejected over a range of temperatures (not isothermally at the extremes), so the cycle is not reversible in the Carnot sense.
+    explanation: |
+      **(a)** $pV/T$ is constant. $T_B = 200 \times \dfrac{300 \times 2.0}{100 \times 2.0} = 600\ \text{K}$; $T_C = 200 \times \dfrac{300\times5.0}{100\times2.0} = 1500\ \text{K}$; $T_D = 200 \times \dfrac{100 \times 5.0}{100 \times 2.0} = 500\ \text{K}$.
+
+      **(b)** Net work = area of the rectangle $= (300 - 100)\times10^3 \times (5.0 - 2.0)\times10^{-3} = 600\ \text{J}$.
+
+      **(c)** For a monatomic gas $U = \tfrac32 pV$.
+      A → B (isovolumetric): $Q = \Delta U = \tfrac32 V\Delta p = 1.5 \times 2.0\times10^{-3} \times 2.0\times10^5 = 600\ \text{J}$ (absorbed).
+      B → C (isobaric expansion): $\Delta U = \tfrac32 p\Delta V = 1350\ \text{J}$, $W = p\Delta V = 900\ \text{J}$, $Q = 2250\ \text{J}$ (absorbed).
+      C → D and D → A both release energy ($-1500\ \text{J}$ and $-750\ \text{J}$).
+      Energy supplied $= 600 + 2250 = 2850\ \text{J}$.
+
+      **(d)** $\eta = \dfrac{600}{2850} = 0.21$.
+
+      **(e)** $\eta_{\text{Carnot}} = 1 - \dfrac{T_c}{T_h} = 1 - \dfrac{200}{1500} = 0.87$. A Carnot engine absorbs all its energy at $T_h$ and rejects all at $T_c$ reversibly. Here most of the energy is absorbed at temperatures well below 1500 K and rejected well above 200 K, with large temperature differences between gas and reservoirs, which generates entropy.
+
+      **Common mistake:** counting the heat *released* in C → D → A as input, or using net heat ($600\ \text{J}$) instead of heat supplied in the denominator.
+
+  - id: phy-ab-more-026
+    topic: phy-b
+    syllabus: "B.4"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A monatomic ideal gas at $1.0 \times 10^5\ \text{Pa}$ and $300\ \text{K}$ occupies $450\ \text{cm}^3$. It is compressed rapidly and adiabatically to $150\ \text{cm}^3$.
+
+      **(a)** State what is meant by an adiabatic process. [1]
+
+      **(b)** Calculate the final pressure. [2]
+
+      **(c)** Calculate the final temperature. [2]
+
+      **(d)** Determine the work done on the gas. [2]
+
+      **(e)** Explain, using the kinetic model, why the temperature increases. [2]
+    answer: |
+      **(a)** No thermal energy is transferred between the gas and its surroundings ($Q = 0$).
+
+      **(b)** $6.2 \times 10^5\ \text{Pa}$
+
+      **(c)** $624\ \text{K}$
+
+      **(d)** $73\ \text{J}$
+
+      **(e)** Molecules rebound from the inward-moving piston with greater speed, so mean kinetic energy (and temperature) rises; the work done on the gas becomes internal energy.
+    explanation: |
+      **(a)** $Q = 0$: the process is too fast (or too well insulated) for heat to flow.
+
+      **(b)** $pV^{5/3}$ is constant:
+      $$p_2 = p_1\left(\frac{V_1}{V_2}\right)^{5/3} = 1.0\times10^5 \times 3^{5/3} = 6.24\times10^5\ \text{Pa}.$$
+
+      **(c)** $\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$: $T_2 = 300 \times \dfrac{6.24\times10^5 \times 150}{1.0\times10^5 \times 450} = 624\ \text{K}$ (equivalently $T_2 = 300 \times 3^{2/3}$).
+
+      **(d)** With $Q = 0$, the first law gives work done on the gas $= \Delta U = \tfrac32(p_2V_2 - p_1V_1)$:
+      $$\Delta U = 1.5\,(6.24\times10^5 \times 150\times10^{-6} - 1.0\times10^5 \times 450\times10^{-6}) = 1.5(93.6 - 45.0) = 72.9\ \text{J}.$$
+
+      **(e)** When a molecule collides with a piston moving toward it, it rebounds faster than it arrived. On average the molecules gain kinetic energy, and since $\bar{E}_k = \tfrac32 k_B T$ the temperature rises.
+
+      **Common mistake:** using $p_1V_1 = p_2V_2$ (Boyle's law), which would give only $3.0\times10^5\ \text{Pa}$ — that is the isothermal result.
+
+  - id: phy-ab-more-027
+    topic: phy-b
+    syllabus: "B.4 · B.1"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A $0.250\ \text{kg}$ block of ice at $0\ ^\circ\text{C}$ melts completely in a large room whose air stays at $22\ ^\circ\text{C}$. Specific latent heat of fusion of ice $= 3.34 \times 10^5\ \text{J kg}^{-1}$.
+
+      **(a)** Calculate the thermal energy absorbed by the ice. [1]
+
+      **(b)** Calculate the entropy change of the ice. [2]
+
+      **(c)** Calculate the entropy change of the room. [2]
+
+      **(d)** Show that the total entropy of the universe increases, and relate this to the second law of thermodynamics. [2]
+
+      **(e)** Using $S = k_B\ln\Omega$, outline what the entropy increase of the ice means at the molecular level. [1]
+    answer: |
+      **(a)** $8.35 \times 10^4\ \text{J}$
+
+      **(b)** $+306\ \text{J K}^{-1}$
+
+      **(c)** $-283\ \text{J K}^{-1}$
+
+      **(d)** Net $+23\ \text{J K}^{-1} > 0$; spontaneous (irreversible) processes increase the entropy of an isolated system.
+
+      **(e)** The number of microstates available to the water molecules increases enormously (they are less ordered in the liquid).
+    explanation: |
+      **(a)** $Q = mL = 0.250 \times 3.34\times10^5 = 8.35\times10^4\ \text{J}$.
+
+      **(b)** Melting happens at constant $T = 273\ \text{K}$: $\Delta S = \dfrac{Q}{T} = \dfrac{8.35\times10^4}{273} = +306\ \text{J K}^{-1}$.
+
+      **(c)** The room loses the same energy at $295\ \text{K}$: $\Delta S = -\dfrac{8.35\times10^4}{295} = -283\ \text{J K}^{-1}$.
+
+      **(d)** Total $= 306 - 283 = +23\ \text{J K}^{-1}$. Thermal energy flowing from hot to cold always increases total entropy, as the second law requires; the reverse process would decrease it and so does not happen spontaneously.
+
+      **(e)** $\Delta S = k_B\ln(\Omega_2/\Omega_1)$, so $\ln(\Omega_2/\Omega_1) = 306/1.38\times10^{-23} \approx 2.2\times10^{25}$: liquid water has vastly more accessible microstates than ordered crystalline ice.
+
+      **Common mistake:** using temperatures in °C in $\Delta S = Q/T$; temperature must be in kelvin.
+
+  - id: phy-ab-more-028
+    topic: phy-b
+    syllabus: "B.3"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Samples of helium (molar mass $4\ \text{g mol}^{-1}$) and oxygen (molar mass $32\ \text{g mol}^{-1}$) are at the same temperature. What is
+      $$\frac{\text{rms speed of helium atoms}}{\text{rms speed of oxygen molecules}}\,?$$
+
+      - **A.** $1$
+      - **B.** $2.8$
+      - **C.** $8$
+      - **D.** $0.35$
+    answer: |
+      **B**
+    explanation: |
+      Same temperature means the same mean kinetic energy, $\tfrac12 m v_{\text{rms}}^2 = \tfrac32 k_B T$. So $v_{\text{rms}} \propto 1/\sqrt{m}$:
+      $$\frac{v_{\text{He}}}{v_{\text{O}_2}} = \sqrt{\frac{32}{4}} = \sqrt{8} = 2.8.$$
+
+      **Common mistake:** choosing A because the kinetic energies are equal (equal energy, not equal speed), or C by forgetting the square root.
+
+  - id: phy-ab-more-029
+    topic: phy-b
+    syllabus: "B.5"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A temperature alarm uses a potential divider: a fixed resistor $R = 2.2\ \text{k}\Omega$ is in series with a thermistor across a $9.0\ \text{V}$ battery of negligible internal resistance. The output voltage $V_{\text{out}}$ is taken across the fixed resistor. The thermistor's resistance is $4.7\ \text{k}\Omega$ at $20\ ^\circ\text{C}$ and $1.1\ \text{k}\Omega$ at $60\ ^\circ\text{C}$.
+
+      **(a)** Calculate $V_{\text{out}}$ at $20\ ^\circ\text{C}$ and at $60\ ^\circ\text{C}$. [3]
+
+      **(b)** The alarm sounds when $V_{\text{out}}$ reaches $4.5\ \text{V}$. Determine the thermistor resistance at which this happens. [1]
+
+      **(c)** Explain how to modify the circuit so the alarm triggers at a lower temperature. [2]
+
+      **(d)** At $20\ ^\circ\text{C}$ a voltmeter of resistance $10\ \text{k}\Omega$ is connected across $R$. Determine its reading and explain why it differs from (a). [3]
+    answer: |
+      **(a)** $2.9\ \text{V}$ at $20\ ^\circ\text{C}$; $6.0\ \text{V}$ at $60\ ^\circ\text{C}$
+
+      **(b)** $2.2\ \text{k}\Omega$
+
+      **(c)** Increase the fixed resistance (e.g. replace with a larger or variable resistor).
+
+      **(d)** $2.5\ \text{V}$; the voltmeter in parallel lowers the resistance of that section, so it takes a smaller share of the emf.
+    explanation: |
+      **(a)** $V_{\text{out}} = 9.0 \times \dfrac{R}{R + R_T}$.
+      At $20\ ^\circ\text{C}$: $9.0 \times \dfrac{2.2}{6.9} = 2.87\ \text{V}$. At $60\ ^\circ\text{C}$: $9.0 \times \dfrac{2.2}{3.3} = 6.0\ \text{V}$.
+
+      **(b)** $V_{\text{out}} = 4.5\ \text{V}$ is half the supply, so $R_T = R = 2.2\ \text{k}\Omega$.
+
+      **(c)** The thermistor's resistance falls as it warms (NTC). With a larger fixed resistor, half the supply is reached when $R_T$ is still large, i.e. at a lower temperature.
+
+      **(d)** Parallel combination: $\left(\dfrac{1}{2.2} + \dfrac{1}{10}\right)^{-1} = 1.80\ \text{k}\Omega$.
+      $$V = 9.0 \times \frac{1.80}{1.80 + 4.7} = 2.5\ \text{V}.$$
+      A real voltmeter draws current; the combined resistance is lower, so it receives a smaller fraction of the 9.0 V. An ideal voltmeter has infinite resistance.
+
+      **Common mistake:** taking the output across the wrong component. Read the question: here $V_{\text{out}}$ *rises* with temperature because it is across the fixed resistor.
+
+  - id: phy-ab-more-030
+    topic: phy-b
+    syllabus: "B.5"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      A student connects a battery to a variable resistor and records the terminal potential difference $V$ for different currents $I$.
+
+      | $I$ / A | 0.20 | 0.40 | 0.60 | 0.80 | 1.00 |
+      |---|---|---|---|---|---|
+      | $V$ / V | 5.63 | 5.23 | 4.87 | 4.47 | 4.11 |
+
+      **(a)** State the equation relating $V$, $I$, the emf $\varepsilon$ and internal resistance $r$. [1]
+
+      **(b)** Determine $\varepsilon$ and $r$ from the data. [4]
+
+      **(c)** Calculate the maximum current the battery can deliver. [1]
+
+      **(d)** Show that the maximum power delivered to the external resistor is about $4.7\ \text{W}$, given that this occurs when the external resistance equals $r$. [2]
+
+      **(e)** Calculate the energy dissipated inside the battery in $10.0$ minutes when $I = 0.80\ \text{A}$. [2]
+    answer: |
+      **(a)** $V = \varepsilon - Ir$
+
+      **(b)** $\varepsilon = 6.0\ \text{V}$; $r = 1.9\ \Omega$
+
+      **(c)** $3.2\ \text{A}$
+
+      **(d)** $P = \varepsilon^2/4r = 4.7\ \text{W}$
+
+      **(e)** $730\ \text{J}$
+    explanation: |
+      **(a)** $\varepsilon = I(R + r)$ and $V = IR$, so $V = \varepsilon - Ir$.
+
+      **(b)** A graph of $V$ against $I$ is a straight line with gradient $-r$ and intercept $\varepsilon$. Using the end points of the best-fit line:
+      $$\text{gradient} = \frac{4.11 - 5.63}{1.00 - 0.20} = -1.90\ \Omega \;\Rightarrow\; r = 1.9\ \Omega.$$
+      Intercept: $\varepsilon = 5.63 + 0.20 \times 1.90 = 6.0\ \text{V}$. (A least-squares fit gives gradient $-1.90$ and intercept $6.00\ \text{V}$.)
+
+      **(c)** Short circuit ($R = 0$): $I = \varepsilon/r = 6.0/1.9 = 3.2\ \text{A}$.
+
+      **(d)** With $R = r$: $I = \dfrac{\varepsilon}{2r}$ and $P = I^2 R = \dfrac{\varepsilon^2}{4r} = \dfrac{36}{7.6} = 4.7\ \text{W}$.
+
+      **(e)** $E = I^2 r t = 0.80^2 \times 1.9 \times 600 = 730\ \text{J}$.
+
+      **Common mistake:** reading $\varepsilon$ as the first value in the table (5.63 V). The emf is the terminal pd when $I = 0$, found by extrapolating.
+
+  - id: phy-ab-more-031
+    topic: phy-b
+    syllabus: "B.5"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A nichrome wire has length $1.50\ \text{m}$ and diameter $0.32\ \text{mm}$. The resistivity of nichrome is $1.10 \times 10^{-6}\ \Omega\,\text{m}$.
+
+      **(a)** Show that the resistance of the wire is about $21\ \Omega$. [2]
+
+      **(b)** The wire is connected to a $12.0\ \text{V}$ supply of negligible internal resistance. Calculate the power dissipated. [1]
+
+      **(c)** The wire is cut into two equal halves, which are connected in parallel across the same supply. Determine the new total resistance and the power dissipated. [3]
+
+      **(d)** A different piece of the same wire is stretched uniformly to twice its original length, keeping its volume constant. Determine the factor by which its resistance changes. [2]
+    answer: |
+      **(a)** $20.5\ \Omega$
+
+      **(b)** $7.0\ \text{W}$
+
+      **(c)** $5.1\ \Omega$; $28\ \text{W}$
+
+      **(d)** Increases by a factor of 4.
+    explanation: |
+      **(a)** $A = \pi r^2 = \pi(0.16\times10^{-3})^2 = 8.04\times10^{-8}\ \text{m}^2$.
+      $$R = \frac{\rho L}{A} = \frac{1.10\times10^{-6} \times 1.50}{8.04\times10^{-8}} = 20.5\ \Omega \approx 21\ \Omega.$$
+
+      **(b)** $P = V^2/R = 144/20.5 = 7.0\ \text{W}$.
+
+      **(c)** Each half has resistance $10.26\ \Omega$; two in parallel give $10.26/2 = 5.13\ \Omega$ (one quarter of the original).
+      $P = 144/5.13 = 28\ \text{W}$ — four times as much.
+
+      **(d)** Constant volume: doubling $L$ halves $A$. $R = \rho L/A$ becomes $\rho(2L)/(A/2) = 4R$.
+
+      **Common mistake:** using the diameter as the radius in $A = \pi r^2$, which gives a resistance four times too small.
+
+  - id: phy-ab-more-032
+    topic: phy-b
+    syllabus: "B.5 · A.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 11
+    question: |
+      An electric car of mass $1800\ \text{kg}$ has a $400\ \text{V}$ battery storing $60\ \text{kWh}$. On a level road at a constant $25\ \text{m s}^{-1}$, the total resistive force on the car is $520\ \text{N}$. The motor and drivetrain are 88 % efficient.
+
+      **(a)** Calculate the power delivered to the wheels. [1]
+
+      **(b)** Determine the current drawn from the battery. [2]
+
+      **(c)** Estimate the range of the car at this speed. [3]
+
+      **(d)** When the car brakes from $25\ \text{m s}^{-1}$ to rest, regenerative braking returns 60 % of its kinetic energy to the battery. Calculate the energy returned, in kWh. [2]
+
+      **(e)** The battery has a specific energy of $0.15\ \text{kWh kg}^{-1}$ and petrol has a specific energy of $46\ \text{MJ kg}^{-1}$. Calculate the mass of the battery and the mass of petrol storing the same energy, and comment. [3]
+    answer: |
+      **(a)** $13\ \text{kW}$
+
+      **(b)** $37\ \text{A}$
+
+      **(c)** $\approx 370\ \text{km}$
+
+      **(d)** $0.094\ \text{kWh}$
+
+      **(e)** Battery $400\ \text{kg}$; petrol $4.7\ \text{kg}$; batteries have far lower energy density (although electric motors are much more efficient than petrol engines).
+    explanation: |
+      **(a)** $P = Fv = 520 \times 25 = 1.3\times10^4\ \text{W}$.
+
+      **(b)** Battery output $= \dfrac{13\,000}{0.88} = 1.48\times10^4\ \text{W}$; $I = \dfrac{P}{V} = \dfrac{14\,770}{400} = 37\ \text{A}$.
+
+      **(c)** Stored energy $= 60 \times 3.6\times10^6 = 2.16\times10^8\ \text{J}$.
+      Time $= \dfrac{2.16\times10^8}{1.477\times10^4} = 1.46\times10^4\ \text{s}$; distance $= 25 \times 1.46\times10^4 = 3.66\times10^5\ \text{m} \approx 370\ \text{km}$.
+
+      **(d)** $E_k = \tfrac12(1800)(25)^2 = 5.63\times10^5\ \text{J}$; returned $= 0.60 \times 5.63\times10^5 = 3.38\times10^5\ \text{J} = \dfrac{3.38\times10^5}{3.6\times10^6} = 0.094\ \text{kWh}$.
+
+      **(e)** Battery mass $= 60/0.15 = 400\ \text{kg}$. Petrol: $\dfrac{2.16\times10^8}{46\times10^6} = 4.7\ \text{kg}$. Petrol stores about 85 times more energy per kilogram, although a petrol engine wastes roughly two-thirds of it, so the practical gap is smaller.
+
+      **Common mistake:** forgetting that $1\ \text{kWh} = 3.6\times10^6\ \text{J}$.

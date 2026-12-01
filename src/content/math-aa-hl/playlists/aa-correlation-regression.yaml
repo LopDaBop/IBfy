@@ -1,0 +1,280 @@
+id: aa-correlation-regression
+title: Correlation & Regression
+topic: aa-t4
+order: 4
+syllabus: "SL 4.4 · SL 4.10"
+level: SL
+description: >-
+  When two variables move together. Scatter diagrams, Pearson's r, the line of best fit through the mean point,
+  and the two regression lines, y on x and x on y, with honest advice on when a prediction can be trusted.
+tracks:
+  - id: aa-correlation-regression-01
+    title: "Scatter Plots and the Story of Two Variables"
+    description: "Bivariate data, reading a scatter diagram, and describing correlation by direction, strength and form."
+    style: podcast
+  - id: aa-correlation-regression-02
+    title: "Pearson's r: How Straight Is the Cloud?"
+    description: "What the correlation coefficient measures, what its sign and size mean, and what it cannot tell you."
+    style: podcast
+  - id: aa-correlation-regression-03
+    title: "The Line of Best Fit and the Mean Point"
+    description: "Drawing a line by eye through the mean point and finding its equation from two points."
+    style: podcast
+  - id: aa-correlation-regression-04
+    title: "y on x: Regression Lines for Prediction"
+    description: "The least-squares line on the GDC, interpreting gradient and intercept, and making predictions."
+    style: podcast
+  - id: aa-correlation-regression-05
+    title: "x on y: Predicting Backwards with a Different Line"
+    description: "Why you cannot just rearrange y on x, and how to choose the right regression line every time."
+    style: podcast
+  - id: aa-correlation-regression-06
+    title: "Interpolation, Extrapolation and 'Correlation Is Not Causation'"
+    description: "When predictions are reliable, why going outside the data is risky, and hidden third variables."
+    style: podcast
+  - id: aa-correlation-regression-07
+    title: "Exam Strategy: Regression on the GDC Without Panic"
+    description: "Entering lists, reading a, b and r correctly, and writing answers with the accuracy examiners expect."
+    style: podcast
+questions:
+  - id: aa-correlation-regression-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Describe the correlation indicated by each value of Pearson's product-moment correlation coefficient.
+
+      **(a)** $r = -0.95$ **(b)** $r = 0.12$ **(c)** $r = 0.68$
+    answer: |
+      **(a)** Strong negative **(b)** Very weak positive (essentially no linear correlation) **(c)** Moderate positive
+    explanation: |
+      The sign gives the **direction** and the size $|r|$ gives the **strength** of the *linear* relationship.
+
+      **(a)** $r = -0.95$: close to $-1$, so a **strong negative** linear correlation: as one variable increases the other tends to decrease, and the points lie close to a straight line.
+
+      **(b)** $r = 0.12$: close to 0, so a **very weak positive** correlation; practically no linear relationship.
+
+      **(c)** $r = 0.68$: a **moderate positive** correlation.
+
+      Rough guide: $|r| \ge 0.75$ strong, $0.5 \le |r| < 0.75$ moderate, $0.25 \le |r| < 0.5$ weak, below $0.25$ very weak.
+
+      **Common mistake:** saying $r = 0.12$ means "no relationship at all". It means no *linear* relationship; the variables could still be related by a curve.
+  - id: aa-correlation-regression-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      For a sample of trees aged between 5 and 30 years, the regression line of trunk diameter $y$ cm on age $x$ years is
+      $$y = 1.6x + 4.2.$$
+
+      **(a)** Use the regression line to estimate the diameter of a tree aged 20 years.
+
+      **(b)** Interpret the value $1.6$ in this context.
+
+      **(c)** Explain why the line should not be used to estimate the diameter of a tree aged 60 years.
+    answer: |
+      **(a)** $36.2$ cm **(b)** Each extra year of age is associated with an increase of about $1.6$ cm in diameter. **(c)** 60 is outside the data range (extrapolation).
+    explanation: |
+      **(a)** $y = 1.6(20) + 4.2 = 32 + 4.2 = 36.2$ cm. Since 20 is within the range of the data (5 to 30 years), this is interpolation and is reasonable.
+
+      **(b)** The gradient is the change in $y$ per unit change in $x$: on average, the trunk diameter increases by **1.6 cm for each additional year** of age.
+
+      **(c)** The data only covers trees aged 5 to 30 years. Estimating at 60 years is **extrapolation**: we have no evidence that the linear pattern continues (trees' growth may slow down as they age).
+
+      **Common mistake:** interpreting the gradient without units or context ("$y$ goes up by 1.6"). Say what increases, by how much and per what.
+  - id: aa-correlation-regression-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      For a set of bivariate data, $\bar{x} = 6$ and $\bar{y} = 42$. A line of best fit is drawn by eye through the mean point and through the point $(2,\ 30)$.
+
+      **(a)** Write down the coordinates of the mean point.
+
+      **(b)** Find the equation of the line of best fit in the form $y = mx + c$.
+
+      **(c)** Use your line to estimate $y$ when $x = 9$, given that the $x$-values in the data range from 1 to 12.
+    answer: |
+      **(a)** $(6,\ 42)$ **(b)** $y = 3x + 24$ **(c)** 51
+    explanation: |
+      **(a)** The mean point is $(\bar{x}, \bar{y}) = (6, 42)$. Every line of best fit should pass through it.
+
+      **(b)** Gradient through $(2, 30)$ and $(6, 42)$:
+      $$m = \frac{42 - 30}{6 - 2} = \frac{12}{4} = 3.$$
+      Then $42 = 3(6) + c$, so $c = 24$, giving $y = 3x + 24$.
+
+      **(c)** $y = 3(9) + 24 = 51$. Since 9 lies inside the range 1 to 12, this is a reasonable interpolation.
+
+      **Common mistake:** forgetting that the line must pass through the mean point and instead drawing it through the first and last data points.
+  - id: aa-correlation-regression-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A kiosk records the maximum temperature, $x$ °C, and the number of ice creams sold, $y$, on eight days.
+
+      | $x$ | 14 | 17 | 19 | 21 | 23 | 25 | 28 | 30 |
+      |---|---|---|---|---|---|---|---|---|
+      | $y$ | 52 | 61 | 70 | 74 | 85 | 88 | 101 | 109 |
+
+      **(a)** Find the value of Pearson's product-moment correlation coefficient, $r$.
+
+      **(b)** Find the equation of the regression line of $y$ on $x$.
+
+      **(c)** Use your equation to estimate the number of ice creams sold on a day when the maximum temperature is 26 °C.
+
+      **(d)** Explain why your estimate in (c) is likely to be reliable.
+    answer: |
+      **(a)** $r = 0.997$ (3 s.f.) **(b)** $y = 3.55x + 1.40$ **(c)** 94 ice creams **(d)** $r$ is very close to 1 and 26 °C is within the data range.
+    explanation: |
+      **GDC:** enter $x$ in L1 and $y$ in L2, then run **LinReg (ax+b)** (with diagnostics on, so $r$ is shown).
+
+      **(a)** $r = 0.99695\ldots \approx 0.997$: a very strong positive linear correlation.
+
+      **(b)** The GDC gives $a = 3.5524\ldots$ and $b = 1.4039\ldots$, so
+      $$y = 3.55x + 1.40 \quad (\text{3 s.f.}).$$
+
+      **(c)** $y = 3.5524(26) + 1.4039 \approx 93.8$, so about **94** ice creams.
+
+      **(d)** The correlation is very strong, and 26 °C lies inside the range of the observed temperatures (14 to 30 °C), so this is interpolation.
+
+      **Common mistake:** using the rounded coefficients too early, or giving a non-integer number of ice creams in the final answer without comment. Keep full GDC values until the end.
+  - id: aa-correlation-regression-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      The foot length, $x$ cm, and height, $y$ cm, of seven adults are recorded.
+
+      | $x$ | 22.5 | 24.0 | 25.1 | 26.3 | 27.0 | 28.4 | 29.2 |
+      |---|---|---|---|---|---|---|---|
+      | $y$ | 158 | 166 | 170 | 175 | 180 | 186 | 189 |
+
+      **(a)** Find the value of $r$.
+
+      **(b)** Find the equation of the regression line of $x$ on $y$.
+
+      **(c)** Hence estimate the foot length of an adult whose height is 172 cm.
+
+      **(d)** Explain why the regression line of $x$ on $y$ is used in (c), rather than the regression line of $y$ on $x$.
+    answer: |
+      **(a)** $r = 0.998$ (3 s.f.) **(b)** $x = 0.215y - 11.5$ **(c)** $25.5$ cm **(d)** We are estimating $x$ from a known value of $y$.
+    explanation: |
+      **GDC:** to get $x$ on $y$, put the **heights** in L1 and the **foot lengths** in L2 and run **LinReg (ax+b)** with Xlist L1, Ylist L2. The output "$y = ax + b$" then means foot length $= a \times$ height $+ b$.
+
+      **(a)** $r = 0.99826\ldots \approx 0.998$.
+
+      **(b)** $a = 0.21479\ldots$, $b = -11.4866\ldots$, so
+      $$x = 0.215y - 11.5 \quad (\text{3 s.f.}).$$
+
+      **(c)** $x = 0.21479(172) - 11.4866 \approx 25.5$ cm.
+
+      **(d)** The $x$-on-$y$ line minimises the errors in the $x$-direction, so it is the best line for predicting $x$ when $y$ is known. Rearranging the $y$-on-$x$ line gives a different line, which is only the same when $|r| = 1$.
+
+      **Common mistake:** rearranging $y = 4.64x + 53.9$ to make $x$ the subject. That gives $x \approx 25.5$ here too only because $r$ is so close to 1; with weaker correlation the two lines can give very different estimates.
+  - id: aa-correlation-regression-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 11
+    question: |
+      Ten students recorded the number of hours, $x$, they spent revising for a test, and their score, $y$, out of 100.
+
+      | $x$ | 2 | 4 | 5 | 6 | 8 | 9 | 11 | 12 | 14 | 15 |
+      |---|---|---|---|---|---|---|---|---|---|---|
+      | $y$ | 41 | 48 | 50 | 57 | 60 | 66 | 70 | 71 | 80 | 83 |
+
+      **(a)** Find **(i)** the mean point $(\bar{x}, \bar{y})$; **(ii)** the value of $r$.
+
+      **(b)** Describe the correlation between revision time and score.
+
+      **(c)** Find the equation of the regression line of $y$ on $x$.
+
+      **(d)** Interpret, in context, **(i)** the gradient; **(ii)** the $y$-intercept of this line.
+
+      **(e)** Use the line to estimate the score of a student who revises for 10 hours.
+
+      **(f)** A student says: "If I revise for 25 hours, the line predicts I will score over 100." Comment on this statement.
+
+      **(g)** Another student scored 70. Use an appropriate regression line to estimate the number of hours this student revised.
+    answer: |
+      **(a)(i)** $(8.6,\ 62.6)$ **(ii)** $r = 0.994$ (3 s.f.)
+
+      **(b)** Very strong positive linear correlation
+
+      **(c)** $y = 3.15x + 35.5$
+
+      **(d)(i)** Each extra hour of revision is associated with about 3.15 more marks. **(ii)** A student who does no revision would be expected to score about 35.5.
+
+      **(e)** $67.0$
+
+      **(f)** Extrapolation (25 is outside 2–15) and scores cannot exceed 100, so the prediction is unreliable.
+
+      **(g)** $x = 0.314y - 11.0$, giving about $10.9$ hours.
+    explanation: |
+      **GDC:** L1 $= x$, L2 $= y$; **2-Var Stats** for the means and **LinReg (ax+b)** for the line and $r$.
+
+      **(a)(i)** $\bar{x} = \dfrac{86}{10} = 8.6$, $\bar{y} = \dfrac{626}{10} = 62.6$.
+
+      **(ii)** $r = 0.99432\ldots \approx 0.994$.
+
+      **(b)** $r$ is positive and very close to 1: a **very strong positive** linear correlation. Students who revised longer tended to score higher.
+
+      **(c)** $a = 3.15197\ldots$, $b = 35.4930\ldots$:
+      $$y = 3.15x + 35.5.$$
+      (Check: it passes through the mean point, $3.152(8.6) + 35.49 \approx 62.6$.)
+
+      **(d)(i)** For every additional hour of revision, the score increases by about 3.15 marks on average.
+
+      **(ii)** The intercept estimates the score of a student who did **no** revision: about 35.5 marks. (This is just outside the data range of 2 to 15 hours, so treat it with some caution.)
+
+      **(e)** $y = 3.15197(10) + 35.4930 \approx 67.0$.
+
+      **(f)** $y = 3.152(25) + 35.49 \approx 114$, which is impossible for a test out of 100. The value 25 hours lies far outside the observed range (2 to 15 hours), so this is **extrapolation**: there is no evidence that the linear trend continues, and scores are capped at 100.
+
+      **(g)** We know $y$ and want $x$, so use the regression line of **$x$ on $y$**. With L2 as the Xlist and L1 as the Ylist, **LinReg** gives
+      $$x = 0.31367y - 11.0357.$$
+      For $y = 70$: $x = 0.31367(70) - 11.0357 \approx 10.9$ hours.
+
+      **Common mistake:** in (g), substituting $y = 70$ into the $y$-on-$x$ line and solving for $x$ (which gives $10.95$ here). The syllabus (SL 4.10) expects the $x$-on-$y$ line for this; using the wrong line loses the method marks even when the numbers are close.
+  - id: aa-correlation-regression-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      For a set of bivariate data, the regression line of $y$ on $x$ is $y = 0.5x + 4$ and the regression line of $x$ on $y$ is $x = 1.2y - 3$.
+
+      **(a)** Find the coordinates of the mean point $(\bar{x}, \bar{y})$.
+
+      **(b)** Estimate **(i)** the value of $y$ when $x = 6$; **(ii)** the value of $x$ when $y = 8$.
+
+      The gradients of the two regression lines can be written as
+      $$y \text{ on } x: \ \ r\frac{\sigma_y}{\sigma_x}, \qquad x \text{ on } y: \ \ r\frac{\sigma_x}{\sigma_y}$$
+      where $r$ is Pearson's correlation coefficient and $\sigma_x, \sigma_y$ are the standard deviations.
+
+      **(c)** Show that the product of the two gradients is $r^2$.
+
+      **(d)** Hence find the value of $r$, justifying its sign.
+    answer: |
+      **(a)** $(4.5,\ 6.25)$ **(b)(i)** 7 **(ii)** 6.6 **(c)** shown **(d)** $r = \sqrt{0.6} \approx 0.775$
+    explanation: |
+      **(a)** Both regression lines pass through the mean point, so solve them simultaneously. Substitute $y = 0.5x + 4$ into $x = 1.2y - 3$:
+      $$x = 1.2(0.5x + 4) - 3 = 0.6x + 4.8 - 3 = 0.6x + 1.8 \;\Rightarrow\; 0.4x = 1.8 \;\Rightarrow\; x = 4.5.$$
+      Then $y = 0.5(4.5) + 4 = 6.25$. The mean point is $(4.5,\ 6.25)$.
+
+      **(b)(i)** To estimate $y$ from $x$, use $y$ on $x$: $y = 0.5(6) + 4 = 7$.
+
+      **(ii)** To estimate $x$ from $y$, use $x$ on $y$: $x = 1.2(8) - 3 = 6.6$.
+
+      **(c)** $$r\frac{\sigma_y}{\sigma_x} \times r\frac{\sigma_x}{\sigma_y} = r^2 \cdot \frac{\sigma_y \sigma_x}{\sigma_x \sigma_y} = r^2.$$
+
+      **(d)** $r^2 = 0.5 \times 1.2 = 0.6$, so $r = \pm\sqrt{0.6}$. Both gradients are positive (and standard deviations are positive), so $r > 0$:
+      $$r = \sqrt{0.6} \approx 0.775.$$
+
+      **Common mistake:** in (b)(ii), rearranging the $y$-on-$x$ line: $8 = 0.5x + 4$ gives $x = 8$, a different (and less appropriate) estimate. The two lines only coincide when $r = \pm 1$, which also matches $r^2 = 1$ in part (c).

@@ -1,0 +1,218 @@
+id: phy-b1-heat-transfer
+title: Conduction, Convection & Radiation
+topic: phy-b
+order: 2
+syllabus: "B.1"
+level: SL
+description: >-
+  Three routes for thermal energy, from a hot pan handle to the light of distant stars.
+  Thermal conductivity, black bodies, Stefan–Boltzmann and Wien, all in one playlist.
+tracks:
+  - id: phy-b1-heat-transfer-01
+    title: Three Ways Heat Travels
+    description: "Conduction, convection and radiation explained with particles, pans and campfires."
+    style: podcast
+  - id: phy-b1-heat-transfer-02
+    title: "Conduction by the Numbers: Thermal Conductivity"
+    description: "The rate equation k A delta T over delta x, insulation, and why metal feels colder than wood."
+    style: podcast
+  - id: phy-b1-heat-transfer-03
+    title: Black Bodies and the Stefan–Boltzmann Law
+    description: "Why every object glows, perfect emitters, and luminosity equals sigma A T to the fourth."
+    style: podcast
+  - id: phy-b1-heat-transfer-04
+    title: "Wien's Law: Reading a Star's Colour"
+    description: "Peak wavelength times temperature is constant, so the colour of a star is a thermometer."
+    style: podcast
+  - id: phy-b1-heat-transfer-05
+    title: Luminosity, Brightness and Stellar Detective Work
+    description: "Apparent brightness b equals L over four pi d squared, and chaining the laws to find a star's radius."
+    style: podcast
+questions:
+  - id: phy-b1-heat-transfer-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A star has a surface temperature of $5800\ \text{K}$. What is the wavelength at which its emitted intensity is a maximum?
+
+      **A.** $5.0 \times 10^{-7}\ \text{m}$
+
+      **B.** $2.0 \times 10^{-6}\ \text{m}$
+
+      **C.** $1.7 \times 10^{-7}\ \text{m}$
+
+      **D.** $5.0 \times 10^{-4}\ \text{m}$
+    answer: |
+      **A**
+    explanation: |
+      Wien's displacement law: $\lambda_{\max} T = 2.9 \times 10^{-3}\ \text{m K}$, so
+      $$\lambda_{\max} = \frac{2.9 \times 10^{-3}}{5800} = 5.0 \times 10^{-7}\ \text{m} = 500\ \text{nm}.$$
+      This is in the visible region, which is why sunlight (a star of about this temperature) peaks in the visible.
+  - id: phy-b1-heat-transfer-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which methods of thermal energy transfer **cannot** take place through a vacuum?
+
+      **A.** Conduction only
+
+      **B.** Convection only
+
+      **C.** Conduction and convection
+
+      **D.** Radiation only
+    answer: |
+      **C**
+    explanation: |
+      Conduction needs particles to pass energy on through collisions (and free electrons in metals), and convection needs a fluid to move. A vacuum has no particles, so neither can occur. Radiation is electromagnetic waves, which travel through a vacuum, which is how the Sun's energy reaches Earth.
+  - id: phy-b1-heat-transfer-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A single-glazed window has area $1.2\ \text{m}^2$ and thickness $4.0\ \text{mm}$. The thermal conductivity of the glass is $0.80\ \text{W m}^{-1}\ \text{K}^{-1}$. The inner surface of the glass is at $18\ ^\circ\text{C}$ and the outer surface is at $6.0\ ^\circ\text{C}$.
+
+      **(a)** Calculate the rate of thermal energy transfer through the glass. [2]
+
+      **(b)** Calculate the energy conducted through the window in one hour. [1]
+
+      **(c)** The window is replaced by double glazing: two panes separated by a layer of trapped air. Explain why this reduces the rate of energy transfer. [2]
+    answer: |
+      **(a)** $2.9 \times 10^{3}\ \text{W}$
+
+      **(b)** $1.0 \times 10^{7}\ \text{J}$
+
+      **(c)** Air has a much lower thermal conductivity than glass and is trapped, so convection is limited; the rate is greatly reduced.
+    explanation: |
+      **(a)** Use $\dfrac{\Delta Q}{\Delta t} = kA\dfrac{\Delta T}{\Delta x}$ with $\Delta x = 4.0 \times 10^{-3}\ \text{m}$ and $\Delta T = 12\ \text{K}$:
+      $$\frac{\Delta Q}{\Delta t} = 0.80 \times 1.2 \times \frac{12}{4.0 \times 10^{-3}} = 2880\ \text{W} \approx 2.9 \times 10^{3}\ \text{W}.$$
+
+      **(b)** $Q = 2880 \times 3600 = 1.04 \times 10^{7}\ \text{J}$.
+
+      **(c)** Air is a poor conductor (its thermal conductivity is roughly 30 times smaller than glass), and because the air layer is thin and sealed, large convection currents cannot form. The air layer adds a large resistance to conduction, so the rate of transfer for the same overall temperature difference falls a lot.
+      **Common mistake:** using the thickness in millimetres. $\Delta x$ must be in metres, otherwise the answer is 1000 times too small.
+  - id: phy-b1-heat-transfer-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Star X has twice the surface temperature of star Y and half its radius. Both behave as black bodies. What is $\dfrac{L_X}{L_Y}$?
+
+      **A.** $2$
+
+      **B.** $4$
+
+      **C.** $8$
+
+      **D.** $16$
+    answer: |
+      **B**
+    explanation: |
+      $L = \sigma A T^4 = \sigma (4\pi R^2) T^4$, so $L \propto R^2T^4$:
+      $$\frac{L_X}{L_Y} = \left(\frac{1}{2}\right)^2 \times 2^4 = \frac{1}{4} \times 16 = 4.$$
+      **Common mistake:** forgetting that area depends on radius *squared*, which gives 8.
+  - id: phy-b1-heat-transfer-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      The Sun can be modelled as a black body of radius $6.96 \times 10^{8}\ \text{m}$ and surface temperature $5800\ \text{K}$. The Earth–Sun distance is $1.50 \times 10^{11}\ \text{m}$.
+
+      **(a)** Show that the luminosity of the Sun is about $4 \times 10^{26}\ \text{W}$. [2]
+
+      **(b)** Calculate the intensity of solar radiation at the distance of the Earth. [2]
+
+      **(c)** State one reason why the intensity at the Earth's surface is less than your answer to (b). [1]
+    answer: |
+      **(a)** $L = 3.9 \times 10^{26}\ \text{W}$
+
+      **(b)** $1.4 \times 10^{3}\ \text{W m}^{-2}$
+
+      **(c)** Some radiation is reflected or absorbed/scattered by the atmosphere (also the Sun is not overhead, so the surface is inclined).
+    explanation: |
+      **(a)**
+      $$L = \sigma \, 4\pi R^2 \, T^4 = 5.67 \times 10^{-8} \times 4\pi (6.96 \times 10^{8})^2 \times 5800^4 = 3.9 \times 10^{26}\ \text{W}.$$
+
+      **(b)** The power spreads over a sphere of radius $d$:
+      $$b = \frac{L}{4\pi d^2} = \frac{3.9 \times 10^{26}}{4\pi (1.50 \times 10^{11})^2} = 1.4 \times 10^{3}\ \text{W m}^{-2}.$$
+      (This is close to the measured solar constant, about $1.36 \times 10^{3}\ \text{W m}^{-2}$.)
+
+      **(c)** Part of the incoming radiation is reflected by clouds and the atmosphere, and part is absorbed or scattered by gases in the atmosphere before reaching the ground.
+      **Common mistake:** using the radius of the Sun instead of the Earth–Sun distance in $b = L/4\pi d^2$.
+  - id: phy-b1-heat-transfer-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Astronomers observe a star whose spectrum peaks at a wavelength of $290\ \text{nm}$. Its apparent brightness at Earth is $1.2 \times 10^{-8}\ \text{W m}^{-2}$ and its distance from Earth is $2.5 \times 10^{17}\ \text{m}$.
+
+      The Sun has luminosity $3.83 \times 10^{26}\ \text{W}$ and radius $6.96 \times 10^{8}\ \text{m}$.
+
+      **(a)** Determine the surface temperature of the star. [1]
+
+      **(b)** Calculate the luminosity of the star in terms of the Sun's luminosity. [3]
+
+      **(c)** Determine the radius of the star in terms of the Sun's radius. [3]
+
+      **(d)** State one assumption made in (c). [1]
+    answer: |
+      **(a)** $1.0 \times 10^{4}\ \text{K}$
+
+      **(b)** $L = 9.4 \times 10^{27}\ \text{W} \approx 25\ L_\odot$
+
+      **(c)** $R = 1.2 \times 10^{9}\ \text{m} \approx 1.7\ R_\odot$
+
+      **(d)** The star radiates as a black body (or: no radiation is absorbed between the star and Earth).
+    explanation: |
+      **(a)** $T = \dfrac{2.9 \times 10^{-3}}{290 \times 10^{-9}} = 1.0 \times 10^{4}\ \text{K}$.
+
+      **(b)** Rearrange $b = \dfrac{L}{4\pi d^2}$:
+      $$L = 4\pi d^2 b = 4\pi (2.5 \times 10^{17})^2 \times 1.2 \times 10^{-8} = 9.4 \times 10^{27}\ \text{W}.$$
+      $$\frac{L}{L_\odot} = \frac{9.4 \times 10^{27}}{3.83 \times 10^{26}} \approx 25.$$
+
+      **(c)** From $L = \sigma 4\pi R^2 T^4$:
+      $$R = \sqrt{\frac{L}{4\pi\sigma T^4}} = \sqrt{\frac{9.4 \times 10^{27}}{4\pi \times 5.67 \times 10^{-8} \times (1.0 \times 10^{4})^4}} = 1.15 \times 10^{9}\ \text{m},$$
+      which is $\dfrac{1.15 \times 10^{9}}{6.96 \times 10^{8}} \approx 1.7$ solar radii.
+
+      **(d)** The star is treated as a perfect black body, so Wien's law and Stefan–Boltzmann apply exactly; also that no light is absorbed by interstellar dust (which would make $b$, and hence $L$, too small).
+      **Common mistake:** leaving the wavelength in nanometres in Wien's law, or forgetting to raise $10^4$ to the fourth power.
+  - id: phy-b1-heat-transfer-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A house wall of area $10\ \text{m}^2$ consists of a layer of brick of thickness $0.10\ \text{m}$ (thermal conductivity $0.70\ \text{W m}^{-1}\ \text{K}^{-1}$) and a layer of insulating foam of thickness $0.050\ \text{m}$ (thermal conductivity $0.040\ \text{W m}^{-1}\ \text{K}^{-1}$). The inside surface is at $20\ ^\circ\text{C}$ and the outside surface at $0\ ^\circ\text{C}$. The temperatures are steady.
+
+      **(a)** Explain why the rate of energy transfer through the brick equals the rate through the foam. [1]
+
+      **(b)** Show that the rate of energy transfer through the wall is about $140\ \text{W}$. [4]
+
+      **(c)** Determine the temperature at the boundary between the brick and the foam, given that the brick is on the inside. [2]
+    answer: |
+      **(a)** In the steady state no energy accumulates at the boundary, so energy in per second equals energy out per second.
+
+      **(b)** $P = 144\ \text{W}$
+
+      **(c)** $18\ ^\circ\text{C}$
+    explanation: |
+      **(a)** The temperatures are not changing, so the internal energy of each layer is constant. All energy that enters the brick per second must leave it and pass into the foam.
+
+      **(b)** For each layer $\Delta T = P\dfrac{\Delta x}{kA}$. Let the boundary temperature be $T_b$.
+      Brick: $20 - T_b = P \times \dfrac{0.10}{0.70 \times 10} = 0.0143P$.
+      Foam: $T_b - 0 = P \times \dfrac{0.050}{0.040 \times 10} = 0.125P$.
+      Adding the two equations eliminates $T_b$:
+      $$20 = (0.0143 + 0.125)P \Rightarrow P = \frac{20}{0.1393} = 144\ \text{W}.$$
+
+      **(c)** $T_b = 0.125 \times 144 = 18\ ^\circ\text{C}$ (equivalently $20 - 0.0143 \times 144 = 17.9\ ^\circ\text{C}$).
+
+      Almost all of the 20 K temperature drop happens across the thin foam layer, because its conductivity is so low. This is why a thin layer of insulation is so effective.
+      **Common mistake:** calculating the rate through each layer separately using the full 20 K difference and adding the results. The layers are in series, so the same power passes through both and the temperature difference is shared.

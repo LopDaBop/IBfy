@@ -1,0 +1,235 @@
+id: chem-transition-elements
+title: "Transition Elements, Complex Ions & Colour"
+topic: chem-s3
+order: 3
+syllabus: "S3.1 AHL"
+level: AHL
+description: >-
+  The d-block's superpowers: shape-shifting oxidation states, ligands clinging to metal ions,
+  and the d-orbital splitting that paints copper sulfate blue and leaves zinc salts white.
+tracks:
+  - id: chem-transition-elements-01
+    title: "What Makes a Metal 'Transition'? The Incomplete d-Sublevel"
+    description: "The IB definition, why scandium and zinc are edge cases, and why 4s electrons leave first."
+    style: podcast
+  - id: chem-transition-elements-02
+    title: "Shape-Shifters: Variable Oxidation States"
+    description: "Why 4s and 3d electrons are so close in energy that iron can be +2 or +3 and manganese can reach +7."
+    style: podcast
+  - id: chem-transition-elements-03
+    title: "Complex Ions: Ligands Holding On to Metals"
+    description: "Lewis bases, coordination bonds, coordination numbers and working out the charge on the central ion."
+    style: podcast
+  - id: chem-transition-elements-04
+    title: "Why Copper Sulfate Is Blue: d-Orbital Splitting"
+    description: "Ligands split the d-orbitals; electrons absorb visible light to jump the gap; we see the complementary colour."
+    style: podcast
+  - id: chem-transition-elements-05
+    title: "Turning the Dial: Metal, Oxidation State and Ligand"
+    description: "The three factors that change the splitting, and how to use the spectrochemical series in the data booklet."
+    style: podcast
+  - id: chem-transition-elements-06
+    title: "Catalysts and Magnets: The Other Superpowers"
+    description: "Heterogeneous and homogeneous catalysis, and paramagnetism from unpaired d electrons."
+    style: podcast
+  - id: chem-transition-elements-07
+    title: "Exam Strategy: Complexes, Colours and Configurations"
+    description: "Writing configurations of ions, deducing oxidation states in complexes, and full-mark colour explanations."
+    style: podcast
+questions:
+  - id: chem-transition-elements-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the electron configuration of the $\ce{Fe^3+}$ ion?
+
+      A. $[\ce{Ar}]\,3d^3\,4s^2$
+      B. $[\ce{Ar}]\,3d^5$
+      C. $[\ce{Ar}]\,3d^6$
+      D. $[\ce{Ar}]\,3d^4\,4s^1$
+    answer: |
+      B
+    explanation: |
+      Fe is $[\ce{Ar}]\,3d^6\,4s^2$. When transition metals form ions, the **4s electrons are removed first**, then 3d. Removing three electrons: two from 4s and one from 3d gives $[\ce{Ar}]\,3d^5$.
+
+      **Common mistake:** option A removes the 3d electrons first, because 4s was filled first. Filling order and removal order are different.
+  - id: chem-transition-elements-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which ion forms a colourless aqueous solution?
+
+      A. $\ce{Cu^2+}$
+      B. $\ce{Fe^2+}$
+      C. $\ce{Zn^2+}$
+      D. $\ce{Cr^3+}$
+    answer: |
+      C
+    explanation: |
+      $\ce{Zn^2+}$ is $[\ce{Ar}]\,3d^{10}$. With a full d sublevel, no electron can be promoted from the lower to the higher set of split d-orbitals, so no visible light is absorbed. The other ions have partially filled d sublevels ($\ce{Cu^2+}$ $3d^9$, $\ce{Fe^2+}$ $3d^6$, $\ce{Cr^3+}$ $3d^3$) and are coloured.
+  - id: chem-transition-elements-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What are the oxidation state of cobalt and the coordination number in the complex ion $\ce{[Co(NH3)4Cl2]+}$?
+
+      | | Oxidation state | Coordination number |
+      |---|---|---|
+      | A. | $+1$ | 6 |
+      | B. | $+3$ | 6 |
+      | C. | $+3$ | 4 |
+      | D. | $+1$ | 4 |
+    answer: |
+      B
+    explanation: |
+      Ligands: four $\ce{NH3}$ (neutral) and two $\ce{Cl-}$ (each $-1$). Overall charge $+1$:
+      $$x + 4(0) + 2(-1) = +1 \;\Rightarrow\; x = +3.$$
+      Coordination number = number of coordination bonds to the central ion = $4 + 2 = 6$.
+
+      **Common mistake:** counting only the four ammonia ligands, or treating the chloride ligands as neutral.
+  - id: chem-transition-elements-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** State the electron configurations of a zinc atom and a zinc ion, $\ce{Zn^2+}$. [1]
+
+      **(b)** Explain why zinc is not considered a transition element. [1]
+
+      **(c)** Scandium, $[\ce{Ar}]\,3d^1\,4s^2$, is classified as a transition element, yet its only common ion, $\ce{Sc^3+}$, forms colourless compounds. Explain both of these facts. [2]
+    answer: |
+      **(a)** Zn: $[\ce{Ar}]\,3d^{10}\,4s^2$; $\ce{Zn^2+}$: $[\ce{Ar}]\,3d^{10}$
+
+      **(b)** Neither the atom nor its (only) ion has an incomplete d sublevel.
+
+      **(c)** The Sc **atom** has an incomplete d sublevel ($3d^1$), which meets the definition; but $\ce{Sc^3+}$ is $[\ce{Ar}]$ with **no** d electrons, so no d–d electron transitions can occur and no visible light is absorbed.
+    explanation: |
+      A transition element has an incomplete d sublevel in the atom or in one of its common ions.
+
+      **(b)** Zinc's d sublevel is completely full ($3d^{10}$) in both the atom and $\ce{Zn^2+}$, so it does not fit the definition and does not show typical transition properties (it has one oxidation state, $+2$, and its compounds are white).
+
+      **(c)** Colour requires an electron to be promoted between split d orbitals. $\ce{Sc^3+}$ has $3d^0$: there is nothing to promote. Likewise, $\ce{Zn^2+}$ with $3d^{10}$ has no vacancy in the upper set.
+
+      **Common mistake:** writing $\ce{Zn^2+}$ as $[\ce{Ar}]\,3d^8\,4s^2$ (removing 3d electrons first).
+  - id: chem-transition-elements-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Aqueous copper(II) sulfate contains the complex ion $\ce{[Cu(H2O)6]^2+}$ and appears blue.
+
+      **(a)** Describe the bonding between the water molecules and the copper(II) ion. [1]
+
+      **(b)** Explain why the solution appears blue. [3]
+    answer: |
+      **(a)** Coordination (dative covalent) bonds: each water ligand donates a lone pair from its oxygen atom into an empty orbital of $\ce{Cu^2+}$.
+
+      **(b)** The ligands split the 3d orbitals into two sets of different energy. An electron absorbs a photon of visible light (in the orange-red region) whose energy matches the gap, and is promoted to the higher set. The remaining (transmitted) light is seen, which is the complementary colour, blue.
+    explanation: |
+      **(a)** Water acts as a **Lewis base** (electron-pair donor); $\ce{Cu^2+}$ acts as a Lewis acid (electron-pair acceptor).
+
+      **(b)** Three marking points:
+      1. **Splitting**: in an isolated ion the five d orbitals have equal energy; approaching ligand lone pairs repel some d orbitals more than others, so they split into lower and higher sets.
+      2. **Absorption**: $\ce{Cu^2+}$ ($3d^9$) has a vacancy in the upper set, so an electron absorbs light of energy $\Delta E = h\nu$ and is promoted.
+      3. **Complementary colour**: the absorbed colour (orange/red) is removed; the colour opposite it on the colour wheel (blue) is transmitted and observed.
+
+      **Common mistake:** saying the solution "emits blue light" or that electrons "fall back down and give out blue light". Colour in complexes is due to **absorption**, not emission.
+  - id: chem-transition-elements-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      When excess aqueous ammonia is added to green aqueous nickel(II) sulfate, the colour changes to blue-violet as the following reaction occurs:
+      $$\ce{[Ni(H2O)6]^2+ + 6NH3 -> [Ni(NH3)6]^2+ + 6H2O}$$
+
+      **(a)** State the electron configuration of $\ce{Ni^2+}$. [1]
+
+      **(b)** Explain, in terms of Lewis acid–base theory, how ammonia acts as a ligand. [2]
+
+      **(c)** Refer to the spectrochemical series in the data booklet. Explain why the two complexes have different colours, and deduce which complex absorbs light of shorter wavelength. [3]
+
+      **(d)** State the shape of both complex ions. [1]
+    answer: |
+      **(a)** $[\ce{Ar}]\,3d^8$
+
+      **(b)** The nitrogen atom of $\ce{NH3}$ has a lone pair that it donates to the $\ce{Ni^2+}$ ion, forming a coordination bond; ammonia is a Lewis base (electron-pair donor) and $\ce{Ni^2+}$ a Lewis acid (electron-pair acceptor).
+
+      **(c)** $\ce{NH3}$ is higher in the spectrochemical series than $\ce{H2O}$, so it causes a larger splitting of the d orbitals. A larger energy gap means light of higher energy (higher frequency, shorter wavelength) is absorbed, so a different colour is transmitted. $\ce{[Ni(NH3)6]^2+}$ absorbs the shorter wavelength.
+
+      **(d)** Octahedral.
+    explanation: |
+      **(a)** Ni: $[\ce{Ar}]\,3d^8\,4s^2$; remove the two 4s electrons: $[\ce{Ar}]\,3d^8$.
+
+      **(b)** Two points: lone pair on N **donated**; forms a coordination (dative) bond to the metal ion.
+
+      **(c)** The spectrochemical series orders ligands by the size of the splitting they cause: $\ce{I-} < \ce{Br-} < \ce{Cl-} < \ce{F-} < \ce{OH-} < \ce{H2O} < \ce{NH3} < \ce{CN-}$. Since $E = h\nu = hc/\lambda$, a larger $\Delta E$ corresponds to a shorter wavelength absorbed. The water complex absorbs mostly red light and appears green; the ammine complex absorbs higher-energy (shorter-wavelength) light, towards yellow-orange, and appears blue-violet.
+
+      **(d)** Six ligands around the central ion: octahedral, bond angles $90^\circ$.
+
+      **Common mistake:** concluding that a larger splitting means *longer* wavelength absorbed. Energy and wavelength are inversely proportional.
+  - id: chem-transition-elements-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Consider the complex ions $\ce{[Fe(H2O)6]^2+}$ and $\ce{[Fe(H2O)6]^3+}$. In both, assume the five 3d orbitals are filled singly before any pairing occurs.
+
+      **(a)** State the full electron configuration of iron in each complex, using orbital box notation for the 3d sublevel. [2]
+
+      **(b)** Deduce the number of unpaired electrons in each ion and state which is more strongly paramagnetic. [2]
+
+      **(c)** Explain which complex has the larger d-orbital splitting. [2]
+    answer: |
+      **(a)** $\ce{Fe^2+}$: $[\ce{Ar}]\,3d^6$ — ↑↓ ↑ ↑ ↑ ↑ ; $\ce{Fe^3+}$: $[\ce{Ar}]\,3d^5$ — ↑ ↑ ↑ ↑ ↑
+
+      **(b)** $\ce{Fe^2+}$: 4 unpaired; $\ce{Fe^3+}$: 5 unpaired. $\ce{[Fe(H2O)6]^3+}$ is more strongly paramagnetic.
+
+      **(c)** $\ce{[Fe(H2O)6]^3+}$: the higher oxidation state (greater charge on the central ion) attracts the ligands more closely, so their lone pairs repel the d electrons more strongly, increasing the splitting.
+    explanation: |
+      **(a)** Iron is $[\ce{Ar}]\,3d^6\,4s^2$. $\ce{Fe^2+}$ loses both 4s electrons; $\ce{Fe^3+}$ also loses one 3d electron. Following Hund's rule (as the question instructs), six electrons in five orbitals leaves one pair; five electrons fill all five orbitals singly.
+
+      **(b)** Paramagnetism arises from unpaired electrons; the more unpaired electrons, the stronger the attraction into a magnetic field. 5 > 4, so $\ce{Fe^3+}$.
+
+      **(c)** Same metal, same ligand: only the oxidation state differs. A $3+$ ion has a higher charge density and smaller radius than a $2+$ ion of the same element, pulling the water ligands closer; the increased ligand–electron repulsion raises the energy of the upper set more, giving a larger $\Delta E$.
+
+      **Common mistake:** in (b), assuming $\ce{Fe^2+}$ is more magnetic because it has more d electrons. Count **unpaired** electrons, not total electrons.
+  - id: chem-transition-elements-q8
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Deduce the oxidation state of the transition metal in each of the following:
+
+      (i) $\ce{[CrCl2(H2O)4]Cl}$ [1]
+
+      (ii) $\ce{[Fe(CN)6]^4-}$ [1]
+
+      (iii) $\ce{[PtCl2(NH3)2]}$, and state its coordination number. [1]
+
+      **(b)** Transition elements and their compounds are often good catalysts. Outline **two** features of transition elements that explain this, and give **one** industrial example, naming the catalyst. [3]
+    answer: |
+      **(a)** (i) $+3$; (ii) $+2$; (iii) $+2$, coordination number 4.
+
+      **(b)** Any two: they have variable oxidation states, so they can accept and donate electrons in redox steps / form intermediates; they can form coordination bonds with reactant molecules; their surfaces can adsorb reactant molecules (heterogeneous catalysis), weakening bonds and bringing reactants together. Example: iron in the Haber process ($\ce{N2 + 3H2 <=> 2NH3}$), or vanadium(V) oxide in the Contact process ($\ce{2SO2 + O2 <=> 2SO3}$).
+    explanation: |
+      **(a)**
+      (i) The complex cation is $\ce{[CrCl2(H2O)4]+}$ (balanced by one outer $\ce{Cl-}$): $x + 2(-1) + 4(0) = +1 \Rightarrow x = +3$.
+
+      (ii) $\ce{CN-}$ ligands carry $-1$ each: $x + 6(-1) = -4 \Rightarrow x = +2$.
+
+      (iii) Neutral complex: $x + 2(-1) + 2(0) = 0 \Rightarrow x = +2$; four ligands → coordination number 4.
+
+      **(b)** Catalysis provides an alternative reaction pathway with a lower activation energy. Variable oxidation states let the metal be oxidized then reduced back (homogeneous catalysis), while partly filled d orbitals allow reactants to bond temporarily to a metal surface (heterogeneous catalysis).
+
+      **Common mistake:** in (a)(i), including the counter-ion $\ce{Cl-}$ outside the square brackets as a ligand. Only species inside the brackets are bonded to the metal.

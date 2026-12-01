@@ -1,0 +1,200 @@
+id: phy-wave-model
+title: The Wave Model
+topic: phy-c
+order: 3
+syllabus: "C.2"
+level: SL
+description: >-
+  What really travels in a wave, transverse versus longitudinal, v = fλ, the two graphs
+  everyone mixes up, sound and the electromagnetic spectrum.
+tracks:
+  - id: phy-wave-model-01
+    title: What Actually Travels in a Wave?
+    description: "Energy moves, matter doesn't. Transverse and longitudinal waves and the wave equation."
+    style: podcast
+  - id: phy-wave-model-02
+    title: "Two Graphs That Look Identical (But Aren't)"
+    description: "Displacement–distance versus displacement–time graphs, and reading λ, T and A from them."
+    style: podcast
+  - id: phy-wave-model-03
+    title: "Sound: Compressions, Rarefactions and Speed"
+    description: "Sound as a longitudinal pressure wave, and why its speed depends on the medium."
+    style: podcast
+  - id: phy-wave-model-04
+    title: "The Electromagnetic Spectrum: One Family of Waves"
+    description: "From radio to gamma: shared properties, orders of magnitude and the speed of light."
+    style: podcast
+  - id: phy-wave-model-05
+    title: Wave Model Exam Strategies
+    description: "Direction-of-motion tricks, unit prefixes and the most common lost marks."
+    style: podcast
+questions:
+  - id: phy-wave-model-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which of the following is a longitudinal wave?
+
+      **A.** Light travelling through glass
+
+      **B.** A sound wave travelling through air
+
+      **C.** A wave on a stretched guitar string
+
+      **D.** A microwave travelling through a vacuum
+    answer: |
+      B
+    explanation: |
+      In a longitudinal wave the particles of the medium oscillate parallel to the direction of energy transfer. Sound in air consists of compressions and rarefactions, so it is longitudinal.
+
+      Light and microwaves are electromagnetic waves (transverse), and waves on a string are transverse.
+  - id: phy-wave-model-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A radio station broadcasts at a frequency of $98\ \text{MHz}$. What is the approximate wavelength of the radio waves in air?
+
+      **A.** $0.33\ \text{m}$
+
+      **B.** $3.1\ \text{m}$
+
+      **C.** $31\ \text{m}$
+
+      **D.** $3.1\times10^{6}\ \text{m}$
+    answer: |
+      B
+    explanation: |
+      $$\lambda = \frac{c}{f} = \frac{3.00\times10^{8}}{98\times10^{6}} = 3.1\ \text{m}$$
+
+      **Common mistake:** treating MHz as $10^3\ \text{Hz}$ (that gives D).
+  - id: phy-wave-model-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A transverse wave travels to the right along a rope. A displacement–distance graph of the rope at one instant shows that adjacent crests are $0.80\ \text{m}$ apart. A displacement–time graph for one point on the rope shows that the point completes one oscillation every $0.020\ \text{s}$.
+
+      **(a)** Calculate the speed of the wave. [2]
+
+      **(b)** At the instant shown, point X on the rope is at equilibrium, and the part of the rope immediately to the left of X is a crest. State and explain the direction in which X is moving. [2]
+    answer: |
+      **(a)** $40\ \text{m s}^{-1}$
+
+      **(b)** Upwards: the crest to its left is moving towards X.
+    explanation: |
+      **(a)** From the displacement–distance graph $\lambda = 0.80\ \text{m}$; from the displacement–time graph $T = 0.020\ \text{s}$, so $f = 1/T = 50\ \text{Hz}$.
+
+      $$v = f\lambda = 50 \times 0.80 = 40\ \text{m s}^{-1}$$
+
+      **(b)** The wave moves right, so a moment later the shape has shifted slightly right: the crest that is just to the left of X moves to X's position. So X must be moving upwards (towards the crest displacement).
+
+      Tip: imagine the graph slid a little in the direction of travel and see whether the point's displacement goes up or down.
+  - id: phy-wave-model-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      In a sound wave of wavelength $\lambda$, what is the distance between the centre of a compression and the centre of the nearest rarefaction?
+
+      **A.** $\dfrac{\lambda}{4}$
+
+      **B.** $\dfrac{\lambda}{2}$
+
+      **C.** $\lambda$
+
+      **D.** $2\lambda$
+    answer: |
+      B
+    explanation: |
+      One wavelength contains one compression and one rarefaction. Compressions are $\lambda$ apart, so a rarefaction lies halfway between two compressions, $\lambda/2$ from each.
+  - id: phy-wave-model-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A tuning fork emits sound of frequency $440\ \text{Hz}$. The speed of sound is $340\ \text{m s}^{-1}$ in air and $1480\ \text{m s}^{-1}$ in water.
+
+      **(a)** Calculate the wavelength of the sound in air. [1]
+
+      **(b)** The sound passes from the air into water. State what happens to the frequency of the sound, and calculate its wavelength in water. [3]
+    answer: |
+      **(a)** $0.77\ \text{m}$
+
+      **(b)** Frequency unchanged ($440\ \text{Hz}$); $\lambda = 3.4\ \text{m}$
+    explanation: |
+      **(a)** $\lambda = \dfrac{v}{f} = \dfrac{340}{440} = 0.773\ \text{m} \approx 0.77\ \text{m}$
+
+      **(b)** The frequency is fixed by the source: each oscillation arriving at the boundary produces one oscillation in the water, so $f$ stays $440\ \text{Hz}$. The speed increases, so the wavelength increases:
+
+      $$\lambda_\text{water} = \frac{1480}{440} = 3.36\ \text{m} \approx 3.4\ \text{m}$$
+
+      **Common mistake:** assuming the wavelength stays constant and the frequency changes.
+  - id: phy-wave-model-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      **(a)** State two properties that are common to all electromagnetic waves. [2]
+
+      **(b)** An X-ray has a wavelength of $0.10\ \text{nm}$. Calculate its frequency. [1]
+
+      **(c)** A radar station emits a short pulse of microwaves towards an aircraft. The reflected pulse is detected $0.24\ \text{ms}$ after emission. Determine the distance to the aircraft. [2]
+
+      **(d)** Light takes $8.3$ minutes to travel from the Sun to the Earth. Estimate the Earth–Sun distance. [2]
+    answer: |
+      **(a)** Any two: travel at $3.00\times10^8\ \text{m s}^{-1}$ in a vacuum; transverse; can travel through a vacuum; consist of oscillating electric and magnetic fields; can be reflected/refracted/diffracted/polarised.
+
+      **(b)** $3.0\times10^{18}\ \text{Hz}$
+
+      **(c)** $36\ \text{km}$
+
+      **(d)** $1.5\times10^{11}\ \text{m}$
+    explanation: |
+      **(a)** All EM waves are transverse oscillations of electric and magnetic fields, need no medium, and travel at $c = 3.00\times10^{8}\ \text{m s}^{-1}$ in a vacuum.
+
+      **(b)** $f = \dfrac{c}{\lambda} = \dfrac{3.00\times10^{8}}{0.10\times10^{-9}} = 3.0\times10^{18}\ \text{Hz}$
+
+      **(c)** The pulse travels there and back, so
+
+      $$d = \frac{ct}{2} = \frac{3.00\times10^{8} \times 0.24\times10^{-3}}{2} = 3.6\times10^{4}\ \text{m} = 36\ \text{km}$$
+
+      **(d)** $d = ct = 3.00\times10^{8} \times 8.3 \times 60 = 1.5\times10^{11}\ \text{m}$
+
+      **Common mistake:** in (c), forgetting to halve the round-trip time.
+  - id: phy-wave-model-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A transverse wave of amplitude $4.0\ \text{cm}$, frequency $5.0\ \text{Hz}$ and wavelength $1.2\ \text{m}$ travels along a long rope.
+
+      **(a)** Calculate the speed of the wave. [1]
+
+      **(b)** Calculate the total distance travelled by one point on the rope in $1.0\ \text{s}$, and compare it with the distance travelled by the wave in the same time. [3]
+
+      **(c)** Determine the smallest distance between two points on the rope that always move in opposite directions (in antiphase). [2]
+    answer: |
+      **(a)** $6.0\ \text{m s}^{-1}$
+
+      **(b)** $0.80\ \text{m}$ (up and down); the wave travels $6.0\ \text{m}$ along the rope.
+
+      **(c)** $0.60\ \text{m}$
+    explanation: |
+      **(a)** $v = f\lambda = 5.0 \times 1.2 = 6.0\ \text{m s}^{-1}$
+
+      **(b)** In one oscillation a point moves from equilibrium to $+A$, back, to $-A$ and back: a distance of $4A = 16\ \text{cm}$. In $1.0\ \text{s}$ there are 5 oscillations, so the point travels $5 \times 0.16 = 0.80\ \text{m}$ — but always up and down about the same position, with zero net displacement.
+
+      The wave (energy) travels $6.0\ \text{m}$ along the rope. This shows that a wave transfers energy without transferring the medium.
+
+      **(c)** Points in antiphase are separated by half a wavelength (plus any whole number of wavelengths). The smallest separation is $\lambda/2 = 0.60\ \text{m}$.
+
+      **Common mistake:** in (b), using $2A$ per oscillation instead of $4A$.

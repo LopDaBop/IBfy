@@ -1,0 +1,256 @@
+id: aa-plane-intersections
+title: Intersections and Angles with Planes
+topic: aa-t3
+order: 13
+syllabus: "AHL 3.18"
+level: AHL
+description: >-
+  Lines piercing planes, two planes meeting along a hinge, three planes in a point,
+  a line or nowhere at all. Plus every angle and distance the examiners love to ask for.
+tracks:
+  - id: aa-plane-intersections-01
+    title: "Where a Line Pierces a Plane"
+    description: "Substitute the line into the plane, solve for one parameter, and know what zero solutions or infinitely many mean."
+    style: podcast
+  - id: aa-plane-intersections-02
+    title: "Two Planes, One Hinge"
+    description: "The line of intersection of two planes: direction from a cross product, a point from setting one variable to zero."
+    style: podcast
+  - id: aa-plane-intersections-03
+    title: "Three Planes and the Systems Connection"
+    description: "Unique point, sheaf, prism or parallel planes: reading the geometry from a system of three equations."
+    style: podcast
+  - id: aa-plane-intersections-04
+    title: "Angles: Line to Plane and Plane to Plane"
+    description: "Why the line-plane angle uses sine, and why two planes are compared through their normals."
+    style: podcast
+  - id: aa-plane-intersections-05
+    title: "Feet, Distances and Reflections"
+    description: "Dropping a perpendicular from a point to a plane to find the closest point, the distance and the mirror image."
+    style: podcast
+  - id: aa-plane-intersections-06
+    title: "Exam Strategy: Long Plane Questions"
+    description: "How 3D Section B questions chain together, and where the method marks hide."
+    style: podcast
+questions:
+  - id: aa-plane-intersections-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Find the coordinates of the point where the line $\mathbf{r}=\begin{pmatrix}1\\2\\-1\end{pmatrix}+t\begin{pmatrix}2\\-1\\3\end{pmatrix}$ meets the plane $x+2y+z=10$.
+    answer: |
+      $(5,0,5)$
+    explanation: |
+      A general point on the line is $(1+2t,\ 2-t,\ -1+3t)$. Substitute into the plane:
+      $$(1+2t)+2(2-t)+(-1+3t)=10\ \Rightarrow\ 4+3t=10\ \Rightarrow\ t=2.$$
+      The point is $(1+4,\ 2-2,\ -1+6)=(5,0,5)$.
+      Check: $5+0+5=10$ ✓.
+
+      **Common mistake:** stopping at $t=2$. The question asks for coordinates, so substitute back into the line.
+  - id: aa-plane-intersections-q2
+    difficulty: easy
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Find the acute angle between the planes $2x-y+2z=5$ and $x+4y-z=2$.
+    answer: |
+      $71.7^\circ$ (3 s.f.)
+    explanation: |
+      The angle between two planes equals the angle between their normals:
+      $\mathbf{n}_1=\begin{pmatrix}2\\-1\\2\end{pmatrix}$, $\mathbf{n}_2=\begin{pmatrix}1\\4\\-1\end{pmatrix}$.
+      $$\mathbf{n}_1\cdot\mathbf{n}_2=2-4-2=-4,\quad|\mathbf{n}_1|=3,\quad|\mathbf{n}_2|=\sqrt{18}.$$
+      $$\cos\theta=\frac{|-4|}{3\sqrt{18}}=0.31427\ldots\Rightarrow\theta=71.68\ldots^\circ\approx71.7^\circ.$$
+
+      **Common mistake:** using the constants $5$ and $2$ on the right-hand side; they only position the planes and have nothing to do with the angle.
+  - id: aa-plane-intersections-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      The line $L$ has equation $\mathbf{r}=\begin{pmatrix}3\\0\\1\end{pmatrix}+s\begin{pmatrix}1\\2\\2\end{pmatrix}$ and the plane $\Pi$ has equation $2x-y+2z=1$.
+
+      **(a)** Find the acute angle between $L$ and $\Pi$.
+
+      **(b)** Find the coordinates of the point of intersection of $L$ and $\Pi$.
+    answer: |
+      **(a)** $26.4^\circ$ (3 s.f.)
+
+      **(b)** $\left(\tfrac{5}{4},-\tfrac{7}{2},-\tfrac{5}{2}\right)$
+    explanation: |
+      **(a)** $\mathbf{d}=\begin{pmatrix}1\\2\\2\end{pmatrix}$, $\mathbf{n}=\begin{pmatrix}2\\-1\\2\end{pmatrix}$, $\mathbf{d}\cdot\mathbf{n}=2-2+4=4$, $|\mathbf{d}|=|\mathbf{n}|=3$.
+
+      The angle between $\mathbf{d}$ and the **normal** is $\phi$ with $\cos\phi=\tfrac49$. The angle with the plane is $\theta=90^\circ-\phi$, so
+      $$\sin\theta=\frac{|\mathbf{d}\cdot\mathbf{n}|}{|\mathbf{d}||\mathbf{n}|}=\frac49\ \Rightarrow\ \theta=26.38\ldots^\circ\approx26.4^\circ.$$
+
+      **(b)** $2(3+s)-2s+2(1+2s)=1\Rightarrow 8+4s=1\Rightarrow s=-\tfrac74$.
+      Point: $\left(3-\tfrac74,\ -\tfrac72,\ 1-\tfrac72\right)=\left(\tfrac54,-\tfrac72,-\tfrac52\right)$.
+
+      Check: $2\left(\tfrac54\right)+\tfrac72+2\left(-\tfrac52\right)=\tfrac52+\tfrac72-5=1$ ✓.
+
+      **Common mistake:** in (a), giving $\arccos\tfrac49=63.6^\circ$. That is the angle between the line and the normal, not the plane.
+  - id: aa-plane-intersections-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The line $L$ is given by $\mathbf{r}=\begin{pmatrix}0\\1\\2\end{pmatrix}+t\begin{pmatrix}1\\2\\-1\end{pmatrix}$ and the plane $\Pi$ by $3x-y+z=4$.
+
+      **(a)** Show that $L$ is parallel to $\Pi$.
+
+      **(b)** Determine whether $L$ lies in $\Pi$.
+    answer: |
+      **(a)** $\mathbf{d}\cdot\mathbf{n}=3-2-1=0$
+
+      **(b)** No: $(0,1,2)$ gives $3(0)-1+2=1\neq4$.
+    explanation: |
+      **(a)** $\begin{pmatrix}1\\2\\-1\end{pmatrix}\cdot\begin{pmatrix}3\\-1\\1\end{pmatrix}=3-2-1=0$. The direction of $L$ is perpendicular to the normal, so $L$ is parallel to $\Pi$.
+
+      **(b)** A parallel line either lies in the plane or never meets it. Test the point $(0,1,2)$: $3(0)-1+2=1\neq4$. So $L$ does not lie in $\Pi$; it is parallel to it and never meets it.
+
+      Alternatively, substituting the line gives $3t-(1+2t)+(2-t)=4\Rightarrow 1=4$, a contradiction: no intersection.
+
+      **Common mistake:** concluding "parallel" from $\mathbf{d}=k\mathbf{n}$. If the direction is a multiple of the normal, the line is **perpendicular** to the plane.
+  - id: aa-plane-intersections-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The planes $\Pi_1:\ x+y+z=6$ and $\Pi_2:\ 2x-y+z=3$ intersect in the line $L$.
+
+      **(a)** Find a direction vector for $L$.
+
+      **(b)** Find a vector equation of $L$.
+    answer: |
+      **(a)** $\begin{pmatrix}2\\1\\-3\end{pmatrix}$
+
+      **(b)** $\mathbf{r}=\begin{pmatrix}3\\3\\0\end{pmatrix}+\lambda\begin{pmatrix}2\\1\\-3\end{pmatrix}$
+    explanation: |
+      **(a)** $L$ lies in both planes, so it is perpendicular to both normals:
+      $$\begin{pmatrix}1\\1\\1\end{pmatrix}\times\begin{pmatrix}2\\-1\\1\end{pmatrix}=\begin{pmatrix}(1)(1)-(1)(-1)\\(1)(2)-(1)(1)\\(1)(-1)-(1)(2)\end{pmatrix}=\begin{pmatrix}2\\1\\-3\end{pmatrix}.$$
+
+      **(b)** Find one point on both planes. Set $z=0$:
+      $$x+y=6,\quad 2x-y=3\ \Rightarrow\ 3x=9,\ x=3,\ y=3.$$
+      So $(3,3,0)$ is on $L$, and $\mathbf{r}=\begin{pmatrix}3\\3\\0\end{pmatrix}+\lambda\begin{pmatrix}2\\1\\-3\end{pmatrix}$.
+
+      Check with $\lambda=1$: $(5,4,-3)$ gives $5+4-3=6$ ✓ and $10-4-3=3$ ✓.
+
+      **Common mistake:** setting a variable to zero that cannot be zero on the line (for example, if the direction's $z$-component were $0$ and $z$ was fixed at another value). If the resulting equations have no solution, set a different variable to zero.
+  - id: aa-plane-intersections-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Consider the planes
+      $$\Pi_1:\ x+2y-z=1,\qquad \Pi_2:\ 2x+y+z=5,\qquad \Pi_3:\ x-y+2z=k,$$
+      where $k\in\mathbb{R}$.
+
+      **(a)** Show that $\Pi_1$, $\Pi_2$ and $\Pi_3$ do not meet at a unique point.
+
+      **(b)** Find the value of $k$ for which the three planes meet in a line.
+
+      **(c)** For this value of $k$, find a vector equation of the line of intersection.
+
+      **(d)** Describe the geometric arrangement of the three planes when $k$ takes any other value.
+    answer: |
+      **(a)** The coefficient determinant is $0$ (equivalently $\Pi_2-\Pi_1$ has the same left side as $\Pi_3$).
+
+      **(b)** $k=4$
+
+      **(c)** $\mathbf{r}=\begin{pmatrix}3\\-1\\0\end{pmatrix}+t\begin{pmatrix}1\\-1\\-1\end{pmatrix}$
+
+      **(d)** No common point: the planes form a triangular prism (no two are parallel).
+    explanation: |
+      **(a)** Subtract $\Pi_1$ from $\Pi_2$:
+      $$(2x+y+z)-(x+2y-z)=5-1\ \Rightarrow\ x-y+2z=4.$$
+      The left-hand side is exactly that of $\Pi_3$, so the third equation adds no new information about $x,y,z$: the system cannot have a unique solution. (Equivalently, $\det\begin{pmatrix}1&2&-1\\2&1&1\\1&-1&2\end{pmatrix}=1(3)-2(3)+(-1)(-3)=0$.)
+
+      **(b)** Every point on both $\Pi_1$ and $\Pi_2$ satisfies $x-y+2z=4$. For $\Pi_3$ to contain their line of intersection we need $k=4$.
+
+      **(c)** Direction: $\begin{pmatrix}1\\2\\-1\end{pmatrix}\times\begin{pmatrix}2\\1\\1\end{pmatrix}=\begin{pmatrix}3\\-3\\-3\end{pmatrix}$, use $\begin{pmatrix}1\\-1\\-1\end{pmatrix}$.
+      Point: set $z=0$: $x+2y=1$, $2x+y=5\Rightarrow x=3,\ y=-1$. Check in $\Pi_3$: $3+1+0=4$ ✓.
+      $$\mathbf{r}=\begin{pmatrix}3\\-1\\0\end{pmatrix}+t\begin{pmatrix}1\\-1\\-1\end{pmatrix}.$$
+
+      **(d)** If $k\neq4$ the system is inconsistent, so there is no common point. The normals $\begin{pmatrix}1\\2\\-1\end{pmatrix},\begin{pmatrix}2\\1\\1\end{pmatrix},\begin{pmatrix}1\\-1\\2\end{pmatrix}$ are pairwise non-parallel, so each pair of planes meets in a line and the three lines are parallel: a triangular prism.
+
+      **Common mistake:** saying "the planes are parallel" in (d). Parallel planes need parallel normals, which is not the case here.
+  - id: aa-plane-intersections-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The plane $\Pi$ has equation $2x-y+2z=3$ and the point $P$ has coordinates $(5,3,7)$.
+
+      **(a)** Write down a vector equation of the line through $P$ perpendicular to $\Pi$.
+
+      **(b)** Find the coordinates of $F$, the foot of the perpendicular from $P$ to $\Pi$.
+
+      **(c)** Hence find the shortest distance from $P$ to $\Pi$.
+
+      **(d)** Find the coordinates of $P'$, the reflection of $P$ in $\Pi$.
+    answer: |
+      **(a)** $\mathbf{r}=\begin{pmatrix}5\\3\\7\end{pmatrix}+t\begin{pmatrix}2\\-1\\2\end{pmatrix}$
+
+      **(b)** $F(1,5,3)$
+
+      **(c)** $6$
+
+      **(d)** $P'(-3,7,-1)$
+    explanation: |
+      **(a)** The normal $\begin{pmatrix}2\\-1\\2\end{pmatrix}$ is the direction of the perpendicular line: $\mathbf{r}=\begin{pmatrix}5\\3\\7\end{pmatrix}+t\begin{pmatrix}2\\-1\\2\end{pmatrix}$.
+
+      **(b)** Substitute $(5+2t,\ 3-t,\ 7+2t)$ into $\Pi$:
+      $$2(5+2t)-(3-t)+2(7+2t)=3\ \Rightarrow\ 21+9t=3\ \Rightarrow\ t=-2.$$
+      $F=(5-4,\ 3+2,\ 7-4)=(1,5,3)$. Check: $2-5+6=3$ ✓.
+
+      **(c)** $|\overrightarrow{PF}|=\left|-2\begin{pmatrix}2\\-1\\2\end{pmatrix}\right|=2\times3=6$.
+
+      **(d)** $F$ is the midpoint of $PP'$, so $P'=2F-P=(2-5,\ 10-3,\ 6-7)=(-3,7,-1)$ (equivalently $t=-4$ on the line).
+      Check: $2(-3)-7+2(-1)=-15$, and $P$ gives $21$; the average $\tfrac{21+(-15)}{2}=3$ is the plane's value ✓.
+
+      **Common mistake:** in (d), using $t=-2$ again, which just gives $F$. The mirror image is twice as far along the perpendicular.
+  - id: aa-plane-intersections-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      Consider the planes
+      $$\Pi_1:\ x+y-z=2,\qquad \Pi_2:\ 2x-y+3z=6,\qquad \Pi_3:\ x+3y+z=6.$$
+
+      **(a)** Find the coordinates of the point of intersection of the three planes.
+
+      **(b)** Find the acute angle between $\Pi_1$ and $\Pi_2$.
+
+      **(c)** Find a vector equation of the line of intersection $L$ of $\Pi_1$ and $\Pi_2$.
+
+      **(d)** Find the acute angle between $L$ and $\Pi_3$.
+    answer: |
+      **(a)** $(2,1,1)$
+
+      **(b)** $72.0^\circ$ (3 s.f.)
+
+      **(c)** $\mathbf{r}=\begin{pmatrix}2\\1\\1\end{pmatrix}+t\begin{pmatrix}2\\-5\\-3\end{pmatrix}$
+
+      **(d)** $51.5^\circ$ (3 s.f.)
+    explanation: |
+      **(a)** GDC: use the simultaneous equation solver (3 equations, 3 unknowns) with rows $[1,1,-1\,|\,2]$, $[2,-1,3\,|\,6]$, $[1,3,1\,|\,6]$, giving $x=2,\ y=1,\ z=1$.
+      Check $\Pi_3$: $2+3+1=6$ ✓.
+
+      **(b)** $\mathbf{n}_1=\begin{pmatrix}1\\1\\-1\end{pmatrix}$, $\mathbf{n}_2=\begin{pmatrix}2\\-1\\3\end{pmatrix}$:
+      $$\cos\theta=\frac{|2-1-3|}{\sqrt3\sqrt{14}}=\frac{2}{\sqrt{42}}=0.3086\ldots\Rightarrow\theta=72.02\ldots^\circ\approx72.0^\circ.$$
+
+      **(c)** Direction $\mathbf{n}_1\times\mathbf{n}_2=\begin{pmatrix}(1)(3)-(-1)(-1)\\(-1)(2)-(1)(3)\\(1)(-1)-(1)(2)\end{pmatrix}=\begin{pmatrix}2\\-5\\-3\end{pmatrix}$.
+      A point on both planes is $(2,1,1)$ from (a), so $\mathbf{r}=\begin{pmatrix}2\\1\\1\end{pmatrix}+t\begin{pmatrix}2\\-5\\-3\end{pmatrix}$.
+
+      **(d)** $\mathbf{d}=\begin{pmatrix}2\\-5\\-3\end{pmatrix}$, $\mathbf{n}_3=\begin{pmatrix}1\\3\\1\end{pmatrix}$, $\mathbf{d}\cdot\mathbf{n}_3=2-15-3=-16$, $|\mathbf{d}|=\sqrt{38}$, $|\mathbf{n}_3|=\sqrt{11}$.
+      $$\sin\theta=\frac{16}{\sqrt{38}\sqrt{11}}=0.7826\ldots\Rightarrow\theta=51.49\ldots^\circ\approx51.5^\circ.$$
+
+      **Common mistake:** using cosine in (d). For a line and a plane the formula uses $\sin\theta$, because the dot product measures the angle with the normal.

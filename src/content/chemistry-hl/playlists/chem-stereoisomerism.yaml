@@ -1,0 +1,211 @@
+id: chem-stereoisomerism
+title: "Stereoisomerism: Cis–Trans & Optical"
+topic: chem-s3
+order: 6
+syllabus: "S3.2 AHL"
+level: AHL
+description: >-
+  Same atoms, same connections, different arrangement in space. Locked double bonds, rings
+  that cannot flip a substituent, and handed molecules that twist polarized light in opposite directions.
+tracks:
+  - id: chem-stereoisomerism-01
+    title: "Mirror, Mirror: What Stereoisomers Are"
+    description: "How stereoisomers differ from structural isomers, and the two kinds you need for HL."
+    style: podcast
+  - id: chem-stereoisomerism-02
+    title: "Locked Doors: Cis–Trans Isomerism"
+    description: "Restricted rotation in C=C bonds and rings, the two-different-groups test, and differences in properties."
+    style: podcast
+  - id: chem-stereoisomerism-03
+    title: "Handedness in Molecules: Chiral Centres and Enantiomers"
+    description: "Four different groups, non-superimposable mirror images, and how to draw them with wedges and dashes."
+    style: podcast
+  - id: chem-stereoisomerism-04
+    title: "Twisting Light: Polarimetry and Racemic Mixtures"
+    description: "Plane-polarized light, how a polarimeter works, and why a 50:50 mixture shows no rotation."
+    style: podcast
+  - id: chem-stereoisomerism-05
+    title: "Exam Strategy: Drawing in 3D and Spotting Chirality"
+    description: "Fast chiral-centre scanning, counting stereoisomers, and drawing mirror images that earn the mark."
+    style: podcast
+questions:
+  - id: chem-stereoisomerism-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which compound shows cis–trans isomerism?
+
+      A. but-1-ene
+      B. but-2-ene
+      C. 2-methylpropene
+      D. ethene
+    answer: |
+      B
+    explanation: |
+      Cis–trans isomerism needs a C=C (restricted rotation) **and** two different groups on **each** carbon of the double bond.
+
+      - but-2-ene $\ce{CH3CH=CHCH3}$: each C has H and $\ce{CH3}$ ✓
+      - but-1-ene $\ce{CH2=CHCH2CH3}$: C1 has two H ✗
+      - 2-methylpropene $\ce{CH2=C(CH3)2}$: both carbons have identical pairs ✗
+      - ethene: all H ✗
+  - id: chem-stereoisomerism-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which molecule contains a chiral carbon atom?
+
+      A. propan-2-ol
+      B. butan-2-ol
+      C. 2-methylpropan-2-ol
+      D. ethanol
+    answer: |
+      B
+    explanation: |
+      A chiral carbon is bonded to four **different** groups. In butan-2-ol, $\ce{CH3CH(OH)CH2CH3}$, C2 carries H, OH, $\ce{CH3}$ and $\ce{CH2CH3}$ — four different groups. In propan-2-ol, C2 carries two identical $\ce{CH3}$ groups; in 2-methylpropan-2-ol, three identical $\ce{CH3}$ groups.
+  - id: chem-stereoisomerism-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      Explain why but-2-ene exists as two stereoisomers, whereas butane does not.
+    answer: |
+      In but-2-ene, rotation about the C=C double bond is restricted because it would break the π bond; each double-bonded carbon has two different groups (H and $\ce{CH3}$), so the methyl groups can be on the same side (cis) or opposite sides (trans), giving two different compounds. In butane, there is free rotation about the C–C single (σ) bonds, so all arrangements interconvert.
+    explanation: |
+      Three marking points:
+      1. **Restricted rotation** about C=C: the π bond is formed by sideways overlap of p orbitals above and below the bond axis; rotating would destroy this overlap.
+      2. **Two different groups** on each carbon of the C=C, so two distinct spatial arrangements exist: cis-but-2-ene and trans-but-2-ene.
+      3. Butane has only σ bonds, which allow **free rotation**, so no isolable stereoisomers.
+
+      **Common mistake:** saying "double bonds cannot rotate because they are stronger". The reason is the π bond geometry, not bond strength.
+  - id: chem-stereoisomerism-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      1,3-dimethylcyclobutane exists as cis and trans isomers.
+
+      **(a)** Explain why cis–trans isomerism is possible in this compound even though it contains no C=C double bond. [2]
+
+      **(b)** State the meaning of *cis* in this context. [1]
+    answer: |
+      **(a)** The ring prevents rotation about the C–C bonds in the ring; the two methyl-bearing carbons each have two different groups (H and $\ce{CH3}$), so the methyl groups can be on the same face or opposite faces of the ring.
+
+      **(b)** Both methyl groups are on the same side (face) of the ring.
+    explanation: |
+      **(a)** In a cycloalkane, a ring C–C bond cannot rotate freely without breaking the ring. Combined with two different substituents on each relevant ring carbon, this creates fixed spatial arrangements, just as a C=C does.
+
+      **(b)** *cis* = same side, *trans* = opposite sides (relative to the plane of the ring).
+  - id: chem-stereoisomerism-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      2-hydroxypropanoic acid (lactic acid), $\ce{CH3CH(OH)COOH}$, exists as two enantiomers.
+
+      **(a)** State what is meant by a *chiral centre* and identify the chiral centre in lactic acid. [2]
+
+      **(b)** Describe how the two enantiomers differ in their effect on plane-polarized light, and state **one** physical property in which they are identical. [2]
+    answer: |
+      **(a)** A carbon atom bonded to four different atoms or groups; in lactic acid it is C2, bonded to H, OH, $\ce{CH3}$ and COOH.
+
+      **(b)** They rotate the plane of plane-polarized light by equal angles in opposite directions. Identical properties: e.g. melting point, boiling point, density, solubility (in non-chiral solvents).
+    explanation: |
+      **(a)** The four groups on C2 are all different, so the molecule and its mirror image are non-superimposable.
+
+      **(b)** Enantiomers are optically active. One rotates the plane clockwise ($+$), the other anticlockwise ($-$), by the same magnitude under the same conditions. All other physical properties (and chemical properties with non-chiral reagents) are the same.
+
+      **Common mistake:** writing that enantiomers "rotate light by different amounts". The magnitude is the same; only the direction differs.
+  - id: chem-stereoisomerism-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A pure sample of one enantiomer of a compound rotates plane-polarized light by $+12.0^\circ$ in a polarimeter. Under identical conditions (same concentration and path length), a sample containing a mixture of the two enantiomers gives a rotation of $+3.0^\circ$.
+
+      **(a)** Outline how a polarimeter is used to show that a substance is optically active. [2]
+
+      **(b)** Determine the percentage of each enantiomer in the mixture. [3]
+
+      **(c)** State the observed rotation of a racemic mixture and explain your answer. [1]
+    answer: |
+      **(a)** Plane-polarized light (produced by passing light through a polarizer) is passed through a solution of the sample; an analyser is rotated to find the angle at which maximum (or minimum) light is transmitted. A change in angle compared with the solvent alone shows that the plane of polarization has been rotated, so the substance is optically active.
+
+      **(b)** $62.5\%$ of the $(+)$ enantiomer and $37.5\%$ of the $(-)$ enantiomer.
+
+      **(c)** $0^\circ$: equal amounts of the two enantiomers rotate the plane equally in opposite directions, so the effects cancel.
+    explanation: |
+      **(b)** Let the fraction of $(+)$ be $x$, so $(-)$ is $1 - x$. Rotation is proportional to the excess of one enantiomer:
+      $$12.0\,x - 12.0\,(1 - x) = 3.0$$
+      $$24.0\,x - 12.0 = 3.0 \;\Rightarrow\; x = \frac{15.0}{24.0} = 0.625$$
+      So $62.5\%$ $(+)$ and $37.5\%$ $(-)$.
+
+      Check: $0.625 \times 12.0 - 0.375 \times 12.0 = 7.5 - 4.5 = 3.0^\circ$ ✓
+
+      **Common mistake:** answering "25% (+) and 75% (−)". The ratio $3.0/12.0 = 25\%$ is the **excess** of $(+)$ over $(-)$, not the amount of $(+)$; the remaining 75% is racemic (37.5% each).
+  - id: chem-stereoisomerism-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      The molecular formula $\ce{C4H8}$ corresponds to five structural isomers, one of which has two stereoisomers.
+
+      **(a)** Give the names of all **six** isomers (including stereoisomers). [4]
+
+      **(b)** Explain why methylcyclopropane does **not** show cis–trans isomerism. [1]
+
+      **(c)** State the bond angle around each carbon in cyclobutane predicted by its ring geometry, and suggest why the molecule is less stable than an open-chain alkane. [1]
+    answer: |
+      **(a)** but-1-ene; cis-but-2-ene; trans-but-2-ene; 2-methylpropene; cyclobutane; methylcyclopropane.
+
+      **(b)** Only one ring carbon carries a substituent; cis–trans isomerism needs at least two ring carbons each bearing two different groups.
+
+      **(c)** About $90^\circ$; this is much smaller than the tetrahedral angle of $109.5^\circ$, so the ring is strained.
+    explanation: |
+      **(a)** $\ce{C4H8}$ has IHD = 1, so each isomer contains **either** one C=C **or** one ring.
+      - Alkenes: but-1-ene, but-2-ene (cis and trans), 2-methylpropene → 4.
+      - Cycloalkanes: cyclobutane, methylcyclopropane → 2.
+      Total 6 isomers (5 structural + 1 extra stereoisomer). Typical marking: 6 correct = 4 marks, 4–5 correct = 3, 2–3 correct = 2.
+
+      **(b)** In methylcyclopropane only C1 has $\ce{CH3}$ and H; the other two ring carbons each carry two H, so swapping faces gives the same molecule.
+
+      **(c)** Four carbons in a square ring constrain the C–C–C angle to about $90^\circ$; poor orbital overlap (angle strain) weakens the C–C bonds.
+
+      **Common mistake:** listing "but-3-ene" (which is but-1-ene numbered from the wrong end) as a separate isomer.
+  - id: chem-stereoisomerism-q8
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Pent-3-en-2-ol has the condensed formula $\ce{CH3CH=CHCH(OH)CH3}$.
+
+      **(a)** Identify the **two** structural features that give rise to stereoisomerism in this molecule. [2]
+
+      **(b)** Deduce the total number of stereoisomers of pent-3-en-2-ol and explain your answer. [2]
+
+      **(c)** Among the isomers of $\ce{C4H10O}$ that are alcohols, identify the one that is chiral. [2]
+    answer: |
+      **(a)** A C=C double bond (C3=C4) with two different groups on each carbon → cis–trans isomerism; a chiral centre at C2 (bonded to H, OH, $\ce{CH3}$ and $\ce{CH=CHCH3}$) → optical isomerism.
+
+      **(b)** 4 stereoisomers: each of the two C=C arrangements (cis, trans) can exist as either of two enantiomers, $2 \times 2 = 4$.
+
+      **(c)** Butan-2-ol, $\ce{CH3CH(OH)CH2CH3}$.
+    explanation: |
+      **(a)** Check each requirement:
+      - C3 has H and $\ce{CH(OH)CH3}$; C4 has H and $\ce{CH3}$ → two different groups on each end of C=C ✓
+      - C2 has four different groups ✓
+
+      **(b)** The two stereo elements are independent, so multiply: cis-(+), cis-(−), trans-(+), trans-(−).
+
+      **(c)** The four alcohols are butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol. Only in butan-2-ol is a carbon attached to four different groups (H, OH, $\ce{CH3}$, $\ce{C2H5}$).
+
+      **Common mistake:** in (b), adding instead of multiplying (giving 3 or 2).

@@ -1,0 +1,204 @@
+id: chem-models-to-materials
+title: From Models to Materials
+topic: chem-s2
+order: 8
+syllabus: "S2.4 · AHL condensation polymers"
+level: SL
+description: >-
+  Real substances rarely fit one bonding model perfectly. Map any compound on the
+  bonding triangle, see why alloys are tougher than pure metals, and build polymers
+  link by link, from plastic bags to nylon (HL).
+tracks:
+  - id: chem-models-to-materials-01
+    title: "The Bonding Triangle"
+    description: "Ionic, covalent and metallic as corners of a continuum, and how electronegativity places any substance on the map."
+    style: podcast
+  - id: chem-models-to-materials-02
+    title: "Predicting Properties from the Map"
+    description: "Using position in the bonding triangle to predict melting point, conductivity and volatility."
+    style: podcast
+  - id: chem-models-to-materials-03
+    title: "Alloys: Better Together"
+    description: "Why steel, brass and bronze are harder than the metals they're made from."
+    style: podcast
+  - id: chem-models-to-materials-04
+    title: "Addition Polymers, Link by Link"
+    description: "Monomers, repeating units and drawing addition polymers from alkenes."
+    style: podcast
+  - id: chem-models-to-materials-05
+    title: "The Plastic Problem"
+    description: "Why many plastics persist in the environment, and what recycling and biodegradability really mean."
+    style: podcast
+  - id: chem-models-to-materials-06
+    title: "HL: Condensation Polymers"
+    description: "Polyesters and polyamides, the small molecule lost, and working backwards from a repeat unit to its monomers."
+    style: podcast
+questions:
+  - id: chem-models-to-materials-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which monomer is used to make poly(propene)?
+
+      A. $\ce{CH3CH2CH3}$
+
+      B. $\ce{CH2=CHCH3}$
+
+      C. $\ce{CH2=CH2}$
+
+      D. $\ce{CH2=CHCl}$
+    answer: |
+      B
+    explanation: |
+      Addition polymers form from monomers containing a C=C double bond. Poly(propene) is made from propene, $\ce{CH2=CHCH3}$; the repeating unit is $\ce{-CH2-CH(CH3)\bond{-}}$.
+      Propane (A) has no double bond, so it cannot polymerize by addition.
+  - id: chem-models-to-materials-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Why is brass (an alloy of copper and zinc) harder than pure copper?
+
+      A. Zinc atoms form covalent bonds with copper atoms.
+
+      B. Brass has more delocalized electrons than copper.
+
+      C. Atoms of different sizes disrupt the regular layers, so layers slide less easily.
+
+      D. Zinc ions have a larger charge than copper ions.
+    answer: |
+      C
+    explanation: |
+      In a pure metal, identical cations form regular layers that slide easily. Introducing atoms of a different size distorts the layers, making it harder for them to slide past each other, so the alloy is harder and stronger.
+  - id: chem-models-to-materials-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Use the electronegativity values in the data booklet to calculate the average electronegativity and the electronegativity difference for **(a)** caesium fluoride, $\ce{CsF}$, and **(b)** silicon dioxide, $\ce{SiO2}$. Hence deduce the predominant type of bonding in each.
+
+      (Data: $\chi$ Cs $= 0.8$, F $= 4.0$, Si $= 1.9$, O $= 3.4$)
+    answer: |
+      **(a)** CsF: average $2.4$, difference $3.2$ → ionic
+
+      **(b)** $\ce{SiO2}$: average $2.65$ (2.7), difference $1.5$ → polar covalent
+    explanation: |
+      **(a)** $\bar{\chi} = \dfrac{0.8 + 4.0}{2} = 2.4$; $\Delta\chi = 4.0 - 0.8 = 3.2$ ✔. A very large difference places CsF at the top (ionic) corner of the triangle ✔.
+
+      **(b)** $\bar{\chi} = \dfrac{1.9 + 3.4}{2} = 2.65$; $\Delta\chi = 3.4 - 1.9 = 1.5$ ✔. High average with moderate difference → polar covalent region ✔ (consistent with its covalent network structure).
+
+      **Common mistake:** plotting the axes the wrong way round. In the IB triangle, $\Delta\chi$ is on the vertical axis and $\bar{\chi}$ on the horizontal axis.
+  - id: chem-models-to-materials-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Poly(chloroethene), PVC, is made from chloroethene, $\ce{CH2=CHCl}$.
+
+      **(a)** Draw the repeating unit of poly(chloroethene). [1]
+
+      **(b)** A sample of PVC contains chains with an average molar mass of $1.25 \times 10^5\ \text{g mol}^{-1}$. Calculate the average number of monomer units per chain. [2]
+
+      **(c)** State why addition polymerization is said to have an atom economy of 100%. [1]
+    answer: |
+      **(a)** $\ce{-[CH2-CHCl]\bond{-}}$ with continuation bonds through the brackets
+
+      **(b)** $2.00 \times 10^3$
+
+      **(c)** All atoms of the monomer end up in the polymer; there is no by-product.
+    explanation: |
+      **(a)** The C=C opens up; the repeating unit is two carbons, one bearing H, H and the other H, Cl, with bonds extending out of the brackets ✔.
+
+      **(b)** $M(\ce{C2H3Cl}) = 2(12.01) + 3(1.01) + 35.45 = 62.50\ \text{g mol}^{-1}$ ✔
+
+      $n = \dfrac{1.25 \times 10^5}{62.50} = 2.00 \times 10^3$ ✔
+
+      **(c)** ✔
+
+      **Common mistake:** drawing the repeating unit with a C=C double bond still present. The double bond is used to link the monomers.
+  - id: chem-models-to-materials-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Aluminium oxide, $\ce{Al2O3}$, melts at $2072\ ^\circ\text{C}$, while aluminium chloride, $\ce{AlCl3}$, sublimes at about $180\ ^\circ\text{C}$.
+
+      **(a)** Calculate $\Delta\chi$ and $\bar{\chi}$ for each compound. ($\chi$: Al $1.6$, O $3.4$, Cl $3.2$) [2]
+
+      **(b)** Use your answers to explain the difference in their behaviour on heating. [2]
+    answer: |
+      **(a)** $\ce{Al2O3}$: $\Delta\chi = 1.8$, $\bar{\chi} = 2.5$; $\ce{AlCl3}$: $\Delta\chi = 1.6$, $\bar{\chi} = 2.4$
+
+      **(b)** $\ce{Al2O3}$ has more ionic character and exists as a giant lattice with strong bonding throughout; $\ce{AlCl3}$ is predominantly polar covalent and consists of discrete molecules (dimers) held by weak intermolecular forces.
+    explanation: |
+      **(a)** $\ce{Al2O3}$: $3.4 - 1.6 = 1.8$; $(1.6 + 3.4)/2 = 2.5$ ✔. $\ce{AlCl3}$: $3.2 - 1.6 = 1.6$; $(1.6 + 3.2)/2 = 2.4$ ✔.
+
+      **(b)** Larger $\Delta\chi$ → greater ionic character; $\ce{Al2O3}$ lies towards the ionic region and forms a giant lattice ✔. $\ce{AlCl3}$ sits in the polar covalent region; it forms simple molecules ($\ce{Al2Cl6}$), so only weak intermolecular forces are overcome on sublimation ✔.
+
+      **Common mistake:** thinking every metal–non-metal compound is purely ionic. Bonding is a continuum, and high-charge, small cations such as $\ce{Al^3+}$ polarize anions, giving covalent character.
+  - id: chem-models-to-materials-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      *(HL)* Poly(ethylene terephthalate), PET, is made from benzene-1,4-dicarboxylic acid, $\ce{HOOC-C6H4-COOH}$, and ethane-1,2-diol, $\ce{HO-CH2CH2-OH}$.
+
+      **(a)** Identify the type of polymerization and the functional group formed in the polymer. [2]
+
+      **(b)** Draw the repeating unit of PET. [2]
+
+      **(c)** Calculate the approximate mass of water released when $1.00\ \text{mol}$ of each monomer reacts completely to form long polymer chains. [2]
+    answer: |
+      **(a)** Condensation polymerization; ester linkage.
+
+      **(b)** $\ce{-[CO-C6H4-COO-CH2CH2-O]\bond{-}}$
+
+      **(c)** About $36.0\ \text{g}$
+    explanation: |
+      **(a)** Each monomer has two functional groups; a –COOH reacts with an –OH, forming an ester link and releasing $\ce{H2O}$ ✔✔.
+
+      **(b)** One acid residue and one diol residue joined by an ester link, with continuation bonds through the brackets ✔✔.
+
+      **(c)** Each repeating unit contains two ester links, so about 2 mol $\ce{H2O}$ form per mol of repeating units (for long chains, $2n - 1 \approx 2n$) ✔.
+
+      $m = 2.00 \times 18.02 = 36.0\ \text{g}$ ✔
+
+      **Common mistake:** writing only one ester link per repeat unit, or giving the polymer an "ether" linkage.
+  - id: chem-models-to-materials-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      *(HL)* Two polymers have the following repeating units:
+
+      Polymer P: $\ce{-[CH2-CH(C6H5)]\bond{-}}$
+
+      Polymer Q: $\ce{-[NH-(CH2)6-NH-CO-(CH2)4-CO]\bond{-}}$
+
+      **(a)** Deduce the monomer(s) used to make each polymer. [3]
+
+      **(b)** Identify the small molecule eliminated when Q is formed from its monomers. [1]
+
+      **(c)** Suggest why Q can be broken down by hydrolysis, whereas P is very resistant to degradation in the environment. [2]
+    answer: |
+      **(a)** P: phenylethene (styrene), $\ce{CH2=CH(C6H5)}$. Q: hexane-1,6-diamine, $\ce{H2N(CH2)6NH2}$, and hexanedioic acid, $\ce{HOOC(CH2)4COOH}$.
+
+      **(b)** Water
+
+      **(c)** Q contains polar amide links that can be hydrolysed back to amine and acid; P has a backbone of non-polar C–C single bonds with no reactive functional group to attack.
+    explanation: |
+      **(a)** P is an addition polymer: put back the C=C → phenylethene ✔. Q contains amide links (–NH–CO–), so it is a condensation polymer (a polyamide, nylon-6,6); split each amide link and add H to N and OH to C=O ✔✔.
+
+      **(b)** Each amide link forms from –COOH + –NH₂ with loss of $\ce{H2O}$ ✔ (if an acyl chloride is used instead, HCl is lost).
+
+      **(c)** Amide bonds are polar and can react with water (catalysed by acids, bases or enzymes) ✔; P's strong, non-polar C–C and C–H bonds are not attacked by water or most microorganisms, so it persists ✔.
+
+      **Common mistake:** proposing an alkene monomer for a polyamide. If the repeating unit contains amide or ester links in the main chain, it is a condensation polymer.

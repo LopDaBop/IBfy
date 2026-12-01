@@ -1,0 +1,259 @@
+id: aa-bayes
+title: "Bayes' Theorem"
+topic: aa-t4
+order: 7
+syllabus: "AHL 4.13"
+level: AHL
+description: >-
+  Turn a tree diagram inside out. Bayes' theorem for two and three events, the
+  law of total probability, and why a positive test result is not as scary as
+  it sounds.
+tracks:
+  - id: aa-bayes-01
+    title: "Flipping the Tree: Bayes' Theorem"
+    description: "From 'probability of evidence given cause' to 'probability of cause given evidence'."
+    style: podcast
+  - id: aa-bayes-02
+    title: The Law of Total Probability
+    description: "Building the denominator: adding every route that leads to the evidence."
+    style: podcast
+  - id: aa-bayes-03
+    title: False Positives and the Base Rate Trap
+    description: "Medical tests, spam filters and why rare events stay rare after one positive result."
+    style: podcast
+  - id: aa-bayes-04
+    title: Bayes with Three Causes
+    description: "Three factories, three routes, three suspects: the formula-booklet version for B1, B2, B3."
+    style: podcast
+  - id: aa-bayes-05
+    title: "Updating Twice: Repeated Evidence"
+    description: "Use yesterday's posterior as today's prior when a second test comes back."
+    style: podcast
+  - id: aa-bayes-06
+    title: "Exam Strategy: Bayes on Paper 1 and Paper 2"
+    description: "Exact fractions, algebraic Bayes and how to lay out a solution that earns every mark."
+    style: podcast
+questions:
+  - id: aa-bayes-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Events $A$ and $B$ are such that $P(A) = 0.2$, $P(B \mid A) = 0.6$ and $P(B \mid A') = 0.3$.
+
+      **(a)** Find $P(B)$.
+
+      **(b)** Find $P(A \mid B)$.
+    answer: |
+      **(a)** $0.36$
+
+      **(b)** $\frac{1}{3}$
+    explanation: |
+      **(a)** Law of total probability:
+      $$P(B) = P(A)P(B \mid A) + P(A')P(B \mid A') = 0.2(0.6) + 0.8(0.3) = 0.12 + 0.24 = 0.36.$$
+
+      **(b)** Bayes' theorem:
+      $$P(A \mid B) = \frac{P(A)P(B \mid A)}{P(B)} = \frac{0.12}{0.36} = \frac{1}{3}.$$
+
+      **Common mistake:** forgetting the $A'$ route in (a) and using $P(B) = 0.12$, which would give $P(A \mid B) = 1$.
+  - id: aa-bayes-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Bag X contains 3 red and 2 blue balls. Bag Y contains 1 red and 4 blue balls. A fair coin is tossed: if it shows heads a ball is taken from bag X, otherwise a ball is taken from bag Y. The ball is red.
+
+      Find the probability that it came from bag X.
+    answer: |
+      $\frac{3}{4}$
+    explanation: |
+      $P(X) = P(Y) = 0.5$, $P(R \mid X) = \frac{3}{5}$, $P(R \mid Y) = \frac{1}{5}$.
+
+      $$P(R) = 0.5 \cdot \frac{3}{5} + 0.5 \cdot \frac{1}{5} = \frac{3}{10} + \frac{1}{10} = \frac{2}{5}.$$
+
+      $$P(X \mid R) = \frac{P(X)P(R \mid X)}{P(R)} = \frac{\frac{3}{10}}{\frac{4}{10}} = \frac{3}{4}.$$
+
+      **Common mistake:** answering $\frac{3}{4}$ by counting "3 of the 4 red balls are in X" is right here only because the bags are equally likely *and* the same size. Use the tree in general.
+  - id: aa-bayes-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A rare condition affects $2\%$ of a population. A screening test gives a positive result for $95\%$ of people who have the condition and for $4\%$ of people who do not.
+
+      **(a)** Find the probability that a randomly chosen person tests positive.
+
+      **(b)** A person tests positive. Find the probability that they have the condition.
+
+      **(c)** Comment on your answer to part (b).
+    answer: |
+      **(a)** $0.0582$
+
+      **(b)** $0.326$ (3 s.f.)
+
+      **(c)** Fewer than one in three positives actually have the condition, because the condition is rare and false positives from the large healthy group outnumber the true positives.
+    explanation: |
+      Let $C$ = has condition, $+$ = tests positive.
+
+      **(a)** $$P(+) = 0.02(0.95) + 0.98(0.04) = 0.019 + 0.0392 = 0.0582.$$
+
+      **(b)** $$P(C \mid +) = \frac{0.019}{0.0582} = 0.326\ (3\text{ s.f.}).$$
+
+      **(c)** Even though the test is "95% accurate" for those with the condition, about two thirds of positive results are false positives. The base rate ($2\%$) is so low that $4\%$ of the $98\%$ healthy people ($3.92\%$ of everyone) is bigger than $95\%$ of the $2\%$ ($1.9\%$ of everyone). A positive result should be followed up by a further test.
+
+      **Common mistake:** answering (b) with $0.95$. That is $P(+ \mid C)$, not $P(C \mid +)$.
+  - id: aa-bayes-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A phone company buys batteries from three suppliers. Supplier A provides $50\%$ of batteries, supplier B $30\%$ and supplier C $20\%$. The proportions of faulty batteries are $2\%$ for A, $3\%$ for B and $5\%$ for C.
+
+      **(a)** Find the probability that a randomly chosen battery is faulty.
+
+      **(b)** A battery is found to be faulty. Find the probability that it came from supplier C.
+
+      **(c)** A battery is found **not** to be faulty. Find the probability that it came from supplier A.
+    answer: |
+      **(a)** $0.029$
+
+      **(b)** $0.345$ (3 s.f.)
+
+      **(c)** $0.505$ (3 s.f.)
+    explanation: |
+      **(a)** $$P(F) = 0.5(0.02) + 0.3(0.03) + 0.2(0.05) = 0.010 + 0.009 + 0.010 = 0.029.$$
+
+      **(b)** Bayes with three events:
+      $$P(C \mid F) = \frac{P(C)P(F \mid C)}{P(F)} = \frac{0.010}{0.029} = \frac{10}{29} = 0.345.$$
+
+      **(c)** $P(F') = 1 - 0.029 = 0.971$ and $P(A \cap F') = 0.5 \times 0.98 = 0.49$:
+      $$P(A \mid F') = \frac{0.49}{0.971} = 0.505.$$
+
+      **Common mistake:** in (c) using $P(F' \mid A) = 0.02$ instead of $0.98$. Write the complementary branch on the tree explicitly.
+  - id: aa-bayes-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Priya travels to school by one of three routes. She takes route 1 with probability $\frac{1}{2}$, route 2 with probability $\frac{1}{3}$ and route 3 with probability $\frac{1}{6}$. The probability that she is late is $\frac{1}{10}$ on route 1, $\frac{1}{5}$ on route 2 and $\frac{1}{2}$ on route 3.
+
+      **(a)** Find the probability that Priya is late on a randomly chosen day.
+
+      **(b)** Given that she is late, find the probability that she took route 3.
+    answer: |
+      **(a)** $\frac{1}{5}$
+
+      **(b)** $\frac{5}{12}$
+    explanation: |
+      **(a)** $$P(L) = \frac12\cdot\frac{1}{10} + \frac13\cdot\frac15 + \frac16\cdot\frac12 = \frac{1}{20} + \frac{1}{15} + \frac{1}{12} = \frac{3 + 4 + 5}{60} = \frac{12}{60} = \frac{1}{5}.$$
+
+      **(b)** $$P(R_3 \mid L) = \frac{\frac{1}{12}}{\frac{1}{5}} = \frac{5}{12}.$$
+
+      Route 3 is chosen only one day in six, but it accounts for $\frac{5}{12}$ of the late days because it is so unreliable.
+
+      **Common mistake:** adding the fractions with a wrong common denominator. Use 60 (the LCM of 20, 15 and 12).
+  - id: aa-bayes-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 11
+    question: |
+      A disease affects $1\%$ of a population. A test for the disease gives a positive result for $90\%$ of people who have the disease and a negative result for $92\%$ of people who do not.
+
+      **(a)** A randomly chosen person tests positive. Find the probability that they have the disease.
+
+      **(b)** A person who tests positive takes the test a second time. Assume that, for a given person, the results of the two tests are independent. Given that both tests are positive, find the probability that the person has the disease.
+
+      **(c)** The manufacturer improves the probability of a negative result for people without the disease to $s$, keeping the $90\%$ positive rate for those with the disease. Find the least value of $s$ for which a single positive result gives a probability of at least $0.5$ that the person has the disease.
+    answer: |
+      **(a)** $0.102$ (3 s.f.)
+
+      **(b)** $0.561$ (3 s.f.)
+
+      **(c)** $s = \frac{109}{110} \approx 0.991$
+    explanation: |
+      Let $D$ = has disease.
+
+      **(a)** $P(+) = 0.01(0.9) + 0.99(0.08) = 0.009 + 0.0792 = 0.0882$, so
+      $$P(D \mid +) = \frac{0.009}{0.0882} = 0.102.$$
+
+      **(b)** Two independent positives: $P(++ \mid D) = 0.9^2 = 0.81$ and $P(++ \mid D') = 0.08^2 = 0.0064$.
+      $$P(D \mid ++) = \frac{0.01(0.81)}{0.01(0.81) + 0.99(0.0064)} = \frac{0.0081}{0.014436} = 0.561.$$
+      (Equivalently, update the prior from (a): use $0.102$ as the new $P(D)$ and apply Bayes again.)
+
+      **(c)** The false positive rate is $1 - s$. We need $P(D \mid +) \geq 0.5$:
+      $$\frac{0.009}{0.009 + 0.99(1 - s)} \geq 0.5 \iff 0.009 \geq 0.99(1 - s) \iff 1 - s \leq \frac{1}{110}.$$
+      So $s \geq \frac{109}{110}$, and the least value is $s = \frac{109}{110} \approx 0.991$: the test must correctly clear about $99.1\%$ of healthy people.
+
+      **Common mistake:** in (b) squaring the answer to (a). Independence is *given the disease status*, so square the conditional probabilities, not the posterior.
+  - id: aa-bayes-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      In a multiple-choice test each question has 4 options, exactly one of which is correct. For each question, a student knows the answer with probability $p$, where $0 < p < 1$. If she knows the answer she answers correctly; otherwise she guesses one of the 4 options at random.
+
+      **(a)** Show that the probability that she answers a question correctly is $\frac{1 + 3p}{4}$.
+
+      **(b)** Show that, given she answered a question correctly, the probability that she knew the answer is $\frac{4p}{1 + 3p}$.
+
+      **(c)** Given that this conditional probability is $0.9$, find the value of $p$.
+    answer: |
+      **(a)** $p + \frac{1-p}{4} = \frac{1+3p}{4}$
+
+      **(b)** $\frac{p}{(1+3p)/4} = \frac{4p}{1+3p}$
+
+      **(c)** $p = \frac{9}{13}$
+    explanation: |
+      Let $K$ = knows the answer, $C$ = answers correctly.
+
+      **(a)** $$P(C) = P(K)P(C \mid K) + P(K')P(C \mid K') = p(1) + (1 - p)\cdot\frac14 = \frac{4p + 1 - p}{4} = \frac{1 + 3p}{4}.$$
+
+      **(b)** $$P(K \mid C) = \frac{P(K \cap C)}{P(C)} = \frac{p}{\frac{1+3p}{4}} = \frac{4p}{1+3p}.$$
+
+      **(c)** $$\frac{4p}{1+3p} = 0.9 \implies 4p = 0.9 + 2.7p \implies 1.3p = 0.9 \implies p = \frac{9}{13}.$$
+
+      **Common mistake:** writing $P(K \cap C) = p \times \frac14$. If she knows the answer she is certainly correct, so $P(C \mid K) = 1$.
+  - id: aa-bayes-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      Emails arriving in an inbox are classified as spam ($S$), promotions ($R$) or personal ($E$), with probabilities $0.3$, $0.2$ and $0.5$ respectively. The word "free" appears in $60\%$ of spam emails, $40\%$ of promotions and $5\%$ of personal emails.
+
+      **(a)** Find the probability that a randomly chosen email contains the word "free".
+
+      **(b)** Given that an email contains "free", find the probability that it is spam.
+
+      **(c)** Given that an email does **not** contain "free", find the probability that it is personal.
+
+      **(d)** Two emails arrive independently and both contain "free". Find the probability that at least one of them is spam.
+    answer: |
+      **(a)** $0.285$
+
+      **(b)** $\frac{12}{19} \approx 0.632$
+
+      **(c)** $0.664$ (3 s.f.)
+
+      **(d)** $\frac{312}{361} \approx 0.864$
+    explanation: |
+      Let $W$ = contains "free".
+
+      **(a)** $$P(W) = 0.3(0.6) + 0.2(0.4) + 0.5(0.05) = 0.18 + 0.08 + 0.025 = 0.285.$$
+
+      **(b)** $$P(S \mid W) = \frac{0.18}{0.285} = \frac{12}{19} \approx 0.632.$$
+
+      **(c)** $P(W') = 0.715$ and $P(E \cap W') = 0.5 \times 0.95 = 0.475$:
+      $$P(E \mid W') = \frac{0.475}{0.715} = 0.664.$$
+
+      **(d)** Each email containing "free" is *not* spam with probability $1 - \frac{12}{19} = \frac{7}{19}$. The emails are independent, so
+      $$P(\text{at least one spam}) = 1 - \left(\frac{7}{19}\right)^2 = 1 - \frac{49}{361} = \frac{312}{361} \approx 0.864.$$
+
+      **Common mistake:** in (d) using the unconditional $P(S) = 0.3$. We already know both emails contain "free", so the relevant probability is the posterior $\frac{12}{19}$.

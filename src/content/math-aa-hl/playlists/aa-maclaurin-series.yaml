@@ -1,0 +1,256 @@
+id: aa-maclaurin-series
+title: Maclaurin Series
+topic: aa-t5
+order: 18
+syllabus: "AHL 5.19"
+level: AHL
+description: >-
+  Build any smooth function out of polynomials. Derive Maclaurin series, learn the big five,
+  combine them by substitution, multiplication, differentiation and integration, and solve DEs with them.
+tracks:
+  - id: aa-maclaurin-series-01
+    title: "Maclaurin Series: Building Functions From Polynomials"
+    description: "Matching value, slope, curvature and more at zero: where the n factorial comes from."
+    style: podcast
+  - id: aa-maclaurin-series-02
+    title: "The Big Five Series You Should Know Cold"
+    description: "e to the x, sine, cosine, ln of one plus x and the binomial series, with their patterns and ranges."
+    style: podcast
+  - id: aa-maclaurin-series-03
+    title: "Substitute, Multiply, Differentiate, Integrate"
+    description: "Making new series from old ones without differentiating ten times."
+    style: podcast
+  - id: aa-maclaurin-series-04
+    title: "Series From Differential Equations"
+    description: "Differentiating the DE itself to find every coefficient you need."
+    style: podcast
+  - id: aa-maclaurin-series-05
+    title: "Series for Limits and Approximations: Exam Strategy"
+    description: "Replacing L'Hôpital with a series, estimating values and choosing how many terms to keep."
+    style: podcast
+questions:
+  - id: aa-maclaurin-series-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Using standard Maclaurin series, write down the first three non-zero terms of the Maclaurin series for
+
+      **(a)** $e^{-2x}$
+
+      **(b)** $\sin(3x)$
+    answer: |
+      **(a)** $1 - 2x + 2x^2$
+
+      **(b)** $3x - \dfrac{9x^3}{2} + \dfrac{81x^5}{40}$
+    explanation: |
+      **(a)** Substitute $-2x$ into $e^u = 1 + u + \frac{u^2}{2!} + \cdots$:
+      $$1 + (-2x) + \frac{(-2x)^2}{2} = 1 - 2x + 2x^2.$$
+
+      **(b)** Substitute $3x$ into $\sin u = u - \frac{u^3}{3!} + \frac{u^5}{5!} - \cdots$:
+      $$3x - \frac{27x^3}{6} + \frac{243x^5}{120} = 3x - \frac{9x^3}{2} + \frac{81x^5}{40}.$$
+
+      **Common mistake:** writing $\frac{3x^3}{6}$ instead of $\frac{(3x)^3}{6}$. The whole substituted expression must be raised to the power.
+  - id: aa-maclaurin-series-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Find the Maclaurin series of $\ln(1 + 2x)$ up to and including the term in $x^3$.
+
+      **(b)** State the values of $x$ for which the full series converges.
+    answer: |
+      **(a)** $2x - 2x^2 + \dfrac{8x^3}{3}$
+
+      **(b)** $-\dfrac12 < x \le \dfrac12$
+    explanation: |
+      **(a)** $\ln(1 + u) = u - \frac{u^2}{2} + \frac{u^3}{3} - \cdots$ with $u = 2x$:
+      $$2x - \frac{4x^2}{2} + \frac{8x^3}{3} = 2x - 2x^2 + \frac{8x^3}{3}.$$
+
+      **(b)** The series for $\ln(1 + u)$ converges for $-1 < u \le 1$, so $-1 < 2x \le 1$, i.e. $-\frac12 < x \le \frac12$.
+  - id: aa-maclaurin-series-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Find the Maclaurin series of $e^x\cos x$ up to and including the term in $x^3$.
+    answer: |
+      $1 + x - \dfrac{x^3}{3}$
+    explanation: |
+      Multiply the two series, keeping only terms up to $x^3$:
+      $$\left(1 + x + \frac{x^2}{2} + \frac{x^3}{6}\right)\left(1 - \frac{x^2}{2}\right).$$
+      - $x^0$: $1$
+      - $x^1$: $x$
+      - $x^2$: $\frac{x^2}{2} - \frac{x^2}{2} = 0$
+      - $x^3$: $\frac{x^3}{6} - \frac{x^3}{2} = -\frac{x^3}{3}$
+
+      $$e^x\cos x \approx 1 + x - \frac{x^3}{3}.$$
+
+      **Common mistake:** multiplying every term out to high powers and then truncating. Plan which pairs of terms give each power instead; it is quicker and safer.
+  - id: aa-maclaurin-series-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Use Maclaurin series to find
+      $$\lim_{x\to0}\frac{e^x - 1 - x}{1 - \cos x}.$$
+    answer: |
+      $1$
+    explanation: |
+      Numerator: $e^x - 1 - x = \frac{x^2}{2} + \frac{x^3}{6} + \cdots$
+
+      Denominator: $1 - \cos x = \frac{x^2}{2} - \frac{x^4}{24} + \cdots$
+
+      Divide top and bottom by $x^2$:
+      $$\frac{\frac12 + \frac x6 + \cdots}{\frac12 - \frac{x^2}{24} + \cdots} \to \frac{1/2}{1/2} = 1.$$
+  - id: aa-maclaurin-series-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Let $f(x) = \ln(\cos x)$, $-\dfrac\pi2 < x < \dfrac\pi2$.
+
+      **(a)** Show that $f''(x) = -\sec^2x$.
+
+      **(b)** Find $f'''(x)$ and $f^{(4)}(0)$.
+
+      **(c)** Hence find the Maclaurin series of $f(x)$ up to and including the term in $x^4$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $f'''(x) = -2\sec^2x\tan x$; $f^{(4)}(0) = -2$
+
+      **(c)** $-\dfrac{x^2}{2} - \dfrac{x^4}{12}$
+    explanation: |
+      **(a)** $f'(x) = \frac{-\sin x}{\cos x} = -\tan x$, so $f''(x) = -\sec^2x$.
+
+      **(b)** $f'''(x) = -2\sec x\cdot\sec x\tan x = -2\sec^2x\tan x$.
+
+      Product rule: $f^{(4)}(x) = -2\left(2\sec^2x\tan x\cdot\tan x + \sec^2x\cdot\sec^2x\right) = -4\sec^2x\tan^2x - 2\sec^4x$.
+
+      At $0$: $f^{(4)}(0) = 0 - 2 = -2$.
+
+      **(c)** Values at $0$: $f(0) = \ln1 = 0$, $f'(0) = 0$, $f''(0) = -1$, $f'''(0) = 0$, $f^{(4)}(0) = -2$.
+      $$f(x) \approx 0 + 0 - \frac{x^2}{2!} + 0 - \frac{2x^4}{4!} = -\frac{x^2}{2} - \frac{x^4}{12}.$$
+  - id: aa-maclaurin-series-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Find the Maclaurin series of $(1 - u)^{-1/2}$ up to and including the term in $u^2$.
+
+      **(b)** Hence find the Maclaurin series of $\dfrac{1}{\sqrt{1 - x^2}}$ up to and including the term in $x^4$.
+
+      **(c)** Hence show that $\arcsin x \approx x + \dfrac{x^3}{6} + \dfrac{3x^5}{40}$.
+
+      **(d)** Use your answer to (c) to find an approximation for $\pi$ by taking $x = \dfrac12$, giving your answer as a fraction.
+    answer: |
+      **(a)** $1 + \dfrac{u}{2} + \dfrac{3u^2}{8}$
+
+      **(b)** $1 + \dfrac{x^2}{2} + \dfrac{3x^4}{8}$
+
+      **(c)** Shown.
+
+      **(d)** $\pi \approx \dfrac{2009}{640} \approx 3.139$
+    explanation: |
+      **(a)** Binomial series $(1 + y)^p = 1 + py + \frac{p(p-1)}{2!}y^2 + \cdots$ with $p = -\frac12$, $y = -u$:
+      $$1 + \left(-\tfrac12\right)(-u) + \frac{\left(-\frac12\right)\left(-\frac32\right)}{2}u^2 = 1 + \frac u2 + \frac{3u^2}{8}.$$
+
+      **(b)** Put $u = x^2$: $1 + \frac{x^2}{2} + \frac{3x^4}{8}$.
+
+      **(c)** $\arcsin x = \int_0^x\frac{1}{\sqrt{1 - t^2}}\,dt$ (since $\arcsin 0 = 0$). Integrate term by term:
+      $$\arcsin x \approx x + \frac{x^3}{6} + \frac{3x^5}{40}.$$
+
+      **(d)** $\arcsin\frac12 = \frac\pi6$, so
+      $$\frac\pi6 \approx \frac12 + \frac{1}{48} + \frac{3}{1280}.$$
+      Common denominator $3840$: $\frac{1920 + 80 + 9}{3840} = \frac{2009}{3840}$. So
+      $$\pi \approx \frac{6\cdot2009}{3840} = \frac{2009}{640} \approx 3.139.$$
+
+      **Common mistake:** forgetting that $\arcsin 0 = 0$ fixes the constant of integration at zero; always check the constant when integrating a series.
+  - id: aa-maclaurin-series-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The function $y = f(x)$ satisfies the differential equation
+      $$\frac{dy}{dx} = x + y^2, \qquad y(0) = 1.$$
+
+      **(a)** Show that $\dfrac{d^2y}{dx^2} = 1 + 2y\dfrac{dy}{dx}$ and find an expression for $\dfrac{d^3y}{dx^3}$.
+
+      **(b)** Hence find the Maclaurin series for $y$ up to and including the term in $x^3$.
+
+      **(c)** Use your series to estimate $y(0.1)$, giving your answer to 4 decimal places.
+    answer: |
+      **(a)** $\dfrac{d^3y}{dx^3} = 2\left(\dfrac{dy}{dx}\right)^2 + 2y\dfrac{d^2y}{dx^2}$
+
+      **(b)** $y \approx 1 + x + \dfrac{3x^2}{2} + \dfrac{4x^3}{3}$
+
+      **(c)** $1.1163$
+    explanation: |
+      **(a)** Differentiate the DE with respect to $x$ (chain rule on $y^2$):
+      $$y'' = 1 + 2yy'.$$
+      Differentiate again (product rule on $2yy'$):
+      $$y''' = 2y'y' + 2yy'' = 2(y')^2 + 2yy''.$$
+
+      **(b)** At $x = 0$:
+      - $y(0) = 1$
+      - $y'(0) = 0 + 1^2 = 1$
+      - $y''(0) = 1 + 2(1)(1) = 3$
+      - $y'''(0) = 2(1)^2 + 2(1)(3) = 8$
+
+      $$y \approx 1 + x + \frac{3}{2!}x^2 + \frac{8}{3!}x^3 = 1 + x + \frac{3x^2}{2} + \frac{4x^3}{3}.$$
+
+      **(c)** $y(0.1) \approx 1 + 0.1 + 0.015 + 0.001333 = 1.116333 \approx 1.1163$.
+
+      **Common mistake:** in (a), differentiating $y^2$ as $2y$. Because $y$ depends on $x$, it is $2y\frac{dy}{dx}$.
+  - id: aa-maclaurin-series-q8
+    difficulty: hard
+    paper: 3
+    calculator: true
+    marks: 10
+    question: |
+      This question investigates a fast way to compute natural logarithms.
+
+      **(a)** Write down the Maclaurin series for $\ln(1 + x)$ and for $\ln(1 - x)$, up to and including the term in $x^5$.
+
+      **(b)** Hence show that
+      $$\ln\left(\frac{1 + x}{1 - x}\right) = 2\left(x + \frac{x^3}{3} + \frac{x^5}{5} + \cdots\right), \qquad -1 < x < 1.$$
+
+      **(c)** Find the value of $x$ for which $\dfrac{1 + x}{1 - x} = 2$.
+
+      **(d)** Hence use the first three terms of the series in (b) to estimate $\ln 2$, and find the percentage error.
+
+      **(e)** Explain why this method is far more efficient than putting $x = 1$ into the series for $\ln(1 + x)$.
+    answer: |
+      **(a)** $\ln(1+x) \approx x - \frac{x^2}{2} + \frac{x^3}{3} - \frac{x^4}{4} + \frac{x^5}{5}$, $\ln(1-x) \approx -x - \frac{x^2}{2} - \frac{x^3}{3} - \frac{x^4}{4} - \frac{x^5}{5}$
+
+      **(b)** Shown.
+
+      **(c)** $x = \dfrac13$
+
+      **(d)** $\ln2 \approx 0.693004$; error $\approx 0.0206\%$
+
+      **(e)** See explanation.
+    explanation: |
+      **(a)** Replace $x$ by $-x$ in the first series to get the second:
+      $$\ln(1 + x) = x - \frac{x^2}{2} + \frac{x^3}{3} - \frac{x^4}{4} + \frac{x^5}{5} - \cdots$$
+      $$\ln(1 - x) = -x - \frac{x^2}{2} - \frac{x^3}{3} - \frac{x^4}{4} - \frac{x^5}{5} - \cdots$$
+
+      **(b)** $\ln\frac{1+x}{1-x} = \ln(1 + x) - \ln(1 - x)$. The even powers cancel and the odd powers double:
+      $$2x + \frac{2x^3}{3} + \frac{2x^5}{5} + \cdots$$
+      Both series converge for $-1 < x < 1$, so this does too.
+
+      **(c)** $1 + x = 2 - 2x \Rightarrow 3x = 1 \Rightarrow x = \frac13$.
+
+      **(d)**
+      $$\ln2 \approx 2\left(\frac13 + \frac{1}{81} + \frac{1}{1215}\right) = 0.693004\ldots$$
+      True value $0.693147\ldots$; percentage error $= \frac{0.000143}{0.693147}\times100\% \approx 0.0206\%$.
+
+      **(e)** At $x = 1$, $\ln2 = 1 - \frac12 + \frac13 - \cdots$ converges extremely slowly: the terms only shrink like $\frac1n$, so thousands of terms are needed for 3 decimal places. With $x = \frac13$, each term carries a factor $\left(\frac13\right)^2 = \frac19$ more than the last, so the terms shrink geometrically and three terms already give about 4 significant figures.

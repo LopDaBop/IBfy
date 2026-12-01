@@ -1,0 +1,196 @@
+id: aa-financial
+title: Financial Maths
+topic: aa-t1
+order: 3
+syllabus: "SL 1.4"
+level: SL
+description: >-
+  Geometric sequences with a price tag. Compound interest, depreciation, inflation and
+  loans, plus how to drive the TVM solver without crashing.
+tracks:
+  - id: aa-financial-01
+    title: "Money That Grows on Itself: Compound Interest"
+    description: "Why interest on interest is just a geometric sequence, and the formula that follows."
+    style: podcast
+  - id: aa-financial-02
+    title: "Monthly, Quarterly, Daily: Compounding Periods"
+    description: "Nominal rates, splitting the year into periods, and effective annual rates."
+    style: podcast
+  - id: aa-financial-03
+    title: "Depreciation, Inflation and Real Value"
+    description: "When values shrink by a percentage, and what your money is really worth."
+    style: podcast
+  - id: aa-financial-04
+    title: "Driving the TVM Solver: Loans and Annuities"
+    description: "N, I%, PV, PMT, FV, P/Y and C/Y explained, with sign conventions that actually make sense."
+    style: podcast
+  - id: aa-financial-05
+    title: "Exam Strategy: Reading Money Questions Carefully"
+    description: "Rounding to the cent, whole-year answers and the wording traps in financial questions."
+    style: podcast
+questions:
+  - id: aa-financial-q1
+    difficulty: easy
+    paper: 2
+    calculator: true
+    marks: 2
+    question: |
+      Ana invests \$2000 in an account paying 4% interest per year, compounded annually. Find the value of her investment after 5 years, correct to the nearest cent.
+    answer: |
+      \$2433.31
+    explanation: |
+      Each year the amount is multiplied by $1.04$, so
+      $$FV = 2000 \times 1.04^{5} = 2433.3058\ldots \approx \$2433.31.$$
+      **Common mistake:** multiplying by $0.04$ instead of $1.04$. That gives only the interest for one year, not the new balance.
+  - id: aa-financial-q2
+    difficulty: easy
+    paper: 2
+    calculator: true
+    marks: 2
+    question: |
+      A car is bought for \$18 000. Its value depreciates by 12% each year. Find its value after 4 years, correct to the nearest dollar.
+    answer: |
+      \$10 795
+    explanation: |
+      Losing 12% means keeping 88%, so the multiplier is $0.88$:
+      $$18000 \times 0.88^{4} = 10794.52\ldots \approx \$10\,795.$$
+      **Common mistake:** subtracting $12\% \times 4 = 48\%$ in one go. Depreciation is applied to the *current* value each year, so it compounds.
+  - id: aa-financial-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Ben invests \$5000 at a nominal annual interest rate of 3.6%, compounded monthly.
+
+      **(a)** Find the value of the investment after 8 years, correct to the nearest cent.
+
+      **(b)** Find the least number of whole years after which the investment will be worth more than \$10 000.
+    answer: |
+      **(a)** \$6665.91
+
+      **(b)** 20 years
+    explanation: |
+      Monthly rate $= \frac{3.6\%}{12} = 0.3\%$, so the monthly multiplier is $1.003$.
+
+      **(a)** 8 years is $96$ months: $5000 \times 1.003^{96} = 6665.91$ (to the nearest cent).
+
+      On the TVM solver: $N = 96$, $I\% = 3.6$, $PV = -5000$, $PMT = 0$, $P/Y = C/Y = 12$, solve for $FV$.
+
+      **(b)** Solve $5000 \times 1.003^{m} > 10000$ for months $m$:
+      $$1.003^m > 2 \Rightarrow m > \frac{\ln 2}{\ln 1.003} \approx 231.4 \text{ months} \approx 19.28 \text{ years}.$$
+      After 19 whole years it has not yet doubled, so the least number of whole years is $20$.
+
+      **Common mistake:** using $1.036^{8}$, i.e. treating a monthly-compounded rate as annual.
+  - id: aa-financial-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      An investment of \$4000 grows to \$5000 in 6 years. Interest is compounded quarterly at a nominal annual rate of $r\%$. Find $r$, correct to 3 significant figures.
+    answer: |
+      $r \approx 3.74$
+    explanation: |
+      There are $6 \times 4 = 24$ quarters, and the quarterly rate is $\frac{r}{400}$:
+      $$4000\left(1 + \frac{r}{400}\right)^{24} = 5000 \Rightarrow \left(1 + \frac{r}{400}\right)^{24} = 1.25.$$
+      Taking the 24th root: $1 + \frac{r}{400} = 1.25^{1/24} \approx 1.009341$, so $r \approx 3.736 \approx 3.74$.
+
+      (TVM: $N = 24$, $PV = -4000$, $FV = 5000$, $PMT = 0$, $P/Y = C/Y = 4$, solve for $I\%$.)
+
+      **Common mistake:** entering $PV$ and $FV$ with the same sign on the TVM solver, which gives an error.
+  - id: aa-financial-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Chloe deposits \$15 000 in an account paying 5% per year, compounded annually, for 6 years. During this time inflation is 2% per year.
+
+      **(a)** Find the value of the account after 6 years, to the nearest dollar.
+
+      **(b)** By dividing your answer to (a) by $1.02^6$, find the real value of the account after 6 years, in today's money, to the nearest dollar.
+
+      **(c)** Comment on the effect of inflation on Chloe's investment.
+    answer: |
+      **(a)** \$20 101
+
+      **(b)** \$17 849
+
+      **(c)** Her money grows by about \$5100 in nominal terms but only about \$2850 in real (purchasing-power) terms.
+    explanation: |
+      **(a)** $15000 \times 1.05^6 = 20101.43\ldots \approx \$20\,101$.
+
+      **(b)** Prices rise by a factor of $1.02^6$ over the 6 years, so the real value is
+      $$\frac{20101.43}{1.02^{6}} = 17849.50\ldots \approx \$17\,849.$$
+
+      **(c)** The nominal gain is about $20101 - 15000 = \$5101$, but in today's money the gain is only about $17849 - 15000 = \$2849$. Inflation erodes more than 40% of the apparent gain.
+
+      **Note:** a common quick approximation uses a real rate of $5\% - 2\% = 3\%$, giving $15000 \times 1.03^6 \approx \$17\,911$, close to but not exactly the same as the answer above.
+  - id: aa-financial-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Dev takes out a loan of \$12 000 at a nominal annual interest rate of 6%, compounded monthly. He repays it in equal monthly payments at the end of each month for 4 years.
+
+      **(a)** Find the monthly payment, correct to the nearest cent.
+
+      **(b)** Find the total interest Dev pays.
+
+      Instead, Dev decides to pay \$400 at the end of each month (with a smaller final payment if needed).
+
+      **(c)** Find the number of months needed to repay the loan.
+    answer: |
+      **(a)** \$281.82
+
+      **(b)** \$1527.36
+
+      **(c)** 33 months
+    explanation: |
+      **(a)** TVM: $N = 48$, $I\% = 6$, $PV = 12000$, $FV = 0$, $P/Y = C/Y = 12$. Solving for $PMT$ gives $PMT = -281.82$ (negative because money leaves Dev).
+
+      Equivalent formula with monthly rate $i = 0.005$:
+      $$PMT = \frac{12000 \times 0.005}{1 - 1.005^{-48}} = 281.820\ldots \approx \$281.82.$$
+
+      **(b)** Total repaid $= 48 \times 281.82 = 13\,527.36$, so interest $= 13\,527.36 - 12\,000 = \$1527.36$.
+
+      **(c)** TVM with $PMT = -400$, $PV = 12000$, $FV = 0$, $I\% = 6$, $P/Y = C/Y = 12$, solve for $N$: $N \approx 32.58$.
+
+      So 32 full payments are not enough; the loan is cleared in the 33rd month (with a smaller final payment). Answer: **33 months**.
+
+      **Common mistake:** rounding $32.58$ down to $32$. After 32 payments there is still money owed.
+  - id: aa-financial-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Ella has \$10 000 to invest for 10 years. She considers two options.
+
+      Option A: 4.5% per year, compounded annually.
+
+      Option B: 4.4% nominal annual rate, compounded monthly.
+
+      **(a)** Find the value of each option after 10 years, to the nearest dollar.
+
+      **(b)** Find the effective annual interest rate of Option B, as a percentage to 3 significant figures, and use it to explain your answer to (a).
+
+      **(c)** Find the nominal annual rate, compounded monthly, that would give exactly the same final value as Option A. Give your answer to 3 significant figures.
+    answer: |
+      **(a)** A: \$15 530; B: \$15 515
+
+      **(b)** $4.49\%$; this is less than $4.5\%$, so A is better.
+
+      **(c)** $4.41\%$
+    explanation: |
+      **(a)** A: $10000 \times 1.045^{10} = 15529.69 \approx \$15\,530$.
+
+      B: $10000\left(1 + \frac{0.044}{12}\right)^{120} = 15514.58 \approx \$15\,515$.
+
+      **(b)** Over one year, B multiplies money by $\left(1 + \frac{0.044}{12}\right)^{12} \approx 1.044898$, so the effective annual rate is about $4.49\%$. This is slightly *less* than A's $4.5\%$, so even though B compounds more often, A grows faster.
+
+      **(c)** We need $\left(1 + \frac{i}{12}\right)^{12} = 1.045$:
+      $$\frac{i}{12} = 1.045^{1/12} - 1 \approx 0.0036748 \Rightarrow i \approx 0.044098 \approx 4.41\%.$$
+      **Common mistake:** assuming more frequent compounding always wins. It only helps if the nominal rates are equal.

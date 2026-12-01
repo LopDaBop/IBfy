@@ -1,0 +1,211 @@
+id: aa-integration-substitution
+title: "Integration by Substitution, Partial Fractions and Inverse Trig"
+topic: aa-t5
+order: 13
+syllabus: "AHL 5.15 · AHL 5.16"
+level: AHL
+description: >-
+  Change the variable and a scary integral turns friendly. Master u-substitution, changing the
+  limits, trig substitutions, the arctan and arcsin integrals and splitting fractions apart.
+tracks:
+  - id: aa-integration-substitution-01
+    title: "Integration by Substitution: Change the Variable, Change the View"
+    description: "Choose u, convert dx, integrate, convert back: the four moves behind every substitution."
+    style: podcast
+  - id: aa-integration-substitution-02
+    title: "Changing the Limits: Definite Integrals by Substitution"
+    description: "Why you never need to convert back if you convert the limits instead."
+    style: podcast
+  - id: aa-integration-substitution-03
+    title: "Inverse Trig Integrals: One Over a Squared Plus x Squared"
+    description: "Where arctan and arcsin appear as answers, and completing the square to reach them."
+    style: podcast
+  - id: aa-integration-substitution-04
+    title: "Partial Fractions: Splitting Before You Integrate"
+    description: "Breaking a rational function into simple log-friendly pieces with the cover-up method."
+    style: podcast
+  - id: aa-integration-substitution-05
+    title: "Trig Substitutions and Trig Powers"
+    description: "x equals a sine theta, double-angle identities and integrating sine squared."
+    style: podcast
+  - id: aa-integration-substitution-06
+    title: "Exam Strategy: Spotting the Right Method"
+    description: "A decision checklist for any integral, from inspection to substitution to partial fractions."
+    style: podcast
+questions:
+  - id: aa-integration-substitution-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Find
+
+      **(a)** $\displaystyle\int\frac{1}{9 + x^2}\,dx$
+
+      **(b)** $\displaystyle\int\frac{1}{\sqrt{4 - x^2}}\,dx$
+    answer: |
+      **(a)** $\dfrac13\arctan\dfrac{x}{3} + C$
+
+      **(b)** $\arcsin\dfrac{x}{2} + C$
+    explanation: |
+      These are the standard results from the formula booklet:
+      $$\int\frac{1}{a^2 + x^2}\,dx = \frac1a\arctan\frac xa + C, \qquad \int\frac{1}{\sqrt{a^2 - x^2}}\,dx = \arcsin\frac xa + C.$$
+
+      **(a)** $a = 3$: $\frac13\arctan\frac x3 + C$.
+
+      **(b)** $a = 2$: $\arcsin\frac x2 + C$.
+
+      **Common mistake:** in (a), forgetting the $\frac1a$ factor. Check by differentiating: $\frac{d}{dx}\frac13\arctan\frac x3 = \frac13\cdot\frac{1/3}{1 + x^2/9} = \frac{1}{9 + x^2}$.
+  - id: aa-integration-substitution-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Using the substitution $u = x^2 + 1$, find the exact value of $\displaystyle\int_0^1 x(x^2 + 1)^3\,dx$.
+    answer: |
+      $\dfrac{15}{8}$
+    explanation: |
+      $u = x^2 + 1 \Rightarrow du = 2x\,dx \Rightarrow x\,dx = \frac12du$.
+
+      Change the limits: $x = 0 \Rightarrow u = 1$; $x = 1 \Rightarrow u = 2$.
+      $$\int_0^1x(x^2+1)^3\,dx = \frac12\int_1^2u^3\,du = \frac12\left[\frac{u^4}{4}\right]_1^2 = \frac18(16 - 1) = \frac{15}{8}.$$
+  - id: aa-integration-substitution-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Use the substitution $u = x - 1$ to find $\displaystyle\int x\sqrt{x - 1}\,dx$.
+
+      **(b)** Hence find the exact value of $\displaystyle\int_1^2 x\sqrt{x - 1}\,dx$.
+    answer: |
+      **(a)** $\dfrac25(x-1)^{5/2} + \dfrac23(x-1)^{3/2} + C$
+
+      **(b)** $\dfrac{16}{15}$
+    explanation: |
+      **(a)** $u = x - 1$, so $x = u + 1$ and $dx = du$:
+      $$\int(u + 1)u^{1/2}\,du = \int\left(u^{3/2} + u^{1/2}\right)du = \frac25u^{5/2} + \frac23u^{3/2} + C.$$
+      Back-substitute: $\frac25(x-1)^{5/2} + \frac23(x-1)^{3/2} + C$.
+
+      **(b)** At $x = 2$: $\frac25 + \frac23 = \frac{16}{15}$. At $x = 1$: $0$. Answer $\frac{16}{15}$.
+
+      **Common mistake:** leaving an $x$ inside the $u$-integral. Every $x$ must be written in terms of $u$ (here $x = u + 1$) before integrating.
+  - id: aa-integration-substitution-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Express $\dfrac{5x + 1}{(x - 1)(x + 2)}$ in partial fractions.
+
+      **(b)** Hence show that $\displaystyle\int_2^4\frac{5x + 1}{(x-1)(x+2)}\,dx = \ln\frac{243}{8}$.
+    answer: |
+      **(a)** $\dfrac{2}{x - 1} + \dfrac{3}{x + 2}$
+
+      **(b)** Shown.
+    explanation: |
+      **(a)** Write $5x + 1 = A(x + 2) + B(x - 1)$.
+
+      $x = 1$: $6 = 3A \Rightarrow A = 2$. $x = -2$: $-9 = -3B \Rightarrow B = 3$.
+
+      **(b)**
+      $$\int_2^4\left(\frac{2}{x-1} + \frac{3}{x+2}\right)dx = \Bigl[2\ln|x - 1| + 3\ln|x + 2|\Bigr]_2^4.$$
+      $= (2\ln3 + 3\ln6) - (2\ln1 + 3\ln4) = 2\ln3 + 3\ln\frac32 = \ln9 + \ln\frac{27}{8} = \ln\frac{243}{8}$.
+  - id: aa-integration-substitution-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Use a double angle identity to find $\displaystyle\int\sin^2x\,dx$.
+
+      **(b)** Find the exact value of $\displaystyle\int_0^{\pi/2}\cos^2x\,dx$.
+
+      **(c)** Find $\displaystyle\int\tan x\,dx$.
+    answer: |
+      **(a)** $\dfrac x2 - \dfrac{\sin2x}{4} + C$
+
+      **(b)** $\dfrac\pi4$
+
+      **(c)** $-\ln|\cos x| + C$ (or $\ln|\sec x| + C$)
+    explanation: |
+      **(a)** $\cos2x = 1 - 2\sin^2x \Rightarrow \sin^2x = \frac12(1 - \cos2x)$:
+      $$\int\sin^2x\,dx = \frac12\left(x - \frac{\sin2x}{2}\right) + C = \frac x2 - \frac{\sin2x}{4} + C.$$
+
+      **(b)** $\cos^2x = \frac12(1 + \cos2x)$:
+      $$\int_0^{\pi/2}\cos^2x\,dx = \left[\frac x2 + \frac{\sin2x}{4}\right]_0^{\pi/2} = \frac\pi4 + 0 - 0 = \frac\pi4.$$
+
+      **(c)** $\tan x = \frac{\sin x}{\cos x}$, and the numerator is minus the derivative of the denominator:
+      $$\int\tan x\,dx = -\ln|\cos x| + C.$$
+
+      **Common mistake:** in (a), writing $\int\sin^2x\,dx = \frac{\sin^3x}{3}$. That would need a $\cos x$ factor next to it.
+  - id: aa-integration-substitution-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Use the substitution $x = 2\sin\theta$ to show that
+      $$\int_0^1\frac{1}{(4 - x^2)^{3/2}}\,dx = \frac14\int_0^{\pi/6}\sec^2\theta\,d\theta.$$
+
+      **(b)** Hence find the exact value of the integral.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\dfrac{\sqrt3}{12}$
+    explanation: |
+      **(a)** $x = 2\sin\theta \Rightarrow dx = 2\cos\theta\,d\theta$.
+
+      $4 - x^2 = 4 - 4\sin^2\theta = 4\cos^2\theta$, so $(4 - x^2)^{3/2} = 8\cos^3\theta$ (with $\cos\theta > 0$ on the interval).
+
+      Limits: $x = 0 \Rightarrow \theta = 0$; $x = 1 \Rightarrow \sin\theta = \frac12 \Rightarrow \theta = \frac\pi6$.
+      $$\int_0^{\pi/6}\frac{2\cos\theta}{8\cos^3\theta}\,d\theta = \frac14\int_0^{\pi/6}\frac{1}{\cos^2\theta}\,d\theta = \frac14\int_0^{\pi/6}\sec^2\theta\,d\theta.$$
+
+      **(b)**
+      $$\frac14\Bigl[\tan\theta\Bigr]_0^{\pi/6} = \frac14\cdot\frac{1}{\sqrt3} = \frac{\sqrt3}{12}.$$
+
+      **Common mistake:** forgetting to convert $dx$ into $2\cos\theta\,d\theta$, which loses a factor and a power of $\cos\theta$.
+  - id: aa-integration-substitution-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** By completing the square, find $\displaystyle\int\frac{1}{x^2 + 4x + 13}\,dx$.
+
+      **(b)** Hence find $\displaystyle\int\frac{2x + 7}{x^2 + 4x + 13}\,dx$.
+    answer: |
+      **(a)** $\dfrac13\arctan\left(\dfrac{x + 2}{3}\right) + C$
+
+      **(b)** $\ln\left(x^2 + 4x + 13\right) + \arctan\left(\dfrac{x + 2}{3}\right) + C$
+    explanation: |
+      **(a)** $x^2 + 4x + 13 = (x + 2)^2 + 9$. With $u = x + 2$, $du = dx$:
+      $$\int\frac{1}{u^2 + 9}\,du = \frac13\arctan\frac u3 + C = \frac13\arctan\frac{x + 2}{3} + C.$$
+
+      **(b)** The derivative of the denominator is $2x + 4$. Split the numerator to make it appear:
+      $$\frac{2x + 7}{x^2 + 4x + 13} = \frac{2x + 4}{x^2 + 4x + 13} + \frac{3}{x^2 + 4x + 13}.$$
+      The first part integrates to $\ln(x^2 + 4x + 13)$ (no modulus needed: the quadratic is always positive). The second part is $3\times$ part (a):
+      $$\ln\left(x^2 + 4x + 13\right) + \arctan\frac{x+2}{3} + C.$$
+
+      **Common mistake:** trying partial fractions. The quadratic has negative discriminant ($16 - 52 < 0$), so it does not factorise.
+  - id: aa-integration-substitution-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Use the substitution $u = e^x$ to find $\displaystyle\int\frac{e^x}{e^{2x} + 1}\,dx$.
+
+      **(b)** Hence find the exact value of $\displaystyle\int_0^{\ln\sqrt3}\frac{e^x}{e^{2x} + 1}\,dx$.
+    answer: |
+      **(a)** $\arctan\left(e^x\right) + C$
+
+      **(b)** $\dfrac{\pi}{12}$
+    explanation: |
+      **(a)** $u = e^x \Rightarrow du = e^x\,dx$, and $e^{2x} = u^2$:
+      $$\int\frac{1}{u^2 + 1}\,du = \arctan u + C = \arctan\left(e^x\right) + C.$$
+
+      **(b)** At $x = \ln\sqrt3$: $e^x = \sqrt3$. At $x = 0$: $e^x = 1$.
+      $$\arctan\sqrt3 - \arctan1 = \frac\pi3 - \frac\pi4 = \frac{\pi}{12}.$$

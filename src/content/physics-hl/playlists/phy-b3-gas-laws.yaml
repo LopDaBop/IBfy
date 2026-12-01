@@ -1,0 +1,228 @@
+id: phy-b3-gas-laws
+title: Gas Laws & the Kinetic Model
+topic: phy-b
+order: 4
+syllabus: "B.3"
+level: SL
+description: >-
+  From bike pumps to weather balloons: pressure, moles and pV = nRT, then a dive inside the box
+  where billions of molecular collisions add up to the gas laws.
+tracks:
+  - id: phy-b3-gas-laws-01
+    title: Pressure, Moles and the Ideal Gas
+    description: "What pressure is at the molecular level, counting particles with Avogadro, and the idea of an ideal gas."
+    style: podcast
+  - id: phy-b3-gas-laws-02
+    title: "Boyle, Charles and Gay-Lussac: The Empirical Gas Laws"
+    description: "Three experiments, three proportionalities, and why they all need temperature in kelvin."
+    style: podcast
+  - id: phy-b3-gas-laws-03
+    title: "pV = nRT: One Equation to Rule Them All"
+    description: "Combining the gas laws, the two forms with R and with the Boltzmann constant, and unit traps."
+    style: podcast
+  - id: phy-b3-gas-laws-04
+    title: "Inside the Box: The Kinetic Model of an Ideal Gas"
+    description: "The assumptions of kinetic theory and how p equals one third rho times mean square speed emerges from collisions."
+    style: podcast
+  - id: phy-b3-gas-laws-05
+    title: Temperature Is Average Kinetic Energy
+    description: "Three halves k B T, rms speeds of real molecules, and the internal energy of a monatomic ideal gas."
+    style: podcast
+  - id: phy-b3-gas-laws-06
+    title: "When Gases Misbehave: Real vs Ideal"
+    description: "High pressure, low temperature and high density: where the ideal gas model breaks down and why."
+    style: podcast
+questions:
+  - id: phy-b3-gas-laws-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      The molar mass of helium is $4.0\ \text{g mol}^{-1}$. How many atoms are there in $8.0\ \text{g}$ of helium?
+
+      **A.** $1.2 \times 10^{24}$
+
+      **B.** $3.0 \times 10^{23}$
+
+      **C.** $2.0$
+
+      **D.** $4.8 \times 10^{24}$
+    answer: |
+      **A**
+    explanation: |
+      Amount of substance: $n = \dfrac{8.0}{4.0} = 2.0\ \text{mol}$. Number of atoms:
+      $$N = nN_A = 2.0 \times 6.02 \times 10^{23} = 1.2 \times 10^{24}.$$
+      Option C is the number of moles, not the number of atoms.
+  - id: phy-b3-gas-laws-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A fixed mass of ideal gas at $100\ \text{kPa}$ occupies $3.0\ \text{L}$. It is compressed at constant temperature to $1.2\ \text{L}$. What is its new pressure?
+
+      **A.** $40\ \text{kPa}$
+
+      **B.** $120\ \text{kPa}$
+
+      **C.** $250\ \text{kPa}$
+
+      **D.** $360\ \text{kPa}$
+    answer: |
+      **C**
+    explanation: |
+      At constant temperature, Boyle's law gives $p_1V_1 = p_2V_2$:
+      $$p_2 = \frac{100 \times 3.0}{1.2} = 250\ \text{kPa}.$$
+      Units of volume cancel, so litres can be used directly here.
+  - id: phy-b3-gas-laws-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A steel cylinder of volume $0.050\ \text{m}^3$ contains oxygen at a temperature of $20\ ^\circ\text{C}$ and a pressure of $1.5 \times 10^{6}\ \text{Pa}$. The molar mass of oxygen is $32\ \text{g mol}^{-1}$. Treat the oxygen as an ideal gas.
+
+      **(a)** Calculate the amount of oxygen, in mol, in the cylinder. [2]
+
+      **(b)** Determine the mass of oxygen in the cylinder. [1]
+
+      **(c)** Some oxygen is used, and the pressure falls to $1.2 \times 10^{6}\ \text{Pa}$ at the same temperature. Determine the mass of oxygen that has been removed. [3]
+    answer: |
+      **(a)** $31\ \text{mol}$
+
+      **(b)** $0.99\ \text{kg}$
+
+      **(c)** $0.20\ \text{kg}$
+    explanation: |
+      **(a)** Convert to kelvin: $T = 293\ \text{K}$.
+      $$n = \frac{pV}{RT} = \frac{1.5 \times 10^{6} \times 0.050}{8.31 \times 293} = 30.8\ \text{mol}.$$
+
+      **(b)** $m = nM = 30.8 \times 0.032 = 0.99\ \text{kg}$.
+
+      **(c)** At constant $V$ and $T$, $n \propto p$. The remaining amount is $\dfrac{1.2}{1.5} = 0.80$ of the original, so $20\%$ has been removed:
+      $$\Delta m = 0.20 \times 0.986 = 0.20\ \text{kg}.$$
+      **Common mistake:** using $T = 20$ instead of $293\ \text{K}$, which gives an amount almost 15 times too large.
+  - id: phy-b3-gas-laws-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      The root mean square speed of the molecules of an ideal gas is doubled. By what factor has the absolute temperature of the gas changed?
+
+      **A.** $\sqrt{2}$
+
+      **B.** $2$
+
+      **C.** $4$
+
+      **D.** $8$
+    answer: |
+      **C**
+    explanation: |
+      $\tfrac{1}{2}m\overline{v^2} = \tfrac{3}{2}k_BT$, so $T \propto \overline{v^2} = v_\text{rms}^2$. Doubling $v_\text{rms}$ multiplies $T$ by $2^2 = 4$.
+  - id: phy-b3-gas-laws-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** State **three** assumptions of the kinetic model of an ideal gas. [3]
+
+      **(b)** Explain, in terms of molecules, how a gas exerts a pressure on the walls of its container. [2]
+
+      **(c)** A sealed container of gas is heated at constant volume. Explain why the pressure increases. [1]
+    answer: |
+      **(a)** Any three: molecules are identical point particles of negligible volume; collisions are perfectly elastic; no intermolecular forces except during collisions; collision time is negligible compared with time between collisions; motion is random; Newton's laws apply.
+
+      **(b)** Molecules collide with the walls and rebound, so their momentum changes; the wall exerts a force on them and by Newton's third law they exert a force on the wall; pressure is the total force per unit area.
+
+      **(c)** Molecules move faster, so they hit the walls more often and with larger momentum change per collision, giving a larger force per unit area.
+    explanation: |
+      **(a)** One mark each for three valid assumptions, for example:
+      - the gas consists of a very large number of identical molecules whose volume is negligible compared with the volume of the container;
+      - the molecules move randomly;
+      - collisions between molecules and with walls are perfectly elastic;
+      - there are no forces between molecules except during collisions, so there is no intermolecular potential energy;
+      - the duration of a collision is negligible.
+
+      **(b)** When a molecule hits a wall and rebounds, its momentum perpendicular to the wall changes from $+mv$ to $-mv$, a change of $2mv$. By Newton's second law the wall exerts a force on the molecule, and by Newton's third law the molecule exerts an equal and opposite force on the wall. The very large number of collisions per second produces a steady average force; pressure is this force divided by the wall area.
+
+      **(c)** Higher temperature means higher mean kinetic energy, so higher speeds. Each collision gives a larger change in momentum **and** collisions are more frequent, so the rate of change of momentum (force) on the walls increases.
+      **Common mistake:** saying molecules "collide with each other more", which does not by itself explain pressure on the walls.
+  - id: phy-b3-gas-laws-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Argon is a monatomic gas with molar mass $40\ \text{g mol}^{-1}$. A sample of argon is at $300\ \text{K}$ and a pressure of $1.0 \times 10^{5}\ \text{Pa}$.
+
+      **(a)** Show that the mass of an argon atom is about $6.6 \times 10^{-26}\ \text{kg}$. [1]
+
+      **(b)** Calculate the root mean square speed of the argon atoms. [3]
+
+      **(c)** Use $p = \tfrac{1}{3}\rho\overline{v^2}$ to determine the density of the argon. [2]
+
+      **(d)** Determine the internal energy of $1.0\ \text{m}^3$ of the argon under these conditions. [2]
+    answer: |
+      **(a)** $6.64 \times 10^{-26}\ \text{kg}$
+
+      **(b)** $430\ \text{m s}^{-1}$
+
+      **(c)** $1.6\ \text{kg m}^{-3}$
+
+      **(d)** $1.5 \times 10^{5}\ \text{J}$
+    explanation: |
+      **(a)** $m = \dfrac{M}{N_A} = \dfrac{0.040}{6.02 \times 10^{23}} = 6.64 \times 10^{-26}\ \text{kg}$.
+
+      **(b)** Mean kinetic energy: $\bar{E}_k = \tfrac{3}{2}k_BT = 1.5 \times 1.38 \times 10^{-23} \times 300 = 6.21 \times 10^{-21}\ \text{J}$.
+      Setting $\tfrac{1}{2}m\overline{v^2} = \bar{E}_k$:
+      $$v_\text{rms} = \sqrt{\frac{2 \times 6.21 \times 10^{-21}}{6.64 \times 10^{-26}}} = 432\ \text{m s}^{-1}.$$
+
+      **(c)** $$\rho = \frac{3p}{\overline{v^2}} = \frac{3 \times 1.0 \times 10^{5}}{432^2} = 1.6\ \text{kg m}^{-3}.$$
+      (Check with the ideal gas law: $\rho = \dfrac{pM}{RT} = \dfrac{1.0 \times 10^5 \times 0.040}{8.31 \times 300} = 1.6\ \text{kg m}^{-3}$. ✓)
+
+      **(d)** For a monatomic ideal gas, $U = \tfrac{3}{2}Nk_BT = \tfrac{3}{2}pV$:
+      $$U = 1.5 \times 1.0 \times 10^{5} \times 1.0 = 1.5 \times 10^{5}\ \text{J}.$$
+      **Common mistake:** using the molar mass in grams per mole ($40$) rather than kilograms per mole ($0.040$), which makes the speed $\sqrt{1000} \approx 32$ times too small.
+  - id: phy-b3-gas-laws-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A student traps a fixed mass of air in a flask of volume $2.0 \times 10^{-4}\ \text{m}^3$ and measures its pressure at different temperatures, keeping the volume constant.
+
+      | $\theta$ / °C | 0 | 25 | 50 | 75 | 100 |
+      |---|---|---|---|---|---|
+      | $p$ / kPa | 101.0 | 110.2 | 119.5 | 128.7 | 138.0 |
+
+      **(a)** Show that the pressure increases linearly with the Celsius temperature, and determine the gradient of the graph of $p$ against $\theta$. [2]
+
+      **(b)** Use the data to estimate the value of absolute zero in °C. [2]
+
+      **(c)** Calculate the number of molecules of air in the flask. [2]
+
+      **(d)** The experiment is repeated with the air compressed to a very high pressure. Explain why the results may no longer fit the ideal gas model. [2]
+    answer: |
+      **(a)** Equal increases of about $9.25\ \text{kPa}$ per $25\ ^\circ\text{C}$; gradient $0.37\ \text{kPa}\ ^\circ\text{C}^{-1}$
+
+      **(b)** about $-273\ ^\circ\text{C}$
+
+      **(c)** $5.4 \times 10^{21}$
+
+      **(d)** At high pressure the molecules' own volume and the attractive forces between them are no longer negligible.
+    explanation: |
+      **(a)** The successive increases are $9.2, 9.3, 9.2, 9.3\ \text{kPa}$, essentially constant for equal $25\ ^\circ\text{C}$ steps, so the relationship is linear.
+      $$\text{gradient} = \frac{138.0 - 101.0}{100} = 0.37\ \text{kPa}\ ^\circ\text{C}^{-1}.$$
+
+      **(b)** Extrapolate to $p = 0$:
+      $$0 = 101.0 + 0.37\,\theta \Rightarrow \theta = -\frac{101.0}{0.37} = -273\ ^\circ\text{C}.$$
+
+      **(c)** Use $pV = Nk_BT$ at $0\ ^\circ\text{C} = 273\ \text{K}$:
+      $$N = \frac{pV}{k_BT} = \frac{1.010 \times 10^{5} \times 2.0 \times 10^{-4}}{1.38 \times 10^{-23} \times 273} = 5.4 \times 10^{21}.$$
+
+      **(d)** At very high pressure (high density) the molecules are close together. Their own volume becomes a significant fraction of the container volume, and intermolecular attractive forces are no longer negligible, so the assumptions of the kinetic model fail and $pV/T$ is no longer constant.
+      **Common mistake:** in (c), using the pressure in kPa; it must be in pascals.

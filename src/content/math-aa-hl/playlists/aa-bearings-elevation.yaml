@@ -1,0 +1,239 @@
+id: aa-bearings-elevation
+title: Bearings, Elevation and Depression
+topic: aa-t3
+order: 3
+syllabus: "SL 3.3"
+level: SL
+description: >-
+  Triangle trig goes outside: ships on bearings, towers seen from two places, cliffs
+  and boats. Learn to turn a paragraph of words into a clean labelled diagram, then
+  solve it.
+tracks:
+  - id: aa-bearings-elevation-01
+    title: "Compass Talk: Bearings Without Getting Lost"
+    description: "Three-figure bearings, back bearings, and the north line you must draw every time."
+    style: podcast
+  - id: aa-bearings-elevation-02
+    title: "Looking Up, Looking Down: Elevation and Depression"
+    description: "Angles from the horizontal, alternate angles, and the cliff-and-boat classic."
+    style: podcast
+  - id: aa-bearings-elevation-03
+    title: "Draw It First: From Words to Labelled Diagrams"
+    description: "A step-by-step routine for turning exam wording into a triangle you can solve."
+    style: podcast
+  - id: aa-bearings-elevation-04
+    title: "Towers, Hills and Two Observers"
+    description: "Elevation problems that need the sine rule, plus 3D set-ups with a vertical tower."
+    style: podcast
+  - id: aa-bearings-elevation-05
+    title: "Navigation Exam Questions: Strategy and Traps"
+    description: "Multi-leg journeys, finding the bearing back home, and how examiners award the marks."
+    style: podcast
+questions:
+  - id: aa-bearings-elevation-q1
+    difficulty: easy
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A point $P$ on level ground is $40\text{ m}$ from the base of a vertical tree. The angle of elevation of the top of the tree from $P$ is $28^\circ$.
+
+      Find the height of the tree.
+    answer: |
+      $21.3\text{ m}$
+    explanation: |
+      The tree, the ground and the line of sight form a right-angled triangle with the right angle at the base of the tree.
+
+      $$\tan 28^\circ = \frac{h}{40} \Rightarrow h = 40\tan 28^\circ = 21.268\ldots \approx 21.3\text{ m}$$
+
+      **Common mistake:** measuring the angle of elevation from the vertical. It is always measured **up from the horizontal**.
+  - id: aa-bearings-elevation-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      **(a)** The bearing of $B$ from $A$ is $065^\circ$. Write down the bearing of $A$ from $B$.
+
+      **(b)** The bearing of $D$ from $C$ is $310^\circ$. Write down the bearing of $C$ from $D$.
+
+      **(c)** A boat sails due south-west. Write down its bearing.
+    answer: |
+      **(a)** $245^\circ$
+
+      **(b)** $130^\circ$
+
+      **(c)** $225^\circ$
+    explanation: |
+      A back bearing differs from the original by $180^\circ$.
+
+      **(a)** $065^\circ + 180^\circ = 245^\circ$.
+
+      **(b)** $310^\circ - 180^\circ = 130^\circ$ (adding would exceed $360^\circ$).
+
+      **(c)** South is $180^\circ$; south-west is halfway between south and west ($270^\circ$), so $225^\circ$.
+
+      Bearings are measured **clockwise from north** and written with three figures.
+  - id: aa-bearings-elevation-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A ship leaves port $P$ and sails $12\text{ km}$ on a bearing of $040^\circ$ to point $Q$. It then sails $9\text{ km}$ on a bearing of $130^\circ$ to point $R$.
+
+      **(a)** Show that $P\hat{Q}R = 90^\circ$.
+
+      **(b)** Find the distance $PR$.
+
+      **(c)** Find the bearing of $R$ from $P$.
+    answer: |
+      **(a)** Shown
+
+      **(b)** $15\text{ km}$
+
+      **(c)** $076.9^\circ$
+    explanation: |
+      **(a)** The bearing of $P$ from $Q$ is $040^\circ + 180^\circ = 220^\circ$. The bearing of $R$ from $Q$ is $130^\circ$. The angle between them is $220^\circ - 130^\circ = 90^\circ$.
+
+      **(b)** Right angle at $Q$: $PR = \sqrt{12^2 + 9^2} = \sqrt{225} = 15\text{ km}$.
+
+      **(c)** $\tan(Q\hat{P}R) = \dfrac{9}{12} \Rightarrow Q\hat{P}R = 36.869\ldots^\circ$.
+
+      $R$ is clockwise from $Q$ as seen from $P$, so the bearing is $040^\circ + 36.87^\circ = 076.869\ldots^\circ \approx 076.9^\circ$.
+
+      **Common mistake:** giving the angle $36.9^\circ$ as the bearing. A bearing is measured from north, so add the $40^\circ$ already turned.
+  - id: aa-bearings-elevation-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      From the top $T$ of a vertical cliff $85\text{ m}$ high, two boats $A$ and $B$ are observed due west of the cliff, in a straight line with its base. The angles of depression of $A$ and $B$ are $32^\circ$ and $21^\circ$ respectively.
+
+      Find the distance between the two boats.
+    answer: |
+      $85.4\text{ m}$
+    explanation: |
+      By alternate angles, the angle of depression from $T$ equals the angle of elevation from the boat. Let $F$ be the foot of the cliff.
+
+      $$FA = \frac{85}{\tan 32^\circ} = 136.028\ldots, \qquad FB = \frac{85}{\tan 21^\circ} = 221.432\ldots$$
+
+      The smaller angle of depression means the boat is further away, so $B$ is beyond $A$:
+
+      $$AB = 221.432\ldots - 136.028\ldots = 85.404\ldots \approx 85.4\text{ m}$$
+
+      **Common mistake:** putting the angle of depression inside the triangle at $T$ and then using $\tan$ of it directly. Inside the triangle at $T$ the angle is $90^\circ - 32^\circ$; at the boat it is $32^\circ$.
+  - id: aa-bearings-elevation-q5
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Two observers, $A$ and $B$, stand $200\text{ m}$ apart on level ground, in a straight line with the base $F$ of a vertical tower $FT$, with $B$ between $A$ and $F$. From $A$ the angle of elevation of the top $T$ is $25^\circ$, and from $B$ it is $40^\circ$.
+
+      **(a)** Find $A\hat{T}B$.
+
+      **(b)** Find $BT$.
+
+      **(c)** Hence find the height of the tower.
+    answer: |
+      **(a)** $15^\circ$
+
+      **(b)** $327\text{ m}$
+
+      **(c)** $210\text{ m}$
+    explanation: |
+      **(a)** In triangle $ABT$: $T\hat{A}B = 25^\circ$ and $A\hat{B}T = 180^\circ - 40^\circ = 140^\circ$ (angles on a straight line). So $A\hat{T}B = 180^\circ - 25^\circ - 140^\circ = 15^\circ$.
+
+      (Equivalently, the exterior angle $40^\circ = 25^\circ + A\hat{T}B$.)
+
+      **(b)** Sine rule in triangle $ABT$:
+
+      $$\frac{BT}{\sin 25^\circ} = \frac{200}{\sin 15^\circ} \Rightarrow BT = 326.57\ldots \approx 327\text{ m}$$
+
+      **(c)** In right-angled triangle $BFT$:
+
+      $$FT = BT\sin 40^\circ = 209.91\ldots \approx 210\text{ m}$$
+
+      **Common mistake:** trying to use $\tan$ in triangle $ABT$, which has no right angle. Use the sine rule first, then switch to the right-angled triangle.
+  - id: aa-bearings-elevation-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A ship sails from port $P$ for $30\text{ km}$ on a bearing of $070^\circ$ to a point $Q$. It then sails $45\text{ km}$ on a bearing of $190^\circ$ to a point $R$.
+
+      **(a)** Show that $P\hat{Q}R = 60^\circ$.
+
+      **(b)** Find the distance $PR$.
+
+      **(c)** Find the bearing of $R$ from $P$.
+
+      **(d)** The ship then returns directly to $P$ at a constant speed of $15\text{ km h}^{-1}$. Find the time taken, giving your answer in hours and minutes, to the nearest minute.
+    answer: |
+      **(a)** Shown
+
+      **(b)** $39.7\text{ km}$ (exactly $\sqrt{1575} = 15\sqrt{7}$)
+
+      **(c)** $149^\circ$
+
+      **(d)** $2$ hours $39$ minutes
+    explanation: |
+      **(a)** Bearing of $P$ from $Q$ is $070^\circ + 180^\circ = 250^\circ$. Bearing of $R$ from $Q$ is $190^\circ$. So $P\hat{Q}R = 250^\circ - 190^\circ = 60^\circ$.
+
+      **(b)** Cosine rule:
+
+      $$PR^2 = 30^2 + 45^2 - 2(30)(45)\cos 60^\circ = 900 + 2025 - 1350 = 1575$$
+
+      $PR = \sqrt{1575} = 39.686\ldots \approx 39.7\text{ km}$.
+
+      **(c)** Find $Q\hat{P}R$ with the cosine rule (safer than the sine rule, which could hide an obtuse angle):
+
+      $$\cos(Q\hat{P}R) = \frac{30^2 + 1575 - 45^2}{2(30)(39.686\ldots)} = \frac{450}{2381.17\ldots} = 0.18898\ldots$$
+
+      $Q\hat{P}R = 79.107\ldots^\circ$. From $P$, the ship first faced $070^\circ$ and $R$ lies further clockwise, so the bearing of $R$ from $P$ is
+
+      $$070^\circ + 79.1^\circ = 149.1^\circ \approx 149^\circ$$
+
+      **(d)** Time $= \dfrac{39.686\ldots}{15} = 2.6457\ldots$ hours. $0.6457 \times 60 = 38.7$ minutes, so $2$ hours $39$ minutes.
+
+      **Common mistake:** in (d), writing $2.65$ hours as "2 hours 65 minutes". Convert the decimal part by multiplying by $60$.
+  - id: aa-bearings-elevation-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      A vertical tower $BT$ of height $h$ metres stands with its base $B$ on horizontal ground. Point $A$ is due south of $B$ and point $C$ is due east of $B$. The angle of elevation of $T$ from $A$ is $30^\circ$ and from $C$ is $45^\circ$. The distance $AC$ is $150\text{ m}$.
+
+      **(a)** Express $AB$ and $BC$ in terms of $h$.
+
+      **(b)** Show that $h = 75$.
+
+      **(c)** Find the bearing of $C$ from $A$.
+
+      **(d)** $M$ is the midpoint of $[AC]$. Find the angle of elevation of $T$ from $M$.
+    answer: |
+      **(a)** $AB = \sqrt{3}\,h$, $BC = h$
+
+      **(b)** Shown
+
+      **(c)** $030^\circ$
+
+      **(d)** $45^\circ$
+    explanation: |
+      **(a)** $\tan 30^\circ = \dfrac{h}{AB} \Rightarrow AB = \dfrac{h}{1/\sqrt{3}} = \sqrt{3}\,h$. $\tan 45^\circ = \dfrac{h}{BC} \Rightarrow BC = h$.
+
+      **(b)** South and east are perpendicular, so $A\hat{B}C = 90^\circ$ on the ground:
+
+      $$AC^2 = 3h^2 + h^2 = 4h^2 \Rightarrow AC = 2h = 150 \Rightarrow h = 75$$
+
+      **(c)** From $A$, $B$ is due north. The angle between north ($AB$) and $AC$ satisfies $\tan\theta = \dfrac{BC}{AB} = \dfrac{h}{\sqrt{3}h} = \dfrac{1}{\sqrt{3}}$, so $\theta = 30^\circ$. Bearing $030^\circ$.
+
+      **(d)** In a right-angled triangle the midpoint of the hypotenuse is equidistant from all three vertices, so $MB = \frac{1}{2}AC = 75$.
+
+      $$\tan\phi = \frac{BT}{MB} = \frac{75}{75} = 1 \Rightarrow \phi = 45^\circ$$
+
+      **Common mistake:** treating triangle $ATC$ as if it were on the ground. Draw the horizontal triangle $ABC$ separately from the vertical triangles $ABT$ and $CBT$.

@@ -1,0 +1,237 @@
+id: chem-vsepr
+title: "Molecular Shapes: VSEPR"
+topic: chem-s2
+order: 3
+syllabus: "S2.2 · AHL expanded octets"
+level: SL
+description: >-
+  Electron domains push each other apart, and molecules snap into shape. From
+  tetrahedral methane to see-saw sulfur tetrafluoride, this is the complete
+  shapes, angles and polarity playbook, with the HL five- and six-domain families.
+tracks:
+  - id: chem-vsepr-01
+    title: "Balloons Don't Lie: The Electron Domain Idea"
+    description: "What VSEPR theory says, what counts as one electron domain, and why you always start from the Lewis formula."
+    style: podcast
+  - id: chem-vsepr-02
+    title: "Two, Three, Four: The Core Geometries"
+    description: "Linear, trigonal planar and tetrahedral shapes, with methanal, ethene and ethyne worked out loud."
+    style: podcast
+  - id: chem-vsepr-03
+    title: "Lone Pairs Take Up More Room"
+    description: "Why ammonia is 107 degrees and water is 105: trigonal pyramidal and bent shapes."
+    style: podcast
+  - id: chem-vsepr-04
+    title: "Double Bonds, Ions and Other Disguises"
+    description: "Nitrate, nitrite, carbonate, hydrogen cyanide and ammonium: counting domains when the Lewis formula fights back."
+    style: podcast
+  - id: chem-vsepr-05
+    title: "Shape Decides Polarity"
+    description: "Why carbon dioxide is non-polar but water is polar: bond dipoles, symmetry and cancelling."
+    style: podcast
+  - id: chem-vsepr-06
+    title: "HL: Five Domains and the See-Saw"
+    description: "Expanded octets, trigonal bipyramidal geometry, and the see-saw, T-shaped and linear family."
+    style: podcast
+  - id: chem-vsepr-07
+    title: "HL: Six Domains and the Exam Playbook"
+    description: "Octahedral, square pyramidal and square planar, then a six-step routine for any shapes question."
+    style: podcast
+questions:
+  - id: chem-vsepr-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the shape of a hydrogen sulfide molecule, $\ce{H2S}$?
+
+      A. linear
+
+      B. bent
+
+      C. trigonal planar
+
+      D. trigonal pyramidal
+    answer: |
+      B
+    explanation: |
+      S has 6 valence electrons: 2 are used in S–H bonds and 4 form two lone pairs.
+      Four electron domains (2 bonding, 2 lone pairs) → tetrahedral electron domain geometry → **bent** molecular shape, like water.
+
+      **Common mistake:** choosing "linear" because only two atoms are attached. The two lone pairs on S count as domains.
+  - id: chem-vsepr-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which species has a bond angle of $120^\circ$?
+
+      A. $\ce{NH4+}$
+
+      B. $\ce{CO2}$
+
+      C. $\ce{CO3^2-}$
+
+      D. $\ce{H2O}$
+    answer: |
+      C
+    explanation: |
+      $\ce{CO3^2-}$: C has one double bond and two single bonds to O and no lone pair → 3 domains → trigonal planar, $120^\circ$.
+
+      $\ce{NH4+}$ is tetrahedral ($109.5^\circ$), $\ce{CO2}$ is linear ($180^\circ$), $\ce{H2O}$ is bent (about $105^\circ$).
+  - id: chem-vsepr-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      For the nitrite ion, $\ce{NO2-}$:
+
+      **(a)** Draw a Lewis formula. [2]
+
+      **(b)** Deduce its shape and predict the O–N–O bond angle. [2]
+    answer: |
+      **(a)** $[\text{O}=\text{N}-\text{O}]^-$ with one lone pair on N, two lone pairs on the double-bonded O and three on the single-bonded O; brackets and charge shown.
+
+      **(b)** Bent (V-shaped); slightly less than $120^\circ$ (about $115$–$118^\circ$).
+    explanation: |
+      **(a)** Valence electrons: $5 + 2(6) + 1 = 18$ (9 pairs). Two N–O bonds, then complete the O octets (6 pairs), one pair left on N. N then has only 6 electrons, so one O lone pair becomes a double bond. ✔ (electron count) ✔ (structure with brackets and charge)
+
+      **(b)** Around N: one double bond, one single bond, one lone pair = 3 electron domains → trigonal planar arrangement. ✔ Only two atoms are bonded, so the shape is bent; the lone pair repels more than bonding pairs, so the angle is below $120^\circ$. ✔
+
+      **Common mistake:** forgetting the extra electron from the negative charge (giving 17, an odd number), or calling the shape "trigonal planar".
+  - id: chem-vsepr-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Both carbon dioxide, $\ce{CO2}$, and sulfur dioxide, $\ce{SO2}$, contain polar bonds.
+
+      Explain why $\ce{SO2}$ is a polar molecule but $\ce{CO2}$ is not.
+    answer: |
+      $\ce{CO2}$ is linear, so its two equal bond dipoles cancel; $\ce{SO2}$ is bent (lone pair on S), so the bond dipoles do not cancel and there is a net dipole.
+    explanation: |
+      1. Both C–O and S–O bonds are polar because O is more electronegative than C or S ($3.4$ vs $2.6$ for both C and S). ✔
+      2. $\ce{CO2}$: 2 electron domains (two double bonds), no lone pairs on C → linear, $180^\circ$. ✔
+      3. $\ce{SO2}$: 3 electron domains on S including one lone pair → bent. ✔
+      4. In $\ce{CO2}$ the bond dipoles are equal and opposite and cancel; in $\ce{SO2}$ they do not cancel, giving a net dipole moment. ✔
+
+      **Common mistake:** saying $\ce{CO2}$ is non-polar "because carbon and oxygen have similar electronegativities". The bonds *are* polar — it is the symmetry that cancels them.
+  - id: chem-vsepr-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      *(HL)* What are the electron domain geometry and molecular geometry of sulfur tetrafluoride, $\ce{SF4}$?
+
+      | | Electron domain geometry | Molecular geometry |
+      |---|---|---|
+      | A. | tetrahedral | tetrahedral |
+      | B. | trigonal bipyramidal | see-saw |
+      | C. | octahedral | square planar |
+      | D. | trigonal bipyramidal | trigonal pyramidal |
+    answer: |
+      B
+    explanation: |
+      Valence electrons: $6 + 4(7) = 34$ (17 pairs). Four S–F bonds and 12 lone pairs on F leave one lone pair on S.
+      5 domains → trigonal bipyramidal. The lone pair takes an equatorial position, so the four F atoms form a **see-saw**.
+  - id: chem-vsepr-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      *(HL)* Consider the species $\ce{PCl5}$, $\ce{ClF3}$ and $\ce{XeF4}$.
+
+      **(a)** Draw the Lewis formula of $\ce{ClF3}$. [1]
+
+      **(b)** Copy and complete the table. [4]
+
+      | Species | Electron domains on central atom | Lone pairs on central atom | Molecular geometry | Bond angle(s) |
+      |---|---|---|---|---|
+      | $\ce{PCl5}$ | | | | |
+      | $\ce{ClF3}$ | | | | |
+      | $\ce{XeF4}$ | | | | |
+
+      **(c)** Explain why nitrogen cannot form a compound $\ce{NCl5}$ although phosphorus forms $\ce{PCl5}$. [1]
+    answer: |
+      **(a)** Cl bonded to 3 F by single bonds, two lone pairs on Cl, three lone pairs on each F.
+
+      **(b)**
+
+      | Species | Domains | Lone pairs | Geometry | Angle(s) |
+      |---|---|---|---|---|
+      | $\ce{PCl5}$ | 5 | 0 | trigonal bipyramidal | $90^\circ$, $120^\circ$ ($180^\circ$) |
+      | $\ce{ClF3}$ | 5 | 2 | T-shaped | slightly less than $90^\circ$ |
+      | $\ce{XeF4}$ | 6 | 2 | square planar | $90^\circ$ |
+
+      **(c)** N is in period 2 and cannot expand its octet (maximum of 8 valence electrons / 4 domains); P is in period 3 and can.
+    explanation: |
+      **(a)** $7 + 3(7) = 28$ electrons = 14 pairs: 3 bonding pairs, 9 lone pairs on F, 2 lone pairs on Cl. ✔
+
+      **(b)** One mark per correct row (any 3 rows correct), plus one for all angles:
+
+      - $\ce{PCl5}$: $5 + 35 = 40$ e⁻ → 5 bonds, 0 lone pairs → trigonal bipyramidal; equatorial $120^\circ$, axial–equatorial $90^\circ$.
+      - $\ce{ClF3}$: 5 domains, the 2 lone pairs equatorial → T-shaped; lone pairs push the axial F atoms back, so F–Cl–F is just under $90^\circ$.
+      - $\ce{XeF4}$: $8 + 28 = 36$ e⁻ → 4 bonds, 2 lone pairs; 6 domains with lone pairs opposite each other ($180^\circ$ apart) → square planar, $90^\circ$.
+
+      **(c)** Period 2 elements have no low-energy orbitals available beyond the second shell's s and p, so they are limited to 8 valence electrons. ✔
+
+      **Common mistake:** calling $\ce{ClF3}$ "trigonal planar" or "trigonal pyramidal" by putting the lone pairs in axial positions or ignoring them. Lone pairs always occupy equatorial positions in a trigonal bipyramid.
+  - id: chem-vsepr-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Methane, $\ce{CH4}$, ammonia, $\ce{NH3}$, and water, $\ce{H2O}$, have bond angles of $109.5^\circ$, $107^\circ$ and $104.5^\circ$ respectively.
+
+      **(a)** State the electron domain geometry common to all three molecules. [1]
+
+      **(b)** Explain the decrease in bond angle from $\ce{CH4}$ to $\ce{H2O}$. [3]
+
+      **(c)** Predict, with a reason, the H–N–H bond angle in the ammonium ion, $\ce{NH4+}$. [1]
+    answer: |
+      **(a)** Tetrahedral.
+
+      **(b)** The number of lone pairs on the central atom increases (0, 1, 2); lone pairs repel more strongly than bonding pairs, so the bonding pairs are pushed closer together.
+
+      **(c)** $109.5^\circ$; N has four bonding pairs and no lone pair, so it is a regular tetrahedron.
+    explanation: |
+      **(a)** Each central atom has 4 electron domains → tetrahedral arrangement. ✔
+
+      **(b)**
+      - $\ce{CH4}$ has 0, $\ce{NH3}$ 1 and $\ce{H2O}$ 2 lone pairs on the central atom. ✔
+      - Lone pairs are held closer to the central nucleus and occupy more space; lone pair–lone pair > lone pair–bonding pair > bonding pair–bonding pair repulsion. ✔
+      - So the more lone pairs, the more the bonding pairs are squeezed together and the smaller the bond angle. ✔
+
+      **(c)** In $\ce{NH4+}$ the lone pair of $\ce{NH3}$ has become a (coordination) bonding pair to $\ce{H+}$: 4 identical bonding domains → $109.5^\circ$. ✔
+
+      **Common mistake:** explaining the smaller angle by the electronegativity of O or N. The lone pair repulsion argument is what earns the marks.
+  - id: chem-vsepr-q8
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Sulfur forms the molecules $\ce{SO3}$ and $\ce{SF6}$ and the ion $\ce{SO3^2-}$.
+
+      **(a)** Deduce the shape and bond angle of $\ce{SO3}$ (sulfur has three S=O double bonds) and of $\ce{SO3^2-}$ (sulfur has one lone pair). [4]
+
+      **(b)** *(HL)* Deduce whether $\ce{SF6}$ is polar, giving a reason. [2]
+    answer: |
+      **(a)** $\ce{SO3}$: trigonal planar, $120^\circ$. $\ce{SO3^2-}$: trigonal pyramidal, less than $109.5^\circ$ (about $107^\circ$).
+
+      **(b)** Non-polar: S–F bonds are polar, but the octahedral arrangement is symmetrical so the six bond dipoles cancel.
+    explanation: |
+      **(a)** $\ce{SO3}$: three double bonds, no lone pair on S → 3 domains → trigonal planar ✔, $120^\circ$ ✔.
+
+      $\ce{SO3^2-}$: three S–O bonds plus one lone pair → 4 domains → tetrahedral arrangement; shape trigonal pyramidal ✔, angle below $109.5^\circ$ because the lone pair repels more strongly, about $107^\circ$ ✔.
+
+      **(b)** $\Delta\chi = 4.0 - 2.6 = 1.4$, so each S–F bond is polar. ✔ In an octahedron each bond dipole is opposed by an equal one at $180^\circ$, so the net dipole is zero: $\ce{SF6}$ is non-polar. ✔
+
+      **Common mistake:** treating $\ce{SO3}$ and $\ce{SO3^2-}$ as having the same shape because they have the same atoms. The two extra electrons create a lone pair on S and change the shape.

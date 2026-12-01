@@ -1,0 +1,334 @@
+id: aa-discrete-rv
+title: Discrete Random Variables
+topic: aa-t4
+order: 8
+syllabus: "SL 4.7 · AHL 4.14"
+level: SL
+description: >-
+  Turn chance into numbers: probability tables, expected value and fair games, then the HL
+  toolkit of variance, standard deviation and what happens when you scale and shift X.
+tracks:
+  - id: aa-discrete-rv-01
+    title: "Random Variables: Turning Chance Into Numbers"
+    description: "What a discrete random variable is, how to build its probability table, and why the probabilities must add to one."
+    style: podcast
+  - id: aa-discrete-rv-02
+    title: "Expected Value and the Fair Game"
+    description: "The long-run average of a random variable, casino maths, and how to set a stake so nobody wins on average."
+    style: podcast
+  - id: aa-discrete-rv-03
+    title: "Building Distributions From Bags, Dice and Trees"
+    description: "Using tree diagrams and 'without replacement' reasoning to produce a full probability distribution."
+    style: podcast
+  - id: aa-discrete-rv-04
+    title: "Variance of a Discrete Random Variable (HL)"
+    description: "E of X squared minus the square of E of X: measuring how wildly a random variable swings."
+    style: podcast
+  - id: aa-discrete-rv-05
+    title: "Scale It, Shift It: E(aX + b) and Var(aX + b) (HL)"
+    description: "Why adding a constant moves the mean but not the spread, and why the multiplier gets squared in the variance."
+    style: podcast
+  - id: aa-discrete-rv-06
+    title: "Exam Strategy: Unknown Probabilities and Show-That Questions"
+    description: "Setting up simultaneous equations from 'sum to one' and a given mean, and writing show-that answers examiners accept."
+    style: podcast
+questions:
+  - id: aa-discrete-rv-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      The probability distribution of a discrete random variable $X$ is shown in the table.
+
+      | $x$ | $0$ | $1$ | $2$ | $3$ |
+      |---|---|---|---|---|
+      | $\mathrm{P}(X=x)$ | $0.1$ | $k$ | $0.3$ | $2k$ |
+
+      **(a)** Find the value of $k$.
+
+      **(b)** Find $\mathrm{E}(X)$.
+    answer: |
+      **(a)** $k = 0.2$
+
+      **(b)** $\mathrm{E}(X) = 2$
+    explanation: |
+      **(a)** The probabilities of a distribution must add up to 1:
+      $$0.1 + k + 0.3 + 2k = 1 \;\Rightarrow\; 3k = 0.6 \;\Rightarrow\; k = 0.2.$$
+      So the probabilities are $0.1, 0.2, 0.3, 0.4$.
+
+      **(b)** Multiply each value by its probability and add:
+      $$\mathrm{E}(X) = \sum x\,\mathrm{P}(X=x) = 0(0.1) + 1(0.2) + 2(0.3) + 3(0.4) = 0 + 0.2 + 0.6 + 1.2 = 2.$$
+      **Common mistake:** dividing by 4 (the number of values) as if finding an ordinary average. The probabilities already do the "weighting", so you never divide.
+  - id: aa-discrete-rv-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      A discrete random variable $X$ has probability distribution
+      $$\mathrm{P}(X = x) = c\,x, \qquad x = 1, 2, 3, 4.$$
+
+      **(a)** Find the value of $c$.
+
+      **(b)** Find $\mathrm{P}(X \geq 3)$.
+    answer: |
+      **(a)** $c = \dfrac{1}{10}$
+
+      **(b)** $\mathrm{P}(X \geq 3) = \dfrac{7}{10}$
+    explanation: |
+      **(a)** List the probabilities: $c, 2c, 3c, 4c$. They must sum to 1:
+      $$c + 2c + 3c + 4c = 10c = 1 \;\Rightarrow\; c = \tfrac{1}{10}.$$
+
+      **(b)** "At least 3" means $X = 3$ or $X = 4$:
+      $$\mathrm{P}(X \geq 3) = \tfrac{3}{10} + \tfrac{4}{10} = \tfrac{7}{10}.$$
+      **Common mistake:** reading $X \geq 3$ as $X > 3$ and only including $X = 4$. Always list exactly which values satisfy the inequality.
+  - id: aa-discrete-rv-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      In a game, a player pays \$$k$ to roll a fair six-sided die once.
+
+      - If the die shows a 6, the player receives \$10.
+      - If the die shows a 4 or a 5, the player receives \$3.
+      - Otherwise the player receives nothing.
+
+      **(a)** Find the expected amount the player receives in one game.
+
+      **(b)** The game is fair. Find the value of $k$.
+    answer: |
+      **(a)** $\dfrac{8}{3}$ dollars (about \$2.67)
+
+      **(b)** $k = \dfrac{8}{3} \approx 2.67$
+    explanation: |
+      Let $R$ be the amount received (in dollars).
+
+      | $r$ | $0$ | $3$ | $10$ |
+      |---|---|---|---|
+      | $\mathrm{P}(R=r)$ | $\tfrac{3}{6}$ | $\tfrac{2}{6}$ | $\tfrac{1}{6}$ |
+
+      **(a)**
+      $$\mathrm{E}(R) = 0\cdot\tfrac{3}{6} + 3\cdot\tfrac{2}{6} + 10\cdot\tfrac{1}{6} = \tfrac{6}{6} + \tfrac{10}{6} = \tfrac{16}{6} = \tfrac{8}{3}.$$
+
+      **(b)** A game is **fair** when the expected **net gain** is zero, i.e. the expected amount received equals the cost to play:
+      $$\mathrm{E}(R) - k = 0 \;\Rightarrow\; k = \tfrac{8}{3} \approx 2.67.$$
+      **Common mistake:** forgetting the stake. If you define the gain as "winnings minus $k$", the outcome "nothing" is really a gain of $-k$, not $0$.
+  - id: aa-discrete-rv-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      A bag contains 4 red and 6 blue marbles. Two marbles are taken from the bag at random, without replacement. Let $X$ be the number of red marbles taken.
+
+      **(a)** Show that $\mathrm{P}(X = 0) = \dfrac{1}{3}$.
+
+      **(b)** Find the probability distribution of $X$.
+
+      **(c)** Find $\mathrm{E}(X)$.
+    answer: |
+      **(a)** $\tfrac{6}{10}\times\tfrac{5}{9} = \tfrac{1}{3}$
+
+      **(b)** $\mathrm{P}(X=0) = \tfrac{1}{3}$, $\mathrm{P}(X=1) = \tfrac{8}{15}$, $\mathrm{P}(X=2) = \tfrac{2}{15}$
+
+      **(c)** $\mathrm{E}(X) = \tfrac{4}{5}$
+    explanation: |
+      **(a)** $X = 0$ means blue then blue. Without replacement the second draw has one fewer blue and one fewer marble:
+      $$\mathrm{P}(X=0) = \frac{6}{10}\times\frac{5}{9} = \frac{30}{90} = \frac{1}{3}.$$
+
+      **(b)** Two reds:
+      $$\mathrm{P}(X=2) = \frac{4}{10}\times\frac{3}{9} = \frac{12}{90} = \frac{2}{15}.$$
+      One red can happen as RB or BR:
+      $$\mathrm{P}(X=1) = \frac{4}{10}\cdot\frac{6}{9} + \frac{6}{10}\cdot\frac{4}{9} = \frac{48}{90} = \frac{8}{15}.$$
+      Check: $\tfrac{5}{15} + \tfrac{8}{15} + \tfrac{2}{15} = 1$. ✓
+
+      | $x$ | $0$ | $1$ | $2$ |
+      |---|---|---|---|
+      | $\mathrm{P}(X=x)$ | $\tfrac{1}{3}$ | $\tfrac{8}{15}$ | $\tfrac{2}{15}$ |
+
+      **(c)**
+      $$\mathrm{E}(X) = 0 + 1\cdot\tfrac{8}{15} + 2\cdot\tfrac{2}{15} = \tfrac{12}{15} = \tfrac{4}{5}.$$
+      **Common mistake:** counting only one order (RB) for $X = 1$. A tree diagram makes both branches obvious.
+  - id: aa-discrete-rv-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The random variable $X$ has the following probability distribution.
+
+      | $x$ | $-1$ | $0$ | $2$ | $5$ |
+      |---|---|---|---|---|
+      | $\mathrm{P}(X=x)$ | $0.3$ | $0.2$ | $0.4$ | $0.1$ |
+
+      **(a)** Find $\mathrm{E}(X)$.
+
+      **(b)** Find $\mathrm{Var}(X)$.
+
+      **(c)** Let $Y = 3X - 2$. Write down $\mathrm{E}(Y)$ and find $\mathrm{Var}(Y)$.
+    answer: |
+      **(a)** $\mathrm{E}(X) = 1$
+
+      **(b)** $\mathrm{Var}(X) = 3.4$
+
+      **(c)** $\mathrm{E}(Y) = 1$, $\mathrm{Var}(Y) = 30.6$
+    explanation: |
+      **(a)**
+      $$\mathrm{E}(X) = (-1)(0.3) + 0(0.2) + 2(0.4) + 5(0.1) = -0.3 + 0.8 + 0.5 = 1.$$
+
+      **(b)** First find $\mathrm{E}(X^2)$ by squaring the **values** (not the probabilities):
+      $$\mathrm{E}(X^2) = (1)(0.3) + 0(0.2) + 4(0.4) + 25(0.1) = 0.3 + 1.6 + 2.5 = 4.4.$$
+      $$\mathrm{Var}(X) = \mathrm{E}(X^2) - [\mathrm{E}(X)]^2 = 4.4 - 1^2 = 3.4.$$
+
+      **(c)** Use the linear transformation rules:
+      $$\mathrm{E}(3X - 2) = 3\,\mathrm{E}(X) - 2 = 3 - 2 = 1,$$
+      $$\mathrm{Var}(3X - 2) = 3^2\,\mathrm{Var}(X) = 9 \times 3.4 = 30.6.$$
+      The $-2$ shifts every value by the same amount, so it does not change the spread.
+
+      **Common mistake:** writing $\mathrm{Var}(3X-2) = 3(3.4) - 2$. The multiplier is squared and the constant disappears.
+  - id: aa-discrete-rv-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      A box contains 3 red counters and 2 green counters. Counters are removed at random, one at a time and without replacement, until a green counter is obtained. Let $X$ be the number of counters removed.
+
+      **(a)** Show that $\mathrm{P}(X = 2) = \dfrac{3}{10}$.
+
+      **(b)** Find the probability distribution of $X$.
+
+      **(c)** Find $\mathrm{E}(X)$.
+
+      **(d)** Find $\mathrm{Var}(X)$.
+    answer: |
+      **(a)** $\tfrac{3}{5}\times\tfrac{2}{4} = \tfrac{3}{10}$
+
+      **(b)** $\mathrm{P}(X=1)=\tfrac{4}{10}$, $\mathrm{P}(X=2)=\tfrac{3}{10}$, $\mathrm{P}(X=3)=\tfrac{2}{10}$, $\mathrm{P}(X=4)=\tfrac{1}{10}$
+
+      **(c)** $\mathrm{E}(X) = 2$
+
+      **(d)** $\mathrm{Var}(X) = 1$
+    explanation: |
+      **(a)** $X = 2$ means the first counter is red and the second is green:
+      $$\mathrm{P}(X=2) = \frac{3}{5}\times\frac{2}{4} = \frac{6}{20} = \frac{3}{10}.$$
+
+      **(b)** There are only 3 reds, so the latest the first green can appear is the 4th draw. $X \in \{1,2,3,4\}$.
+      $$\mathrm{P}(X=1) = \tfrac{2}{5} = \tfrac{4}{10}$$
+      $$\mathrm{P}(X=3) = \tfrac{3}{5}\cdot\tfrac{2}{4}\cdot\tfrac{2}{3} = \tfrac{12}{60} = \tfrac{2}{10}$$
+      $$\mathrm{P}(X=4) = \tfrac{3}{5}\cdot\tfrac{2}{4}\cdot\tfrac{1}{3}\cdot\tfrac{2}{2} = \tfrac{6}{60} = \tfrac{1}{10}$$
+
+      | $x$ | $1$ | $2$ | $3$ | $4$ |
+      |---|---|---|---|---|
+      | $\mathrm{P}(X=x)$ | $\tfrac{4}{10}$ | $\tfrac{3}{10}$ | $\tfrac{2}{10}$ | $\tfrac{1}{10}$ |
+
+      Check: $\tfrac{4+3+2+1}{10} = 1$. ✓
+
+      **(c)**
+      $$\mathrm{E}(X) = \frac{1(4) + 2(3) + 3(2) + 4(1)}{10} = \frac{20}{10} = 2.$$
+
+      **(d)**
+      $$\mathrm{E}(X^2) = \frac{1(4) + 4(3) + 9(2) + 16(1)}{10} = \frac{50}{10} = 5,$$
+      $$\mathrm{Var}(X) = 5 - 2^2 = 1.$$
+      **Common mistake:** forgetting that after three reds the 4th counter must be green (probability $\tfrac{2}{2} = 1$), or including $X = 5$. Always ask: what is the largest possible value?
+  - id: aa-discrete-rv-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      At a school fair, a player pays \$$c$ to roll two fair six-sided dice.
+
+      - If the two dice show the same number (a "double"), the player receives \$20.
+      - If the two scores add up to 7, the player receives \$8.
+      - Otherwise the player receives nothing.
+
+      Let $R$ be the amount, in dollars, that the player receives.
+
+      **(a)** Find the probability distribution of $R$.
+
+      **(b)** Find the value of $c$ for which the game is fair.
+
+      The organisers set $c = 5$.
+
+      **(c)** Find the expected profit for the organisers if the game is played 600 times.
+
+      **(d)** Let $W$ be the player's net gain in one game. Find the standard deviation of $W$.
+    answer: |
+      **(a)** $\mathrm{P}(R=20) = \tfrac{1}{6}$, $\mathrm{P}(R=8) = \tfrac{1}{6}$, $\mathrm{P}(R=0) = \tfrac{2}{3}$
+
+      **(b)** $c = \tfrac{14}{3} \approx 4.67$
+
+      **(c)** \$200
+
+      **(d)** $\sigma_W \approx 7.45$ dollars
+    explanation: |
+      **(a)** There are 36 equally likely outcomes. Doubles: 6 outcomes. Sum of 7: $(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$, 6 outcomes. A double can never add to 7, so these events do not overlap.
+
+      | $r$ | $0$ | $8$ | $20$ |
+      |---|---|---|---|
+      | $\mathrm{P}(R=r)$ | $\tfrac{24}{36}=\tfrac{2}{3}$ | $\tfrac{6}{36}=\tfrac{1}{6}$ | $\tfrac{6}{36}=\tfrac{1}{6}$ |
+
+      **(b)**
+      $$\mathrm{E}(R) = 8\cdot\tfrac{1}{6} + 20\cdot\tfrac{1}{6} = \tfrac{28}{6} = \tfrac{14}{3}.$$
+      Fair means expected net gain $= 0$, so $c = \tfrac{14}{3} \approx 4.67$.
+
+      **(c)** With $c = 5$ the organisers expect to keep $5 - \tfrac{14}{3} = \tfrac{1}{3}$ dollar per game. Over 600 games: $600 \times \tfrac{1}{3} = 200$ dollars.
+
+      **(d)** $W = R - 5$, so $\mathrm{Var}(W) = \mathrm{Var}(R)$.
+      $$\mathrm{E}(R^2) = 64\cdot\tfrac{1}{6} + 400\cdot\tfrac{1}{6} = \tfrac{464}{6} = \tfrac{232}{3}$$
+      $$\mathrm{Var}(R) = \tfrac{232}{3} - \left(\tfrac{14}{3}\right)^2 = \tfrac{696 - 196}{9} = \tfrac{500}{9} \approx 55.6$$
+      $$\sigma_W = \sqrt{\tfrac{500}{9}} \approx 7.45.$$
+      **GDC:** enter the values $0, 8, 20$ in L1 and probabilities $\tfrac{2}{3}, \tfrac{1}{6}, \tfrac{1}{6}$ in L2, then run 1-Var Stats with L1 as data and L2 as frequency; read off $\bar{x} \approx 4.67$ and $\sigma_x \approx 7.45$.
+
+      **Common mistake:** using $s_x$ instead of $\sigma_x$ on the GDC. For a probability distribution use the population value $\sigma_x$.
+  - id: aa-discrete-rv-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      The random variable $X$ has the probability distribution shown, where $p$ and $q$ are constants.
+
+      | $x$ | $0$ | $1$ | $2$ | $3$ |
+      |---|---|---|---|---|
+      | $\mathrm{P}(X=x)$ | $p$ | $q$ | $0.3$ | $0.1$ |
+
+      It is given that $\mathrm{E}(X) = 1.3$.
+
+      **(a)** Find the value of $p$ and the value of $q$.
+
+      **(b)** Find $\mathrm{P}(X > \mathrm{E}(X))$.
+
+      **(c)** Show that $\mathrm{Var}(X) = 0.81$.
+
+      **(d)** The random variable $Y$ is defined by $Y = 10 - 4X$. Find $\mathrm{E}(Y)$ and the standard deviation of $Y$.
+    answer: |
+      **(a)** $p = 0.2$, $q = 0.4$
+
+      **(b)** $0.4$
+
+      **(c)** $\mathrm{E}(X^2) = 2.5$, so $\mathrm{Var}(X) = 2.5 - 1.69 = 0.81$
+
+      **(d)** $\mathrm{E}(Y) = 4.8$, $\sigma_Y = 3.6$
+    explanation: |
+      **(a)** Two conditions give two equations.
+
+      Sum to 1: $p + q + 0.3 + 0.1 = 1 \Rightarrow p + q = 0.6$.
+
+      Mean: $0\cdot p + 1\cdot q + 2(0.3) + 3(0.1) = 1.3 \Rightarrow q + 0.9 = 1.3 \Rightarrow q = 0.4$.
+
+      Hence $p = 0.2$.
+
+      **(b)** $X > 1.3$ means $X = 2$ or $X = 3$: $\;0.3 + 0.1 = 0.4$.
+
+      **(c)**
+      $$\mathrm{E}(X^2) = 0(0.2) + 1(0.4) + 4(0.3) + 9(0.1) = 0.4 + 1.2 + 0.9 = 2.5$$
+      $$\mathrm{Var}(X) = 2.5 - 1.3^2 = 2.5 - 1.69 = 0.81.$$
+
+      **(d)**
+      $$\mathrm{E}(Y) = 10 - 4\,\mathrm{E}(X) = 10 - 5.2 = 4.8$$
+      $$\mathrm{Var}(Y) = (-4)^2\,\mathrm{Var}(X) = 16 \times 0.81 = 12.96 \;\Rightarrow\; \sigma_Y = \sqrt{12.96} = 3.6.$$
+      **Common mistake:** writing $\mathrm{Var}(Y) = -4 \times 0.81$, which is negative and impossible. A variance can never be negative; the multiplier is squared. Equivalently, the standard deviation scales by $|{-4}| = 4$: $\;4 \times 0.9 = 3.6$.

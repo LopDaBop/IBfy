@@ -1,0 +1,284 @@
+id: aa-vector-lines
+title: Vector Equations of Lines
+topic: aa-t3
+order: 11
+syllabus: "AHL 3.14 · AHL 3.15"
+level: AHL
+description: >-
+  A point to stand on, a direction to walk in, and a parameter to say how far.
+  Lines in 2D and 3D, the angle between them, ships on collision courses and
+  the skew lines that never meet.
+tracks:
+  - id: aa-vector-lines-01
+    title: "A Line Is a Starting Point Plus a Direction"
+    description: "Why r equals a plus lambda b describes every point on a line, in 2D and in 3D."
+    style: podcast
+  - id: aa-vector-lines-02
+    title: "Three Outfits for One Line: Vector, Parametric, Cartesian"
+    description: "Switching fluently between the three forms, and reading point and direction off each."
+    style: podcast
+  - id: aa-vector-lines-03
+    title: "The Angle Between Two Lines"
+    description: "Only the direction vectors matter, and why the acute angle needs a modulus sign."
+    style: podcast
+  - id: aa-vector-lines-04
+    title: "Ships, Drones and the Parameter t"
+    description: "Kinematics with vectors: position, velocity, speed, collisions and closest approach."
+    style: podcast
+  - id: aa-vector-lines-05
+    title: "Parallel, Intersecting or Skew?"
+    description: "A two-step test that sorts any pair of 3D lines, plus finding the point of intersection."
+    style: podcast
+  - id: aa-vector-lines-06
+    title: "Exam Strategy: Line Questions Without Panic"
+    description: "Different parameters, the third-equation check, and the marks people throw away."
+    style: podcast
+questions:
+  - id: aa-vector-lines-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      The points $A(2,-1,3)$ and $B(5,1,-1)$ lie on the line $L$.
+
+      **(a)** Find a vector equation of $L$.
+
+      **(b)** Determine whether the point $C(11,5,-9)$ lies on $L$.
+    answer: |
+      **(a)** $\mathbf{r}=\begin{pmatrix}2\\-1\\3\end{pmatrix}+\lambda\begin{pmatrix}3\\2\\-4\end{pmatrix}$ (or equivalent)
+
+      **(b)** Yes, $C$ lies on $L$ (when $\lambda=3$).
+    explanation: |
+      **(a)** A direction vector is
+      $$\overrightarrow{AB}=\begin{pmatrix}5-2\\1-(-1)\\-1-3\end{pmatrix}=\begin{pmatrix}3\\2\\-4\end{pmatrix}.$$
+      Using $A$ as the fixed point:
+      $$\mathbf{r}=\begin{pmatrix}2\\-1\\3\end{pmatrix}+\lambda\begin{pmatrix}3\\2\\-4\end{pmatrix}.$$
+      Any point on the line and any non-zero multiple of the direction vector would also be accepted.
+
+      **(b)** Try to find one value of $\lambda$ that works for all three coordinates.
+
+      - $x$: $2+3\lambda=11 \Rightarrow \lambda=3$
+      - $y$: $-1+2(3)=5$ ✓
+      - $z$: $3-4(3)=-9$ ✓
+
+      The same $\lambda$ satisfies all three equations, so $C$ is on $L$.
+
+      **Common mistake:** finding $\lambda$ from the $x$-coordinate and stopping. You must check that the same $\lambda$ works in every component.
+  - id: aa-vector-lines-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Write down the Cartesian equation of the line
+      $$\mathbf{r}=\begin{pmatrix}1\\4\\-2\end{pmatrix}+t\begin{pmatrix}2\\-3\\5\end{pmatrix}.$$
+
+      **(b)** The line $M$ has Cartesian equation $\dfrac{x+3}{4}=\dfrac{2-y}{1}=\dfrac{z}{2}$. Write down a point on $M$ and a direction vector of $M$.
+    answer: |
+      **(a)** $\dfrac{x-1}{2}=\dfrac{y-4}{-3}=\dfrac{z+2}{5}$
+
+      **(b)** Point $(-3,2,0)$; direction $\begin{pmatrix}4\\-1\\2\end{pmatrix}$.
+    explanation: |
+      **(a)** The parametric equations are $x=1+2t$, $y=4-3t$, $z=-2+5t$. Make $t$ the subject of each and set them equal:
+      $$\frac{x-1}{2}=\frac{y-4}{-3}=\frac{z+2}{5}\;(=t).$$
+
+      **(b)** The Cartesian form must look like $\dfrac{x-a_1}{b_1}=\dfrac{y-a_2}{b_2}=\dfrac{z-a_3}{b_3}$. The middle fraction is not in this form yet:
+      $$\frac{2-y}{1}=\frac{y-2}{-1}.$$
+      So the point is $(-3,\,2,\,0)$ (note $z=\frac{z-0}{2}$) and the direction vector is $\begin{pmatrix}4\\-1\\2\end{pmatrix}$.
+
+      **Common mistake:** reading the direction as $\begin{pmatrix}4\\1\\2\end{pmatrix}$. When $y$ appears with a minus sign, the corresponding direction component changes sign.
+  - id: aa-vector-lines-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      The lines $L_1$ and $L_2$ have equations
+      $$L_1:\ \mathbf{r}=\begin{pmatrix}4\\0\\-1\end{pmatrix}+\lambda\begin{pmatrix}1\\2\\-2\end{pmatrix},\qquad L_2:\ \mathbf{r}=\begin{pmatrix}2\\5\\1\end{pmatrix}+\mu\begin{pmatrix}3\\0\\4\end{pmatrix}.$$
+      Find the acute angle between $L_1$ and $L_2$, giving your answer in degrees.
+    answer: |
+      $70.5^\circ$ (3 s.f.)
+    explanation: |
+      Only the direction vectors matter: $\mathbf{d}_1=\begin{pmatrix}1\\2\\-2\end{pmatrix}$, $\mathbf{d}_2=\begin{pmatrix}3\\0\\4\end{pmatrix}$.
+
+      $$\mathbf{d}_1\cdot\mathbf{d}_2=3+0-8=-5,\qquad |\mathbf{d}_1|=\sqrt{1+4+4}=3,\qquad |\mathbf{d}_2|=\sqrt{9+0+16}=5.$$
+
+      For the acute angle use the absolute value of the dot product:
+      $$\cos\theta=\frac{|-5|}{3\times 5}=\frac13\quad\Rightarrow\quad\theta=\arccos\tfrac13=70.528\ldots^\circ\approx 70.5^\circ.$$
+
+      **Common mistake:** using $\cos\theta=-\tfrac13$, which gives the obtuse angle $109.5^\circ$. Another error is to use the position vectors $\begin{pmatrix}4\\0\\-1\end{pmatrix}$ and $\begin{pmatrix}2\\5\\1\end{pmatrix}$ instead of the directions.
+  - id: aa-vector-lines-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The lines $L_1$ and $L_2$ are given by
+      $$L_1:\ \mathbf{r}=\begin{pmatrix}1\\0\\2\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\-1\end{pmatrix},\qquad L_2:\ \mathbf{r}=\begin{pmatrix}5\\1\\3\end{pmatrix}+\mu\begin{pmatrix}2\\-1\\3\end{pmatrix}.$$
+      Show that $L_1$ and $L_2$ intersect, and find the coordinates of the point of intersection.
+    answer: |
+      They intersect at $(3,2,0)$, with $\lambda=2$, $\mu=-1$.
+    explanation: |
+      Use **different** parameters and equate components:
+      $$\begin{aligned}1+\lambda&=5+2\mu &(1)\\ \lambda&=1-\mu &(2)\\ 2-\lambda&=3+3\mu &(3)\end{aligned}$$
+
+      Substitute (2) into (1): $1+1-\mu=5+2\mu \Rightarrow -3=3\mu \Rightarrow \mu=-1$, so $\lambda=2$.
+
+      **Check in (3):** left side $2-2=0$, right side $3+3(-1)=0$ ✓. All three equations are satisfied, so the lines intersect.
+
+      Point: substitute $\lambda=2$ into $L_1$: $\begin{pmatrix}1+2\\0+2\\2-2\end{pmatrix}=\begin{pmatrix}3\\2\\0\end{pmatrix}$. (Check with $\mu=-1$ in $L_2$: $(5-2,\,1+1,\,3-3)=(3,2,0)$ ✓.)
+
+      **Common mistake:** skipping the check in the third equation. The word "show" means the examiner wants to see that the values found from two equations also satisfy the third.
+  - id: aa-vector-lines-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Consider the lines
+      $$L_1:\ \mathbf{r}=\begin{pmatrix}2\\1\\-1\end{pmatrix}+\lambda\begin{pmatrix}1\\-2\\3\end{pmatrix},\qquad L_2:\ \mathbf{r}=\begin{pmatrix}4\\-3\\5\end{pmatrix}+\mu\begin{pmatrix}-2\\4\\-6\end{pmatrix}.$$
+
+      **(a)** Show that $L_1$ and $L_2$ are parallel.
+
+      **(b)** Determine whether $L_1$ and $L_2$ are coincident.
+    answer: |
+      **(a)** $\begin{pmatrix}-2\\4\\-6\end{pmatrix}=-2\begin{pmatrix}1\\-2\\3\end{pmatrix}$, so the directions are parallel.
+
+      **(b)** Yes: $(4,-3,5)$ lies on $L_1$ (at $\lambda=2$), so the lines are coincident.
+    explanation: |
+      **(a)** $\begin{pmatrix}-2\\4\\-6\end{pmatrix}=-2\begin{pmatrix}1\\-2\\3\end{pmatrix}$. The direction vectors are scalar multiples of each other, so the lines are parallel (or the same line).
+
+      **(b)** Parallel lines are coincident exactly when one point of $L_2$ lies on $L_1$. Test $(4,-3,5)$:
+
+      - $x$: $2+\lambda=4\Rightarrow\lambda=2$
+      - $y$: $1-2(2)=-3$ ✓
+      - $z$: $-1+3(2)=5$ ✓
+
+      So $(4,-3,5)$ is on $L_1$, and the two equations describe the same line: they are coincident.
+
+      **Common mistake:** concluding "parallel" and stopping. Parallel lines are either distinct (no common points) or coincident (all points in common), so you must test a point.
+  - id: aa-vector-lines-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      Two ships move on a flat sea. Distances are in kilometres and $t$ is the time in hours after noon. The position vectors of ship $A$ and ship $B$ relative to a harbour are
+      $$\mathbf{r}_A=\begin{pmatrix}2\\-1\end{pmatrix}+t\begin{pmatrix}3\\4\end{pmatrix},\qquad \mathbf{r}_B=\begin{pmatrix}14\\-3\end{pmatrix}+t\begin{pmatrix}-2\\5\end{pmatrix}.$$
+
+      **(a)** Find the speed of ship $A$.
+
+      **(b)** Show that the ships do not collide.
+
+      **(c)** Show that the distance between the ships at time $t$ is given by $d=\sqrt{26t^2-124t+148}$.
+
+      **(d)** Find the minimum distance between the ships and the time at which it occurs, giving the time to the nearest minute.
+    answer: |
+      **(a)** $5\ \text{km h}^{-1}$
+
+      **(b)** The $x$-coordinates agree only at $t=2.4$, when the $y$-coordinates are $8.6$ and $9$.
+
+      **(c)** Shown.
+
+      **(d)** Minimum distance $\sqrt{2/13}\approx 0.392$ km, at $t=\tfrac{31}{13}\approx 2.385$ h, i.e. at about 14:23.
+    explanation: |
+      **(a)** Velocity of $A$ is $\begin{pmatrix}3\\4\end{pmatrix}$, so speed $=\sqrt{3^2+4^2}=5$ km h$^{-1}$.
+
+      **(b)** A collision needs the **same** $t$ in both equations.
+      $x$: $2+3t=14-2t\Rightarrow t=2.4$.
+      At $t=2.4$: $y_A=-1+4(2.4)=8.6$ and $y_B=-3+5(2.4)=9$. These differ, so the ships are never in the same place at the same time.
+
+      **(c)**
+      $$\mathbf{r}_B-\mathbf{r}_A=\begin{pmatrix}12-5t\\-2+t\end{pmatrix},$$
+      $$d^2=(12-5t)^2+(t-2)^2=144-120t+25t^2+t^2-4t+4=26t^2-124t+148.$$
+
+      **(d)** The quadratic $26t^2-124t+148$ is minimised at $t=\dfrac{124}{2\times26}=\dfrac{31}{13}=2.3846\ldots$ h (or use GDC: graph $d$ and find the minimum).
+      $$d^2_{\min}=148-\frac{124^2}{4\times 26}=148-\frac{15376}{104}=\frac{2}{13},\qquad d_{\min}=\sqrt{\tfrac{2}{13}}=0.392\ \text{km}.$$
+      $0.3846$ h $\times 60\approx 23$ minutes, so the time is about 14:23.
+
+      **Common mistake:** in (b), finding where the two **paths** cross (using $\lambda$ and $\mu$) and calling that a collision. Paths can cross with the ships passing that point at different times.
+  - id: aa-vector-lines-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The lines $L_1$ and $L_2$ have equations
+      $$L_1:\ \mathbf{r}=\begin{pmatrix}1\\2\\0\end{pmatrix}+\lambda\begin{pmatrix}1\\-1\\2\end{pmatrix},\qquad L_2:\ \mathbf{r}=\begin{pmatrix}0\\1\\4\end{pmatrix}+\mu\begin{pmatrix}2\\1\\-1\end{pmatrix}.$$
+
+      **(a)** Show that $L_1$ and $L_2$ are skew.
+
+      **(b)** Find $\begin{pmatrix}1\\-1\\2\end{pmatrix}\times\begin{pmatrix}2\\1\\-1\end{pmatrix}$.
+
+      **(c)** Hence find the shortest distance between $L_1$ and $L_2$.
+    answer: |
+      **(a)** Not parallel, and the equations are inconsistent, so skew.
+
+      **(b)** $\begin{pmatrix}-1\\5\\3\end{pmatrix}$
+
+      **(c)** $\dfrac{8}{\sqrt{35}}$
+    explanation: |
+      **(a)** The directions $\begin{pmatrix}1\\-1\\2\end{pmatrix}$ and $\begin{pmatrix}2\\1\\-1\end{pmatrix}$ are not scalar multiples (the $x$-ratio is $2$ but the $z$-ratio is $-\tfrac12$), so the lines are not parallel.
+
+      Equate components:
+      $$1+\lambda=2\mu\ (1),\qquad 2-\lambda=1+\mu\ (2),\qquad 2\lambda=4-\mu\ (3).$$
+      Adding (1) and (2): $3=1+3\mu\Rightarrow\mu=\tfrac23$, then $\lambda=2\mu-1=\tfrac13$.
+      Check (3): left $2\lambda=\tfrac23$, right $4-\tfrac23=\tfrac{10}{3}$. Not equal, so no common point.
+      Not parallel and not intersecting means the lines are **skew**.
+
+      **(b)**
+      $$\begin{pmatrix}1\\-1\\2\end{pmatrix}\times\begin{pmatrix}2\\1\\-1\end{pmatrix}=\begin{pmatrix}(-1)(-1)-(2)(1)\\(2)(2)-(1)(-1)\\(1)(1)-(-1)(2)\end{pmatrix}=\begin{pmatrix}-1\\5\\3\end{pmatrix}.$$
+
+      **(c)** $\mathbf{n}=\begin{pmatrix}-1\\5\\3\end{pmatrix}$ is perpendicular to both lines, so the shortest distance is the length of the projection of any connecting vector onto $\mathbf{n}$. Take $\mathbf{AB}=\begin{pmatrix}0\\1\\4\end{pmatrix}-\begin{pmatrix}1\\2\\0\end{pmatrix}=\begin{pmatrix}-1\\-1\\4\end{pmatrix}$:
+      $$d=\frac{|\mathbf{AB}\cdot\mathbf{n}|}{|\mathbf{n}|}=\frac{|1-5+12|}{\sqrt{1+25+9}}=\frac{8}{\sqrt{35}}\ (\approx1.35).$$
+
+      **Common mistake:** in (a), showing only that the lines do not intersect. Parallel distinct lines also never meet, so you must rule out parallel first.
+  - id: aa-vector-lines-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      For $k\in\mathbb{R}$, the lines $L_1$ and $L_2$ are given by
+      $$L_1:\ \mathbf{r}=\begin{pmatrix}1\\k\\0\end{pmatrix}+\lambda\begin{pmatrix}2\\1\\1\end{pmatrix},\qquad L_2:\ \mathbf{r}=\begin{pmatrix}k\\0\\3\end{pmatrix}+\mu\begin{pmatrix}1\\-1\\2\end{pmatrix}.$$
+
+      **(a)** Show that $L_1$ and $L_2$ are not parallel.
+
+      **(b)** Find the value of $k$ for which $L_1$ and $L_2$ intersect.
+
+      **(c)** For this value of $k$, find the coordinates of the point of intersection.
+
+      **(d)** For this value of $k$, find the acute angle between the lines.
+
+      **(e)** State the geometric relationship between $L_1$ and $L_2$ for all other values of $k$.
+    answer: |
+      **(a)** Directions are not scalar multiples.
+
+      **(b)** $k=2$
+
+      **(c)** $\left(\tfrac13,\tfrac53,-\tfrac13\right)$
+
+      **(d)** $60^\circ$ $\left(\tfrac{\pi}{3}\right)$
+
+      **(e)** Skew.
+    explanation: |
+      **(a)** If $\begin{pmatrix}2\\1\\1\end{pmatrix}=c\begin{pmatrix}1\\-1\\2\end{pmatrix}$ then $c=2$ from $x$ but $c=-1$ from $y$: impossible. Not parallel.
+
+      **(b)** Equate components:
+      $$1+2\lambda=k+\mu\ (1),\qquad k+\lambda=-\mu\ (2),\qquad \lambda=3+2\mu\ (3).$$
+      Substitute (3) into (2): $k+3+2\mu=-\mu\Rightarrow \mu=-\dfrac{k+3}{3}$.
+      Then $\lambda=3+2\mu=3-\dfrac{2k+6}{3}=\dfrac{3-2k}{3}$.
+      Substitute into (1) and multiply by 3:
+      $$3+2(3-2k)=3k-(k+3)\ \Rightarrow\ 9-4k=2k-3\ \Rightarrow\ k=2.$$
+
+      **(c)** With $k=2$: $\lambda=-\tfrac13$, $\mu=-\tfrac53$.
+      $L_1$: $\left(1-\tfrac23,\ 2-\tfrac13,\ -\tfrac13\right)=\left(\tfrac13,\tfrac53,-\tfrac13\right)$.
+      Check with $L_2$: $\left(2-\tfrac53,\ \tfrac53,\ 3-\tfrac{10}{3}\right)=\left(\tfrac13,\tfrac53,-\tfrac13\right)$ ✓.
+
+      **(d)**
+      $$\cos\theta=\frac{|2-1+2|}{\sqrt6\,\sqrt6}=\frac{3}{6}=\frac12\ \Rightarrow\ \theta=60^\circ.$$
+
+      **(e)** For $k\neq2$ the lines are not parallel and do not intersect, so they are **skew**.
+
+      **Common mistake:** in (b), using only two of the equations to "find" $k$ without involving the third. The parameter $k$ is fixed by the condition that all three equations are consistent.

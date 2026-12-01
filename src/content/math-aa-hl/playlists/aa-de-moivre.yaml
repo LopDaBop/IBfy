@@ -1,0 +1,190 @@
+id: aa-de-moivre
+title: "De Moivre, Roots & Polynomials"
+topic: aa-t1
+order: 10
+syllabus: "AHL 1.14"
+level: AHL
+description: >-
+  Raise complex numbers to huge powers in one line, find every nth root as points on a
+  circle, and use conjugate pairs to crack cubics and quartics.
+tracks:
+  - id: aa-de-moivre-01
+    title: "De Moivre's Theorem: Powers Made Easy"
+    description: "Raise the modulus to the power, multiply the argument. Why it works and how to use it."
+    style: podcast
+  - id: aa-de-moivre-02
+    title: "Proving De Moivre by Induction"
+    description: "A full proof for positive integers, and extending it to negative and rational powers."
+    style: podcast
+  - id: aa-de-moivre-03
+    title: "Roots of Unity: Polygons on a Circle"
+    description: "Solving z to the n equals 1, why the roots form a regular polygon, and why they sum to zero."
+    style: podcast
+  - id: aa-de-moivre-04
+    title: "The nth Roots of Any Complex Number"
+    description: "Adding multiples of two pi before dividing, and getting all n roots every time."
+    style: podcast
+  - id: aa-de-moivre-05
+    title: "Conjugate Roots of Real Polynomials"
+    description: "One complex root gives you a second for free. Factorising cubics and quartics."
+    style: podcast
+  - id: aa-de-moivre-06
+    title: "Trig Identities from De Moivre"
+    description: "Deriving multiple-angle formulas like cos 3 theta by comparing real and imaginary parts."
+    style: podcast
+questions:
+  - id: aa-de-moivre-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Use De Moivre's theorem to write $\left(\cos\dfrac{\pi}{9} + i\sin\dfrac{\pi}{9}\right)^{6}$ in the form $a + bi$.
+    answer: |
+      $-\dfrac{1}{2} + \dfrac{\sqrt{3}}{2}i$
+    explanation: |
+      By De Moivre, $(\operatorname{cis}\theta)^n = \operatorname{cis}(n\theta)$:
+      $$\left(\operatorname{cis}\frac{\pi}{9}\right)^6 = \operatorname{cis}\frac{6\pi}{9} = \operatorname{cis}\frac{2\pi}{3} = -\frac{1}{2} + \frac{\sqrt{3}}{2}i.$$
+  - id: aa-de-moivre-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 2
+    question: |
+      The cubic equation $z^3 + pz^2 + qz + r = 0$, where $p, q, r \in \mathbb{R}$, has roots $-4$ and $2 - 3i$. Write down the third root, and explain why.
+    answer: |
+      $2 + 3i$
+    explanation: |
+      A polynomial with **real coefficients** has non-real roots in complex conjugate pairs. Since $2 - 3i$ is a root, its conjugate $2 + 3i$ must also be a root. A cubic has exactly three roots (counted with multiplicity), so these are $-4$, $2 - 3i$, $2 + 3i$.
+  - id: aa-de-moivre-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Find $\left(1 + \sqrt{3}\,i\right)^{8}$, giving your answer in the form $a + bi$.
+    answer: |
+      $-128 + 128\sqrt{3}\,i$
+    explanation: |
+      Convert to polar form: $|1 + \sqrt{3}i| = 2$ and $\arg = \frac{\pi}{3}$, so $1 + \sqrt{3}i = 2\operatorname{cis}\frac{\pi}{3}$.
+
+      By De Moivre:
+      $$\left(2\operatorname{cis}\frac{\pi}{3}\right)^8 = 2^8\operatorname{cis}\frac{8\pi}{3} = 256\operatorname{cis}\frac{2\pi}{3}$$
+      (since $\frac{8\pi}{3} - 2\pi = \frac{2\pi}{3}$). Then
+      $$256\left(-\frac{1}{2} + \frac{\sqrt{3}}{2}i\right) = -128 + 128\sqrt{3}\,i.$$
+      **Common mistake:** raising the argument but forgetting to raise the modulus, giving $2\operatorname{cis}\frac{8\pi}{3}$.
+  - id: aa-de-moivre-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Solve the equation $z^3 = 8i$, giving your answers in the form $a + bi$.
+    answer: |
+      $z = \sqrt{3} + i,\ -\sqrt{3} + i,\ -2i$
+    explanation: |
+      Write $8i$ in polar form including all equivalent arguments:
+      $$8i = 8\operatorname{cis}\left(\frac{\pi}{2} + 2k\pi\right), \quad k \in \mathbb{Z}.$$
+      Take the cube root: modulus $\sqrt[3]{8} = 2$, argument $\frac{\pi}{6} + \frac{2k\pi}{3}$. For $k = 0, 1, 2$:
+
+      - $k = 0$: $2\operatorname{cis}\frac{\pi}{6} = \sqrt{3} + i$
+      - $k = 1$: $2\operatorname{cis}\frac{5\pi}{6} = -\sqrt{3} + i$
+      - $k = 2$: $2\operatorname{cis}\frac{3\pi}{2} = -2i$
+
+      **Check:** $(-2i)^3 = -8i^3 = 8i$ ✓. The three roots form an equilateral triangle on the circle of radius 2.
+
+      **Common mistake:** finding only $\sqrt{3} + i$. An equation $z^n = w$ always has $n$ roots; you get them by adding $2k\pi$ *before* dividing by $n$.
+  - id: aa-de-moivre-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Given that $2 + 3i$ is a root of the equation $z^3 + az^2 + bz - 13 = 0$, where $a, b \in \mathbb{R}$, find the other two roots and the values of $a$ and $b$.
+    answer: |
+      Roots $2 - 3i$ and $1$; $a = -5$, $b = 17$
+    explanation: |
+      Real coefficients, so $2 - 3i$ is also a root. Their quadratic factor:
+      $$(z - (2 + 3i))(z - (2 - 3i)) = (z - 2)^2 - (3i)^2 = z^2 - 4z + 13.$$
+      Let the third root be $c$. The product of the roots of $z^3 + az^2 + bz - 13$ is $-(-13) = 13$, and $(2 + 3i)(2 - 3i) = 13$, so $13c = 13 \Rightarrow c = 1$.
+
+      Then $z^3 + az^2 + bz - 13 = (z - 1)(z^2 - 4z + 13) = z^3 - 5z^2 + 17z - 13$.
+
+      So $a = -5$, $b = 17$.
+
+      **Common mistake:** sign error in the product of roots. For $z^3 + az^2 + bz + d$, the product is $-d$.
+  - id: aa-de-moivre-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Solve $z^5 = 1$, giving your answers in the form $e^{i\theta}$, where $-\pi < \theta \le \pi$.
+
+      **(b)** Let $\omega = e^{\frac{2\pi}{5}i}$. Show that $1 + \omega + \omega^2 + \omega^3 + \omega^4 = 0$.
+
+      **(c)** Hence show that $\cos\dfrac{2\pi}{5} + \cos\dfrac{4\pi}{5} = -\dfrac{1}{2}$.
+    answer: |
+      **(a)** $z = 1,\ e^{\pm\frac{2\pi}{5}i},\ e^{\pm\frac{4\pi}{5}i}$
+
+      **(b)** Shown.
+
+      **(c)** Shown.
+    explanation: |
+      **(a)** $1 = e^{2k\pi i}$, so $z = e^{\frac{2k\pi}{5}i}$. Choosing $k = 0, \pm 1, \pm 2$ keeps $\theta$ in range: $z = 1,\ e^{\pm\frac{2\pi}{5}i},\ e^{\pm\frac{4\pi}{5}i}$.
+
+      **(b)** $1 + \omega + \dots + \omega^4$ is a geometric series with ratio $\omega \neq 1$:
+      $$\frac{\omega^5 - 1}{\omega - 1} = \frac{1 - 1}{\omega - 1} = 0, \quad \text{since } \omega^5 = e^{2\pi i} = 1.$$
+
+      **(c)** Note $\omega^4 = e^{\frac{8\pi}{5}i} = e^{-\frac{2\pi}{5}i} = \omega^*$ and $\omega^3 = e^{-\frac{4\pi}{5}i} = (\omega^2)^*$. Taking real parts of the identity in (b):
+      $$1 + \cos\frac{2\pi}{5} + \cos\frac{4\pi}{5} + \cos\frac{4\pi}{5} + \cos\frac{2\pi}{5} = 0,$$
+      i.e. $1 + 2\left(\cos\frac{2\pi}{5} + \cos\frac{4\pi}{5}\right) = 0$, so $\cos\frac{2\pi}{5} + \cos\frac{4\pi}{5} = -\frac{1}{2}$.
+  - id: aa-de-moivre-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      **(a)** Use De Moivre's theorem to show that $\cos 3\theta = 4\cos^3\theta - 3\cos\theta$.
+
+      **(b)** Hence find the three solutions of $8x^3 - 6x - 1 = 0$, giving your answers in the form $\cos\alpha$, where $0 < \alpha < \pi$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $x = \cos\frac{\pi}{9},\ \cos\frac{5\pi}{9},\ \cos\frac{7\pi}{9}$
+    explanation: |
+      **(a)** By De Moivre, $\cos 3\theta + i\sin 3\theta = (\cos\theta + i\sin\theta)^3$. Write $c = \cos\theta$, $s = \sin\theta$ and expand with the binomial theorem:
+      $$(c + is)^3 = c^3 + 3c^2(is) + 3c(is)^2 + (is)^3 = c^3 - 3cs^2 + i(3c^2s - s^3).$$
+      Equate real parts: $\cos 3\theta = c^3 - 3cs^2 = c^3 - 3c(1 - c^2) = 4c^3 - 3c$.
+
+      **(b)** Divide by 2: $4x^3 - 3x = \frac{1}{2}$. Let $x = \cos\theta$. Then $\cos 3\theta = \frac{1}{2}$, so
+      $$3\theta = \frac{\pi}{3},\ \frac{5\pi}{3},\ \frac{7\pi}{3}, \dots \Rightarrow \theta = \frac{\pi}{9},\ \frac{5\pi}{9},\ \frac{7\pi}{9}.$$
+      These give three *different* values of $\cos\theta$ (cosine is one-to-one on $(0, \pi)$), and a cubic has at most three roots, so
+      $$x = \cos\frac{\pi}{9},\quad \cos\frac{5\pi}{9},\quad \cos\frac{7\pi}{9}.$$
+      **Common mistake:** listing $\theta = \frac{11\pi}{9}$ as well. That gives $\cos\frac{11\pi}{9} = \cos\frac{7\pi}{9}$, a repeat, and it lies outside $0 < \alpha < \pi$.
+  - id: aa-de-moivre-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Prove by mathematical induction that
+      $$(\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta \quad \text{for all } n \in \mathbb{Z}^+.$$
+    answer: |
+      Proof by induction (see explanation).
+    explanation: |
+      Let $P(n)$ be the statement $(\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta$.
+
+      **Basis:** $n = 1$: LHS $= \cos\theta + i\sin\theta =$ RHS. So $P(1)$ is true.
+
+      **Assumption:** assume $P(k)$ is true for some $k \in \mathbb{Z}^+$, i.e. $(\cos\theta + i\sin\theta)^k = \cos k\theta + i\sin k\theta$.
+
+      **Inductive step:** consider $n = k + 1$:
+      $$(\cos\theta + i\sin\theta)^{k+1} = (\cos k\theta + i\sin k\theta)(\cos\theta + i\sin\theta)$$
+      $$= \cos k\theta\cos\theta - \sin k\theta\sin\theta + i(\sin k\theta\cos\theta + \cos k\theta\sin\theta)$$
+      $$= \cos(k + 1)\theta + i\sin(k + 1)\theta,$$
+      using the compound angle formulas. So $P(k + 1)$ is true.
+
+      **Conclusion:** $P(1)$ is true, and $P(k)$ true implies $P(k + 1)$ true. Hence, by the principle of mathematical induction, $P(n)$ is true for all $n \in \mathbb{Z}^+$.
+
+      **Common mistake:** omitting the concluding sentence. IB markschemes reserve a reasoning mark for it.

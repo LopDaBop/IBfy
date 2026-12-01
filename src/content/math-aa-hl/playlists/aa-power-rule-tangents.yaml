@@ -1,0 +1,212 @@
+id: aa-power-rule-tangents
+title: "Power Rule, Gradients, Tangents and Normals"
+topic: aa-t5
+order: 2
+syllabus: "SL 5.2 · SL 5.3 · SL 5.4"
+level: SL
+description: >-
+  The power rule on repeat: differentiate anything written as powers of x, read off where a
+  function rises and falls, and write tangent and normal equations in three clean lines.
+tracks:
+  - id: aa-power-rule-tangents-01
+    title: "The Power Rule: Bring It Down, Knock One Off"
+    description: "Why the derivative of x to the n is n x to the n minus one, and how to use it on whole polynomials."
+    style: podcast
+  - id: aa-power-rule-tangents-02
+    title: "Rewrite Before You Differentiate"
+    description: "Roots, fractions and negative powers: turning awkward terms into power-rule food."
+    style: podcast
+  - id: aa-power-rule-tangents-03
+    title: "Increasing, Decreasing and the Sign of f Prime"
+    description: "How the sign of the derivative tells you whether the graph is climbing or falling."
+    style: podcast
+  - id: aa-power-rule-tangents-04
+    title: "Tangents and Normals in Three Lines"
+    description: "Point, gradient, equation: the routine that never fails, plus the negative reciprocal."
+    style: podcast
+  - id: aa-power-rule-tangents-05
+    title: "Exam Traps: Gradients, Points and Perpendiculars"
+    description: "Substituting into the wrong function, parallel tangents and tangents through outside points."
+    style: podcast
+questions:
+  - id: aa-power-rule-tangents-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Find $f'(x)$ for
+      $$f(x) = 4x^3 - \frac{5}{x^2} + 6\sqrt{x}.$$
+    answer: |
+      $f'(x) = 12x^2 + \dfrac{10}{x^3} + \dfrac{3}{\sqrt{x}}$
+    explanation: |
+      Rewrite every term as a power of $x$ first:
+      $$f(x) = 4x^3 - 5x^{-2} + 6x^{1/2}.$$
+
+      Apply "multiply by the power, then subtract one from the power" to each term:
+      - $4x^3 \to 12x^2$
+      - $-5x^{-2} \to (-5)(-2)x^{-3} = 10x^{-3}$
+      - $6x^{1/2} \to 6\cdot\tfrac12 x^{-1/2} = 3x^{-1/2}$
+
+      $$f'(x) = 12x^2 + \frac{10}{x^3} + \frac{3}{\sqrt{x}}.$$
+
+      **Common mistake:** differentiating $\frac{5}{x^2}$ as $\frac{5}{2x}$. Always rewrite as $5x^{-2}$ before differentiating.
+  - id: aa-power-rule-tangents-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Find the equation of the tangent to the curve $y = x^3 - 2x + 1$ at the point where $x = 1$.
+    answer: |
+      $y = x - 1$
+    explanation: |
+      **Point:** $y(1) = 1 - 2 + 1 = 0$, so the point is $(1, 0)$.
+
+      **Gradient:** $\dfrac{dy}{dx} = 3x^2 - 2$, so at $x = 1$ the gradient is $3 - 2 = 1$.
+
+      **Equation:** $y - 0 = 1(x - 1)$, i.e.
+      $$y = x - 1.$$
+  - id: aa-power-rule-tangents-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Let $f(x) = x^3 - 6x^2 + 9x + 2$.
+
+      **(a)** Find $f'(x)$.
+
+      **(b)** Find the set of values of $x$ for which $f$ is decreasing.
+    answer: |
+      **(a)** $f'(x) = 3x^2 - 12x + 9$
+
+      **(b)** $1 < x < 3$
+    explanation: |
+      **(a)** $f'(x) = 3x^2 - 12x + 9$.
+
+      **(b)** $f$ is decreasing where $f'(x) < 0$. Factorise:
+      $$f'(x) = 3(x^2 - 4x + 3) = 3(x-1)(x-3).$$
+      This is an upward parabola with roots $1$ and $3$, so it is negative between the roots:
+      $$1 < x < 3.$$
+
+      (Using $1 \le x \le 3$ is also accepted by many markschemes, since $f$ is decreasing on the closed interval; but the strict inequality from $f'(x)<0$ is the safe answer.)
+
+      **Common mistake:** solving $f'(x) = 0$ and stopping. The question asks for an interval, so you need the sign of $f'$ between the roots.
+  - id: aa-power-rule-tangents-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The curve $C$ has equation $y = x^2 - 4x + 5$.
+
+      **(a)** Find the equation of the normal to $C$ at the point where $x = 3$.
+
+      **(b)** The normal meets $C$ again at the point $Q$. Find the coordinates of $Q$.
+    answer: |
+      **(a)** $y = -\dfrac12 x + \dfrac72$
+
+      **(b)** $Q\left(\dfrac12, \dfrac{13}{4}\right)$
+    explanation: |
+      **(a)** At $x = 3$: $y = 9 - 12 + 5 = 2$, so the point is $(3, 2)$.
+
+      $\frac{dy}{dx} = 2x - 4 = 2$ at $x=3$, so the tangent gradient is $2$ and the **normal** gradient is the negative reciprocal, $-\frac12$.
+      $$y - 2 = -\tfrac12(x - 3) \implies y = -\tfrac12 x + \tfrac72.$$
+
+      **(b)** Solve simultaneously:
+      $$x^2 - 4x + 5 = -\tfrac12 x + \tfrac72.$$
+      Multiply by 2: $2x^2 - 8x + 10 = -x + 7$, so $2x^2 - 7x + 3 = 0$, i.e. $(2x - 1)(x - 3) = 0$.
+
+      $x = 3$ is the original point, so $x = \frac12$ and $y = \frac14 - 2 + 5 = \frac{13}{4}$.
+      $$Q\left(\tfrac12, \tfrac{13}{4}\right).$$
+
+      **Common mistake:** using the tangent gradient $2$ for the normal. Normal gradient $= -\dfrac{1}{\text{tangent gradient}}$.
+  - id: aa-power-rule-tangents-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The curve $y = ax^2 + bx$ passes through the point $P(1, 5)$, and the gradient of the curve at $P$ is $8$.
+
+      **(a)** Find the value of $a$ and the value of $b$.
+
+      **(b)** Find the $x$-intercept of the tangent to the curve at $P$.
+    answer: |
+      **(a)** $a = 3$, $b = 2$
+
+      **(b)** $x = \dfrac38$
+    explanation: |
+      **(a)** Passing through $(1,5)$: $a + b = 5$.
+
+      $\frac{dy}{dx} = 2ax + b$, and at $x=1$ this equals $8$: $2a + b = 8$.
+
+      Subtracting the equations: $a = 3$, so $b = 2$.
+
+      **(b)** Tangent at $P$: $y - 5 = 8(x - 1)$, i.e. $y = 8x - 3$. Setting $y = 0$: $x = \frac38$.
+  - id: aa-power-rule-tangents-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Consider the curve $y = x^3 - 3x$.
+
+      **(a)** Find the coordinates of the points on the curve where the tangent is parallel to the line $y = 9x + 4$.
+
+      **(b)** Show that the tangent to the curve at the point where $x = a$ has equation $y = (3a^2 - 3)x - 2a^3$.
+
+      **(c)** Hence find the equation of the tangent to the curve that passes through the point $(0, 16)$.
+    answer: |
+      **(a)** $(2, 2)$ and $(-2, -2)$
+
+      **(b)** Shown.
+
+      **(c)** $y = 9x + 16$
+    explanation: |
+      **(a)** Parallel means equal gradient, so $\frac{dy}{dx} = 3x^2 - 3 = 9$, giving $x^2 = 4$ and $x = \pm 2$.
+
+      $x = 2$: $y = 8 - 6 = 2$. $x = -2$: $y = -8 + 6 = -2$.
+
+      **(b)** At $x = a$ the point is $(a, a^3 - 3a)$ and the gradient is $3a^2 - 3$:
+      $$y - (a^3 - 3a) = (3a^2 - 3)(x - a)$$
+      $$y = (3a^2 - 3)x - 3a^3 + 3a + a^3 - 3a = (3a^2 - 3)x - 2a^3.$$
+
+      **(c)** The tangent passes through $(0, 16)$, so substitute $x = 0$, $y = 16$:
+      $$16 = -2a^3 \implies a^3 = -8 \implies a = -2.$$
+      The gradient is $3(4) - 3 = 9$ and the intercept is $-2(-8) = 16$:
+      $$y = 9x + 16.$$
+
+      **Common mistake:** in (c), assuming $(0,16)$ is *on* the curve and differentiating at $x = 0$. The point is outside the curve, so you must use the general tangent from (b).
+  - id: aa-power-rule-tangents-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $f(x) = \sqrt{x}$, $x \ge 0$, and let $P$ be the point $(4, 2)$ on the graph of $f$.
+
+      **(a)** Find the equation of the tangent to the graph at $P$.
+
+      **(b)** Find the equation of the normal to the graph at $P$.
+
+      **(c)** The tangent and the normal meet the $x$-axis at $A$ and $B$ respectively. Find the area of triangle $APB$.
+    answer: |
+      **(a)** $y = \dfrac14 x + 1$
+
+      **(b)** $y = -4x + 18$
+
+      **(c)** $\dfrac{17}{2}$
+    explanation: |
+      **(a)** $f'(x) = \frac12 x^{-1/2} = \frac{1}{2\sqrt x}$, so $f'(4) = \frac14$.
+      $$y - 2 = \tfrac14(x - 4) \implies y = \tfrac14 x + 1.$$
+
+      **(b)** Normal gradient $= -4$:
+      $$y - 2 = -4(x - 4) \implies y = -4x + 18.$$
+
+      **(c)** $A$: $0 = \frac14 x + 1 \Rightarrow x = -4$, so $A(-4, 0)$.
+      $B$: $0 = -4x + 18 \Rightarrow x = \frac92$, so $B(\frac92, 0)$.
+
+      Base $AB = \frac92 - (-4) = \frac{17}{2}$; height is the $y$-coordinate of $P$, which is $2$.
+      $$\text{Area} = \tfrac12 \cdot \tfrac{17}{2} \cdot 2 = \tfrac{17}{2}.$$

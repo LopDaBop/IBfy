@@ -1,0 +1,223 @@
+id: phy-a5-lorentz
+title: Lorentz Transformations
+topic: phy-a
+order: 11
+syllabus: "A.5"
+level: AHL
+description: >-
+  The maths that replaces Galileo. Meet gamma, transform events between frames, add
+  velocities without ever beating light, and find the one quantity everybody agrees on.
+tracks:
+  - id: phy-a5-lorentz-01
+    title: "Meet Gamma: The Lorentz Factor"
+    description: "What gamma measures, how it grows with speed, and why it never matters at everyday speeds."
+    style: podcast
+  - id: phy-a5-lorentz-02
+    title: "Lorentz Transformations Step by Step"
+    description: "x prime equals gamma times x minus v t, and the surprising time equation that comes with it."
+    style: podcast
+  - id: phy-a5-lorentz-03
+    title: "Velocity Addition That Never Breaks Light Speed"
+    description: "The relativistic velocity addition formula and why point nine c plus point nine c is not one point eight c."
+    style: podcast
+  - id: phy-a5-lorentz-04
+    title: "Simultaneity Is Relative"
+    description: "Two flashes at the same time for one observer happen at different times for another."
+    style: podcast
+  - id: phy-a5-lorentz-05
+    title: "The Spacetime Interval: What Everyone Agrees On"
+    description: "c t squared minus x squared, the invariant that ties all frames together."
+    style: podcast
+  - id: phy-a5-lorentz-06
+    title: "Exam Strategy: Primes, Signs and Units of c"
+    description: "Keeping S and S prime straight, working in units of c, and checking answers with the interval."
+    style: podcast
+questions:
+  - id: phy-a5-lorentz-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the Lorentz factor $\gamma$ for an object moving at $0.80c$?
+
+      **A.** $0.60$
+      **B.** $1.25$
+      **C.** $1.67$
+      **D.** $2.78$
+    answer: |
+      **C**
+    explanation: |
+      $$\gamma = \frac{1}{\sqrt{1 - v^2/c^2}} = \frac{1}{\sqrt{1 - 0.64}} = \frac{1}{\sqrt{0.36}} = \frac{1}{0.60} = 1.67.$$
+      **Common mistake:** stopping at $\sqrt{1 - v^2/c^2} = 0.60$ (A). $\gamma$ is always at least 1.
+  - id: phy-a5-lorentz-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two spacecraft approach each other. Each moves at $0.50c$ relative to a space station. What is the speed of one spacecraft relative to the other?
+
+      **A.** $0.50c$
+      **B.** $0.80c$
+      **C.** $0.90c$
+      **D.** $1.0c$
+    answer: |
+      **B**
+    explanation: |
+      Work in the frame of the station, with spacecraft 1 moving at $+0.50c$ (this is the frame velocity $v$) and spacecraft 2 at $u = -0.50c$. In the frame of spacecraft 1:
+      $$u' = \frac{u - v}{1 - uv/c^2} = \frac{-0.50c - 0.50c}{1 - (-0.50)(0.50)} = \frac{-1.0c}{1.25} = -0.80c.$$
+      Speed $= 0.80c$.
+
+      **Common mistake:** adding to get $1.0c$ (Galilean addition), which would contradict the speed limit for massive objects.
+  - id: phy-a5-lorentz-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two events are observed from two different inertial frames. Which quantity is the same in both frames?
+
+      **A.** The time interval between the events
+      **B.** The distance between the events
+      **C.** The spacetime interval between the events
+      **D.** The order of the events, in all cases
+    answer: |
+      **C**
+    explanation: |
+      The spacetime interval $(\Delta s)^2 = (c\Delta t)^2 - (\Delta x)^2$ is invariant under Lorentz transformations. Time intervals (A) and distances (B) depend on the frame. The order of events (D) is only fixed for events that could be causally connected (timelike or lightlike separation); for spacelike-separated events, different observers can disagree on which happened first.
+
+      **Common mistake:** choosing D. Order is preserved only when $|\Delta x| \le c|\Delta t|$.
+  - id: phy-a5-lorentz-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Frame S′ moves at $0.60c$ in the $+x$ direction relative to frame S. The origins coincide at $t = t' = 0$. An event occurs in S at $x = 900\ \text{m}$, $t = 4.0\ \mu\text{s}$.
+
+      **(a)** Show that $\gamma = 1.25$. [1]
+
+      **(b)** Calculate the coordinates $x'$ and $t'$ of the event in S′. [3]
+
+      **(c)** Show that the spacetime interval between this event and the origin event is the same in both frames. [2]
+    answer: |
+      **(a)** $\gamma = 1/\sqrt{1 - 0.36} = 1/0.80 = 1.25$
+
+      **(b)** $x' = 225\ \text{m}$; $t' = 2.75\ \mu\text{s}$
+
+      **(c)** Both give $(c t)^2 - x^2 = 6.3 \times 10^{5}\ \text{m}^2$.
+    explanation: |
+      **(a)** $\gamma = \dfrac{1}{\sqrt{1 - 0.60^2}} = \dfrac{1}{\sqrt{0.64}} = \dfrac{1}{0.80} = 1.25$.
+
+      **(b)** First $vt = 0.60 \times 3.00 \times 10^8 \times 4.0 \times 10^{-6} = 720\ \text{m}$.
+      $$x' = \gamma(x - vt) = 1.25(900 - 720) = 225\ \text{m}.$$
+      Next $\dfrac{vx}{c^2} = \dfrac{0.60 \times 900}{3.00 \times 10^8} = 1.8 \times 10^{-6}\ \text{s}$.
+      $$t' = \gamma\left(t - \frac{vx}{c^2}\right) = 1.25(4.0 - 1.8) \times 10^{-6} = 2.75\ \mu\text{s}.$$
+
+      **(c)** In S: $ct = 3.00 \times 10^8 \times 4.0 \times 10^{-6} = 1200\ \text{m}$, so
+      $$(ct)^2 - x^2 = 1200^2 - 900^2 = 1.44 \times 10^6 - 8.1 \times 10^5 = 6.3 \times 10^5\ \text{m}^2.$$
+      In S′: $ct' = 825\ \text{m}$, so
+      $$(ct')^2 - x'^2 = 825^2 - 225^2 = 680\,625 - 50\,625 = 6.3 \times 10^5\ \text{m}^2.$$
+      The interval is invariant.
+
+      **Common mistake:** forgetting the $vx/c^2$ term in the time transformation and getting $t' = \gamma t = 5.0\ \mu\text{s}$.
+  - id: phy-a5-lorentz-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      In frame S, two lightning strikes hit a straight railway track simultaneously at $x = 0$ and $x = 3.0\ \text{km}$. A rocket moves along the track in the $+x$ direction at $0.50c$ relative to S.
+
+      **(a)** Calculate the time interval between the strikes measured in the rocket frame. [3]
+
+      **(b)** State which strike occurs first according to the rocket, and explain why this does not violate causality. [2]
+    answer: |
+      **(a)** $5.8\ \mu\text{s}$
+
+      **(b)** The strike at $x = 3.0\ \text{km}$ (ahead of the rocket) occurs first. The events are spacelike separated (light needs $10\ \mu\text{s}$ to travel between them), so neither can cause the other.
+    explanation: |
+      **(a)** $\gamma = \dfrac{1}{\sqrt{1 - 0.25}} = 1.155$. With $\Delta t = 0$ and $\Delta x = 3000\ \text{m}$ (strike 2 minus strike 1):
+      $$\Delta t' = \gamma\left(\Delta t - \frac{v\Delta x}{c^2}\right) = 1.155\left(0 - \frac{0.50 \times 3000}{3.00 \times 10^8}\right) = 1.155 \times (-5.0 \times 10^{-6}) = -5.8\ \mu\text{s}.$$
+      The interval is $5.8\ \mu\text{s}$.
+
+      **(b)** $\Delta t' = t'_2 - t'_1 < 0$, so strike 2, at $x = 3.0\ \text{km}$ (in the direction the rocket moves), happens first in the rocket frame. Light would take $3000 / (3.00 \times 10^8) = 10\ \mu\text{s}$ to cross between the strikes, but in S they are simultaneous, so no signal could link them. For such spacelike-separated events, the order can differ between frames without any contradiction.
+
+      **Common mistake:** getting the sign wrong and naming the wrong strike. Define $\Delta x$ and $\Delta t$ in the same order (event 2 minus event 1) and interpret the sign carefully.
+  - id: phy-a5-lorentz-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Spacecraft A moves at $0.70c$ in the $+x$ direction relative to Earth. It launches a probe forwards at $0.50c$ relative to A.
+
+      **(a)** Calculate the speed of the probe relative to Earth. [2]
+
+      **(b)** Compare your answer with the prediction of Galilean relativity and comment. [1]
+
+      **(c)** A then emits a light pulse forwards. Use the velocity addition formula to show that Earth measures the pulse to travel at $c$. [2]
+
+      **(d)** Spacecraft B moves at $0.70c$ in the $-x$ direction relative to Earth. Determine the speed of B relative to A. [2]
+    answer: |
+      **(a)** $0.89c$
+
+      **(b)** Galilean gives $1.2c$, faster than light, which is impossible; the relativistic result is below $c$.
+
+      **(c)** $u = (c + 0.70c)/(1 + 0.70) = c$
+
+      **(d)** $0.94c$
+    explanation: |
+      **(a)** In Earth's frame S, A is the frame S′ with $v = 0.70c$. The probe has $u' = 0.50c$ in S′. Inverting the transformation:
+      $$u = \frac{u' + v}{1 + u'v/c^2} = \frac{0.50c + 0.70c}{1 + 0.35} = \frac{1.20c}{1.35} = 0.89c.$$
+
+      **(b)** Galilean addition predicts $1.20c$, which exceeds $c$. At these speeds the denominator $1 + u'v/c^2$ is significantly larger than 1; at everyday speeds it is almost exactly 1, which is why Galilean addition works there.
+
+      **(c)**
+      $$u = \frac{c + 0.70c}{1 + (c)(0.70c)/c^2} = \frac{1.70c}{1.70} = c.$$
+      Light has speed $c$ in both frames, as the second postulate requires.
+
+      **(d)** In Earth's frame, B has $u = -0.70c$. Transform into A's frame ($v = +0.70c$):
+      $$u' = \frac{u - v}{1 - uv/c^2} = \frac{-0.70c - 0.70c}{1 - (-0.70)(0.70)} = \frac{-1.40c}{1.49} = -0.94c.$$
+      Speed $= 0.94c$.
+
+      **Common mistake:** sign errors in (d). Write every velocity with its sign relative to Earth's $+x$ direction before substituting.
+  - id: phy-a5-lorentz-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      In the Earth frame, event E₁ is the emission of a particle at $x = 0$, $t = 0$. Event E₂ is the detection of the particle at $x = 1.8\ \text{km}$, $t = 10\ \mu\text{s}$.
+
+      **(a)** Show that E₁ could be the cause of E₂. [2]
+
+      **(b)** Calculate the spacetime interval $\Delta s$ between the events. [2]
+
+      **(c)** Determine the speed of the inertial frame in which both events occur at the same place. [2]
+
+      **(d)** Hence determine the time between the events in that frame, and state the name given to this time. [2]
+    answer: |
+      **(a)** In $10\ \mu\text{s}$ light travels $3.0\ \text{km} > 1.8\ \text{km}$, so a signal slower than light can link them.
+
+      **(b)** $\Delta s = 2400\ \text{m}$ ($(\Delta s)^2 = 5.76 \times 10^6\ \text{m}^2$)
+
+      **(c)** $0.60c$ ($1.8 \times 10^8\ \text{m s}^{-1}$)
+
+      **(d)** $8.0\ \mu\text{s}$; the proper time.
+    explanation: |
+      **(a)** $c\Delta t = 3.00 \times 10^8 \times 10 \times 10^{-6} = 3000\ \text{m}$. Since $\Delta x = 1800\ \text{m} < c\Delta t$, a signal travelling slower than light could get from E₁ to E₂. The separation is timelike, so a causal link is possible.
+
+      **(b)**
+      $$(\Delta s)^2 = (c\Delta t)^2 - (\Delta x)^2 = 3000^2 - 1800^2 = 9.0 \times 10^6 - 3.24 \times 10^6 = 5.76 \times 10^6\ \text{m}^2$$
+      so $\Delta s = 2400\ \text{m}$.
+
+      **(c)** A frame moving with the particle sees both events at the same place. The particle's speed is
+      $$v = \frac{1800}{10 \times 10^{-6}} = 1.8 \times 10^8\ \text{m s}^{-1} = 0.60c.$$
+
+      **(d)** In that frame $\Delta x' = 0$, so $(c\Delta t')^2 = (\Delta s)^2$:
+      $$\Delta t' = \frac{2400}{3.00 \times 10^8} = 8.0\ \mu\text{s}.$$
+      This is the **proper time**. Check: $\gamma(0.60) = 1.25$ and $10\ \mu\text{s} / 1.25 = 8.0\ \mu\text{s}$.
+
+      **Common mistake:** adding the squares instead of subtracting. The spacetime interval has a minus sign: $(c\Delta t)^2 - (\Delta x)^2$.

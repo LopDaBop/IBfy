@@ -1,0 +1,259 @@
+id: phy-a5-time-dilation
+title: Time Dilation
+topic: phy-a
+order: 12
+syllabus: "A.5"
+level: AHL
+description: >-
+  Moving clocks run slow, and it is not a trick of the eye. Light clocks, proper time,
+  muons that should never reach the ground, and the paradoxes that trip up every exam.
+tracks:
+  - id: phy-a5-time-dilation-01
+    title: "Moving Clocks Run Slow: The Big Idea"
+    description: "Why a constant speed of light forces time itself to depend on the observer."
+    style: podcast
+  - id: phy-a5-time-dilation-02
+    title: "The Light Clock: Deriving Time Dilation"
+    description: "A pulse of light, two mirrors and Pythagoras give delta t equals gamma delta t naught."
+    style: podcast
+  - id: phy-a5-time-dilation-03
+    title: "Proper Time: Whose Clock Is It?"
+    description: "The one observer who sees both events in the same place, and how to spot them every time."
+    style: podcast
+  - id: phy-a5-time-dilation-04
+    title: "Muons: Nature's Time-Dilation Experiment"
+    description: "Particles that live two microseconds but cross ten kilometres of atmosphere."
+    style: podcast
+  - id: phy-a5-time-dilation-05
+    title: "Paradoxes and Misconceptions: Who Is Really Slow?"
+    description: "Symmetry between observers, the travelling twin, and why GPS satellites must correct their clocks."
+    style: podcast
+  - id: phy-a5-time-dilation-06
+    title: "Exam Strategy: Gamma, Units and Significant Figures"
+    description: "A step-by-step method for every time-dilation question, plus the traps examiners set."
+    style: podcast
+questions:
+  - id: phy-a5-time-dilation-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      An astronaut in a spacecraft moving at $0.60c$ relative to Earth measures a time of $8.0\ \text{s}$ between two flashes of a lamp fixed inside the spacecraft. What time interval between the flashes is measured by an observer on Earth?
+
+      **A.** $4.8\ \text{s}$
+      **B.** $6.4\ \text{s}$
+      **C.** $10\ \text{s}$
+      **D.** $13\ \text{s}$
+    answer: |
+      **C**
+    explanation: |
+      The flashes occur at the same place in the spacecraft, so the astronaut measures the proper time $\Delta t_0 = 8.0\ \text{s}$. At $0.60c$, $\gamma = 1.25$:
+      $$\Delta t = \gamma\,\Delta t_0 = 1.25 \times 8.0 = 10\ \text{s}.$$
+      **Common mistake:** dividing by $\gamma$ (B). The proper time is always the **shortest** time interval between two events.
+  - id: phy-a5-time-dilation-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which observer measures the proper time between two events?
+
+      **A.** The observer who is at rest relative to the Earth
+      **B.** The observer for whom the two events occur at the same location
+      **C.** The observer who measures the longest time between the events
+      **D.** Any observer who is in an inertial frame
+    answer: |
+      **B**
+    explanation: |
+      Proper time $\Delta t_0$ is the time between two events measured in the inertial frame in which the events happen **at the same place**. It can be measured by a single clock present at both events. All other observers measure a longer, dilated time $\gamma\Delta t_0$, so C is the opposite of the truth.
+
+      **Common mistake:** assuming the Earth observer always measures proper time (A). It depends entirely on where the events happen.
+  - id: phy-a5-time-dilation-q3
+    difficulty: medium
+    paper: 1
+    calculator: true
+    marks: 1
+    question: |
+      At what speed must a clock move relative to an observer so that the observer measures it to tick at half its proper rate?
+
+      **A.** $0.50c$
+      **B.** $0.71c$
+      **C.** $0.87c$
+      **D.** $0.97c$
+    answer: |
+      **C**
+    explanation: |
+      Ticking at half the rate means each tick takes twice as long: $\gamma = 2$.
+      $$\frac{1}{\gamma^2} = 1 - \frac{v^2}{c^2} \Rightarrow \frac{v}{c} = \sqrt{1 - \frac{1}{4}} = \sqrt{0.75} = 0.87.$$
+      **Common mistake:** assuming half the rate needs half the speed of light (A). At $0.50c$, $\gamma$ is only $1.15$.
+  - id: phy-a5-time-dilation-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A light clock consists of two parallel mirrors $0.90\ \text{m}$ apart. One "tick" is a light pulse travelling from the bottom mirror to the top mirror and back. The clock is in a spacecraft moving at $0.80c$ relative to Earth, with the mirrors parallel to the direction of motion.
+
+      **(a)** Calculate the time for one tick measured by an astronaut in the spacecraft. [1]
+
+      **(b)** Calculate the time for one tick measured by an observer on Earth. [2]
+
+      **(c)** For the upward half of the tick, as seen from Earth, calculate the horizontal distance moved by the clock and the distance travelled by the light, and show these are consistent with the speed of light being $c$. [3]
+    answer: |
+      **(a)** $6.0\ \text{ns}$
+
+      **(b)** $10\ \text{ns}$
+
+      **(c)** Clock moves $1.2\ \text{m}$; light travels $\sqrt{1.2^2 + 0.90^2} = 1.5\ \text{m}$ in $5.0\ \text{ns}$, which is $3.0 \times 10^8\ \text{m s}^{-1}$.
+    explanation: |
+      **(a)** The light travels $2 \times 0.90 = 1.8\ \text{m}$:
+      $$\Delta t_0 = \frac{1.8}{3.00 \times 10^8} = 6.0 \times 10^{-9}\ \text{s} = 6.0\ \text{ns}.$$
+      This is the proper time, since the clock is at rest in the spacecraft.
+
+      **(b)** $\gamma = \dfrac{1}{\sqrt{1 - 0.64}} = \dfrac{1}{0.60} = 1.667$:
+      $$\Delta t = \gamma\Delta t_0 = 1.667 \times 6.0 = 10\ \text{ns}.$$
+
+      **(c)** Upward half takes $5.0\ \text{ns}$ in the Earth frame. The clock moves
+      $$0.80 \times 3.00 \times 10^8 \times 5.0 \times 10^{-9} = 1.2\ \text{m}.$$
+      The light follows the diagonal, with vertical component $0.90\ \text{m}$ (distances perpendicular to the motion are not contracted):
+      $$d = \sqrt{1.2^2 + 0.90^2} = \sqrt{2.25} = 1.5\ \text{m}.$$
+      Speed $= 1.5 / (5.0 \times 10^{-9}) = 3.0 \times 10^8\ \text{m s}^{-1} = c$. The longer path at the same speed is exactly why the Earth observer measures a longer tick.
+
+      **Common mistake:** contracting the $0.90\ \text{m}$ mirror separation. Length contraction only applies along the direction of motion.
+  - id: phy-a5-time-dilation-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Observer X is on Earth. Observer Y is in a spacecraft moving at constant velocity relative to Earth. Each carries an identical clock. Which statement is correct?
+
+      **A.** X measures Y's clock running slow, and Y measures X's clock running fast.
+      **B.** X measures Y's clock running slow, and Y measures X's clock running slow.
+      **C.** Both observers agree that Y's clock runs slow.
+      **D.** Neither observer measures any difference, because both are in inertial frames.
+    answer: |
+      **B**
+    explanation: |
+      Both frames are inertial and the situation is symmetric: by the first postulate, neither frame is special. Each observer sees the other's clock moving, and therefore measures it ticking slowly.
+
+      There is no contradiction, because the two observers disagree about simultaneity. Comparing clocks that are moving apart requires judging "the same time" at different places, and that judgement is frame-dependent.
+
+      **Common mistake:** choosing C, as if one frame is "really" moving. Only when one observer changes frame (for example, turning round to come home) does an asymmetry appear.
+  - id: phy-a5-time-dilation-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Muons are created in the upper atmosphere at a height of $10\ \text{km}$ and travel vertically downwards at $0.995c$. The half-life of muons in their rest frame is $1.5\ \mu\text{s}$.
+
+      **(a)** Show that the Lorentz factor is about $10$. [1]
+
+      **(b)** Calculate the time taken for the muons to reach the ground, according to an observer on the ground. [1]
+
+      **(c)** Determine the time taken in the rest frame of the muons. [2]
+
+      **(d)** Estimate the fraction of muons that reach the ground **(i)** according to relativity and **(ii)** if time dilation did not occur. [3]
+
+      **(e)** State how the measurement of muons at ground level supports special relativity. [1]
+    answer: |
+      **(a)** $\gamma = 10.0$
+
+      **(b)** $33.5\ \mu\text{s}$
+
+      **(c)** $3.35\ \mu\text{s}$
+
+      **(d)** **(i)** about $0.21$ **(ii)** about $2 \times 10^{-7}$
+
+      **(e)** Far more muons reach the ground than non-relativistic physics predicts; the observed number agrees with the time-dilated (relativistic) prediction.
+    explanation: |
+      **(a)** $\gamma = \dfrac{1}{\sqrt{1 - 0.995^2}} = \dfrac{1}{\sqrt{0.009975}} = 10.0$.
+
+      **(b)** $t = \dfrac{d}{v} = \dfrac{10 \times 10^3}{0.995 \times 3.00 \times 10^8} = 3.35 \times 10^{-5}\ \text{s} = 33.5\ \mu\text{s}$.
+
+      **(c)** Creation and arrival happen at the same place in the muon frame (the muon itself), so the muon measures the proper time:
+      $$\Delta t_0 = \frac{\Delta t}{\gamma} = \frac{33.5}{10.0} = 3.35\ \mu\text{s}.$$
+
+      **(d)** **(i)** Number of half-lives in the muon frame $= 3.35 / 1.5 = 2.23$:
+      $$\text{fraction} = \left(\tfrac{1}{2}\right)^{2.23} = 0.21.$$
+      **(ii)** Without time dilation, $33.5 / 1.5 = 22.3$ half-lives:
+      $$\left(\tfrac{1}{2}\right)^{22.3} \approx 1.9 \times 10^{-7}.$$
+
+      **(e)** Detectors at ground level find a substantial fraction of muons survive, consistent with (i) and in complete disagreement with (ii). This is direct evidence for time dilation.
+
+      **Common mistake:** applying the half-life of $1.5\ \mu\text{s}$ to the ground-frame time. The half-life is a proper time, so it must be compared with the time in the muon's frame (or dilated to $15\ \mu\text{s}$ in the ground frame).
+  - id: phy-a5-time-dilation-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A spacecraft travels from Earth to a star that is $12$ light-years away, as measured in the Earth frame. The spacecraft moves at a constant $0.96c$ relative to Earth. Ignore the time taken to accelerate.
+
+      **(a)** Calculate the time for the journey according to an observer on Earth. [1]
+
+      **(b)** Determine the time for the journey according to a clock on the spacecraft. [2]
+
+      **(c)** Identify which of these two times is a proper time, giving a reason. [1]
+
+      **(d)** Calculate the distance between Earth and the star in the spacecraft frame, and show that it is consistent with your answer to (b). [2]
+
+      **(e)** On arrival, the crew immediately send a radio message to Earth. Calculate how long after the spacecraft's departure the message is received, according to Earth. [2]
+    answer: |
+      **(a)** $12.5\ \text{years}$
+
+      **(b)** $3.5\ \text{years}$
+
+      **(c)** The spacecraft time: departure and arrival occur at the same place (the spacecraft) in that frame.
+
+      **(d)** $3.36\ \text{ly}$; $3.36 / 0.96 = 3.5\ \text{years}$
+
+      **(e)** $24.5\ \text{years}$
+    explanation: |
+      **(a)** $\Delta t = \dfrac{12\ \text{ly}}{0.96c} = 12.5\ \text{years}$. (One light-year divided by $c$ is one year.)
+
+      **(b)** $\gamma = \dfrac{1}{\sqrt{1 - 0.9216}} = \dfrac{1}{\sqrt{0.0784}} = \dfrac{1}{0.28} = 3.571$.
+      $$\Delta t_0 = \frac{\Delta t}{\gamma} = \frac{12.5}{3.571} = 3.5\ \text{years}.$$
+
+      **(c)** In the spacecraft frame, the departure event and the arrival event both happen at the spacecraft's location, so a single clock records both: that is the proper time.
+
+      **(d)** The Earth–star distance is a proper length in the Earth frame, so it is contracted for the crew:
+      $$L = \frac{L_0}{\gamma} = \frac{12}{3.571} = 3.36\ \text{ly}.$$
+      The star approaches at $0.96c$, taking $3.36 / 0.96 = 3.5\ \text{years}$, matching (b).
+
+      **(e)** In the Earth frame, the arrival happens at $t = 12.5\ \text{years}$, $12\ \text{ly}$ away. The radio signal travels at $c$, taking $12\ \text{years}$. Received at $12.5 + 12 = 24.5\ \text{years}$ after departure.
+
+      **Common mistake:** in (e), using the crew's $3.5\ \text{years}$. The message's reception is an event on Earth, so use Earth-frame times throughout.
+  - id: phy-a5-time-dilation-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A navigation satellite orbits at a speed of $3.9\ \text{km s}^{-1}$ relative to an observer at the centre of the Earth. Treat this observer's frame as inertial and consider only special relativistic effects.
+
+      **(a)** For speeds much less than $c$, $\gamma \approx 1 + \dfrac{v^2}{2c^2}$. Calculate $\gamma - 1$ for the satellite. [2]
+
+      **(b)** Hence calculate how much time the satellite clock loses relative to the Earth-centre clock in one day ($86\,400\ \text{s}$). [2]
+
+      **(c)** Positions are found from the travel time of radio signals. Estimate the position error that would build up in one day if this effect were ignored. [2]
+    answer: |
+      **(a)** $8.5 \times 10^{-11}$
+
+      **(b)** $7.3\ \mu\text{s}$
+
+      **(c)** about $2\ \text{km}$ ($2.2\ \text{km}$)
+    explanation: |
+      **(a)**
+      $$\gamma - 1 \approx \frac{v^2}{2c^2} = \frac{(3.9 \times 10^3)^2}{2 \times (3.00 \times 10^8)^2} = \frac{1.521 \times 10^7}{1.8 \times 10^{17}} = 8.45 \times 10^{-11}.$$
+
+      **(b)** In one day of Earth-centre time, the satellite clock records $\Delta t/\gamma \approx \Delta t(1 - (\gamma - 1))$, so it falls behind by
+      $$\Delta t\,(\gamma - 1) = 86\,400 \times 8.45 \times 10^{-11} = 7.3 \times 10^{-6}\ \text{s}.$$
+
+      **(c)** A timing error of $7.3\ \mu\text{s}$ in a signal travelling at $c$ corresponds to
+      $$3.00 \times 10^8 \times 7.3 \times 10^{-6} \approx 2.2 \times 10^3\ \text{m} \approx 2\ \text{km}.$$
+      Tiny relativistic effects matter enormously when multiplied by $c$. (Real satellite systems must also correct for gravitational effects on clocks, which are outside this question.)
+
+      **Common mistake:** typing $\gamma$ directly into a calculator: $1/\sqrt{1 - v^2/c^2}$ rounds to exactly 1. Use the approximation given.

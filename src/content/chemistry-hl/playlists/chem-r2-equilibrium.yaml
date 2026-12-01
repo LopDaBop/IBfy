@@ -1,0 +1,234 @@
+id: chem-r2-equilibrium
+title: "How Far? Equilibrium and Le Chatelier"
+topic: chem-r2
+order: 6
+syllabus: "R2.3"
+level: SL
+description: >-
+  The full flagship series on equilibrium. Dynamic balance, the equilibrium constant, what K's
+  size tells you and Le Chatelier's principle from the lab bench to the Haber process.
+tracks:
+  - id: chem-r2-equilibrium-01
+    title: "Dynamic Equilibrium: The Busy Stillness"
+    description: "Why nothing seems to happen at equilibrium even though everything is still reacting."
+    style: podcast
+  - id: chem-r2-equilibrium-02
+    title: "Writing Kc: The Equilibrium Law"
+    description: "Building the equilibrium expression from a balanced equation, step by step."
+    style: podcast
+  - id: chem-r2-equilibrium-03
+    title: "What the Size of K Tells You"
+    description: "Big K, small K, and how K changes when you reverse or rescale the equation."
+    style: podcast
+  - id: chem-r2-equilibrium-04
+    title: "Le Chatelier's Principle: Push and the System Pushes Back"
+    description: "Predicting shifts when you change concentration or pressure, and why K stays put."
+    style: podcast
+  - id: chem-r2-equilibrium-05
+    title: "Temperature, Catalysts and the Haber Process Compromise"
+    description: "The only factor that changes K, why catalysts don't shift equilibrium, and industrial trade-offs."
+    style: podcast
+  - id: chem-r2-equilibrium-06
+    title: "Exam Clinic: Equilibrium Explanations That Score"
+    description: "Model answers, colour-change questions and the classic traps examiners set."
+    style: podcast
+questions:
+  - id: chem-r2-equilibrium-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which statement is correct for a system at dynamic equilibrium?
+
+      **A.** The forward and reverse reactions have stopped.
+
+      **B.** The concentrations of reactants and products are equal.
+
+      **C.** The rates of the forward and reverse reactions are equal.
+
+      **D.** The equilibrium can be reached only from the reactant side.
+    answer: |
+      **C**
+    explanation: |
+      At dynamic equilibrium both reactions continue at equal rates, so the concentrations stay **constant** — but they are not necessarily equal. Equilibrium can be reached from either direction in a closed system.
+
+      **Common mistake:** confusing "constant" with "equal".
+  - id: chem-r2-equilibrium-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the equilibrium constant expression for $\ce{N2(g) + 3H2(g) <=> 2NH3(g)}$?
+
+      **A.** $K_c = \dfrac{[\ce{NH3}]}{[\ce{N2}][\ce{H2}]}$
+
+      **B.** $K_c = \dfrac{2[\ce{NH3}]}{[\ce{N2}]3[\ce{H2}]}$
+
+      **C.** $K_c = \dfrac{[\ce{NH3}]^2}{[\ce{N2}][\ce{H2}]^3}$
+
+      **D.** $K_c = \dfrac{[\ce{N2}][\ce{H2}]^3}{[\ce{NH3}]^2}$
+    answer: |
+      **C**
+    explanation: |
+      Products over reactants, each concentration raised to the power of its coefficient in the balanced equation. D is the expression for the reverse reaction.
+  - id: chem-r2-equilibrium-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      For $\ce{2SO2(g) + O2(g) <=> 2SO3(g)}$, $\Delta H < 0$, the pressure is increased at constant temperature. What happens to the equilibrium position and to $K_c$?
+
+      | | Equilibrium position | $K_c$ |
+      |---|---|---|
+      | **A.** | shifts right | increases |
+      | **B.** | shifts right | unchanged |
+      | **C.** | shifts left | unchanged |
+      | **D.** | shifts left | decreases |
+    answer: |
+      **B**
+    explanation: |
+      Three moles of gas on the left, two on the right. Higher pressure favours the side with fewer gas molecules, so the position shifts right. Only temperature changes $K_c$.
+  - id: chem-r2-equilibrium-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      Hydrogen and iodine react in a sealed flask: $\ce{H2(g) + I2(g) <=> 2HI(g)}$.
+
+      At equilibrium at a certain temperature: $[\ce{H2}] = 0.0040$, $[\ce{I2}] = 0.0025$ and $[\ce{HI}] = 0.0220\ \text{mol dm}^{-3}$.
+
+      **(a)** Write the expression for $K_c$.
+
+      **(b)** Calculate $K_c$ and state its units.
+    answer: |
+      **(a)** $K_c = \dfrac{[\ce{HI}]^2}{[\ce{H2}][\ce{I2}]}$
+
+      **(b)** $K_c = 48$ (48.4); no units.
+    explanation: |
+      $$K_c = \frac{(0.0220)^2}{(0.0040)(0.0025)} = \frac{4.84 \times 10^{-4}}{1.0 \times 10^{-5}} = 48.4$$
+
+      The units cancel because there are two concentration terms on the top and two on the bottom. (In IB Chemistry, $K_c$ is treated as dimensionless in any case.)
+
+      **Common mistake:** forgetting to square [HI].
+  - id: chem-r2-equilibrium-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      At temperature $T$, for $\ce{2SO2(g) + O2(g) <=> 2SO3(g)}$, $K_c = 2.8 \times 10^{2}$.
+
+      Calculate $K_c$ at the same temperature for:
+
+      **(a)** $\ce{2SO3(g) <=> 2SO2(g) + O2(g)}$
+
+      **(b)** $\ce{SO3(g) <=> SO2(g) + 1/2 O2(g)}$
+    answer: |
+      **(a)** $3.6 \times 10^{-3}$
+
+      **(b)** $0.060$
+    explanation: |
+      **(a)** Reversing the equation inverts $K$: $\dfrac{1}{280} = 3.57 \times 10^{-3}$
+
+      **(b)** Halving all coefficients takes the square root: $\sqrt{3.57 \times 10^{-3}} = 0.0598 \approx 0.060$
+
+      General rules: reverse → $1/K$; multiply coefficients by $n$ → $K^n$.
+  - id: chem-r2-equilibrium-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Yellow chromate ions and orange dichromate ions are in equilibrium:
+
+      $$\ce{2CrO4^2-(aq) + 2H+(aq) <=> Cr2O7^2-(aq) + H2O(l)}$$
+
+      Predict and explain the colour change when **(i)** dilute sulfuric acid and **(ii)** sodium hydroxide solution are added.
+
+      **(b)** A solution containing pink $\ce{[Co(H2O)6]^2+}$ and blue $\ce{[CoCl4]^2-}$ is in equilibrium:
+
+      $$\ce{[Co(H2O)6]^2+(aq) + 4Cl-(aq) <=> [CoCl4]^2-(aq) + 6H2O(l)}$$
+
+      When the solution is warmed it turns blue; when cooled in ice it turns pink. Deduce the sign of $\Delta H$ for the forward reaction, explaining your reasoning.
+    answer: |
+      **(a)(i)** Turns orange: added $\ce{H+}$ shifts the equilibrium to the right, forming more $\ce{Cr2O7^2-}$.
+
+      **(a)(ii)** Turns yellow: $\ce{OH-}$ removes $\ce{H+}$ (forming water), so the equilibrium shifts left to replace it, forming more $\ce{CrO4^2-}$.
+
+      **(b)** $\Delta H > 0$ (endothermic): raising the temperature shifts the equilibrium in the endothermic direction, and heating favours the blue product.
+    explanation: |
+      **(a)** Le Chatelier: the system responds to partially counteract the change in concentration. In (ii), $\ce{H+ + OH- -> H2O}$ lowers $[\ce{H+}]$.
+
+      **(b)** Increasing temperature favours the endothermic direction. Since heating increases $[\ce{[CoCl4]^2-}]$, the forward reaction is endothermic. $K_c$ increases with temperature.
+
+      **Common mistake:** saying "heat is a reactant so it moves right" without linking to the sign of $\Delta H$ — state the direction that is endothermic.
+  - id: chem-r2-equilibrium-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      Ammonia is manufactured by the Haber process:
+
+      $$\ce{N2(g) + 3H2(g) <=> 2NH3(g)} \qquad \Delta H^{\ominus} = -92\ \text{kJ mol}^{-1}$$
+
+      | Pressure / MPa | % $\ce{NH3}$ at 400 °C | % $\ce{NH3}$ at 500 °C |
+      |---|---|---|
+      | 10 | 25 | 10 |
+      | 20 | 36 | 18 |
+      | 30 | 47 | 26 |
+
+      **(a)** Use the data to describe and explain the effect of pressure on the equilibrium yield.
+
+      **(b)** Use the data to deduce how $K_c$ changes with temperature, explaining your answer.
+
+      **(c)** The process typically uses about 450 °C and 20 MPa with an iron catalyst. Explain why these are compromise conditions.
+
+      **(d)** State the effect of the iron catalyst on the equilibrium yield and explain why it is still used.
+    answer: |
+      **(a)** Yield increases with pressure: 4 mol of gas → 2 mol, so higher pressure shifts equilibrium to the side with fewer gas molecules.
+
+      **(b)** $K_c$ decreases as temperature increases: the yield at a given pressure is lower at 500 °C because the forward reaction is exothermic.
+
+      **(c)** Lower temperature gives a higher yield but a slow rate; 450 °C gives an acceptable rate. Higher pressure gives a higher yield and rate, but costs more (energy, strong equipment, safety), so ~20 MPa is a balance.
+
+      **(d)** No effect on the yield; it increases the rate of both forward and reverse reactions equally, so equilibrium is reached faster at a lower temperature.
+    explanation: |
+      **(b)** An exothermic forward reaction means increasing temperature shifts the position to the left (endothermic direction), lowering $[\ce{NH3}]$ and raising $[\ce{N2}]$, $[\ce{H2}]$, so $K_c = \dfrac{[\ce{NH3}]^2}{[\ce{N2}][\ce{H2}]^3}$ decreases.
+
+      **(c)** Good answers explicitly balance **equilibrium yield** against **rate** and **cost/safety**. Unreacted gases are recycled, so a modest yield per pass is acceptable.
+
+      **Common mistake:** saying "a catalyst increases the yield". It only increases the rate at which equilibrium is reached.
+  - id: chem-r2-equilibrium-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Phosphorus(V) chloride decomposes on heating: $\ce{PCl5(g) <=> PCl3(g) + Cl2(g)}$, $\Delta H > 0$.
+
+      A $2.00\ \text{dm}^3$ sealed vessel at equilibrium at temperature $T$ contains $0.120$ mol $\ce{PCl5}$, $0.0600$ mol $\ce{PCl3}$ and $0.0600$ mol $\ce{Cl2}$.
+
+      **(a)** Calculate $K_c$ at temperature $T$.
+
+      **(b)** The volume of the vessel is doubled at constant temperature. Predict and explain the effect on the amount of $\ce{PCl3}$.
+
+      **(c)** State and explain the effect on $K_c$ of increasing the temperature.
+    answer: |
+      **(a)** $K_c = 0.0150$
+
+      **(b)** The amount of $\ce{PCl3}$ increases: doubling the volume lowers the pressure, so the equilibrium shifts to the side with more gas molecules (right).
+
+      **(c)** $K_c$ increases: the forward reaction is endothermic, so higher temperature shifts equilibrium right.
+    explanation: |
+      **(a)** Convert moles to concentrations (divide by 2.00 dm³): $[\ce{PCl5}] = 0.0600$, $[\ce{PCl3}] = [\ce{Cl2}] = 0.0300\ \text{mol dm}^{-3}$.
+
+      $$K_c = \frac{(0.0300)(0.0300)}{0.0600} = 0.0150$$
+
+      **(b)** 1 mol gas on the left, 2 on the right. Lower pressure favours the side with more gas molecules. Although the *amount* of $\ce{PCl3}$ increases, its *concentration* is lower than before because the volume has doubled.
+
+      **Common mistake:** using moles instead of concentrations in (a) — here that gives 0.0300, which is wrong because the numbers of moles on top and bottom differ.

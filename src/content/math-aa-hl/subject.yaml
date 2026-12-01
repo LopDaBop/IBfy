@@ -1,0 +1,35 @@
+id: math-aa-hl
+name: "Mathematics: Analysis and Approaches HL"
+short: Math AA HL
+group: 5
+color: "#e8590c"
+symbol: "∑"
+description: >-
+  The full Analysis & Approaches HL course as podcasts: from sequences and logs
+  to complex numbers, vectors, probability and calculus.
+topics:
+  - id: aa-t1
+    code: Topic 1
+    name: Number and Algebra
+    color: "#d9480f"
+    description: Sequences, series, logs, binomial theorem, counting, complex numbers, proof and linear systems.
+  - id: aa-t2
+    code: Topic 2
+    name: Functions
+    color: "#1971c2"
+    description: Lines, quadratics, composites and inverses, transformations, polynomials, rational and modulus functions.
+  - id: aa-t3
+    code: Topic 3
+    name: Geometry and Trigonometry
+    color: "#2f9e44"
+    description: 3D geometry, triangle trig, radians, identities, trig equations, vectors, lines and planes.
+  - id: aa-t4
+    code: Topic 4
+    name: Statistics and Probability
+    color: "#9c36b5"
+    description: Data, regression, probability, Bayes, discrete and continuous distributions, binomial and normal.
+  - id: aa-t5
+    code: Topic 5
+    name: Calculus
+    color: "#c2255c"
+    description: Limits, differentiation, integration, kinematics, differential equations and Maclaurin series.

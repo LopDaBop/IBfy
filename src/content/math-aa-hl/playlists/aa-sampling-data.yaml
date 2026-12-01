@@ -1,0 +1,277 @@
+id: aa-sampling-data
+title: Sampling, Data & Bias
+topic: aa-t4
+order: 1
+syllabus: "SL 4.1"
+level: SL
+description: >-
+  Before any statistics comes the question nobody asks: who did you actually measure?
+  Populations, samples, the five sampling techniques, bias, reliable sources and what to do with an outlier.
+tracks:
+  - id: aa-sampling-data-01
+    title: "Who Did You Actually Ask? Populations and Samples"
+    description: "Population versus sample, random samples, and the difference between discrete and continuous data."
+    style: podcast
+  - id: aa-sampling-data-02
+    title: "Five Ways to Pick a Sample"
+    description: "Simple random, convenience, systematic, quota and stratified sampling, with a pizza-tasting analogy for each."
+    style: podcast
+  - id: aa-sampling-data-03
+    title: "Stratified Sampling by the Numbers"
+    description: "Proportional allocation, rounding so the strata still add up, and when stratifying is worth the effort."
+    style: podcast
+  - id: aa-sampling-data-04
+    title: "Bias, Reliability and Dodgy Data Sources"
+    description: "Leading questions, self-selection, missing data and how to judge whether a data source deserves your trust."
+    style: podcast
+  - id: aa-sampling-data-05
+    title: "Outliers: Typo or Truth?"
+    description: "Spotting values that do not fit, and deciding whether to correct, remove or keep them."
+    style: podcast
+  - id: aa-sampling-data-06
+    title: "Exam Strategy: Naming and Justifying a Sampling Method"
+    description: "How to earn the 'reason' marks: name the technique, then tie your justification to the context."
+    style: podcast
+questions:
+  - id: aa-sampling-data-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      For each of the following, state whether the data is **discrete** or **continuous**.
+
+      **(a)** The number of goals scored by a hockey team in each match of a season.
+
+      **(b)** The time taken by students to complete a 400 m run.
+
+      **(c)** The shoe sizes sold by a shop in one day (sizes come in whole and half sizes).
+    answer: |
+      **(a)** Discrete **(b)** Continuous **(c)** Discrete
+    explanation: |
+      **(a)** Goals are counted: only the values $0, 1, 2, \dots$ are possible, so the data is **discrete**.
+
+      **(b)** Time is measured, and between any two times there is always another possible time (even if your stopwatch only shows hundredths of a second). The data is **continuous**.
+
+      **(c)** Shoe sizes can only take specific separate values ($6, 6.5, 7, \dots$). Nothing in between is possible, so the data is **discrete**, even though some values are not whole numbers.
+
+      **Common mistake:** thinking "has decimals" means continuous. Discrete means *countable, separate values*, not *whole numbers*. Equally, a measured quantity rounded to whole numbers (like height to the nearest cm) is still continuous.
+  - id: aa-sampling-data-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      A town council wants to survey residents about a new cycle lane. Name the sampling technique used in each case.
+
+      **(a)** Every resident on the electoral list is given a number, and a computer generates 150 random numbers to choose who is surveyed.
+
+      **(b)** A council worker stands outside the train station at 8 am and interviews the first 150 people who walk past.
+
+      **(c)** Starting from a randomly chosen house among the first 20 on an alphabetical street list, every 20th house on the list is surveyed.
+
+      **(d)** The worker is told to interview exactly 75 people aged under 40 and 75 people aged 40 or over, and stops each group as soon as its target is reached.
+    answer: |
+      **(a)** Simple random sampling **(b)** Convenience sampling **(c)** Systematic sampling **(d)** Quota sampling
+    explanation: |
+      **(a)** Every resident has an equal chance of being selected and every group of 150 residents is equally likely: **simple random sampling**.
+
+      **(b)** The people chosen are simply the easiest to reach: **convenience sampling**. (It is likely to be biased: morning train commuters may feel very differently about a cycle lane than other residents.)
+
+      **(c)** A random start followed by a fixed interval: **systematic sampling**.
+
+      **(d)** The population is split into groups and a fixed number is taken from each group, but people within each group are *not* chosen randomly: **quota sampling**.
+
+      **Common mistake:** confusing quota with stratified sampling. In stratified sampling the individuals within each stratum are chosen **randomly** and the sizes are usually proportional to the stratum sizes; in quota sampling they are chosen by whoever is available until the quota is filled.
+  - id: aa-sampling-data-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A school has the following numbers of students in Years 9 to 12.
+
+      | Year | 9 | 10 | 11 | 12 |
+      |---|---|---|---|---|
+      | Number of students | 210 | 195 | 180 | 165 |
+
+      The principal wants a stratified sample of 60 students, with the sample sizes proportional to the year-group sizes.
+
+      **(a)** Find the number of students that should be selected from each year group.
+
+      **(b)** Describe how the students from Year 9 should then be chosen.
+    answer: |
+      **(a)** Year 9: 17, Year 10: 16, Year 11: 14, Year 12: 13
+
+      **(b)** Choose the 17 Year 9 students by simple random sampling, e.g. number all 210 and use a random number generator.
+    explanation: |
+      **(a)** The total number of students is $210 + 195 + 180 + 165 = 750$. The sampling fraction is
+      $$\frac{60}{750} = 0.08.$$
+      Multiply each stratum size by $0.08$:
+
+      | Year | 9 | 10 | 11 | 12 |
+      |---|---|---|---|---|
+      | Exact | $16.8$ | $15.6$ | $14.4$ | $13.2$ |
+      | Rounded | 17 | 16 | 14 | 13 |
+
+      Check the total: $17 + 16 + 14 + 13 = 60$. ✓
+
+      **(b)** In stratified sampling, individuals *within* each stratum are selected randomly, e.g. list the 210 Year 9 students, number them 1 to 210, and use a random number generator to pick 17 different numbers.
+
+      **Common mistake:** rounding and not checking that the sample sizes still add to 60. If rounding gives a total of 59 or 61, adjust the stratum whose decimal part was closest to $0.5$.
+  - id: aa-sampling-data-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      A music festival sold 1200 tickets, numbered 1 to 1200. The organisers want a systematic sample of 40 ticket holders to receive a feedback survey.
+
+      **(a)** Find the sampling interval.
+
+      **(b)** The first ticket chosen is number 17. Find the number of the last ticket chosen.
+
+      **(c)** Determine whether ticket number 500 is in the sample.
+
+      **(d)** Explain why this is not a simple random sample.
+    answer: |
+      **(a)** 30 **(b)** 1187 **(c)** No **(d)** Not every group of 40 tickets can be chosen; e.g. tickets 17 and 18 can never both be selected.
+    explanation: |
+      **(a)** Interval $= \dfrac{1200}{40} = 30$.
+
+      **(b)** The chosen tickets form an arithmetic sequence $17, 47, 77, \dots$ with $u_1 = 17$ and $d = 30$. The 40th ticket is
+      $$u_{40} = 17 + 39 \times 30 = 17 + 1170 = 1187.$$
+
+      **(c)** Ticket 500 is selected only if $500 - 17$ is a multiple of 30. Since $483 = 30 \times 16 + 3$, it is not a multiple of 30, so ticket 500 is **not** in the sample.
+
+      **(d)** In a simple random sample, every possible group of 40 tickets is equally likely to be chosen. Here, once the starting ticket is fixed, the whole sample is determined, so most groups of 40 (for example any group containing two consecutive ticket numbers) have probability zero.
+
+      **Common mistake:** using $17 + 40 \times 30$ for the last ticket. Forty tickets means only 39 jumps of 30 after the first one.
+  - id: aa-sampling-data-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      A sports drink company wants to estimate the mean number of hours of exercise per week done by adults in a city. A researcher surveys 200 people leaving a large gym on a Saturday morning.
+
+      **(a)** Name the sampling technique used.
+
+      **(b)** Explain why the results are likely to be biased, stating whether the estimate is likely to be too high or too low.
+
+      **(c)** Suggest a change to the method that would reduce this bias.
+    answer: |
+      **(a)** Convenience sampling
+
+      **(b)** Gym users exercise more than typical adults, so the estimate is likely to be too high.
+
+      **(c)** For example, take a simple random sample (or a stratified sample by age group or district) from a list of all adults in the city.
+    explanation: |
+      **(a)** The people surveyed are simply the ones easiest to reach at that place and time: **convenience sampling**.
+
+      **(b)** The population is *all adults in the city*, but the sample only contains people who are at a gym. People who go to a gym on a Saturday are much more likely to exercise regularly than adults in general, and people who never exercise have no chance of being included. So the sample is not representative and the mean will be an **overestimate**.
+
+      **(c)** Use a sampling frame that covers the whole population (for example the electoral roll or a list of household addresses) and choose people randomly from it, e.g. a simple random sample, or a stratified sample by age group so that all ages are represented in the right proportions.
+
+      **Common mistake:** saying the sample is "too small". 200 is a reasonable size; the problem is *who* was chosen, not *how many*. A larger biased sample is still biased.
+  - id: aa-sampling-data-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A company has 520 employees in three departments.
+
+      | Department | Design | Finance | Logistics |
+      |---|---|---|---|
+      | Employees | 156 | 91 | 273 |
+
+      The manager wants to estimate the mean one-way commuting time of all employees using a sample of 40 employees.
+
+      **(a)** Find the number of employees that should be chosen from each department for a proportional stratified sample.
+
+      The sample means of the commuting times were 34 minutes for Design, 22 minutes for Finance and 41 minutes for Logistics.
+
+      **(b)** Hence estimate the mean commuting time of all 520 employees.
+
+      **(c)** Explain why the mean of the three sample means, $\dfrac{34 + 22 + 41}{3}$, would not be a suitable estimate.
+
+      Instead, the manager's assistant suggests surveying the first 40 employees who arrive at the office on a Monday.
+
+      **(d)** Name this sampling technique and give a reason why it may give a biased estimate of the mean commuting time.
+
+      **(e)** A colleague suggests a quota sample with the same department numbers as in part (a). State one way in which this differs from the stratified sample.
+    answer: |
+      **(a)** Design 12, Finance 7, Logistics 21
+
+      **(b)** $35.6$ minutes (3 s.f.)
+
+      **(c)** It gives each department equal weight, but the departments have different sizes.
+
+      **(d)** Convenience sampling; early arrivals may systematically live closer (or further) or use different transport, so they are not representative.
+
+      **(e)** In a quota sample the employees within each department are not chosen randomly (whoever is available fills the quota).
+    explanation: |
+      **(a)** The sampling fraction is $\dfrac{40}{520} = \dfrac{1}{13}$.
+
+      $$\text{Design: } \frac{156}{13} = 12,\qquad \text{Finance: } \frac{91}{13} = 7,\qquad \text{Logistics: } \frac{273}{13} = 21.$$
+      Check: $12 + 7 + 21 = 40$. ✓
+
+      **(b)** The overall sample mean is the total of all 40 commuting times divided by 40. Each department total is (number sampled) $\times$ (sample mean):
+      $$\bar{x} = \frac{12(34) + 7(22) + 21(41)}{40} = \frac{408 + 154 + 861}{40} = \frac{1423}{40} = 35.575 \approx 35.6 \text{ minutes}.$$
+
+      **(c)** $\dfrac{34+22+41}{3} \approx 32.3$ treats Finance (91 people) as just as important as Logistics (273 people). Because Logistics is the largest department and has the longest commutes, the simple average of the three means underestimates the overall mean. A **weighted** mean is needed.
+
+      **(d)** This is **convenience sampling**. The first people to arrive are not a random selection: for example, they might be people who live close to the office or who drive rather than take public transport, so their commuting times could be systematically shorter (or longer) than those of employees in general.
+
+      **(e)** Both methods take 12, 7 and 21 from the three departments, but in **stratified** sampling the people within each department are chosen *randomly*, whereas in **quota** sampling they are chosen non-randomly (e.g. the first available) until each quota is met, which can introduce bias.
+
+      **Common mistake:** in (b), averaging the means without weighting. Whenever groups have different sizes, multiply each mean by its group size first.
+  - id: aa-sampling-data-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A biology student measures the heights, in cm, of 12 seedlings. The recorded values are
+
+      $$14.2,\ 15.1,\ 15.8,\ 16.0,\ 16.3,\ 16.9,\ 17.2,\ 17.5,\ 18.1,\ 18.4,\ 19.0,\ 152$$
+
+      **(a)** Find the lower quartile, the upper quartile and the interquartile range.
+
+      **(b)** Show that 152 is an outlier.
+
+      **(c)** Suggest, with a reason, what most likely caused this value and what the student should do with it.
+
+      **(d)** Find the mean height using **(i)** the recorded data; **(ii)** the data after the value 152 is corrected to 15.2.
+
+      **(e)** Comment on which measure of centre, the mean or the median, is less affected by the recording error.
+    answer: |
+      **(a)** $Q_1 = 15.9$, $Q_3 = 18.25$, $\text{IQR} = 2.35$
+
+      **(b)** Upper fence $= 21.775 < 152$
+
+      **(c)** Recorded in mm instead of cm (15.2 cm); correct it to 15.2.
+
+      **(d)(i)** $28.0$ cm **(ii)** $16.6$ cm (3 s.f.)
+
+      **(e)** The median: it only changes from $17.05$ cm to $16.6$ cm, while the mean drops from $28.0$ cm to $16.6$ cm.
+    explanation: |
+      **(a)** With $n = 12$ values in order, the lower half is the first six values and the upper half the last six.
+      $$Q_1 = \frac{15.8 + 16.0}{2} = 15.9,\qquad Q_3 = \frac{18.1 + 18.4}{2} = 18.25$$
+      $$\text{IQR} = 18.25 - 15.9 = 2.35.$$
+      On the GDC: enter the data in a list and run **1-Var Stats**; read off $Q_1$ and $Q_3$.
+
+      **(b)** A value is an outlier if it is more than $1.5 \times \text{IQR}$ above $Q_3$:
+      $$Q_3 + 1.5 \times 2.35 = 18.25 + 3.525 = 21.775.$$
+      Since $152 > 21.775$, the value 152 is an outlier.
+
+      **(c)** All the other heights are between 14 and 19 cm, and 152 mm $= 15.2$ cm would fit perfectly. The most likely cause is that this seedling was measured or recorded in **millimetres**. Because it is a recording error (not a genuine extreme value), the student should **correct it** to 15.2 (or remove it if the original cannot be checked).
+
+      **(d)(i)** Sum of the recorded values $= 336.5$, so $\bar{x} = \dfrac{336.5}{12} \approx 28.0$ cm.
+
+      **(ii)** Replacing 152 with 15.2 reduces the sum by $136.8$ to $199.7$, so $\bar{x} = \dfrac{199.7}{12} \approx 16.6$ cm.
+
+      **(e)** The median is the mean of the 6th and 7th values, $\dfrac{16.9 + 17.2}{2} = 17.05$ for the recorded data. After the correction, 15.2 moves into the middle of the list and the median becomes $\dfrac{16.3 + 16.9}{2} = 16.6$: a small change. The mean, however, dropped from $28.0$ to $16.6$. So the **median** is far less affected by the extreme value.
+
+      **Common mistake:** deleting every outlier automatically. An outlier should be removed or corrected only if it is an *error*; a genuine extreme value is real data and should be kept.

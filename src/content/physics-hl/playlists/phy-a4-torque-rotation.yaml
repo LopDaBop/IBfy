@@ -1,0 +1,242 @@
+id: phy-a4-torque-rotation
+title: Torque & Rotational Motion
+topic: phy-a
+order: 8
+syllabus: "A.4"
+level: AHL
+description: >-
+  Why doorknobs live far from the hinges. Torque, rotational equilibrium and the angular
+  version of SUVAT, from see-saws and hinged beams to fans spinning down.
+tracks:
+  - id: phy-a4-torque-rotation-01
+    title: "Torque: Why Doorknobs Are Far from the Hinges"
+    description: "Force times perpendicular distance, the sine of the angle, and what a couple does."
+    style: podcast
+  - id: phy-a4-torque-rotation-02
+    title: "Balancing Act: Rotational Equilibrium"
+    description: "Zero resultant force and zero resultant torque: planks, ladders and hinged beams."
+    style: podcast
+  - id: phy-a4-torque-rotation-03
+    title: "Spinning Up: Angle, Angular Velocity, Angular Acceleration"
+    description: "Radians, omega and alpha, and how they link to the linear quantities v and a."
+    style: podcast
+  - id: phy-a4-torque-rotation-04
+    title: "Rotational SUVAT and Angular Graphs"
+    description: "The four equations for uniform angular acceleration and reading omega-time graphs."
+    style: podcast
+  - id: phy-a4-torque-rotation-05
+    title: "Exam Lab: Beams, Hinges and Sign Conventions"
+    description: "Choosing the pivot, handling hinge forces and keeping clockwise and anticlockwise straight."
+    style: podcast
+questions:
+  - id: phy-a4-torque-rotation-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A spanner is used to turn a nut. A force of $40\ \text{N}$ is applied $0.25\ \text{m}$ from the centre of the nut, at an angle of $30^\circ$ to the handle of the spanner. What is the magnitude of the torque about the centre of the nut?
+
+      **A.** $5.0\ \text{N m}$
+      **B.** $8.7\ \text{N m}$
+      **C.** $10\ \text{N m}$
+      **D.** $20\ \text{N m}$
+    answer: |
+      **A**
+    explanation: |
+      Torque is $\tau = F r \sin\theta$, where $\theta$ is the angle between the force and the line joining the axis to the point of application (the handle):
+      $$\tau = 40 \times 0.25 \times \sin 30^\circ = 10 \times 0.5 = 5.0\ \text{N m}.$$
+      **Common mistake:** using $\cos 30^\circ$ (giving B) or ignoring the angle altogether (giving C). Only the component of the force perpendicular to the handle produces a turning effect.
+  - id: phy-a4-torque-rotation-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A wheel starts from rest and has a uniform angular acceleration of $2.0\ \text{rad s}^{-2}$. What is its angular displacement after $3.0\ \text{s}$?
+
+      **A.** $3.0\ \text{rad}$
+      **B.** $6.0\ \text{rad}$
+      **C.** $9.0\ \text{rad}$
+      **D.** $18\ \text{rad}$
+    answer: |
+      **C**
+    explanation: |
+      Use the rotational version of $s = ut + \tfrac{1}{2}at^2$ with $\omega_i = 0$:
+      $$\Delta\theta = \omega_i t + \tfrac{1}{2}\alpha t^2 = 0 + \tfrac{1}{2}(2.0)(3.0)^2 = 9.0\ \text{rad}.$$
+      **Common mistake:** forgetting the factor of one half and choosing D, or computing the final angular velocity ($6.0\ \text{rad s}^{-1}$) and choosing B.
+  - id: phy-a4-torque-rotation-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A uniform plank of length $4.0\ \text{m}$ and mass $20\ \text{kg}$ rests horizontally on two supports, one at each end. A person of mass $60\ \text{kg}$ stands on the plank $1.0\ \text{m}$ from the left-hand end.
+
+      **(a)** State the two conditions for the plank to be in equilibrium. [2]
+
+      **(b)** Determine the force exerted on the plank by each support. [2]
+    answer: |
+      **(a)** Resultant force is zero and resultant torque about any axis is zero.
+
+      **(b)** Right support: $245\ \text{N}$ (about $250\ \text{N}$); left support: $540\ \text{N}$.
+    explanation: |
+      **(a)** Translational equilibrium: the vector sum of the forces is zero. Rotational equilibrium: the sum of the torques about any axis is zero.
+
+      **(b)** Take torques about the left support so the unknown force there has zero torque. The plank's weight acts at its centre ($2.0\ \text{m}$), the person at $1.0\ \text{m}$:
+      $$R_{\text{right}} \times 4.0 = (20)(9.81)(2.0) + (60)(9.81)(1.0) = 392.4 + 588.6 = 981\ \text{N m}$$
+      $$R_{\text{right}} = 245\ \text{N}.$$
+      Vertical forces balance:
+      $$R_{\text{left}} = (80)(9.81) - 245 = 785 - 245 = 540\ \text{N}.$$
+      Sense check: the person is nearer the left end, so the left support should carry more.
+
+      **Common mistake:** putting the plank's weight at the end rather than at its centre of mass.
+  - id: phy-a4-torque-rotation-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A ceiling fan rotating at $1200$ revolutions per minute is switched off. It slows down uniformly and comes to rest after $8.0\ \text{s}$.
+
+      **(a)** Show that the initial angular velocity is about $126\ \text{rad s}^{-1}$. [1]
+
+      **(b)** Calculate the angular acceleration of the fan. [2]
+
+      **(c)** Determine the number of revolutions the fan makes while it slows down. [2]
+    answer: |
+      **(a)** $\omega = 1200 \times 2\pi / 60 = 125.7 \approx 126\ \text{rad s}^{-1}$
+
+      **(b)** $\alpha = -15.7\ \text{rad s}^{-2}$ (magnitude $15.7\ \text{rad s}^{-2}$)
+
+      **(c)** $80$ revolutions
+    explanation: |
+      **(a)** One revolution is $2\pi$ radians and one minute is $60\ \text{s}$:
+      $$\omega_i = \frac{1200 \times 2\pi}{60} = 40\pi = 125.7\ \text{rad s}^{-1}.$$
+
+      **(b)** Using $\omega_f = \omega_i + \alpha t$ with $\omega_f = 0$:
+      $$\alpha = \frac{0 - 125.7}{8.0} = -15.7\ \text{rad s}^{-2}.$$
+      The negative sign shows deceleration.
+
+      **(c)** With uniform deceleration, the average angular velocity is half the initial value:
+      $$\Delta\theta = \frac{\omega_i + \omega_f}{2}\,t = \frac{125.7 + 0}{2} \times 8.0 = 503\ \text{rad}.$$
+      Number of revolutions $= \dfrac{503}{2\pi} = 80$.
+
+      Quick check without radians: average rate $= 600\ \text{rev/min} = 10\ \text{rev/s}$, for $8.0\ \text{s}$, giving $80$ revolutions.
+
+      **Common mistake:** leaving the answer in radians when the question asks for revolutions.
+  - id: phy-a4-torque-rotation-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two forces of equal magnitude $15\ \text{N}$ act in opposite directions on a rigid body. Their lines of action are parallel and $0.40\ \text{m}$ apart. Which row gives the resultant force and the resultant torque on the body?
+
+      | | Resultant force | Resultant torque |
+      |---|---|---|
+      | **A.** | $0$ | $0$ |
+      | **B.** | $0$ | $6.0\ \text{N m}$ |
+      | **C.** | $30\ \text{N}$ | $0$ |
+      | **D.** | $30\ \text{N}$ | $6.0\ \text{N m}$ |
+    answer: |
+      **B**
+    explanation: |
+      This pair of forces is a **couple**. The forces are equal and opposite, so they cancel as vectors: resultant force $= 0$.
+
+      Their turning effects do not cancel. The torque of a couple is one force times the perpendicular distance between the lines of action:
+      $$\tau = F d = 15 \times 0.40 = 6.0\ \text{N m}.$$
+      A couple therefore produces angular acceleration with no linear acceleration of the centre of mass.
+
+      **Common mistake:** assuming that zero resultant force means equilibrium. Rotational equilibrium also needs zero resultant torque.
+  - id: phy-a4-torque-rotation-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A uniform horizontal beam of length $3.0\ \text{m}$ and mass $12\ \text{kg}$ is attached to a vertical wall by a hinge at one end. A load of mass $25\ \text{kg}$ hangs from the other end. The beam is held horizontal by a light cable attached to the free end of the beam and to a point on the wall above the hinge. The cable makes an angle of $35^\circ$ with the beam.
+
+      **(a)** By taking torques about the hinge, show that the tension in the cable is about $530\ \text{N}$. [3]
+
+      **(b)** Determine the magnitude and direction of the force exerted by the hinge on the beam. [4]
+
+      **(c)** The cable is reattached to a point higher up the wall, still connected to the end of the beam. Explain the effect on the tension. [1]
+    answer: |
+      **(a)** $T = 530\ \text{N}$
+
+      **(b)** $440\ \text{N}$ (to 2 s.f.) at about $7.7^\circ$ above the horizontal, directed away from the wall.
+
+      **(c)** The angle increases, so $\sin\theta$ increases and the tension needed decreases.
+    explanation: |
+      **(a)** The hinge force has zero torque about the hinge. Only the vertical component of the tension, $T\sin 35^\circ$, has a turning effect (the horizontal component acts along the beam through the hinge).
+      $$T \sin 35^\circ \times 3.0 = (12)(9.81)(1.5) + (25)(9.81)(3.0)$$
+      $$1.721\,T = 176.6 + 735.8 = 912.3$$
+      $$T = 530\ \text{N}.$$
+
+      **(b)** Resolve forces on the beam.
+
+      Horizontal: the cable pulls the beam towards the wall with $T\cos 35^\circ = 530.2 \times 0.819 = 434\ \text{N}$, so the hinge pushes the beam away from the wall with $H = 434\ \text{N}$.
+
+      Vertical: total weight $= 37 \times 9.81 = 363.0\ \text{N}$; cable supplies $T \sin 35^\circ = 304.1\ \text{N}$. So the hinge supplies
+      $$V = 363.0 - 304.1 = 58.9\ \text{N upwards}.$$
+      Magnitude:
+      $$F = \sqrt{434^2 + 58.9^2} = 438\ \text{N} \approx 440\ \text{N}.$$
+      Direction: $\tan\phi = \dfrac{58.9}{434} \Rightarrow \phi = 7.7^\circ$ above the horizontal, pointing away from the wall.
+
+      **(c)** The torque that the tension must provide is unchanged. Raising the attachment point increases the angle between the cable and the beam, increasing $\sin\theta$, so a smaller $T$ gives the same torque.
+
+      **Common mistake:** assuming the hinge force is purely vertical or purely horizontal. In general it has both components, and you find them from force balance after using torques.
+  - id: phy-a4-torque-rotation-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A turntable starts from rest. Its angular velocity $\omega$ varies with time as follows:
+
+      | Time interval | Motion |
+      |---|---|
+      | $0$ to $2.0\ \text{s}$ | uniform increase from $0$ to $3.5\ \text{rad s}^{-1}$ |
+      | $2.0$ to $7.0\ \text{s}$ | constant at $3.5\ \text{rad s}^{-1}$ |
+      | $7.0$ to $11.0\ \text{s}$ | uniform decrease to $0$ |
+
+      **(a)** Calculate the angular acceleration during the first $2.0\ \text{s}$. [1]
+
+      **(b)** Determine the total number of revolutions made by the turntable. [3]
+
+      A small coin sits on the turntable $0.12\ \text{m}$ from the axis.
+
+      **(c)** Calculate, at the instant just before $t = 2.0\ \text{s}$, **(i)** the tangential acceleration and **(ii)** the centripetal acceleration of the coin. [2]
+
+      **(d)** Hence determine the magnitude of the total acceleration of the coin at this instant. [1]
+
+      **(e)** The coefficient of static friction between coin and turntable is $0.20$. Determine whether the coin slides during the constant-speed phase. [2]
+    answer: |
+      **(a)** $1.75\ \text{rad s}^{-2}$
+
+      **(b)** $28\ \text{rad} = 4.5$ revolutions
+
+      **(c)** **(i)** $0.21\ \text{m s}^{-2}$ **(ii)** $1.47\ \text{m s}^{-2}$
+
+      **(d)** $1.5\ \text{m s}^{-2}$
+
+      **(e)** No: required $1.47\ \text{m s}^{-2}$ is less than the maximum $1.96\ \text{m s}^{-2}$ friction can provide.
+    explanation: |
+      **(a)** $\alpha = \dfrac{\Delta\omega}{\Delta t} = \dfrac{3.5}{2.0} = 1.75\ \text{rad s}^{-2}$.
+
+      **(b)** Angular displacement is the area under the $\omega$–$t$ graph (a trapezium):
+      $$\Delta\theta = \tfrac{1}{2}(2.0)(3.5) + (5.0)(3.5) + \tfrac{1}{2}(4.0)(3.5) = 3.5 + 17.5 + 7.0 = 28\ \text{rad}.$$
+      Revolutions $= \dfrac{28}{2\pi} = 4.46 \approx 4.5$.
+
+      **(c)** **(i)** $a_t = \alpha r = 1.75 \times 0.12 = 0.21\ \text{m s}^{-2}$.
+      **(ii)** $a_c = \omega^2 r = (3.5)^2 \times 0.12 = 1.47\ \text{m s}^{-2}$.
+
+      **(d)** The two components are perpendicular:
+      $$a = \sqrt{0.21^2 + 1.47^2} = 1.48 \approx 1.5\ \text{m s}^{-2}.$$
+
+      **(e)** During the constant-speed phase only centripetal acceleration is needed, $1.47\ \text{m s}^{-2}$, and static friction must supply $m a_c$. Maximum friction is $\mu_s m g$, so the maximum acceleration it can give is
+      $$\mu_s g = 0.20 \times 9.81 = 1.96\ \text{m s}^{-2}.$$
+      Since $1.47 < 1.96$, the coin does not slide.
+
+      **Common mistake:** in (b) using $\Delta\theta = \omega t$ with the maximum $\omega$ for the whole $11\ \text{s}$ (giving $38.5\ \text{rad}$). The speeding-up and slowing-down phases have lower average angular velocity.

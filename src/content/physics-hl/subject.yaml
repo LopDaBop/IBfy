@@ -1,0 +1,35 @@
+id: physics-hl
+name: Physics HL
+short: Physics HL
+group: 4
+color: "#1c7ed6"
+symbol: "⚛"
+description: >-
+  Physics HL (2025 syllabus) as podcasts: motion, matter, waves, fields and
+  nuclear and quantum physics.
+topics:
+  - id: phy-a
+    code: Theme A
+    name: Space, Time and Motion
+    color: "#1971c2"
+    description: Kinematics, forces and momentum, energy, rigid bodies, relativity.
+  - id: phy-b
+    code: Theme B
+    name: The Particulate Nature of Matter
+    color: "#e8590c"
+    description: Thermal energy, greenhouse effect, gas laws, thermodynamics, circuits.
+  - id: phy-c
+    code: Theme C
+    name: Wave Behaviour
+    color: "#0c8599"
+    description: SHM, the wave model, wave phenomena, standing waves, Doppler effect.
+  - id: phy-d
+    code: Theme D
+    name: Fields
+    color: "#7048e8"
+    description: Gravitational, electric and magnetic fields, motion in fields, induction.
+  - id: phy-e
+    code: Theme E
+    name: Nuclear and Quantum Physics
+    color: "#2b8a3e"
+    description: The atom, quantum physics, radioactivity, fission, fusion and stars.

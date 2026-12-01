@@ -1,0 +1,222 @@
+id: phy-shm-phase-energy
+title: "SHM in Depth: Phase, Equations and Energy"
+topic: phy-c
+order: 2
+syllabus: "C.1 (AHL)"
+level: AHL
+description: >-
+  The HL upgrade to SHM. Phase angles, x = x₀ sin(ωt + φ), speed at any displacement
+  and the energy equations, ready for Paper 2.
+tracks:
+  - id: phy-shm-phase-energy-01
+    title: "Phase Angle: Where in the Cycle Are You?"
+    description: "The turntable picture of SHM, phase angle φ, and in-phase versus antiphase oscillators."
+    style: podcast
+  - id: phy-shm-phase-energy-02
+    title: "Writing the Motion: x = x₀ sin(ωt + φ)"
+    description: "Choosing sine or cosine, finding φ from initial conditions, and radians mode."
+    style: podcast
+  - id: phy-shm-phase-energy-03
+    title: "Speed Anywhere: v = ±ω√(x₀² − x²)"
+    description: "Velocity as a function of displacement, and where the ± sign comes from."
+    style: podcast
+  - id: phy-shm-phase-energy-04
+    title: "The Energy Equations: ½mω²x₀² and Friends"
+    description: "Total, kinetic and potential energy in SHM as functions of displacement."
+    style: podcast
+  - id: phy-shm-phase-energy-05
+    title: HL SHM Exam Workout
+    description: "Multi-step Paper 2 problems combining timing, speed and energy."
+    style: podcast
+questions:
+  - id: phy-shm-phase-energy-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two identical oscillators P and Q perform SHM with the same frequency. Q leads P by a phase angle of $\dfrac{\pi}{2}$. When P is at its maximum positive displacement, what is Q doing?
+
+      **A.** Q is at its maximum positive displacement.
+
+      **B.** Q is at its maximum negative displacement.
+
+      **C.** Q is at equilibrium.
+
+      **D.** Q is at half its amplitude.
+    answer: |
+      C
+    explanation: |
+      A phase difference of $\pi/2$ is a quarter of a cycle. A quarter of a cycle away from a displacement maximum, an oscillator is passing through equilibrium (moving at maximum speed).
+
+      A would need a phase difference of $0$, B a phase difference of $\pi$.
+  - id: phy-shm-phase-energy-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      An object oscillates in SHM with amplitude $0.040\ \text{m}$ and angular frequency $10\ \text{rad s}^{-1}$. What is its maximum speed?
+
+      **A.** $0.0040\ \text{m s}^{-1}$
+
+      **B.** $0.040\ \text{m s}^{-1}$
+
+      **C.** $0.40\ \text{m s}^{-1}$
+
+      **D.** $4.0\ \text{m s}^{-1}$
+    answer: |
+      C
+    explanation: |
+      $v = \pm\omega\sqrt{x_0^2 - x^2}$ is largest at $x = 0$, giving $v_\text{max} = \omega x_0 = 10 \times 0.040 = 0.40\ \text{m s}^{-1}$.
+
+      **Common mistake:** D comes from $\omega^2 x_0$, which is the maximum acceleration in $\text{m s}^{-2}$.
+  - id: phy-shm-phase-energy-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      The displacement $x$ (in m) of an oscillating particle at time $t$ (in s) is given by
+
+      $$x = 0.060\sin\left(5.0t + \frac{\pi}{6}\right)$$
+
+      **(a)** State the amplitude and calculate the period. [2]
+
+      **(b)** Calculate the displacement at $t = 0$. [1]
+
+      **(c)** Calculate the velocity at $t = 0$. [2]
+
+      **(d)** Calculate the maximum acceleration. [1]
+    answer: |
+      **(a)** $0.060\ \text{m}$; $1.3\ \text{s}$ ($1.26\ \text{s}$)
+
+      **(b)** $0.030\ \text{m}$
+
+      **(c)** $+0.26\ \text{m s}^{-1}$
+
+      **(d)** $1.5\ \text{m s}^{-2}$
+    explanation: |
+      **(a)** Comparing with $x = x_0\sin(\omega t + \varphi)$: $x_0 = 0.060\ \text{m}$ and $\omega = 5.0\ \text{rad s}^{-1}$.
+
+      $$T = \frac{2\pi}{\omega} = \frac{2\pi}{5.0} = 1.26\ \text{s}$$
+
+      **(b)** $x = 0.060\sin(\pi/6) = 0.060 \times 0.5 = 0.030\ \text{m}$
+
+      **(c)** $v = \omega x_0\cos(\omega t + \varphi) = 5.0 \times 0.060 \times \cos(\pi/6) = 0.30 \times 0.866 = 0.26\ \text{m s}^{-1}$ (positive: moving in the $+x$ direction).
+
+      Check: $v = \omega\sqrt{x_0^2 - x^2} = 5.0\sqrt{0.0036 - 0.0009} = 0.26\ \text{m s}^{-1}$.
+
+      **(d)** $a_\text{max} = \omega^2 x_0 = 25 \times 0.060 = 1.5\ \text{m s}^{-2}$
+
+      **Common mistake:** evaluating $\sin(\pi/6)$ with the calculator in degree mode.
+  - id: phy-shm-phase-energy-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A particle performs SHM with amplitude $0.10\ \text{m}$ and frequency $1.5\ \text{Hz}$. Calculate the speed of the particle when its displacement is $0.060\ \text{m}$.
+    answer: |
+      $0.75\ \text{m s}^{-1}$
+    explanation: |
+      $\omega = 2\pi f = 2\pi \times 1.5 = 9.42\ \text{rad s}^{-1}$
+
+      $$v = \omega\sqrt{x_0^2 - x^2} = 9.42\sqrt{0.10^2 - 0.060^2} = 9.42 \times 0.080 = 0.75\ \text{m s}^{-1}$$
+
+      **Common mistake:** writing $\sqrt{x_0^2 - x^2}$ as $x_0 - x$.
+  - id: phy-shm-phase-energy-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A body performs undamped SHM with amplitude $x_0$. What fraction of the total energy is kinetic energy when the displacement is $\dfrac{x_0}{2}$?
+
+      **A.** $\dfrac{1}{4}$
+
+      **B.** $\dfrac{1}{2}$
+
+      **C.** $\dfrac{3}{4}$
+
+      **D.** $\dfrac{\sqrt{3}}{2}$
+    answer: |
+      C
+    explanation: |
+      $E_\text{P} = \tfrac{1}{2}m\omega^2x^2$ and $E_\text{T} = \tfrac{1}{2}m\omega^2x_0^2$, so $\dfrac{E_\text{P}}{E_\text{T}} = \dfrac{x^2}{x_0^2} = \dfrac{1}{4}$.
+
+      $E_\text{K} = E_\text{T} - E_\text{P}$, so the kinetic fraction is $1 - \tfrac{1}{4} = \tfrac{3}{4}$.
+
+      **Common mistake:** D is the ratio of the *speed* to the maximum speed, not the energy ratio.
+  - id: phy-shm-phase-energy-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A $0.50\ \text{kg}$ trolley on a horizontal frictionless track is attached to a spring of spring constant $200\ \text{N m}^{-1}$. It is pulled $0.080\ \text{m}$ from equilibrium and released at $t = 0$.
+
+      **(a)** Show that $\omega = 20\ \text{rad s}^{-1}$. [1]
+
+      **(b)** Calculate the total energy of the oscillation. [2]
+
+      **(c)** Calculate the time at which the trolley first has displacement $0.040\ \text{m}$. [2]
+
+      **(d)** Calculate the speed of the trolley at this time, and hence verify that its kinetic energy is three quarters of the total energy. [3]
+    answer: |
+      **(a)** $\omega = \sqrt{k/m} = \sqrt{400} = 20\ \text{rad s}^{-1}$
+
+      **(b)** $0.64\ \text{J}$
+
+      **(c)** $0.052\ \text{s}$
+
+      **(d)** $1.4\ \text{m s}^{-1}$; $E_\text{K} = 0.48\ \text{J} = \tfrac{3}{4}\times0.64\ \text{J}$
+    explanation: |
+      **(a)** For a spring, $\omega^2 = \dfrac{k}{m} = \dfrac{200}{0.50} = 400$, so $\omega = 20\ \text{rad s}^{-1}$.
+
+      **(b)** $E_\text{T} = \tfrac{1}{2}m\omega^2x_0^2 = \tfrac{1}{2}\times0.50\times400\times0.080^2 = 0.64\ \text{J}$ (same as $\tfrac{1}{2}kx_0^2$).
+
+      **(c)** Released from maximum displacement, so $x = x_0\cos(\omega t)$ (i.e. $\varphi = \pi/2$ in the sine form).
+
+      $$0.040 = 0.080\cos(20t) \Rightarrow \cos(20t) = 0.5 \Rightarrow 20t = \frac{\pi}{3} \Rightarrow t = 0.052\ \text{s}$$
+
+      **(d)** $v = \omega\sqrt{x_0^2 - x^2} = 20\sqrt{0.0064 - 0.0016} = 20 \times 0.0693 = 1.39\ \text{m s}^{-1}$
+
+      $E_\text{K} = \tfrac{1}{2}\times0.50\times1.39^2 = 0.48\ \text{J}$, and $\tfrac{3}{4}\times0.64 = 0.48\ \text{J}$ ✓ (at $x = x_0/2$, $E_\text{P} = \tfrac{1}{4}E_\text{T}$).
+
+      **Common mistake:** using $x = x_0\sin(\omega t)$, which describes release from equilibrium, not from maximum displacement.
+  - id: phy-shm-phase-energy-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Two identical pendulums A and B, each with a bob of mass $0.20\ \text{kg}$, oscillate with frequency $2.0\ \text{Hz}$ and amplitude $3.0\ \text{cm}$. B reaches its maximum positive displacement $0.050\ \text{s}$ after A does.
+
+      **(a)** Calculate the phase difference between A and B, in radians. [2]
+
+      **(b)** At a certain instant A passes through equilibrium moving in the positive direction. Determine the displacement of B at this instant. [3]
+
+      **(c)** Calculate the total energy of one pendulum. [2]
+    answer: |
+      **(a)** $0.63\ \text{rad}$ ($0.2\pi$)
+
+      **(b)** $-1.8\ \text{cm}$
+
+      **(c)** $1.4\times10^{-2}\ \text{J}$
+    explanation: |
+      **(a)** The time lag is a fraction $\dfrac{\Delta t}{T} = \dfrac{0.050}{0.50} = 0.10$ of a cycle, so
+
+      $$\Delta\varphi = 2\pi \times 0.10 = 0.2\pi = 0.63\ \text{rad}$$
+
+      B lags A.
+
+      **(b)** Take A as $x_A = x_0\sin(\omega t)$, so A is at equilibrium moving positively at $t = 0$. B lags by $0.2\pi$: $x_B = x_0\sin(\omega t - 0.2\pi)$.
+
+      At $t = 0$: $x_B = 3.0\sin(-0.2\pi) = 3.0 \times (-0.588) = -1.8\ \text{cm}$
+
+      (B has not yet reached equilibrium; it is still on the negative side, moving towards it.)
+
+      **(c)** $\omega = 2\pi \times 2.0 = 4\pi\ \text{rad s}^{-1}$
+
+      $$E_\text{T} = \tfrac{1}{2}m\omega^2x_0^2 = \tfrac{1}{2}\times0.20\times(4\pi)^2\times0.030^2 = 1.4\times10^{-2}\ \text{J}$$

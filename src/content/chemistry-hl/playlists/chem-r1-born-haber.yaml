@@ -1,0 +1,221 @@
+id: chem-r1-born-haber
+title: Born–Haber Cycles and Lattice Enthalpy
+topic: chem-r1
+order: 4
+syllabus: "R1.2 (AHL)"
+level: AHL
+description: >-
+  How strongly do ions hold onto each other in a crystal? Build Born–Haber cycles step by step
+  and see why charge and size decide lattice enthalpy.
+tracks:
+  - id: chem-r1-born-haber-01
+    title: "The Hidden Energy in a Grain of Salt: Lattice Enthalpy"
+    description: "What lattice enthalpy measures, why it can't be measured directly, and a full sodium chloride cycle."
+    style: podcast
+  - id: chem-r1-born-haber-02
+    title: "Building the Cycle Step by Step"
+    description: "Atomisation, ionisation energy, electron affinity: placing every arrow in the right direction."
+    style: podcast
+  - id: chem-r1-born-haber-03
+    title: "Worked Example: Magnesium Oxide and Its Double Charges"
+    description: "Second ionisation energies, an endothermic second electron affinity, and a huge lattice."
+    style: podcast
+  - id: chem-r1-born-haber-04
+    title: "Charge, Size and the Lattice Enthalpy Trend"
+    description: "Coulomb's law in words: why MgO beats NaCl and NaCl beats KBr."
+    style: podcast
+  - id: chem-r1-born-haber-05
+    title: "Exam Clinic: Signs, Halves and Second Electron Affinities"
+    description: "The half-mole of chlorine, doubling for MgCl2 and other cycle traps."
+    style: podcast
+questions:
+  - id: chem-r1-born-haber-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which equation represents the lattice enthalpy of potassium bromide?
+
+      **A.** $\ce{K(s) + 1/2 Br2(l) -> KBr(s)}$
+
+      **B.** $\ce{KBr(s) -> K+(g) + Br-(g)}$
+
+      **C.** $\ce{K+(aq) + Br-(aq) -> KBr(s)}$
+
+      **D.** $\ce{KBr(s) -> K(g) + Br(g)}$
+    answer: |
+      **B**
+    explanation: |
+      Lattice enthalpy is the enthalpy change when one mole of a solid ionic compound is separated into its **gaseous ions**. It is endothermic (positive).
+
+      A is the enthalpy of formation; C involves aqueous ions; D gives atoms, not ions.
+  - id: chem-r1-born-haber-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which compound has the largest lattice enthalpy?
+
+      **A.** $\ce{NaCl}$
+
+      **B.** $\ce{KBr}$
+
+      **C.** $\ce{MgO}$
+
+      **D.** $\ce{CaO}$
+    answer: |
+      **C**
+    explanation: |
+      Lattice enthalpy increases with **higher ionic charge** and **smaller ionic radius**. $\ce{MgO}$ and $\ce{CaO}$ both have $2+/2-$ ions, far stronger than the $1+/1-$ compounds. $\ce{Mg^2+}$ is smaller than $\ce{Ca^2+}$, so the ions in MgO are closer together and attract more strongly.
+  - id: chem-r1-born-haber-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Use the data to calculate the lattice enthalpy of sodium chloride.
+
+      | Process | $\Delta H$ / $\text{kJ mol}^{-1}$ |
+      |---|---|
+      | $\ce{Na(s) -> Na(g)}$ | $+107$ |
+      | $\ce{Na(g) -> Na+(g) + e-}$ | $+496$ |
+      | $\ce{1/2 Cl2(g) -> Cl(g)}$ | $+121$ |
+      | $\ce{Cl(g) + e- -> Cl-(g)}$ | $-349$ |
+      | $\ce{Na(s) + 1/2 Cl2(g) -> NaCl(s)}$ | $-411$ |
+    answer: |
+      $+786\ \text{kJ mol}^{-1}$
+    explanation: |
+      Two routes from the elements to the gaseous ions must have the same total enthalpy change.
+
+      Route 1 (via atoms): $107 + 496 + 121 + (-349) = +375\ \text{kJ}$
+
+      Route 2 (via the solid): $\Delta H_f + \Delta H_{\text{latt}} = -411 + \Delta H_{\text{latt}}$
+
+      $$-411 + \Delta H_{\text{latt}} = 375 \Rightarrow \Delta H_{\text{latt}} = +786\ \text{kJ mol}^{-1}$$
+
+      **Common mistake:** getting $-786$ by treating lattice enthalpy as lattice *formation*. In the IB convention, lattice enthalpy is the endothermic break-up of the lattice.
+  - id: chem-r1-born-haber-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      The lattice enthalpies of three compounds are given.
+
+      | Compound | NaCl | KCl | MgO |
+      |---|---|---|---|
+      | Lattice enthalpy / $\text{kJ mol}^{-1}$ | 790 | 720 | 3791 |
+
+      **(a)** Explain why KCl has a smaller lattice enthalpy than NaCl.
+
+      **(b)** Explain why the lattice enthalpy of MgO is roughly five times that of NaCl.
+    answer: |
+      **(a)** $\ce{K+}$ is larger than $\ce{Na+}$ (extra electron shell), so the distance between ion centres is greater and the electrostatic attraction is weaker.
+
+      **(b)** Both ions in MgO carry double charges (product of charges 4 vs 1), and $\ce{Mg^2+}$ and $\ce{O^2-}$ are smaller than $\ce{Na+}$ and $\ce{Cl-}$, so the attraction is much stronger.
+    explanation: |
+      The attraction between oppositely charged ions is proportional to the product of the charges and inversely related to the distance between them.
+
+      **(a)** Same charges; only the cation size changes. Larger $\ce{K+}$ means a larger separation and weaker attraction.
+
+      **(b)** Product of charges: $(2)(2) = 4$ for MgO versus $(1)(1) = 1$ for NaCl. Smaller ions also bring the charges closer. Together these explain a factor of about 5.
+
+      **Common mistake:** explaining in terms of "stronger bonds" without mentioning charge or ionic radius — the markscheme needs the reason.
+  - id: chem-r1-born-haber-q5
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      | Process | $\Delta H$ / $\text{kJ mol}^{-1}$ |
+      |---|---|
+      | Atomisation of Mg | $+148$ |
+      | First ionisation energy of Mg | $+738$ |
+      | Second ionisation energy of Mg | $+1451$ |
+      | $\ce{1/2 O2(g) -> O(g)}$ | $+249$ |
+      | First electron affinity of O | $-141$ |
+      | Second electron affinity of O | $+753$ |
+      | $\Delta H_f^{\ominus}(\ce{MgO(s)})$ | $-602$ |
+
+      **(a)** Construct a Born–Haber cycle and calculate the lattice enthalpy of MgO.
+
+      **(b)** Explain why the second electron affinity of oxygen is endothermic.
+
+      **(c)** Despite several large endothermic steps, the formation of MgO is exothermic. Explain why.
+    answer: |
+      **(a)** $+3800\ \text{kJ mol}^{-1}$
+
+      **(b)** The incoming electron is repelled by the negative charge of $\ce{O-}$, so energy must be supplied to force it on.
+
+      **(c)** The very large lattice enthalpy released when the gaseous ions form the solid lattice ($-3800$ kJ) outweighs the energy needed for atomisation, ionisation and the second electron affinity.
+    explanation: |
+      **(a)** Sum of steps from elements to gaseous ions:
+
+      $$148 + 738 + 1451 + 249 + (-141) + 753 = +3198\ \text{kJ}$$
+
+      $$\Delta H_f = 3198 - \Delta H_{\text{latt}} \Rightarrow -602 = 3198 - \Delta H_{\text{latt}}$$
+
+      $$\Delta H_{\text{latt}} = 3198 + 602 = +3800\ \text{kJ mol}^{-1}$$
+
+      **(b)** $\ce{O-(g) + e- -> O^2-(g)}$ brings a negative electron towards a negative ion; the repulsion must be overcome.
+
+      **(c)** Lattice formation is the reverse of lattice enthalpy, so it releases 3800 kJ, more than the 3198 kJ absorbed by the other steps.
+  - id: chem-r1-born-haber-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      A student wonders why magnesium forms $\ce{MgCl2}$ rather than $\ce{MgCl}$.
+
+      Data / $\text{kJ mol}^{-1}$: atomisation of Mg $+148$; IE1(Mg) $+738$; IE2(Mg) $+1451$; $\ce{1/2 Cl2(g) -> Cl(g)}$ $+121$; electron affinity of Cl $-349$; estimated lattice enthalpy of $\ce{MgCl}$ $+753$; lattice enthalpy of $\ce{MgCl2}$ $+2526$.
+
+      **(a)** Calculate $\Delta H_f$ of the hypothetical compound $\ce{MgCl(s)}$.
+
+      **(b)** Calculate $\Delta H_f$ of $\ce{MgCl2(s)}$.
+
+      **(c)** Use your answers to explain why $\ce{MgCl2}$ forms, even though removing a second electron from Mg costs 1451 kJ.
+    answer: |
+      **(a)** $-95\ \text{kJ mol}^{-1}$
+
+      **(b)** $-645\ \text{kJ mol}^{-1}$
+
+      **(c)** $\ce{MgCl2}$ is far more exothermic; the extra lattice enthalpy from the $2+$ ion (2526 vs 753) more than repays the second ionisation energy, so $\ce{MgCl2}$ is the energetically favoured product.
+    explanation: |
+      **(a)** $$\Delta H_f(\ce{MgCl}) = 148 + 738 + 121 + (-349) - 753 = -95\ \text{kJ mol}^{-1}$$
+
+      **(b)** Two moles of Cl atoms and electron affinities are needed:
+
+      $$\Delta H_f(\ce{MgCl2}) = 148 + 738 + 1451 + 2(121) + 2(-349) - 2526$$
+      $$= 2579 - 698 - 2526 = -645\ \text{kJ mol}^{-1}$$
+
+      **(c)** Although $\ce{MgCl}$ formation would be exothermic, $\ce{MgCl2}$ releases about 550 kJ mol⁻¹ more. If $\ce{MgCl}$ formed it would tend to change to $\ce{MgCl2}$ and Mg. The much stronger attraction of $\ce{Mg^2+}$ for chloride ions is the deciding factor.
+
+      **Common mistake:** forgetting to double the chlorine atomisation and electron affinity for $\ce{MgCl2}$.
+  - id: chem-r1-born-haber-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      For potassium fluoride: $\Delta H_f^{\ominus}(\ce{KF(s)}) = -567.3$; atomisation of K $= +89$; IE1(K) $= +419$; $\ce{1/2 F2(g) -> F(g)}$ $= +79$; lattice enthalpy of KF $= +829$ (all $\text{kJ mol}^{-1}$).
+
+      **(a)** Calculate the first electron affinity of fluorine.
+
+      **(b)** Predict, with a reason, whether the lattice enthalpy of KCl is larger or smaller than that of KF.
+    answer: |
+      **(a)** $-325\ \text{kJ mol}^{-1}$
+
+      **(b)** Smaller: $\ce{Cl-}$ is larger than $\ce{F-}$, so the inter-ionic distance is greater and the attraction weaker (same charges).
+    explanation: |
+      **(a)** $$\Delta H_f = \Delta H_{\text{at}}(\ce{K}) + IE_1 + \Delta H_{\text{at}}(\ce{F}) + EA - \Delta H_{\text{latt}}$$
+
+      $$-567.3 = 89 + 419 + 79 + EA - 829$$
+
+      $$EA = -567.3 - 89 - 419 - 79 + 829 = -325.3 \approx -325\ \text{kJ mol}^{-1}$$
+
+      (The data booklet value is about $-328$; the small difference comes from rounding in the input data.)
+
+      **(b)** KCl's lattice enthalpy is about $720\ \text{kJ mol}^{-1}$, lower than KF's $829$, as predicted.

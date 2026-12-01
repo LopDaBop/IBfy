@@ -1,0 +1,202 @@
+id: chem-r1-fuels
+title: Energy From Fuels
+topic: chem-r1
+order: 5
+syllabus: "R1.3"
+level: SL
+description: >-
+  Combustion, complete and incomplete, fossil fuels and their carbon cost, biofuels and the
+  fuel cells that release a fuel's energy without a flame.
+tracks:
+  - id: chem-r1-fuels-01
+    title: "Fire, Explained: Combustion of Metals, Non-metals and Organics"
+    description: "What every combustion has in common, and how to balance the equations quickly."
+    style: podcast
+  - id: chem-r1-fuels-02
+    title: "Not Enough Oxygen: Incomplete Combustion, CO and Soot"
+    description: "Why a yellow flame is a warning sign and how carbon monoxide poisons."
+    style: podcast
+  - id: chem-r1-fuels-03
+    title: "Fossil Fuels and the Carbon Budget"
+    description: "Coal, crude oil and natural gas compared, plus carbon dioxide and the greenhouse effect."
+    style: podcast
+  - id: chem-r1-fuels-04
+    title: "Biofuels: Sunlight Stored in Chemical Bonds"
+    description: "Photosynthesis, fermentation and the honest truth about 'carbon neutral'."
+    style: podcast
+  - id: chem-r1-fuels-05
+    title: "Fuel Cells: Combustion Without the Flame"
+    description: "Hydrogen and methanol fuel cells, half-equations and why they beat engines on efficiency."
+    style: podcast
+questions:
+  - id: chem-r1-fuels-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which set of products could form when octane burns in a limited supply of oxygen?
+
+      **A.** $\ce{CO2}$ and $\ce{H2}$
+
+      **B.** $\ce{CO}$, $\ce{C}$ and $\ce{H2O}$
+
+      **C.** $\ce{CO2}$ and $\ce{H2O}$ only
+
+      **D.** $\ce{CO}$ and $\ce{H2}$
+    answer: |
+      **B**
+    explanation: |
+      In incomplete combustion the hydrogen still forms water, but the carbon is only partly oxidised to carbon monoxide or left as carbon (soot). Hydrogen gas is not a combustion product.
+  - id: chem-r1-fuels-q2
+    difficulty: easy
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      Write balanced equations for:
+
+      **(a)** the complete combustion of butane, $\ce{C4H10}$
+
+      **(b)** the combustion of magnesium
+
+      **(c)** the combustion of sulfur
+    answer: |
+      **(a)** $\ce{2C4H10(g) + 13O2(g) -> 8CO2(g) + 10H2O(l)}$
+
+      **(b)** $\ce{2Mg(s) + O2(g) -> 2MgO(s)}$
+
+      **(c)** $\ce{S(s) + O2(g) -> SO2(g)}$
+    explanation: |
+      **(a)** Balance C first (4 $\ce{CO2}$), then H (5 $\ce{H2O}$), then O: $8 + 5 = 13$ O atoms, i.e. $6\tfrac{1}{2}\ \ce{O2}$. Doubling removes the fraction.
+
+      **(b)** Metals burn to give basic oxides.
+
+      **(c)** Non-metals burn to give (acidic) oxides; sulfur dioxide contributes to acid rain.
+  - id: chem-r1-fuels-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      **(a)** Write an equation for the incomplete combustion of ethanol in which carbon monoxide is the only carbon-containing product.
+
+      **(b)** Explain why carbon monoxide is toxic.
+    answer: |
+      **(a)** $\ce{C2H5OH(l) + 2O2(g) -> 2CO(g) + 3H2O(l)}$
+
+      **(b)** CO binds strongly to the iron in haemoglobin, preventing it from carrying oxygen around the body.
+    explanation: |
+      **(a)** Ethanol contains one O atom. Products need $2 + 3 = 5$ O atoms, so $4$ must come from $\ce{O2}$: $2\ \ce{O2}$.
+
+      **(b)** CO binds to haemoglobin much more strongly than $\ce{O2}$ and does not readily let go, so less oxygen reaches the cells. It is colourless and odourless, so it is hard to detect without an alarm.
+  - id: chem-r1-fuels-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      | Fuel | Formula | $\Delta H_c^{\ominus}$ / $\text{kJ mol}^{-1}$ |
+      |---|---|---|
+      | Methane | $\ce{CH4}$ | $-891$ |
+      | Octane | $\ce{C8H18}$ | $-5470$ |
+      | Carbon (coal) | $\ce{C}$ | $-394$ |
+
+      Calculate the mass of $\ce{CO2}$ released per kJ of energy for each fuel and use your answers to rank the fuels from least to most polluting in terms of carbon dioxide.
+    answer: |
+      Methane $0.0494\ \text{g kJ}^{-1}$; octane $0.0644\ \text{g kJ}^{-1}$; coal $0.112\ \text{g kJ}^{-1}$. Least to most: methane < octane < coal.
+    explanation: |
+      $M(\ce{CO2}) = 44.01\ \text{g mol}^{-1}$
+
+      - Methane: 1 mol $\ce{CO2}$ per 891 kJ: $\dfrac{44.01}{891} = 0.0494\ \text{g kJ}^{-1}$
+      - Octane: 8 mol $\ce{CO2}$ per 5470 kJ: $\dfrac{8 \times 44.01}{5470} = 0.0644\ \text{g kJ}^{-1}$
+      - Coal: 1 mol $\ce{CO2}$ per 394 kJ: $\dfrac{44.01}{394} = 0.112\ \text{g kJ}^{-1}$
+
+      Methane releases the least $\ce{CO2}$ per unit energy because a large fraction of its energy comes from forming water (high H : C ratio). Coal is almost pure carbon, so all of its energy comes with $\ce{CO2}$.
+  - id: chem-r1-fuels-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Bioethanol is made by fermenting glucose obtained from crops.
+
+      **(a)** Write the equation for photosynthesis.
+
+      **(b)** Write the equation for the fermentation of glucose.
+
+      **(c)** Bioethanol is sometimes described as "carbon neutral". Evaluate this claim.
+    answer: |
+      **(a)** $\ce{6CO2 + 6H2O -> C6H12O6 + 6O2}$
+
+      **(b)** $\ce{C6H12O6 -> 2C2H5OH + 2CO2}$
+
+      **(c)** The $\ce{CO2}$ released on fermentation and combustion was absorbed by the plants during photosynthesis, so in principle the net is zero; but fossil fuels are used for farming, fertiliser, transport and distillation, so in practice it is not fully carbon neutral (and land use change can release more carbon).
+    explanation: |
+      **(c)** Follow the carbon: 6 $\ce{CO2}$ absorbed → 1 glucose → 2 ethanol + 2 $\ce{CO2}$; burning 2 ethanol releases 4 $\ce{CO2}$. Total released $= 6$, total absorbed $= 6$. An evaluation needs both sides: the theoretical balance, and the real-world energy inputs that break it.
+  - id: chem-r1-fuels-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      A direct methanol fuel cell uses an acidic electrolyte. Methanol is oxidised to carbon dioxide at the negative electrode and oxygen is reduced at the positive electrode.
+
+      **(a)** Write the half-equation at the negative electrode.
+
+      **(b)** Write the half-equation at the positive electrode.
+
+      **(c)** Deduce the overall equation.
+
+      **(d)** State **two** advantages of a fuel cell over burning methanol in an engine.
+    answer: |
+      **(a)** $\ce{CH3OH + H2O -> CO2 + 6H+ + 6e-}$
+
+      **(b)** $\ce{O2 + 4H+ + 4e- -> 2H2O}$
+
+      **(c)** $\ce{2CH3OH + 3O2 -> 2CO2 + 4H2O}$
+
+      **(d)** Higher efficiency (chemical energy converted directly to electrical energy, less wasted as heat); quieter / no moving parts; no NOx or CO produced by high-temperature combustion.
+    explanation: |
+      **(a)** Balance C, then O with $\ce{H2O}$, then H with $\ce{H+}$, then charge with electrons: left charge 0, right $+6$, so $6\ \ce{e-}$ on the right.
+
+      **(c)** Multiply (a) by 2 (12 e⁻) and (b) by 3 (12 e⁻):
+
+      $$\ce{2CH3OH + 2H2O + 3O2 + 12H+ -> 2CO2 + 12H+ + 6H2O}$$
+
+      Cancel $12\ \ce{H+}$ and $2\ \ce{H2O}$ to get the overall equation — the same as the combustion of methanol.
+
+      **Common mistake:** writing oxidation at the positive electrode. In a fuel cell (galvanic cell), oxidation happens at the negative electrode (anode).
+  - id: chem-r1-fuels-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Specific energy is the energy released per unit mass of fuel.
+
+      | Fuel | $M$ / $\text{g mol}^{-1}$ | $\Delta H_c^{\ominus}$ / $\text{kJ mol}^{-1}$ |
+      |---|---|---|
+      | Hydrogen, $\ce{H2}$ | 2.02 | $-286$ |
+      | Methane, $\ce{CH4}$ | 16.05 | $-891$ |
+      | Ethanol, $\ce{C2H5OH}$ | 46.08 | $-1367$ |
+
+      **(a)** Calculate the specific energy of each fuel in $\text{kJ g}^{-1}$.
+
+      **(b)** Calculate the mass of $\ce{CO2}$ produced per MJ of energy released for methane and for ethanol.
+
+      **(c)** Hydrogen has the highest specific energy and produces no $\ce{CO2}$ when burned. Discuss **two** reasons why it has not replaced methane as a domestic fuel.
+    answer: |
+      **(a)** $\ce{H2}$: $142\ \text{kJ g}^{-1}$; $\ce{CH4}$: $55.5\ \text{kJ g}^{-1}$; ethanol: $29.7\ \text{kJ g}^{-1}$
+
+      **(b)** Methane: $49.4\ \text{g MJ}^{-1}$; ethanol: $64.4\ \text{g MJ}^{-1}$
+
+      **(c)** e.g. very low energy density by volume (needs compression/liquefaction); most hydrogen is currently made from fossil fuels (so $\ce{CO2}$ is emitted during production); storage and leakage/flammability risks; existing infrastructure built for methane.
+    explanation: |
+      **(a)** $\dfrac{286}{2.02} = 141.6 \approx 142$; $\dfrac{891}{16.05} = 55.5$; $\dfrac{1367}{46.08} = 29.7\ \text{kJ g}^{-1}$
+
+      **(b)** Methane: 1 MJ $= 1000$ kJ needs $\dfrac{1000}{891} = 1.122$ mol, giving $1.122 \times 44.01 = 49.4\ \text{g}\ \ce{CO2}$.
+
+      Ethanol: $\dfrac{1000}{1367} = 0.7315$ mol of ethanol gives $2 \times 0.7315 = 1.463$ mol $\ce{CO2}$, i.e. $64.4\ \text{g}$.
+
+      **(c)** Good answers weigh a property of hydrogen against a practical or environmental issue: "zero $\ce{CO2}$ at the point of use" is only true overall if the hydrogen is made by electrolysis powered by renewable electricity.

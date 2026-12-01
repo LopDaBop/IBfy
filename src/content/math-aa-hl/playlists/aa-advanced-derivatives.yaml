@@ -1,0 +1,175 @@
+id: aa-advanced-derivatives
+title: "Derivatives of tan, sec, Inverse Trig, a^x and log"
+topic: aa-t5
+order: 10
+syllabus: "AHL 5.15"
+level: AHL
+description: >-
+  The HL derivative toolkit: the rest of the trig family, the inverse trig functions with their
+  square roots, and exponentials and logs in any base. Where each formula comes from, and how to use it.
+tracks:
+  - id: aa-advanced-derivatives-01
+    title: "The Rest of the Trig Family: tan, sec, cosec, cot"
+    description: "Deriving four derivatives from sine and cosine with the quotient rule, and a memory trick for the signs."
+    style: podcast
+  - id: aa-advanced-derivatives-02
+    title: "Inverse Trig Derivatives: Where Do Those Square Roots Come From?"
+    description: "Implicit differentiation and a right triangle explain arcsin, arccos and arctan."
+    style: podcast
+  - id: aa-advanced-derivatives-03
+    title: "Any Base Will Do: a to the x and log base a"
+    description: "Rewrite with e and natural log, and the ln a factor appears all by itself."
+    style: podcast
+  - id: aa-advanced-derivatives-04
+    title: "Chain Rule Workouts With the HL Functions"
+    description: "arctan of 2x, sec cubed, 3 to the power x squared: combining the new formulas with the old rules."
+    style: podcast
+  - id: aa-advanced-derivatives-05
+    title: "Exam Drill: Proofs and Hidden Identities"
+    description: "Show-that derivative proofs, constant functions in disguise, and the formula booklet."
+    style: podcast
+questions:
+  - id: aa-advanced-derivatives-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Differentiate $y = \tan(3x) + \sec x$ with respect to $x$.
+    answer: |
+      $\dfrac{dy}{dx} = 3\sec^2(3x) + \sec x\tan x$
+    explanation: |
+      Standard results: $\frac{d}{dx}\tan x = \sec^2 x$ and $\frac{d}{dx}\sec x = \sec x\tan x$.
+
+      With the chain rule for $\tan(3x)$:
+      $$\frac{dy}{dx} = 3\sec^2(3x) + \sec x\tan x.$$
+  - id: aa-advanced-derivatives-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Differentiate with respect to $x$:
+
+      **(a)** $5^x$
+
+      **(b)** $\log_3(x^2 + 1)$
+    answer: |
+      **(a)** $5^x\ln 5$
+
+      **(b)** $\dfrac{2x}{(x^2+1)\ln 3}$
+    explanation: |
+      **(a)** $5^x = e^{x\ln5}$, so its derivative is $\ln 5\cdot e^{x\ln 5} = 5^x\ln5$.
+
+      **(b)** $\log_3 u = \frac{\ln u}{\ln 3}$, so
+      $$\frac{d}{dx}\log_3(x^2+1) = \frac{1}{\ln 3}\cdot\frac{2x}{x^2+1} = \frac{2x}{(x^2+1)\ln3}.$$
+
+      **Common mistake:** writing $x\cdot5^{x-1}$. The power rule only works when the exponent is constant.
+  - id: aa-advanced-derivatives-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Find the equation of the tangent to the curve $y = \arctan(2x)$ at the point where $x = \dfrac12$.
+    answer: |
+      $y = x - \dfrac12 + \dfrac{\pi}{4}$
+    explanation: |
+      At $x = \frac12$: $y = \arctan 1 = \frac\pi4$.
+
+      $\frac{dy}{dx} = \frac{2}{1 + (2x)^2} = \frac{2}{1 + 4x^2}$. At $x = \frac12$: $\frac{2}{2} = 1$.
+      $$y - \frac{\pi}{4} = 1\left(x - \frac12\right) \Rightarrow y = x - \frac12 + \frac\pi4.$$
+  - id: aa-advanced-derivatives-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Let $y = \arccos x$, $-1 < x < 1$.
+
+      **(a)** By writing $x = \cos y$, show that $\dfrac{dy}{dx} = -\dfrac{1}{\sqrt{1 - x^2}}$.
+
+      **(b)** Hence show that $\dfrac{d}{dx}\left(\arcsin x + \arccos x\right) = 0$ and deduce the value of $\arcsin x + \arccos x$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\arcsin x + \arccos x = \dfrac{\pi}{2}$
+    explanation: |
+      **(a)** $x = \cos y$ with $0 < y < \pi$. Differentiate implicitly:
+      $$1 = -\sin y\frac{dy}{dx} \Rightarrow \frac{dy}{dx} = -\frac{1}{\sin y}.$$
+      For $0 < y < \pi$, $\sin y > 0$, so $\sin y = +\sqrt{1 - \cos^2 y} = \sqrt{1 - x^2}$. Hence $\frac{dy}{dx} = -\frac{1}{\sqrt{1 - x^2}}$.
+
+      **(b)** $\frac{d}{dx}\arcsin x = \frac{1}{\sqrt{1-x^2}}$, so the sum of the derivatives is $0$. A function with zero derivative on an interval is constant: $\arcsin x + \arccos x = c$. Put $x = 0$: $0 + \frac\pi2 = c$. So the sum is $\frac\pi2$.
+
+      **Common mistake:** in (a), not justifying the positive square root. The range of $\arccos$ is what makes $\sin y$ positive.
+  - id: aa-advanced-derivatives-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Let $f(x) = 3^{x^2}\cdot\cot x$, $0 < x < \pi$. Find $f'(x)$.
+    answer: |
+      $f'(x) = 3^{x^2}\left(2x\ln3\cot x - \csc^2 x\right)$
+    explanation: |
+      Product rule with $u = 3^{x^2}$ and $v = \cot x$.
+
+      - $u = e^{x^2\ln 3}$, so $u' = 2x\ln3\cdot 3^{x^2}$.
+      - $v' = -\csc^2 x$.
+
+      $$f'(x) = 2x\ln3\cdot3^{x^2}\cot x - 3^{x^2}\csc^2 x = 3^{x^2}\left(2x\ln3\cot x - \csc^2 x\right).$$
+  - id: aa-advanced-derivatives-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Using the quotient rule, show that $\dfrac{d}{dx}(\sec x) = \sec x\tan x$.
+
+      **(b)** Let $f(x) = \ln(\sec x + \tan x)$, $-\dfrac\pi2 < x < \dfrac\pi2$. Show that $f'(x) = \sec x$.
+
+      **(c)** Hence find $\displaystyle\int_0^{\pi/4}\sec x\,dx$, giving your answer in the form $\ln(a + \sqrt b)$.
+    answer: |
+      **(a)**, **(b)** Shown.
+
+      **(c)** $\ln\left(1 + \sqrt2\right)$
+    explanation: |
+      **(a)** $\sec x = \frac{1}{\cos x}$:
+      $$\frac{d}{dx}\frac{1}{\cos x} = \frac{\cos x\cdot 0 - 1\cdot(-\sin x)}{\cos^2 x} = \frac{\sin x}{\cos^2 x} = \frac{1}{\cos x}\cdot\frac{\sin x}{\cos x} = \sec x\tan x.$$
+
+      **(b)** Chain rule:
+      $$f'(x) = \frac{\sec x\tan x + \sec^2 x}{\sec x + \tan x} = \frac{\sec x(\tan x + \sec x)}{\sec x + \tan x} = \sec x.$$
+
+      **(c)** By (b), $\ln(\sec x + \tan x)$ is an antiderivative of $\sec x$:
+      $$\int_0^{\pi/4}\sec x\,dx = \ln\left(\sqrt2 + 1\right) - \ln(1 + 0) = \ln\left(1 + \sqrt2\right).$$
+  - id: aa-advanced-derivatives-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $g(x) = \arctan\left(\dfrac{1 + x}{1 - x}\right)$, $x < 1$.
+
+      **(a)** Show that $g'(x) = \dfrac{1}{1 + x^2}$.
+
+      **(b)** Hence show that $g(x) = \arctan x + \dfrac{\pi}{4}$ for $x < 1$.
+
+      **(c)** Hence find the exact value of $\arctan 3 - \arctan\dfrac12$.
+    answer: |
+      **(a)**, **(b)** Shown.
+
+      **(c)** $\dfrac{\pi}{4}$
+    explanation: |
+      **(a)** Let $u = \frac{1+x}{1-x}$. Quotient rule:
+      $$u' = \frac{(1-x) + (1+x)}{(1-x)^2} = \frac{2}{(1-x)^2}.$$
+      Also
+      $$1 + u^2 = \frac{(1-x)^2 + (1+x)^2}{(1-x)^2} = \frac{2 + 2x^2}{(1-x)^2}.$$
+      So
+      $$g'(x) = \frac{u'}{1 + u^2} = \frac{2}{2 + 2x^2} = \frac{1}{1 + x^2}.$$
+
+      **(b)** $g(x)$ and $\arctan x$ have the same derivative on the interval $x < 1$, so they differ by a constant: $g(x) = \arctan x + c$. At $x = 0$: $g(0) = \arctan 1 = \frac\pi4$, so $c = \frac{\pi}{4}$.
+
+      **(c)** Put $x = \frac12$: $\frac{1 + 1/2}{1 - 1/2} = 3$, so $\arctan 3 = \arctan\frac12 + \frac\pi4$. Hence
+      $$\arctan3 - \arctan\tfrac12 = \tfrac\pi4.$$
+
+      **Common mistake:** forgetting the restriction $x < 1$. The function $\frac{1+x}{1-x}$ jumps at $x = 1$, and for $x > 1$ the constant is different ($-\frac{3\pi}{4}$).

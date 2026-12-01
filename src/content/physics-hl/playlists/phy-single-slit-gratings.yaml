@@ -1,0 +1,192 @@
+id: phy-single-slit-gratings
+title: Single-Slit Diffraction and Gratings
+topic: phy-c
+order: 6
+syllabus: "C.3 (AHL)"
+level: AHL
+description: >-
+  HL wave optics. Why one slit makes a pattern, θ = λ/b, what adding more slits does,
+  and diffraction gratings that split light into razor-sharp spectra.
+tracks:
+  - id: phy-single-slit-gratings-01
+    title: "Single-Slit Diffraction: One Gap, Many Fringes"
+    description: "Why a single slit produces a wide central maximum and dimmer side fringes."
+    style: podcast
+  - id: phy-single-slit-gratings-02
+    title: "θ = λ/b: Locating the First Minimum"
+    description: "The pairing argument behind the first minimum, and the small-angle approximation."
+    style: podcast
+  - id: phy-single-slit-gratings-03
+    title: "Many Slits: Sharper and Brighter"
+    description: "How the intensity pattern changes from two slits to many, and the single-slit envelope."
+    style: podcast
+  - id: phy-single-slit-gratings-04
+    title: "Diffraction Gratings: nλ = d sin θ"
+    description: "Lines per millimetre, highest orders and splitting white light into spectra."
+    style: podcast
+  - id: phy-single-slit-gratings-05
+    title: "Envelopes, Missing Orders and Exam Traps"
+    description: "Combining slit width and slit separation, overlapping spectra and the classic errors."
+    style: podcast
+questions:
+  - id: phy-single-slit-gratings-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Monochromatic light passes through a single narrow slit. The slit width is halved. What happens to the angular width of the central maximum?
+
+      **A.** It halves.
+
+      **B.** It stays the same.
+
+      **C.** It doubles.
+
+      **D.** It quadruples.
+    answer: |
+      C
+    explanation: |
+      The first minimum is at $\theta = \dfrac{\lambda}{b}$, and the central maximum spans $2\theta$. Halving $b$ doubles $\theta$, so the central maximum becomes twice as wide. Narrower slits cause more spreading.
+  - id: phy-single-slit-gratings-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A diffraction grating has 500 lines per millimetre. What is the separation of adjacent lines?
+
+      **A.** $2.0\times10^{-7}\ \text{m}$
+
+      **B.** $2.0\times10^{-6}\ \text{m}$
+
+      **C.** $5.0\times10^{-6}\ \text{m}$
+
+      **D.** $2.0\times10^{-3}\ \text{m}$
+    answer: |
+      B
+    explanation: |
+      $d = \dfrac{1\ \text{mm}}{500} = \dfrac{1.0\times10^{-3}}{500} = 2.0\times10^{-6}\ \text{m}$.
+  - id: phy-single-slit-gratings-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Light of wavelength $590\ \text{nm}$ is incident on a single slit of width $0.12\ \text{mm}$. A diffraction pattern is observed on a screen $2.5\ \text{m}$ from the slit.
+
+      **(a)** Calculate the angle between the centre of the pattern and the first minimum. [2]
+
+      **(b)** Calculate the width of the central maximum on the screen. [2]
+    answer: |
+      **(a)** $4.9\times10^{-3}\ \text{rad}$
+
+      **(b)** $25\ \text{mm}$
+    explanation: |
+      **(a)** $$\theta = \frac{\lambda}{b} = \frac{590\times10^{-9}}{0.12\times10^{-3}} = 4.92\times10^{-3}\ \text{rad}$$
+
+      **(b)** For small angles the distance from the centre to the first minimum is $D\theta = 2.5 \times 4.92\times10^{-3} = 12.3\ \text{mm}$. The central maximum extends to the first minimum on **both** sides:
+
+      $$\text{width} = 2D\theta = 24.6\ \text{mm} \approx 25\ \text{mm}$$
+
+      **Common mistake:** giving $12\ \text{mm}$, the half-width.
+  - id: phy-single-slit-gratings-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Light of wavelength $550\ \text{nm}$ is incident normally on a diffraction grating with 600 lines per millimetre.
+
+      **(a)** Calculate the angle of the first-order maximum. [2]
+
+      **(b)** Determine the highest order that can be observed, and the total number of bright maxima seen. [3]
+    answer: |
+      **(a)** $19^\circ$ ($19.3^\circ$)
+
+      **(b)** Third order; 7 maxima
+    explanation: |
+      **(a)** $d = \dfrac{1.0\times10^{-3}}{600} = 1.67\times10^{-6}\ \text{m}$
+
+      $$\sin\theta_1 = \frac{\lambda}{d} = \frac{550\times10^{-9}}{1.67\times10^{-6}} = 0.330 \Rightarrow \theta_1 = 19.3^\circ$$
+
+      **(b)** $\sin\theta \le 1$ requires $n \le \dfrac{d}{\lambda} = \dfrac{1.67\times10^{-6}}{550\times10^{-9}} = 3.03$, so $n_\text{max} = 3$ (at $\theta = 81.9^\circ$).
+
+      Maxima: $n = 0, \pm1, \pm2, \pm3$ — a total of **7**.
+
+      **Common mistake:** rounding $3.03$ up, or forgetting the orders on both sides and the zero order.
+  - id: phy-single-slit-gratings-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Monochromatic light is incident on a set of $N$ equally spaced narrow slits. The slit separation is kept constant and $N$ is increased from 2 to 10. What happens to the principal maxima?
+
+      **A.** They move further apart and become wider.
+
+      **B.** They stay in the same positions and become narrower and brighter.
+
+      **C.** They move closer together and become dimmer.
+
+      **D.** They stay in the same positions and become wider.
+    answer: |
+      B
+    explanation: |
+      The positions of the principal maxima depend only on $d$ and $\lambda$ ($n\lambda = d\sin\theta$), so they do not move. With more slits, cancellation between slits away from the exact maxima is more complete, so the maxima become much narrower and sharper, and more light passes, so they are brighter (with weak secondary maxima in between).
+  - id: phy-single-slit-gratings-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Light of wavelength $600\ \text{nm}$ passes through two slits, each of width $0.10\ \text{mm}$, whose centres are $0.30\ \text{mm}$ apart. The pattern is observed on a screen $2.0\ \text{m}$ away.
+
+      **(a)** Calculate the separation of the double-slit fringes on the screen. [2]
+
+      **(b)** Calculate the width of the central maximum of the single-slit diffraction envelope. [2]
+
+      **(c)** Hence determine the number of bright fringes that appear within the central maximum of the envelope, and explain why the third-order double-slit fringes are missing. [4]
+    answer: |
+      **(a)** $4.0\ \text{mm}$
+
+      **(b)** $24\ \text{mm}$
+
+      **(c)** 5 bright fringes ($n = 0, \pm1, \pm2$); the third-order maxima coincide with the first single-slit minima.
+    explanation: |
+      **(a)** $s = \dfrac{\lambda D}{d} = \dfrac{600\times10^{-9}\times2.0}{0.30\times10^{-3}} = 4.0\times10^{-3}\ \text{m} = 4.0\ \text{mm}$
+
+      **(b)** First single-slit minimum: $\theta = \lambda/b = 600\times10^{-9}/0.10\times10^{-3} = 6.0\times10^{-3}\ \text{rad}$, which is $12\ \text{mm}$ from the centre. Width $= 2 \times 12 = 24\ \text{mm}$.
+
+      **(c)** Double-slit maxima occur every $4.0\ \text{mm}$: at $0, \pm4, \pm8, \pm12\ \text{mm}, \dots$ The envelope minima are at $\pm12\ \text{mm}$. The fringes at $\pm12\ \text{mm}$ ($n = \pm3$) fall exactly where each single slit sends no light, so they are missing. Inside the envelope: $n = 0, \pm1, \pm2$, i.e. **5 bright fringes**, with intensities decreasing away from the centre.
+
+      In general, orders with $n = d/b = 3, 6, \dots$ are missing.
+  - id: phy-single-slit-gratings-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      White light containing wavelengths from $400\ \text{nm}$ to $700\ \text{nm}$ is incident normally on a grating with 300 lines per millimetre.
+
+      **(a)** Show that the second-order and third-order spectra overlap. [4]
+
+      **(b)** The light is replaced by a sodium lamp, which emits two lines of wavelength $589.0\ \text{nm}$ and $589.6\ \text{nm}$. Calculate the angular separation of these lines in the second order, in degrees. [3]
+    answer: |
+      **(a)** Red end of 2nd order at $24.8^\circ$ > violet end of 3rd order at $21.1^\circ$, so they overlap.
+
+      **(b)** $0.022^\circ$
+    explanation: |
+      **(a)** $d = \dfrac{1.0\times10^{-3}}{300} = 3.33\times10^{-6}\ \text{m}$
+
+      Second order, $700\ \text{nm}$: $\sin\theta = \dfrac{2 \times 700\times10^{-9}}{3.33\times10^{-6}} = 0.420 \Rightarrow \theta = 24.8^\circ$
+
+      Third order, $400\ \text{nm}$: $\sin\theta = \dfrac{3 \times 400\times10^{-9}}{3.33\times10^{-6}} = 0.360 \Rightarrow \theta = 21.1^\circ$
+
+      The third-order spectrum begins ($21.1^\circ$) before the second-order spectrum ends ($24.8^\circ$), so they overlap. (Equivalently $2 \times 700 = 1400\ \text{nm} > 3 \times 400 = 1200\ \text{nm}$.)
+
+      **(b)** $\theta_{589.0} = \sin^{-1}\left(\dfrac{2\times589.0\times10^{-9}}{3.33\times10^{-6}}\right) = 20.695^\circ$ and $\theta_{589.6} = 20.717^\circ$ (using $d = 3.333\times10^{-6}\ \text{m}$ without early rounding).
+
+      Angular separation $\approx 0.022^\circ$.
+
+      **Common mistake:** rounding the individual angles too early, which can make the difference come out as zero.

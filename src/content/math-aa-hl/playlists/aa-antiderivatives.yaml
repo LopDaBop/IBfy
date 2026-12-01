@@ -1,0 +1,175 @@
+id: aa-antiderivatives
+title: "Antiderivatives and Standard Integrals"
+topic: aa-t5
+order: 11
+syllabus: "SL 5.5 · SL 5.10"
+level: SL
+description: >-
+  Run differentiation backwards. Learn the standard integrals, why plus C matters, how to pin it
+  down with a boundary condition, and how to integrate by inspection with the reverse chain rule.
+tracks:
+  - id: aa-antiderivatives-01
+    title: "Antidifferentiation: Running the Film Backwards"
+    description: "From gradient back to function: the reverse power rule and the family of curves plus C creates."
+    style: podcast
+  - id: aa-antiderivatives-02
+    title: "The Standard Integrals You Must Own"
+    description: "x to the n, one over x, e to the x, sine and cosine, and their linear-inside versions."
+    style: podcast
+  - id: aa-antiderivatives-03
+    title: "Plus C and Boundary Conditions"
+    description: "Using one known point to pick the right curve out of the whole family."
+    style: podcast
+  - id: aa-antiderivatives-04
+    title: "Reverse Chain Rule: Integration by Inspection"
+    description: "Spotting a function next to its own derivative and guessing, checking, adjusting."
+    style: podcast
+  - id: aa-antiderivatives-05
+    title: "Exam Traps: Linear Insides and Missing Constants"
+    description: "Dividing instead of multiplying, the ln of a modulus and integrating products term by term."
+    style: podcast
+questions:
+  - id: aa-antiderivatives-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Find
+      $$\int\left(6x^2 - \frac{4}{x^3} + \frac{1}{\sqrt{x}}\right)dx.$$
+    answer: |
+      $2x^3 + \dfrac{2}{x^2} + 2\sqrt{x} + C$
+    explanation: |
+      Rewrite as powers: $6x^2 - 4x^{-3} + x^{-1/2}$. Then "add one to the power, divide by the new power":
+      - $6x^2 \to \frac{6x^3}{3} = 2x^3$
+      - $-4x^{-3} \to \frac{-4x^{-2}}{-2} = 2x^{-2}$
+      - $x^{-1/2} \to \frac{x^{1/2}}{1/2} = 2x^{1/2}$
+
+      $$2x^3 + \frac{2}{x^2} + 2\sqrt x + C.$$
+  - id: aa-antiderivatives-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The gradient of a curve is given by $f'(x) = 3x^2 - 2x + 1$. The curve passes through the point $(1, 4)$. Find $f(x)$.
+    answer: |
+      $f(x) = x^3 - x^2 + x + 3$
+    explanation: |
+      $f(x) = \int(3x^2 - 2x + 1)\,dx = x^3 - x^2 + x + C$.
+
+      Use the point $(1, 4)$: $1 - 1 + 1 + C = 4 \Rightarrow C = 3$.
+  - id: aa-antiderivatives-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Find
+      $$\int\left(e^{3x} + \cos(2x) + \frac{1}{2x + 1}\right)dx.$$
+    answer: |
+      $\dfrac13e^{3x} + \dfrac12\sin(2x) + \dfrac12\ln|2x + 1| + C$
+    explanation: |
+      For a linear inside $ax + b$, integrate as usual and then **divide** by $a$:
+      - $\int e^{3x}\,dx = \frac13 e^{3x}$
+      - $\int\cos(2x)\,dx = \frac12\sin(2x)$
+      - $\int\frac{1}{2x+1}\,dx = \frac12\ln|2x+1|$
+
+      Check by differentiating: each answer gives back the integrand, because the chain rule multiplies by $a$ and cancels the $\frac1a$.
+
+      **Common mistake:** multiplying by the inner coefficient (e.g. writing $3e^{3x}$). That is differentiation, not integration.
+  - id: aa-antiderivatives-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Find
+
+      **(a)** $\displaystyle\int x(x^2 + 1)^4\,dx$
+
+      **(b)** $\displaystyle\int \cos x\, e^{\sin x}\,dx$
+    answer: |
+      **(a)** $\dfrac{(x^2+1)^5}{10} + C$
+
+      **(b)** $e^{\sin x} + C$
+    explanation: |
+      Both integrands have the form "function of $g(x)$ times $g'(x)$", so we can integrate by inspection.
+
+      **(a)** Guess $(x^2+1)^5$. Its derivative is $5(x^2+1)^4\cdot2x = 10x(x^2+1)^4$, which is $10$ times too big. So
+      $$\int x(x^2+1)^4\,dx = \frac{(x^2+1)^5}{10} + C.$$
+
+      **(b)** $\frac{d}{dx}e^{\sin x} = \cos x\,e^{\sin x}$ exactly, so the integral is $e^{\sin x} + C$.
+
+      **Common mistake:** in (a), expanding $(x^2+1)^4$ first. It works, but it is long and error-prone.
+  - id: aa-antiderivatives-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      A curve has gradient function $\dfrac{dy}{dx} = 4\sin(2x) - 1$ and passes through the point $\left(\dfrac\pi4, 3\right)$. Find the equation of the curve.
+    answer: |
+      $y = -2\cos(2x) - x + 3 + \dfrac{\pi}{4}$
+    explanation: |
+      $y = \int(4\sin 2x - 1)\,dx = 4\cdot\left(-\frac12\cos 2x\right) - x + C = -2\cos 2x - x + C$.
+
+      At $x = \frac\pi4$: $\cos\frac\pi2 = 0$, so $3 = 0 - \frac\pi4 + C \Rightarrow C = 3 + \frac\pi4$.
+      $$y = -2\cos(2x) - x + 3 + \frac\pi4.$$
+  - id: aa-antiderivatives-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Find $\dfrac{d}{dx}(x\ln x)$.
+
+      **(b)** Hence find $\displaystyle\int\ln x\,dx$.
+
+      **(c)** A function $f$ satisfies $f'(x) = \ln x$ for $x > 0$ and $f(1) = 2$. Find $f(x)$ and the exact value of $f(e^2)$.
+    answer: |
+      **(a)** $\ln x + 1$
+
+      **(b)** $x\ln x - x + C$
+
+      **(c)** $f(x) = x\ln x - x + 3$; $f(e^2) = e^2 + 3$
+    explanation: |
+      **(a)** Product rule: $1\cdot\ln x + x\cdot\frac1x = \ln x + 1$.
+
+      **(b)** From (a), $\int(\ln x + 1)\,dx = x\ln x$, so
+      $$\int\ln x\,dx = x\ln x - \int1\,dx = x\ln x - x + C.$$
+
+      **(c)** $f(x) = x\ln x - x + C$. $f(1) = 0 - 1 + C = 2 \Rightarrow C = 3$.
+
+      $f(e^2) = e^2\cdot2 - e^2 + 3 = e^2 + 3$.
+  - id: aa-antiderivatives-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Find $\displaystyle\int\frac{3x^2 + 2}{x^3 + 2x + 5}\,dx$.
+
+      **(b)** Find $\displaystyle\int\sin x\cos^4 x\,dx$.
+
+      **(c)** A function $f$ satisfies $f''(x) = 12x - 6$, with $f'(1) = 2$ and $f(0) = 1$. Find $f(x)$.
+    answer: |
+      **(a)** $\ln|x^3 + 2x + 5| + C$
+
+      **(b)** $-\dfrac{\cos^5 x}{5} + C$
+
+      **(c)** $f(x) = 2x^3 - 3x^2 + 2x + 1$
+    explanation: |
+      **(a)** The numerator is exactly the derivative of the denominator, so the integral is $\ln|x^3 + 2x + 5| + C$ (the pattern $\int\frac{g'(x)}{g(x)}dx = \ln|g(x)| + C$).
+
+      **(b)** This is $-(\cos x)^4\cdot(-\sin x)$, a power of $\cos x$ times the derivative of $\cos x$ (up to sign). Guess $\cos^5 x$: its derivative is $-5\cos^4x\sin x$. So
+      $$\int\sin x\cos^4x\,dx = -\frac{\cos^5x}{5} + C.$$
+
+      **(c)** Integrate twice, using a condition after each integration:
+
+      $f'(x) = 6x^2 - 6x + A$; $f'(1) = 0 + A = 2 \Rightarrow A = 2$.
+
+      $f(x) = 2x^3 - 3x^2 + 2x + B$; $f(0) = B = 1$.
+      $$f(x) = 2x^3 - 3x^2 + 2x + 1.$$
+
+      **Common mistake:** in (c), using a single constant for two integrations. Each integration produces its own constant.

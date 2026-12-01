@@ -1,0 +1,300 @@
+id: aa-conditional-probability
+title: Conditional Probability and Independence
+topic: aa-t4
+order: 6
+syllabus: "SL 4.6 · SL 4.11"
+level: SL
+description: >-
+  "Given that" changes everything: shrink the sample space, use the formal
+  formula, and learn to prove (or disprove) that two events are independent.
+tracks:
+  - id: aa-conditional-probability-01
+    title: "Given That: Shrinking the Sample Space"
+    description: "What conditional probability really means, told through tables and a school bus."
+    style: podcast
+  - id: aa-conditional-probability-02
+    title: The Formula Behind the Bar
+    description: "P(A given B) equals P(A and B) over P(B), and how to rearrange it for trees."
+    style: podcast
+  - id: aa-conditional-probability-03
+    title: "Independence: When Knowing Doesn't Help"
+    description: "Independent versus mutually exclusive, and the product rule P(A and B) = P(A)P(B)."
+    style: podcast
+  - id: aa-conditional-probability-04
+    title: With and Without Replacement
+    description: "How the second draw depends on the first, and when it doesn't."
+    style: podcast
+  - id: aa-conditional-probability-05
+    title: Proving Independence in Three Lines
+    description: "The three equivalent tests for independence and how to present them for full marks."
+    style: podcast
+  - id: aa-conditional-probability-06
+    title: "Traps, Tricks and Exam Strategy"
+    description: "Reversed conditions, hidden 'given that' wording and multi-step tree questions."
+    style: podcast
+questions:
+  - id: aa-conditional-probability-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The table shows how 120 students travel to school.
+
+      | | Walk | Bus | Car | Total |
+      |---|---|---|---|---|
+      | Year 11 | 18 | 25 | 17 | 60 |
+      | Year 12 | 12 | 30 | 18 | 60 |
+      | Total | 30 | 55 | 35 | 120 |
+
+      A student is chosen at random.
+
+      **(a)** Find the probability that the student travels by bus.
+
+      **(b)** Given that the student travels by bus, find the probability that the student is in Year 12.
+
+      **(c)** Given that the student is in Year 11, find the probability that the student walks.
+    answer: |
+      **(a)** $\frac{11}{24}$
+
+      **(b)** $\frac{6}{11}$
+
+      **(c)** $\frac{3}{10}$
+    explanation: |
+      **(a)** $\frac{55}{120} = \frac{11}{24}$.
+
+      **(b)** "Given bus" restricts us to the Bus column (55 students). Of those, 30 are in Year 12:
+      $$P(\text{Y12} \mid \text{bus}) = \frac{30}{55} = \frac{6}{11}.$$
+
+      **(c)** Restrict to the Year 11 row (60 students); 18 walk: $\frac{18}{60} = \frac{3}{10}$.
+
+      **Common mistake:** dividing by 120 in (b) or (c). After "given that", the denominator is the size of the *given* group, not the whole table.
+  - id: aa-conditional-probability-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Events $A$ and $B$ satisfy $P(A) = 0.5$, $P(B) = 0.4$ and $P(A \cap B) = 0.2$.
+
+      **(a)** Find $P(A \mid B)$.
+
+      **(b)** Show that $A$ and $B$ are independent.
+    answer: |
+      **(a)** $0.5$
+
+      **(b)** $P(A)P(B) = 0.2 = P(A \cap B)$, so independent.
+    explanation: |
+      **(a)** $$P(A \mid B) = \frac{P(A \cap B)}{P(B)} = \frac{0.2}{0.4} = 0.5.$$
+
+      **(b)** $P(A) \times P(B) = 0.5 \times 0.4 = 0.2 = P(A \cap B)$, so $A$ and $B$ are independent.
+
+      Equivalently, $P(A \mid B) = 0.5 = P(A)$: knowing $B$ happened does not change the probability of $A$.
+
+      **Common mistake:** "showing" independence by assuming $P(A \cap B) = P(A)P(B)$ at the start. You must compute both sides separately and compare them.
+  - id: aa-conditional-probability-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      For events $A$ and $B$, $P(A) = 0.6$, $P(B \mid A) = 0.3$ and $P(B) = 0.42$.
+
+      **(a)** Find $P(A \cap B)$.
+
+      **(b)** Find $P(A \mid B)$.
+
+      **(c)** Find $P(A \cup B)$.
+
+      **(d)** Determine whether $A$ and $B$ are independent. Justify your answer.
+    answer: |
+      **(a)** $0.18$
+
+      **(b)** $\frac{3}{7}$
+
+      **(c)** $0.84$
+
+      **(d)** Not independent, since $P(B \mid A) = 0.3 \neq 0.42 = P(B)$.
+    explanation: |
+      **(a)** Rearranging the conditional formula: $P(A \cap B) = P(A)\,P(B \mid A) = 0.6 \times 0.3 = 0.18$.
+
+      **(b)** $$P(A \mid B) = \frac{P(A \cap B)}{P(B)} = \frac{0.18}{0.42} = \frac{18}{42} = \frac{3}{7}.$$
+
+      **(c)** $P(A \cup B) = 0.6 + 0.42 - 0.18 = 0.84$.
+
+      **(d)** If they were independent we would need $P(B \mid A) = P(B)$. But $0.3 \neq 0.42$, so $A$ and $B$ are **not** independent. (Equivalently $P(A)P(B) = 0.252 \neq 0.18$.)
+
+      **Common mistake:** treating $P(B \mid A) = 0.3$ as if it were $P(A \cap B)$. "Given A" is a fraction *of* A, so multiply by $P(A)$ first.
+  - id: aa-conditional-probability-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      On any given morning the probability that it rains is $0.3$. If it rains, the probability that Leo's bus is late is $0.4$. If it does not rain, the probability that the bus is late is $0.1$.
+
+      **(a)** Find the probability that Leo's bus is late on a randomly chosen morning.
+
+      **(b)** Given that the bus is late, find the probability that it rained that morning.
+    answer: |
+      **(a)** $0.19$
+
+      **(b)** $\frac{12}{19}$
+    explanation: |
+      Draw a tree: first branch Rain ($0.3$) / No rain ($0.7$); second branch Late / On time.
+
+      **(a)** Add the two "late" paths:
+      $$P(L) = 0.3 \times 0.4 + 0.7 \times 0.1 = 0.12 + 0.07 = 0.19.$$
+
+      **(b)** $$P(R \mid L) = \frac{P(R \cap L)}{P(L)} = \frac{0.12}{0.19} = \frac{12}{19}.$$
+
+      Notice how a late bus makes rain much more likely than its starting value of $0.3$.
+
+      **Common mistake:** answering (b) with $0.4$. That is $P(L \mid R)$, the reverse condition. Always check which event comes after the bar.
+  - id: aa-conditional-probability-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Events $A$ and $B$ are independent, with $P(A) = 0.3$, $P(B) = p$ and $P(A \cup B) = 0.58$.
+
+      **(a)** Find the value of $p$.
+
+      **(b)** Write down $P(A \mid B')$.
+
+      **(c)** Find the probability that exactly one of $A$ and $B$ occurs.
+    answer: |
+      **(a)** $p = 0.4$
+
+      **(b)** $0.3$
+
+      **(c)** $0.46$
+    explanation: |
+      **(a)** For independent events $P(A \cap B) = 0.3p$, so
+      $$0.58 = 0.3 + p - 0.3p \implies 0.7p = 0.28 \implies p = 0.4.$$
+
+      **(b)** If $A$ and $B$ are independent then so are $A$ and $B'$. Hence $P(A \mid B') = P(A) = 0.3$.
+
+      **(c)** Exactly one: $A$ but not $B$, or $B$ but not $A$:
+      $$0.3 \times 0.6 + 0.7 \times 0.4 = 0.18 + 0.28 = 0.46.$$
+
+      **Common mistake:** writing $P(A \cup B) = P(A) + P(B)$. That formula is for mutually exclusive events; independent events still overlap.
+  - id: aa-conditional-probability-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      A box contains 4 red counters and 6 green counters. Three counters are taken at random from the box, one after another, without replacement.
+
+      **(a)** Find the probability that all three counters are green.
+
+      **(b)** Show that the probability that exactly two of the counters are green is $\frac{1}{2}$.
+
+      **(c)** Given that at least two of the counters are green, find the probability that all three are green.
+
+      **(d)** Given that the first counter is red, find the probability that the other two counters are of different colours.
+    answer: |
+      **(a)** $\frac{1}{6}$
+
+      **(b)** $3 \times \frac{6 \cdot 5 \cdot 4}{10 \cdot 9 \cdot 8} = \frac{1}{2}$
+
+      **(c)** $\frac{1}{4}$
+
+      **(d)** $\frac{1}{2}$
+    explanation: |
+      **(a)** $$P(GGG) = \frac{6}{10} \cdot \frac{5}{9} \cdot \frac{4}{8} = \frac{120}{720} = \frac{1}{6}.$$
+
+      **(b)** The red counter can be in any of 3 positions. For example
+      $$P(GGR) = \frac{6}{10} \cdot \frac{5}{9} \cdot \frac{4}{8} = \frac{120}{720},$$
+      and $P(GRG)$, $P(RGG)$ have the same numerators $6 \cdot 5 \cdot 4$ in a different order, so each is also $\frac{120}{720}$. Total $3 \times \frac{120}{720} = \frac{360}{720} = \frac{1}{2}$.
+
+      **(c)** Let $T$ = "all three green" and $W$ = "at least two green". Since $T \subset W$, $P(T \cap W) = P(T)$:
+      $$P(T \mid W) = \frac{P(T)}{P(W)} = \frac{\frac{1}{6}}{\frac{1}{2} + \frac{1}{6}} = \frac{\frac16}{\frac23} = \frac{1}{4}.$$
+
+      **(d)** After a red counter is removed, 3 red and 6 green remain (9 counters). Different colours means $RG$ or $GR$:
+      $$\frac{3}{9}\cdot\frac{6}{8} + \frac{6}{9}\cdot\frac{3}{8} = \frac{36}{72} = \frac{1}{2}.$$
+
+      **Common mistake:** in (c) dividing by $P(\text{exactly two green}) = \frac12$ only. "At least two" includes the all-green case.
+  - id: aa-conditional-probability-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 11
+    question: |
+      For two events $A$ and $B$, $P(A \mid B) = 0.3$, $P(B \mid A) = 0.4$ and $P(A \cup B) = 0.58$.
+
+      **(a)** Let $P(A \cap B) = x$. Show that $x = 0.12$.
+
+      **(b)** Hence find $P(A)$ and $P(B)$.
+
+      **(c)** Determine whether $A$ and $B$ are independent.
+
+      **(d)** Find $P(A' \mid B')$.
+    answer: |
+      **(a)** $\frac{x}{0.4} + \frac{x}{0.3} - x = 0.58 \Rightarrow x = 0.12$
+
+      **(b)** $P(A) = 0.3$, $P(B) = 0.4$
+
+      **(c)** Independent, since $P(A)P(B) = 0.12 = P(A \cap B)$.
+
+      **(d)** $0.7$
+    explanation: |
+      **(a)** From the conditional formula, $P(B) = \frac{P(A \cap B)}{P(A \mid B)} = \frac{x}{0.3}$ and $P(A) = \frac{x}{0.4}$. Substitute into the addition rule:
+      $$\frac{x}{0.4} + \frac{x}{0.3} - x = 0.58.$$
+      Multiply by $1.2$: $3x + 4x - 1.2x = 0.696$, so $5.8x = 0.696$ and $x = 0.12$.
+
+      **(b)** $P(A) = \frac{0.12}{0.4} = 0.3$ and $P(B) = \frac{0.12}{0.3} = 0.4$.
+
+      **(c)** $P(A)P(B) = 0.3 \times 0.4 = 0.12 = P(A \cap B)$, so $A$ and $B$ **are** independent. (Check: $P(A \mid B) = 0.3 = P(A)$.)
+
+      **(d)** $P(A' \cap B') = 1 - P(A \cup B) = 0.42$ and $P(B') = 0.6$, so
+      $$P(A' \mid B') = \frac{0.42}{0.6} = 0.7,$$
+      which equals $P(A') = 0.7$, as expected for independent events.
+
+      **Common mistake:** mixing up which conditional gives which marginal: $P(A \mid B)$ has $P(B)$ in its denominator, so it is used to find $P(B)$.
+  - id: aa-conditional-probability-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 12
+    question: |
+      A basketball player takes three free throws. The probability that she scores her first throw is $0.7$. For each later throw, if she scored the previous throw the probability that she scores is $0.8$; if she missed the previous throw the probability that she scores is $0.5$.
+
+      **(a)** Find the probability that she scores all three throws.
+
+      **(b)** Show that the probability that she scores exactly two of the three throws is $0.302$.
+
+      **(c)** Given that she scores exactly two throws, find the probability that she missed the first throw.
+
+      **(d)** Let $S_1$ be the event "she scores the first throw" and $S_2$ the event "she scores the second throw". Determine whether $S_1$ and $S_2$ are independent.
+    answer: |
+      **(a)** $0.448$
+
+      **(b)** $0.112 + 0.07 + 0.12 = 0.302$
+
+      **(c)** $0.397$ (3 s.f.)
+
+      **(d)** Not independent: $P(S_1 \cap S_2) = 0.56$ but $P(S_1)P(S_2) = 0.497$.
+    explanation: |
+      Use S for score and M for miss. Each branch probability depends only on the previous throw.
+
+      **(a)** $P(SSS) = 0.7 \times 0.8 \times 0.8 = 0.448$.
+
+      **(b)** Three paths:
+
+      | Path | Probability |
+      |---|---|
+      | SSM | $0.7 \times 0.8 \times 0.2 = 0.112$ |
+      | SMS | $0.7 \times 0.2 \times 0.5 = 0.070$ |
+      | MSS | $0.3 \times 0.5 \times 0.8 = 0.120$ |
+
+      Total $= 0.302$.
+
+      **(c)** Only MSS has a missed first throw:
+      $$P(M_1 \mid \text{exactly two}) = \frac{0.12}{0.302} = 0.397\ (3\text{ s.f.}).$$
+
+      **(d)** $P(S_2) = 0.7 \times 0.8 + 0.3 \times 0.5 = 0.71$ and $P(S_1 \cap S_2) = 0.56$. Then $P(S_1)P(S_2) = 0.7 \times 0.71 = 0.497 \neq 0.56$, so the events are **not** independent. (Also $P(S_2 \mid S_1) = 0.8 \neq 0.71$.)
+
+      **Common mistake:** using $0.7$ for every throw. The question states the probability changes depending on the previous result; that dependence is exactly why the events are not independent.

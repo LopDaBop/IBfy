@@ -1,0 +1,216 @@
+id: chem-r1-formation-combustion
+title: Formation and Combustion Cycles
+topic: chem-r1
+order: 3
+syllabus: "R1.2 (AHL)"
+level: AHL
+description: >-
+  Standard enthalpies of formation and combustion are the data booklet's master keys.
+  Learn the two shortcuts, products minus reactants and reactants minus products, and when to use each.
+tracks:
+  - id: chem-r1-formation-combustion-01
+    title: "Building From Elements: Standard Enthalpy of Formation"
+    description: "What delta H f actually describes, why elements score zero, and the products-minus-reactants shortcut."
+    style: podcast
+  - id: chem-r1-formation-combustion-02
+    title: "Burn It All: Standard Enthalpy of Combustion"
+    description: "Defining delta H c precisely and using combustion data to reach reactions you can't measure."
+    style: podcast
+  - id: chem-r1-formation-combustion-03
+    title: "Reactants Minus Products: The Combustion Shortcut"
+    description: "Why the subtraction flips when you use combustion data, shown with a cycle diagram."
+    style: podcast
+  - id: chem-r1-formation-combustion-04
+    title: "Drawing Energy Cycles That Never Go Wrong"
+    description: "A reliable recipe for Hess cycles with formation or combustion data, including tricky stoichiometry."
+    style: podcast
+  - id: chem-r1-formation-combustion-05
+    title: "Exam Clinic: Definitions Worth Full Marks"
+    description: "Writing perfect standard-state equations and dodging the zero-for-elements traps."
+    style: podcast
+questions:
+  - id: chem-r1-formation-combustion-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which equation represents the standard enthalpy change of formation of ethanol?
+
+      **A.** $\ce{2C(s) + 3H2(g) + 1/2 O2(g) -> C2H5OH(l)}$
+
+      **B.** $\ce{2C(g) + 6H(g) + O(g) -> C2H5OH(g)}$
+
+      **C.** $\ce{C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)}$
+
+      **D.** $\ce{4C(s) + 6H2(g) + O2(g) -> 2C2H5OH(l)}$
+    answer: |
+      **A**
+    explanation: |
+      $\Delta H_f^{\ominus}$ is the enthalpy change when **one mole** of a compound is formed from its **elements in their standard states** under standard conditions.
+
+      - B uses gaseous atoms, not elements in standard states.
+      - C is combustion.
+      - D forms two moles.
+  - id: chem-r1-formation-combustion-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which substance has a standard enthalpy change of formation of zero?
+
+      **A.** $\ce{O3(g)}$
+
+      **B.** $\ce{H2O(l)}$
+
+      **C.** $\ce{Br2(l)}$
+
+      **D.** $\ce{Br2(g)}$
+    answer: |
+      **C**
+    explanation: |
+      Elements **in their standard state** have $\Delta H_f^{\ominus} = 0$. Bromine is a liquid at 298 K and 100 kPa, so $\ce{Br2(l)}$ is zero.
+
+      $\ce{Br2(g)}$ is not the standard state (energy is needed to vaporise it), and ozone is not the standard form of oxygen ($\ce{O2}$ is).
+
+      **Common mistake:** assuming every diatomic element is zero regardless of its state.
+  - id: chem-r1-formation-combustion-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      Calculate the standard enthalpy change for the thermal decomposition of calcium carbonate:
+
+      $$\ce{CaCO3(s) -> CaO(s) + CO2(g)}$$
+
+      | Substance | $\ce{CaCO3(s)}$ | $\ce{CaO(s)}$ | $\ce{CO2(g)}$ |
+      |---|---|---|---|
+      | $\Delta H_f^{\ominus}$ / $\text{kJ mol}^{-1}$ | $-1207$ | $-635$ | $-393.5$ |
+    answer: |
+      $+178.5\ \text{kJ mol}^{-1}$ (≈ $+179\ \text{kJ mol}^{-1}$)
+    explanation: |
+      With formation data:
+
+      $$\Delta H^{\ominus} = \sum \Delta H_f^{\ominus}(\text{products}) - \sum \Delta H_f^{\ominus}(\text{reactants})$$
+
+      $$= (-635 + (-393.5)) - (-1207) = -1028.5 + 1207 = +178.5\ \text{kJ mol}^{-1}$$
+
+      Positive, as expected for a thermal decomposition that needs continuous heating.
+  - id: chem-r1-formation-combustion-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      The standard enthalpy of formation of ethanol cannot be measured directly. Use the combustion data to calculate it.
+
+      | Substance | $\ce{C(s)}$ | $\ce{H2(g)}$ | $\ce{C2H5OH(l)}$ |
+      |---|---|---|---|
+      | $\Delta H_c^{\ominus}$ / $\text{kJ mol}^{-1}$ | $-393.5$ | $-285.8$ | $-1367$ |
+    answer: |
+      $\Delta H_f^{\ominus}(\ce{C2H5OH}) = -277.4\ \text{kJ mol}^{-1}$
+    explanation: |
+      Target: $\ce{2C(s) + 3H2(g) + 1/2 O2(g) -> C2H5OH(l)}$
+
+      Both sides can be burned to the same products ($\ce{2CO2 + 3H2O}$). With combustion data:
+
+      $$\Delta H = \sum \Delta H_c^{\ominus}(\text{reactants}) - \sum \Delta H_c^{\ominus}(\text{products})$$
+
+      $$= [2(-393.5) + 3(-285.8)] - (-1367) = -787.0 - 857.4 + 1367 = -277.4\ \text{kJ mol}^{-1}$$
+
+      Oxygen has no enthalpy of combustion, so it does not appear.
+
+      **Common mistake:** using "products minus reactants" with combustion data, which gives $+277.4$.
+  - id: chem-r1-formation-combustion-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      Calculate the standard enthalpy of combustion of propane, $\ce{C3H8(g)}$, given $\Delta H_f^{\ominus}$ values: $\ce{C3H8(g)}$ $-105$, $\ce{CO2(g)}$ $-393.5$, $\ce{H2O(l)}$ $-285.8\ \text{kJ mol}^{-1}$.
+    answer: |
+      $-2219\ \text{kJ mol}^{-1}$
+    explanation: |
+      $$\ce{C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(l)}$$
+
+      $$\Delta H_c^{\ominus} = [3(-393.5) + 4(-285.8)] - [-105 + 5(0)]$$
+
+      $$= -1180.5 - 1143.2 + 105 = -2218.7 \approx -2219\ \text{kJ mol}^{-1}$$
+
+      $\Delta H_f^{\ominus}(\ce{O2}) = 0$ because it is an element in its standard state.
+  - id: chem-r1-formation-combustion-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      The thermite reaction is used to weld railway tracks:
+
+      $$\ce{2Al(s) + Fe2O3(s) -> Al2O3(s) + 2Fe(s)}$$
+
+      $\Delta H_f^{\ominus}$: $\ce{Fe2O3(s)}$ $-824.2$, $\ce{Al2O3(s)}$ $-1675.7\ \text{kJ mol}^{-1}$.
+
+      **(a)** State why no values are given for $\ce{Al(s)}$ and $\ce{Fe(s)}$.
+
+      **(b)** Calculate $\Delta H^{\ominus}$ for the reaction.
+
+      **(c)** Calculate the energy released per gram of the stoichiometric reaction mixture.
+
+      **(d)** Suggest why the iron produced is molten even though the reaction is started with only a small fuse.
+    answer: |
+      **(a)** They are elements in their standard states, so $\Delta H_f^{\ominus} = 0$.
+
+      **(b)** $-851.5\ \text{kJ mol}^{-1}$
+
+      **(c)** $3.99\ \text{kJ g}^{-1}$ released
+
+      **(d)** The reaction is highly exothermic and fast once started; the large energy release heats the small mass of products above the melting point of iron (activation energy only needs to be supplied once).
+    explanation: |
+      **(b)** $$\Delta H^{\ominus} = [-1675.7 + 2(0)] - [2(0) + (-824.2)] = -851.5\ \text{kJ mol}^{-1}$$
+
+      **(c)** Mass of mixture for one mole of reaction:
+
+      $$2(26.98) + [2(55.85) + 3(16.00)] = 53.96 + 159.70 = 213.66\ \text{g}$$
+
+      $$\frac{851.5\ \text{kJ}}{213.66\ \text{g}} = 3.99\ \text{kJ g}^{-1}$$
+
+      **(d)** The fuse supplies the activation energy. After that, the energy released by each reacting portion activates the next, and most of the $851.5\ \text{kJ}$ per mole goes into heating the products.
+  - id: chem-r1-formation-combustion-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      | Substance | $\ce{C3H6(g)}$ (propene) | $\ce{H2(g)}$ | $\ce{C3H8(g)}$ (propane) |
+      |---|---|---|---|
+      | $\Delta H_c^{\ominus}$ / $\text{kJ mol}^{-1}$ | $-2058$ | $-285.8$ | $-2219$ |
+
+      **(a)** Draw an energy cycle and use it to calculate $\Delta H^{\ominus}$ for $\ce{C3H6(g) + H2(g) -> C3H8(g)}$.
+
+      **(b)** Using average bond enthalpies (C=C 614, H–H 436, C–C 346, C–H 414 $\text{kJ mol}^{-1}$), estimate the same enthalpy change.
+
+      **(c)** Comment on the agreement between the two values.
+    answer: |
+      **(a)** $-124.8\ \text{kJ mol}^{-1}$ (≈ $-125$)
+
+      **(b)** $-124\ \text{kJ mol}^{-1}$
+
+      **(c)** Very close agreement: all species are gases (so no state-change error), and only a few bonds change, so the averaging error is small.
+    explanation: |
+      **(a)** Cycle: the top line is $\ce{C3H6 + H2 -> C3H8}$. Both sides are burned down to the same box, $\ce{3CO2 + 4H2O}$ (adding $\ce{O2}$ as needed).
+
+      Going around the cycle:
+
+      $$\Delta H = [\Delta H_c(\ce{C3H6}) + \Delta H_c(\ce{H2})] - \Delta H_c(\ce{C3H8})$$
+
+      $$= (-2058 - 285.8) - (-2219) = -2343.8 + 2219 = -124.8\ \text{kJ mol}^{-1}$$
+
+      **(b)** Broken: $\text{C=C} + \text{H–H} = 614 + 436 = 1050$. Formed: $\text{C–C} + 2(\text{C–H}) = 346 + 828 = 1174$.
+
+      $$\Delta H = 1050 - 1174 = -124\ \text{kJ mol}^{-1}$$
+
+      **(c)** The difference is under 1%. Bond enthalpy estimates are usually worse when liquids or many different bond environments are involved.
+
+      **Common mistake:** in the cycle, drawing the arrows from the products *up* to the combustion box. Combustion arrows always point *down* to $\ce{CO2}$ and $\ce{H2O}$.

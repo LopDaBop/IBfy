@@ -1,0 +1,276 @@
+id: phy-induction
+title: Electromagnetic Induction
+topic: phy-d
+order: 8
+syllabus: "D.4"
+level: AHL
+description: >-
+  How a moving magnet or a spinning coil makes electricity. Flux, Faraday's law, Lenz's law,
+  sliding rods, generators and a full exam clinic, in six episodes.
+tracks:
+  - id: phy-induction-01
+    title: "Magnetic Flux: Rain Through a Hula Hoop"
+    description: "Φ = BA cos θ, flux linkage, and why the angle is measured from the normal."
+    style: podcast
+  - id: phy-induction-02
+    title: "Faraday's Law: Change Is What Counts"
+    description: "Induced emf equals the rate of change of flux linkage, with graphs and a worked example."
+    style: podcast
+  - id: phy-induction-03
+    title: "Lenz's Law: Nature Pushes Back"
+    description: "Finding the direction of induced currents, eddy currents and magnetic braking."
+    style: podcast
+  - id: phy-induction-04
+    title: The Sliding Rod and ε = BvL
+    description: "Two derivations of the motional emf, drag forces and a perfect energy balance."
+    style: podcast
+  - id: phy-induction-05
+    title: "Generators: Spinning Coils, Alternating emf"
+    description: "Why emf peaks when flux is zero, and what doubling the rotation speed really does."
+    style: podcast
+  - id: phy-induction-06
+    title: Induction Exam Clinic
+    description: "A full coil-entering-a-field problem talked through, plus the six classic traps."
+    style: podcast
+questions:
+  - id: phy-induction-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which is a correct unit for magnetic flux?
+
+      **A.** $\text{T m}^{-2}$
+
+      **B.** $\text{T m}^{2}$
+
+      **C.** $\text{V s}^{-1}$
+
+      **D.** $\text{N A}^{-1}$
+    answer: |
+      B
+    explanation: |
+      $\Phi = BA\cos\theta$, so the unit is tesla $\times$ square metre, $\text{T m}^2$, which is the weber (Wb).
+
+      Also, from Faraday's law, $\varepsilon = \Delta\Phi/\Delta t$, so $1\ \text{Wb} = 1\ \text{V s}$ (not $\text{V s}^{-1}$).
+  - id: phy-induction-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A flat loop of area $0.020\ \text{m}^2$ is in a uniform magnetic field of flux density $0.50\ \text{T}$. The field makes an angle of $30^\circ$ with the **plane** of the loop. What is the magnetic flux through the loop?
+
+      **A.** $0$
+
+      **B.** $5.0\times10^{-3}\ \text{Wb}$
+
+      **C.** $8.7\times10^{-3}\ \text{Wb}$
+
+      **D.** $1.0\times10^{-2}\ \text{Wb}$
+    answer: |
+      B
+    explanation: |
+      In $\Phi = BA\cos\theta$, $\theta$ is the angle between the field and the **normal** to the loop. If the field is at $30^\circ$ to the plane, it is at $60^\circ$ to the normal.
+
+      $$\Phi = 0.50 \times 0.020 \times \cos 60^\circ = 0.010 \times 0.5 = 5.0\times10^{-3}\ \text{Wb}$$
+
+      **Common mistake:** using $\cos 30^\circ$ gives C.
+  - id: phy-induction-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A coil of 150 turns and cross-sectional area $4.0\ \text{cm}^2$ is placed with its plane perpendicular to a uniform magnetic field. The magnetic flux density increases uniformly from $0.20\ \text{T}$ to $0.80\ \text{T}$ in $0.12\ \text{s}$. The coil is connected to a resistor so that the total resistance of the circuit is $6.0\ \Omega$.
+
+      **(a)** Calculate the magnitude of the induced emf. [3]
+
+      **(b)** Calculate the induced current. [1]
+
+      **(c)** State how the induced current in the coil affects the magnetic field inside the coil. [1]
+    answer: |
+      **(a)** $0.30\ \text{V}$
+
+      **(b)** $0.050\ \text{A}$
+
+      **(c)** It produces a field opposite to the applied field (opposing the increase).
+    explanation: |
+      **(a)** $A = 4.0\ \text{cm}^2 = 4.0\times10^{-4}\ \text{m}^2$.
+
+      Change in flux per turn: $\Delta\Phi = \Delta B \times A = 0.60 \times 4.0\times10^{-4} = 2.4\times10^{-4}\ \text{Wb}$
+
+      $$|\varepsilon| = N\frac{\Delta\Phi}{\Delta t} = 150 \times \frac{2.4\times10^{-4}}{0.12} = 0.30\ \text{V}$$
+
+      **(b)** $I = \dfrac{\varepsilon}{R} = \dfrac{0.30}{6.0} = 0.050\ \text{A}$
+
+      **(c)** By Lenz's law the induced current opposes the change that causes it. The flux is increasing, so the current creates a magnetic field inside the coil in the opposite direction to the applied field.
+
+      **Common mistake:** converting $\text{cm}^2$ to $\text{m}^2$ by multiplying by $10^{-2}$ instead of $10^{-4}$.
+  - id: phy-induction-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A strong magnet is dropped down a long vertical copper tube and takes much longer to fall than an identical magnet dropped down a plastic tube of the same size. What is the reason?
+
+      **A.** Copper is attracted to the magnet.
+
+      **B.** Air resistance is greater inside a metal tube.
+
+      **C.** Induced currents in the copper produce magnetic fields that oppose the motion of the magnet.
+
+      **D.** The magnet induces a permanent magnetism in the copper that repels it.
+    answer: |
+      C
+    explanation: |
+      As the magnet falls, the flux through each section of the tube changes, inducing eddy currents in the conducting copper. By Lenz's law these currents create magnetic fields that oppose the relative motion, giving an upward magnetic drag force. The magnet soon reaches a low terminal speed.
+
+      Copper is not ferromagnetic (A and D are wrong) and plastic is an insulator, so no currents are induced there.
+  - id: phy-induction-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      An aircraft with a wingspan of $35\ \text{m}$ flies horizontally at $250\ \text{m s}^{-1}$. The vertical component of the Earth's magnetic field is $4.0\times10^{-5}\ \text{T}$.
+
+      **(a)** Calculate the emf induced between the wingtips. [2]
+
+      **(b)** A passenger suggests connecting a voltmeter between the wingtips using a wire running through the cabin. Explain why the voltmeter would read zero. [2]
+    answer: |
+      **(a)** $0.35\ \text{V}$
+
+      **(b)** The connecting wires move through the same field with the plane, so an equal emf is induced in them that cancels the wing's emf around the loop.
+    explanation: |
+      **(a)** Only the vertical component of the field is cut by the horizontal wing moving horizontally:
+
+      $$\varepsilon = BvL = 4.0\times10^{-5} \times 250 \times 35 = 0.35\ \text{V}$$
+
+      **(b)** The voltmeter and its leads are also conductors moving at $250\ \text{m s}^{-1}$ through the same field, spanning the same width. They have the same emf induced in them in the same sense. Around the complete loop (wing + leads) the two emfs cancel; equivalently, the flux through the closed circuit does not change, so the net emf is zero.
+
+      **Common mistake:** using the total magnitude of the Earth's field rather than the component perpendicular to both the velocity and the wing.
+  - id: phy-induction-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A metal rod of length $0.40\ \text{m}$ rests across two horizontal, frictionless parallel rails that are joined at one end by a resistor of resistance $2.0\ \Omega$. A uniform magnetic field of $0.80\ \text{T}$ acts vertically downwards through the whole arrangement. The resistance of the rod and rails is negligible.
+
+      A constant horizontal force of $0.32\ \text{N}$, parallel to the rails, is applied to the rod, which starts from rest.
+
+      **(a)** Explain why the rod reaches a constant (terminal) speed. [3]
+
+      **(b)** Show that the terminal speed is about $6\ \text{m s}^{-1}$. [3]
+
+      **(c)** Calculate the current in the resistor at terminal speed. [1]
+
+      **(d)** Show that, at terminal speed, the rate at which work is done by the applied force equals the rate of thermal energy dissipation in the resistor. [2]
+    answer: |
+      **(a)** As speed rises, emf and current rise, so the opposing magnetic force $BIL$ rises until it equals $0.32\ \text{N}$; then the resultant force is zero.
+
+      **(b)** $v = 6.25\ \text{m s}^{-1}$
+
+      **(c)** $1.0\ \text{A}$
+
+      **(d)** $Fv = 2.0\ \text{W} = I^2R$
+    explanation: |
+      **(a)** As the rod moves it cuts magnetic flux, so an emf $\varepsilon = BvL$ is induced and a current $I = BvL/R$ flows. The current-carrying rod in the field experiences a force $F_B = BIL$, which by Lenz's law opposes the motion. As $v$ increases, $I$ and $F_B$ increase. When $F_B$ equals the applied force the resultant force is zero, so the acceleration is zero and the speed stays constant.
+
+      **(b)** At terminal speed $BIL = F$, with $I = \dfrac{BvL}{R}$:
+
+      $$\frac{B^2L^2v}{R} = F \quad\Rightarrow\quad v = \frac{FR}{B^2L^2} = \frac{0.32 \times 2.0}{0.80^2 \times 0.40^2} = \frac{0.64}{0.1024} = 6.25\ \text{m s}^{-1}$$
+
+      **(c)** $I = \dfrac{F}{BL} = \dfrac{0.32}{0.80 \times 0.40} = 1.0\ \text{A}$
+
+      (Check: $\varepsilon = BvL = 0.80 \times 6.25 \times 0.40 = 2.0\ \text{V}$, $I = 2.0/2.0 = 1.0\ \text{A}$.)
+
+      **(d)** Mechanical power: $P = Fv = 0.32 \times 6.25 = 2.0\ \text{W}$
+
+      Electrical power: $P = I^2R = 1.0^2 \times 2.0 = 2.0\ \text{W}$
+
+      They are equal: all the work done by the applied force is transferred to thermal energy in the resistor, as required by energy conservation (the kinetic energy is no longer changing).
+  - id: phy-induction-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The magnetic flux linkage $N\Phi$ through a coil varies with time $t$ as follows:
+
+      | Time interval | Flux linkage |
+      |---|---|
+      | $0$ to $0.10\ \text{s}$ | increases uniformly from $0$ to $0.030\ \text{Wb}$ |
+      | $0.10$ to $0.25\ \text{s}$ | constant at $0.030\ \text{Wb}$ |
+      | $0.25$ to $0.30\ \text{s}$ | decreases uniformly from $0.030\ \text{Wb}$ to $0$ |
+
+      The coil is connected to a resistor; the total resistance of the circuit is $5.0\ \Omega$.
+
+      **(a)** Determine the induced emf in each of the three intervals. [3]
+
+      **(b)** Sketch a graph of the induced emf against time from $t = 0$ to $t = 0.30\ \text{s}$. [2]
+
+      **(c)** Calculate the charge that flows through the resistor between $t = 0$ and $t = 0.10\ \text{s}$, and comment on the charge that flows between $t = 0.25\ \text{s}$ and $t = 0.30\ \text{s}$. [2]
+    answer: |
+      **(a)** $-0.30\ \text{V}$; $0$; $+0.60\ \text{V}$ (magnitudes $0.30\ \text{V}$, $0$, $0.60\ \text{V}$)
+
+      **(b)** Rectangular blocks: $-0.30\ \text{V}$ for $0$–$0.10\ \text{s}$, zero for $0.10$–$0.25\ \text{s}$, $+0.60\ \text{V}$ for $0.25$–$0.30\ \text{s}$.
+
+      **(c)** $6.0\times10^{-3}\ \text{C}$; the same charge, $6.0\times10^{-3}\ \text{C}$, flows in the opposite direction.
+    explanation: |
+      **(a)** $\varepsilon = -\dfrac{\Delta(N\Phi)}{\Delta t}$ (the gradient of the flux-linkage graph, with a minus sign):
+
+      - $0$–$0.10\ \text{s}$: $\varepsilon = -\dfrac{0.030}{0.10} = -0.30\ \text{V}$
+      - $0.10$–$0.25\ \text{s}$: flux linkage constant, so $\varepsilon = 0$
+      - $0.25$–$0.30\ \text{s}$: $\varepsilon = -\dfrac{-0.030}{0.05} = +0.60\ \text{V}$
+
+      **(b)** Two flat blocks of opposite sign separated by zero. The second block is twice as tall and half as wide as the first; the two blocks have equal areas ($0.030\ \text{V s}$ each).
+
+      **(c)** $I = \dfrac{0.30}{5.0} = 0.060\ \text{A}$, so $Q = It = 0.060 \times 0.10 = 6.0\times10^{-3}\ \text{C}$.
+
+      In general $Q = \dfrac{\Delta(N\Phi)}{R}$, independent of how quickly the flux changes. In the last interval the change in flux linkage has the same size, so the same charge $6.0\times10^{-3}\ \text{C}$ flows, but in the opposite direction (current $0.12\ \text{A}$ for $0.05\ \text{s}$).
+
+      **Common mistake:** drawing the second block with the same height as the first; a faster change gives a larger emf.
+  - id: phy-induction-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A simple generator consists of a flat rectangular coil of 80 turns, each of area $3.0\times10^{-3}\ \text{m}^2$, rotating at a constant 25 revolutions per second in a uniform magnetic field of $0.25\ \text{T}$. The axis of rotation is perpendicular to the field. The emf is given by $\varepsilon = NBA\omega\sin(\omega t)$.
+
+      **(a)** Calculate the maximum flux linkage through the coil. [1]
+
+      **(b)** Calculate the peak emf. [2]
+
+      **(c)** State the orientation of the coil relative to the field when the emf is maximum, and explain why. [2]
+
+      **(d)** The rotation rate is increased to 50 revolutions per second. Describe how the graph of emf against time changes. [2]
+    answer: |
+      **(a)** $0.060\ \text{Wb}$
+
+      **(b)** $9.4\ \text{V}$
+
+      **(c)** Plane of the coil parallel to the field (flux zero), because the flux linkage is changing at its fastest rate there.
+
+      **(d)** Peak emf doubles to $19\ \text{V}$ and the period halves (frequency doubles from $25\ \text{Hz}$ to $50\ \text{Hz}$).
+    explanation: |
+      **(a)** Maximum flux linkage occurs when the plane of the coil is perpendicular to the field:
+
+      $$N\Phi_\text{max} = NBA = 80 \times 0.25 \times 3.0\times10^{-3} = 0.060\ \text{Wb}$$
+
+      **(b)** $\omega = 2\pi f = 2\pi \times 25 = 157\ \text{rad s}^{-1}$
+
+      $$\varepsilon_0 = NBA\omega = 0.060 \times 157 = 9.4\ \text{V}$$
+
+      **(c)** The emf equals the rate of change of flux linkage. When the plane of the coil is parallel to the field the flux linkage is zero but changing most rapidly (the sides of the coil cut field lines at right angles), so the emf is maximum.
+
+      **(d)** Doubling the rotation rate doubles $\omega$:
+
+      - the frequency of the alternating emf doubles to $50\ \text{Hz}$ (period halves from $0.040\ \text{s}$ to $0.020\ \text{s}$);
+      - the peak emf doubles to about $19\ \text{V}$, because the same flux change happens in half the time.
+
+      **Common mistake:** stating that only the frequency changes.

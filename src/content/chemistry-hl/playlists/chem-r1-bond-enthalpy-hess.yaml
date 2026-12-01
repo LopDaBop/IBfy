@@ -1,0 +1,229 @@
+id: chem-r1-bond-enthalpy-hess
+title: Bond Enthalpies and Hess's Law
+topic: chem-r1
+order: 2
+syllabus: "R1.2"
+level: SL
+description: >-
+  Breaking bonds costs energy, making bonds pays it back. Learn to estimate delta H from
+  bond enthalpies and to route any reaction through a Hess's law cycle.
+tracks:
+  - id: chem-r1-bond-enthalpy-hess-01
+    title: "Breaking Costs, Making Pays: Bond Enthalpies"
+    description: "Why bond breaking is always endothermic and how to estimate delta H from a table of bonds."
+    style: podcast
+  - id: chem-r1-bond-enthalpy-hess-02
+    title: "Why Bond Enthalpy Answers Are Only Estimates"
+    description: "Average values, gaseous states and why your answer never quite matches the experiment."
+    style: podcast
+  - id: chem-r1-bond-enthalpy-hess-03
+    title: "Hess's Law: Every Route Up the Mountain"
+    description: "Enthalpy is a state function, so the path you take does not change the total."
+    style: podcast
+  - id: chem-r1-bond-enthalpy-hess-04
+    title: "Juggling Equations: Hess's Law Worked Examples"
+    description: "Reverse, multiply, add, cancel: manipulating thermochemical equations with confidence."
+    style: podcast
+  - id: chem-r1-bond-enthalpy-hess-05
+    title: "Exam Clinic: Signs, States and Data Booklet Traps"
+    description: "The small slips that cost marks in energy-cycle questions, and how to avoid them."
+    style: podcast
+questions:
+  - id: chem-r1-bond-enthalpy-hess-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which process is exothermic?
+
+      **A.** $\ce{Cl2(g) -> 2Cl(g)}$
+
+      **B.** $\ce{H2O(l) -> H2O(g)}$
+
+      **C.** $\ce{2H(g) -> H2(g)}$
+
+      **D.** $\ce{Na(s) -> Na(g)}$
+    answer: |
+      **C**
+    explanation: |
+      Forming a bond releases energy, so joining two hydrogen atoms into $\ce{H2}$ is exothermic.
+
+      A breaks a bond (endothermic), B overcomes intermolecular forces (endothermic) and D breaks metallic bonding (endothermic).
+  - id: chem-r1-bond-enthalpy-hess-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      For the reactions $\ce{A -> B}$, $\Delta H = +50\ \text{kJ}$ and $\ce{B -> C}$, $\Delta H = -120\ \text{kJ}$.
+
+      What is $\Delta H$ for $\ce{C -> A}$?
+
+      **A.** $-170\ \text{kJ}$
+
+      **B.** $-70\ \text{kJ}$
+
+      **C.** $+70\ \text{kJ}$
+
+      **D.** $+170\ \text{kJ}$
+    answer: |
+      **C**
+    explanation: |
+      By Hess's law, $\ce{A -> C}$ has $\Delta H = +50 + (-120) = -70\ \text{kJ}$.
+
+      $\ce{C -> A}$ is the reverse, so the sign changes: $+70\ \text{kJ}$.
+  - id: chem-r1-bond-enthalpy-hess-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Use the bond enthalpies below to estimate the enthalpy change for the combustion of methane:
+
+      $$\ce{CH4(g) + 2O2(g) -> CO2(g) + 2H2O(g)}$$
+
+      | Bond | C–H | O=O | C=O | O–H |
+      |---|---|---|---|---|
+      | Bond enthalpy / $\text{kJ mol}^{-1}$ | 414 | 498 | 804 | 463 |
+
+      **(b)** The experimental value of $\Delta H_c^{\ominus}$ for methane is $-891\ \text{kJ mol}^{-1}$. Suggest **two** reasons why it differs from your answer.
+    answer: |
+      **(a)** $-808\ \text{kJ mol}^{-1}$
+
+      **(b)** Bond enthalpies are average values from many compounds; in the standard combustion water is formed as a liquid, and condensing steam releases extra energy.
+    explanation: |
+      **(a)** Bonds broken (endothermic):
+
+      $$4(\text{C–H}) + 2(\text{O=O}) = 4(414) + 2(498) = 2652\ \text{kJ}$$
+
+      Bonds formed (exothermic):
+
+      $$2(\text{C=O}) + 4(\text{O–H}) = 2(804) + 4(463) = 3460\ \text{kJ}$$
+
+      $$\Delta H = \sum(\text{broken}) - \sum(\text{formed}) = 2652 - 3460 = -808\ \text{kJ mol}^{-1}$$
+
+      **(b)** The experimental value is more exothermic because the standard state of water at 298 K is liquid: $\ce{H2O(g) -> H2O(l)}$ releases energy. Also, the O–H and C–H values in the table are averaged over many molecules, not specific to $\ce{CH4}$ and $\ce{H2O}$.
+
+      **Common mistake:** calculating "formed minus broken", which gives $+808$.
+  - id: chem-r1-bond-enthalpy-hess-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      Ethene reacts with hydrogen to form ethane:
+
+      $$\ce{C2H4(g) + H2(g) -> C2H6(g)}$$
+
+      Using bond enthalpies (C=C 614, H–H 436, C–C 346, C–H 414, all in $\text{kJ mol}^{-1}$), calculate the enthalpy change for this reaction.
+    answer: |
+      $-124\ \text{kJ mol}^{-1}$
+    explanation: |
+      Ethene has four C–H bonds and ethane has six. The four that appear on both sides cancel, so we only count the bonds that actually change.
+
+      Broken: $\text{C=C} + \text{H–H} = 614 + 436 = 1050\ \text{kJ}$
+
+      Formed: $\text{C–C} + 2(\text{C–H}) = 346 + 2(414) = 1174\ \text{kJ}$
+
+      $$\Delta H = 1050 - 1174 = -124\ \text{kJ mol}^{-1}$$
+
+      **Common mistake:** forgetting that two new C–H bonds are formed (the two H atoms from $\ce{H2}$ each bond to a carbon).
+  - id: chem-r1-bond-enthalpy-hess-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      Carbon monoxide cannot be made pure by burning carbon, so its enthalpy change of formation is found indirectly.
+
+      $$\ce{C(s) + O2(g) -> CO2(g)} \qquad \Delta H_1 = -394\ \text{kJ mol}^{-1}$$
+      $$\ce{CO(g) + 1/2 O2(g) -> CO2(g)} \qquad \Delta H_2 = -283\ \text{kJ mol}^{-1}$$
+
+      Determine $\Delta H$ for $\ce{C(s) + 1/2 O2(g) -> CO(g)}$ and explain why it cannot be measured directly.
+    answer: |
+      $\Delta H = -111\ \text{kJ mol}^{-1}$; some $\ce{CO2}$ always forms (and some carbon is left unburned), so the reaction cannot be made to give only CO.
+    explanation: |
+      Route: carbon goes to $\ce{CO2}$ directly (equation 1), or via CO (target, then equation 2). Both routes have the same total:
+
+      $$\Delta H_1 = \Delta H_{\text{target}} + \Delta H_2$$
+
+      $$\Delta H_{\text{target}} = -394 - (-283) = -111\ \text{kJ mol}^{-1}$$
+
+      Equivalently: equation 1 + (reverse of equation 2).
+
+      **Common mistake:** adding the two values to get $-677$ — equation 2 must be reversed, which changes its sign.
+  - id: chem-r1-bond-enthalpy-hess-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      Hydrazine, $\ce{N2H4}$, and hydrogen peroxide have been used together as a rocket propellant.
+
+      $$\ce{N2H4(l) + O2(g) -> N2(g) + 2H2O(l)} \qquad \Delta H = -622\ \text{kJ mol}^{-1}$$
+      $$\ce{H2(g) + 1/2 O2(g) -> H2O(l)} \qquad \Delta H = -286\ \text{kJ mol}^{-1}$$
+      $$\ce{H2(g) + O2(g) -> H2O2(l)} \qquad \Delta H = -188\ \text{kJ mol}^{-1}$$
+
+      **(a)** Determine $\Delta H$ for: $\ce{N2H4(l) + 2H2O2(l) -> N2(g) + 4H2O(l)}$
+
+      **(b)** Hydrazine has the structure $\ce{H2N-NH2}$. Use the bond enthalpies N–N 158, N–H 391, O=O 498, N≡N 945 and O–H 463 $\text{kJ mol}^{-1}$ to estimate $\Delta H$ for $\ce{N2H4(g) + O2(g) -> N2(g) + 2H2O(g)}$.
+
+      **(c)** Explain why the value in (b) is less exothermic than $-622\ \text{kJ mol}^{-1}$.
+    answer: |
+      **(a)** $-818\ \text{kJ mol}^{-1}$
+
+      **(b)** $-577\ \text{kJ mol}^{-1}$
+
+      **(c)** In (b) water is a gas (no energy released by condensation) and the bond enthalpies are averages; also $\ce{N2H4}$ is gaseous in (b) but liquid in the data, which changes the energy needed.
+    explanation: |
+      **(a)** Target $=$ eq. 1 $+\ 2 \times$ eq. 2 $-\ 2 \times$ eq. 3
+
+      Check the species: eq. 1 gives $\ce{N2H4 + O2 -> N2 + 2H2O}$; $2\times$ eq. 2 gives $\ce{2H2 + O2 -> 2H2O}$; reversing $2\times$ eq. 3 gives $\ce{2H2O2 -> 2H2 + 2O2}$. Adding, $\ce{2H2}$ and $\ce{2O2}$ cancel, leaving the target.
+
+      $$\Delta H = -622 + 2(-286) - 2(-188) = -622 - 572 + 376 = -818\ \text{kJ mol}^{-1}$$
+
+      **(b)** Broken: $\text{N–N} + 4(\text{N–H}) + \text{O=O} = 158 + 1564 + 498 = 2220\ \text{kJ}$
+
+      Formed: $\text{N≡N} + 4(\text{O–H}) = 945 + 1852 = 2797\ \text{kJ}$
+
+      $$\Delta H = 2220 - 2797 = -577\ \text{kJ mol}^{-1}$$
+
+      **(c)** Bond enthalpies only apply to gases. Converting $2\ce{H2O(g)}$ to liquid releases a significant amount of extra energy, so the liquid-water value is more negative. The use of average bond enthalpies adds further uncertainty.
+
+      **Common mistake:** in (a), multiplying the equations but forgetting to multiply the $\Delta H$ values.
+  - id: chem-r1-bond-enthalpy-hess-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Ethene reacts with bromine in the gas phase:
+
+      $$\ce{C2H4(g) + Br2(g) -> C2H4Br2(g)} \qquad \Delta H = -109\ \text{kJ mol}^{-1}$$
+
+      Bond enthalpies / $\text{kJ mol}^{-1}$: C=C 614, C–C 346, Br–Br 193, Cl–Cl 242, C–Cl 324.
+
+      **(a)** Determine the C–Br bond enthalpy.
+
+      **(b)** Estimate $\Delta H$ for the corresponding reaction with chlorine, $\ce{C2H4(g) + Cl2(g) -> C2H4Cl2(g)}$.
+
+      **(c)** Compare the two values and explain the difference in terms of bonds.
+    answer: |
+      **(a)** $285\ \text{kJ mol}^{-1}$
+
+      **(b)** $-138\ \text{kJ mol}^{-1}$
+
+      **(c)** Chlorination is more exothermic: although Cl–Cl (242) costs more to break than Br–Br (193), the two C–Cl bonds formed (2 × 324) release much more energy than two C–Br bonds (2 × 285).
+    explanation: |
+      **(a)** Only the C=C and Br–Br bonds break; C–C and two C–Br bonds form (C–H bonds are unchanged).
+
+      $$-109 = (614 + 193) - (346 + 2x)$$
+
+      $$2x = 807 + 109 - 346 = 570 \Rightarrow x = 285\ \text{kJ mol}^{-1}$$
+
+      **(b)** $$\Delta H = (614 + 242) - (346 + 2 \times 324) = 856 - 994 = -138\ \text{kJ mol}^{-1}$$
+
+      **(c)** Net extra energy from chlorine: bonds broken cost $49\ \text{kJ}$ more, but bonds formed release $2(324 - 285) = 78\ \text{kJ}$ more, so overall about $29\ \text{kJ}$ more is released.
+
+      C–Cl is stronger than C–Br because Cl is a smaller atom, so the bonding pair is closer to both nuclei.

@@ -1,0 +1,207 @@
+id: chem-r1-entropy-gibbs
+title: Entropy and Gibbs Energy
+topic: chem-r1
+order: 6
+syllabus: "R1.4 (AHL)"
+level: AHL
+description: >-
+  Why do some endothermic reactions happen by themselves? Meet entropy, the spreading-out of
+  energy, and Gibbs energy, the referee that decides whether a reaction is spontaneous.
+tracks:
+  - id: chem-r1-entropy-gibbs-01
+    title: "Why Things Spread Out: The Idea of Entropy"
+    description: "Entropy as the number of ways to arrange particles and energy, and how to predict the sign of delta S."
+    style: podcast
+  - id: chem-r1-entropy-gibbs-02
+    title: "Calculating Delta S From Standard Entropies"
+    description: "Products minus reactants, the joule-versus-kilojoule trap and why elements are not zero here."
+    style: podcast
+  - id: chem-r1-entropy-gibbs-03
+    title: "Gibbs Energy: The Referee Between Enthalpy and Entropy"
+    description: "Delta G equals delta H minus T delta S, and what a negative delta G really means."
+    style: podcast
+  - id: chem-r1-entropy-gibbs-04
+    title: "When Temperature Flips the Verdict"
+    description: "The four sign combinations and finding the temperature where a reaction becomes spontaneous."
+    style: podcast
+  - id: chem-r1-entropy-gibbs-05
+    title: "Delta G on the Road to Equilibrium"
+    description: "Why delta G shrinks to zero as a reaction approaches equilibrium."
+    style: podcast
+questions:
+  - id: chem-r1-entropy-gibbs-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which change has the largest increase in entropy?
+
+      **A.** $\ce{H2O(l) -> H2O(s)}$
+
+      **B.** $\ce{2H2(g) + O2(g) -> 2H2O(g)}$
+
+      **C.** $\ce{CaCO3(s) -> CaO(s) + CO2(g)}$
+
+      **D.** $\ce{N2(g) + 3H2(g) -> 2NH3(g)}$
+    answer: |
+      **C**
+    explanation: |
+      Entropy increases most when the number of moles of **gas** increases. C goes from 0 to 1 mol of gas. B and D reduce the number of gas molecules ($\Delta S < 0$) and A turns a liquid into a more ordered solid ($\Delta S < 0$).
+  - id: chem-r1-entropy-gibbs-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A reaction has $\Delta H < 0$ and $\Delta S > 0$. Under which conditions is it spontaneous?
+
+      **A.** At all temperatures
+
+      **B.** Only at high temperatures
+
+      **C.** Only at low temperatures
+
+      **D.** At no temperature
+    answer: |
+      **A**
+    explanation: |
+      $\Delta G = \Delta H - T\Delta S$. With $\Delta H$ negative and $-T\Delta S$ also negative (since $\Delta S > 0$ and $T > 0$), $\Delta G$ is negative at every temperature.
+  - id: chem-r1-entropy-gibbs-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      Calculate the standard entropy change for the Haber process:
+
+      $$\ce{N2(g) + 3H2(g) -> 2NH3(g)}$$
+
+      | Substance | $\ce{N2(g)}$ | $\ce{H2(g)}$ | $\ce{NH3(g)}$ |
+      |---|---|---|---|
+      | $S^{\ominus}$ / $\text{J K}^{-1}\ \text{mol}^{-1}$ | 191.6 | 130.7 | 192.8 |
+
+      Explain whether the sign of your answer is expected.
+    answer: |
+      $\Delta S^{\ominus} = -198.1\ \text{J K}^{-1}\ \text{mol}^{-1}$; expected, because 4 mol of gas become 2 mol of gas.
+    explanation: |
+      $$\Delta S^{\ominus} = \sum S^{\ominus}(\text{products}) - \sum S^{\ominus}(\text{reactants})$$
+
+      $$= 2(192.8) - [191.6 + 3(130.7)] = 385.6 - 583.7 = -198.1\ \text{J K}^{-1}\ \text{mol}^{-1}$$
+
+      Fewer gas particles means fewer ways of arranging the particles and their energy, so entropy decreases.
+
+      **Common mistake:** treating elements as zero. Unlike $\Delta H_f$, standard entropies of elements are **not** zero.
+  - id: chem-r1-entropy-gibbs-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      For the Haber process, $\Delta H^{\ominus} = -92.2\ \text{kJ mol}^{-1}$ and $\Delta S^{\ominus} = -198.1\ \text{J K}^{-1}\ \text{mol}^{-1}$.
+
+      **(a)** Calculate $\Delta G^{\ominus}$ at 298 K.
+
+      **(b)** Calculate the temperature above which the reaction is no longer spontaneous. State one assumption.
+    answer: |
+      **(a)** $-33.2\ \text{kJ mol}^{-1}$
+
+      **(b)** $465\ \text{K}$; assumes $\Delta H$ and $\Delta S$ do not change with temperature.
+    explanation: |
+      **(a)** Convert $\Delta S$ to kJ: $-0.1981\ \text{kJ K}^{-1}\ \text{mol}^{-1}$
+
+      $$\Delta G^{\ominus} = -92.2 - 298(-0.1981) = -92.2 + 59.0 = -33.2\ \text{kJ mol}^{-1}$$
+
+      **(b)** At the switch-over point $\Delta G = 0$, so $T = \dfrac{\Delta H}{\Delta S}$:
+
+      $$T = \frac{-92.2}{-0.1981} = 465\ \text{K}$$
+
+      Above 465 K the $-T\Delta S$ term (positive) outweighs $\Delta H$.
+
+      **Common mistake:** mixing kJ and J: $-92.2 - 298(-198.1)$ gives a nonsense value of about $+59\,000$.
+  - id: chem-r1-entropy-gibbs-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      For $\ce{CaCO3(s) -> CaO(s) + CO2(g)}$, $\Delta H^{\ominus} = +178\ \text{kJ mol}^{-1}$.
+
+      $S^{\ominus}$ / $\text{J K}^{-1}\ \text{mol}^{-1}$: $\ce{CaCO3(s)}$ 92.9; $\ce{CaO(s)}$ 39.8; $\ce{CO2(g)}$ 213.8.
+
+      Calculate the minimum temperature, in K, at which the decomposition becomes spontaneous.
+    answer: |
+      $1.11 \times 10^{3}\ \text{K}$ (about 1108 K)
+    explanation: |
+      $$\Delta S^{\ominus} = (39.8 + 213.8) - 92.9 = +160.7\ \text{J K}^{-1}\ \text{mol}^{-1} = +0.1607\ \text{kJ K}^{-1}\ \text{mol}^{-1}$$
+
+      Spontaneous when $\Delta G < 0$, i.e. $T > \dfrac{\Delta H}{\Delta S}$:
+
+      $$T = \frac{178}{0.1607} = 1108\ \text{K}$$
+
+      This is why lime kilns operate at around 900 °C or higher.
+  - id: chem-r1-entropy-gibbs-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      For the vaporisation of ethanol, $\ce{C2H5OH(l) -> C2H5OH(g)}$: $\Delta H = +38.6\ \text{kJ mol}^{-1}$, $\Delta S = +109.7\ \text{J K}^{-1}\ \text{mol}^{-1}$.
+
+      **(a)** Explain the sign of $\Delta S$.
+
+      **(b)** Calculate the temperature at which $\Delta G = 0$ and state what this temperature represents.
+
+      **(c)** Deduce the sign of $\Delta G$ at 373 K and describe what happens to liquid ethanol at this temperature (at 100 kPa).
+
+      **(d)** Explain, with reference to $\Delta G$, why a sealed flask of liquid ethanol at 298 K eventually contains a constant amount of vapour.
+    answer: |
+      **(a)** Positive: gas particles are far more disordered/have many more possible arrangements and energy distributions than the liquid.
+
+      **(b)** $352\ \text{K}$; the boiling point (liquid and vapour in equilibrium at 100 kPa).
+
+      **(c)** $\Delta G < 0$ ($-2.3\ \text{kJ mol}^{-1}$); ethanol boils/vaporises spontaneously.
+
+      **(d)** As vapour builds up, $\Delta G$ for further evaporation becomes less negative until it reaches zero at equilibrium; then the rates of evaporation and condensation are equal.
+    explanation: |
+      **(b)** $$T = \frac{\Delta H}{\Delta S} = \frac{38.6}{0.1097} = 351.9\ \text{K} \approx 352\ \text{K}$$
+
+      (The measured boiling point is 351 K, i.e. 78 °C.)
+
+      **(c)** $$\Delta G = 38.6 - 373(0.1097) = 38.6 - 40.9 = -2.3\ \text{kJ mol}^{-1}$$
+
+      **(d)** $\Delta G^{\ominus}$ refers to standard conditions (pure substances, 100 kPa). The actual $\Delta G$ depends on the composition. At 298 K evaporation starts while the vapour pressure is low ($\Delta G < 0$); as the partial pressure of vapour rises, $\Delta G$ climbs towards zero, and at $\Delta G = 0$ the system is at equilibrium.
+  - id: chem-r1-entropy-gibbs-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Methanol is made industrially from synthesis gas: $\ce{CO(g) + 2H2(g) -> CH3OH(g)}$
+
+      | Substance | $\ce{CO(g)}$ | $\ce{H2(g)}$ | $\ce{CH3OH(g)}$ |
+      |---|---|---|---|
+      | $\Delta H_f^{\ominus}$ / $\text{kJ mol}^{-1}$ | $-110.5$ | 0 | $-201.0$ |
+      | $S^{\ominus}$ / $\text{J K}^{-1}\ \text{mol}^{-1}$ | 197.7 | 130.7 | 239.9 |
+
+      **(a)** Calculate $\Delta H^{\ominus}$ and $\Delta S^{\ominus}$.
+
+      **(b)** Calculate $\Delta G$ at 298 K and at 523 K (250 °C).
+
+      **(c)** The industrial process runs at 523 K and about 5–10 MPa with a catalyst. Using your answers, explain why such a high pressure is needed and why a temperature of 523 K is still chosen.
+    answer: |
+      **(a)** $\Delta H^{\ominus} = -90.5\ \text{kJ mol}^{-1}$; $\Delta S^{\ominus} = -219.2\ \text{J K}^{-1}\ \text{mol}^{-1}$
+
+      **(b)** 298 K: $-25.2\ \text{kJ mol}^{-1}$; 523 K: $+24.1\ \text{kJ mol}^{-1}$
+
+      **(c)** At 523 K, $\Delta G^{\ominus}$ is positive, so at standard pressure little methanol forms; high pressure favours the side with fewer gas molecules and pushes the conversion forward. 523 K is used because the rate at lower temperature is too slow, even with a catalyst.
+    explanation: |
+      **(a)** $$\Delta H^{\ominus} = -201.0 - (-110.5) = -90.5\ \text{kJ mol}^{-1}$$
+      $$\Delta S^{\ominus} = 239.9 - [197.7 + 2(130.7)] = -219.2\ \text{J K}^{-1}\ \text{mol}^{-1}$$
+
+      **(b)** $$\Delta G_{298} = -90.5 - 298(-0.2192) = -90.5 + 65.3 = -25.2\ \text{kJ mol}^{-1}$$
+      $$\Delta G_{523} = -90.5 - 523(-0.2192) = -90.5 + 114.6 = +24.1\ \text{kJ mol}^{-1}$$
+
+      **(c)** The reaction becomes non-spontaneous under standard conditions above $T = 90.5/0.2192 = 413\ \text{K}$. Three moles of gas become one, so very high pressure shifts the equilibrium towards methanol (Le Chatelier), compensating for the unfavourable temperature. The temperature is a compromise: low $T$ gives a better equilibrium yield but an unacceptably slow rate.
+
+      **Common mistake:** concluding "positive $\Delta G$ means no methanol forms at all". Positive $\Delta G^{\ominus}$ means $K < 1$, not $K = 0$.

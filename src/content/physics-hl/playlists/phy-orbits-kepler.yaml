@@ -1,0 +1,206 @@
+id: phy-orbits-kepler
+title: "Orbits and Kepler's Laws"
+topic: phy-d
+order: 2
+syllabus: "D.1"
+level: SL
+description: >-
+  Why the Moon never falls down. Kepler's three laws, gravity as a centripetal force,
+  T² ∝ r³, weighing planets from their moons and parking satellites in geostationary orbit.
+tracks:
+  - id: phy-orbits-kepler-01
+    title: "Kepler's Three Laws: The Rules of the Sky"
+    description: "Ellipses, equal areas in equal times, and the period–radius relationship."
+    style: podcast
+  - id: phy-orbits-kepler-02
+    title: "Circular Orbits: Gravity as the Centripetal Force"
+    description: "Newton's cannonball, free fall around a planet and orbital speed."
+    style: podcast
+  - id: phy-orbits-kepler-03
+    title: "T² ∝ r³: Weighing Planets and Stars"
+    description: "Deriving Kepler's third law and using moons to measure a planet's mass."
+    style: podcast
+  - id: phy-orbits-kepler-04
+    title: Geostationary Satellites and Other Orbits
+    description: "Why communication satellites sit 36 000 km up, and polar versus low Earth orbits."
+    style: podcast
+  - id: phy-orbits-kepler-05
+    title: Orbits Exam Workshop
+    description: "Derivations examiners expect, log graphs and the weightlessness question."
+    style: podcast
+questions:
+  - id: phy-orbits-kepler-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A planet moves in an elliptical orbit around the Sun. According to Kepler's second law, where is the planet moving fastest?
+
+      **A.** At the point closest to the Sun
+
+      **B.** At the point furthest from the Sun
+
+      **C.** At the ends of the minor axis
+
+      **D.** It moves at the same speed everywhere
+    answer: |
+      A
+    explanation: |
+      Kepler's second law: the line joining the planet to the Sun sweeps out equal areas in equal times. Close to the Sun the line is short, so the planet must travel a longer arc in a given time to sweep the same area, so it moves fastest at perihelion (closest approach).
+  - id: phy-orbits-kepler-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two satellites P and Q orbit the Earth in the same circular orbit. The mass of P is twice the mass of Q. What is the ratio $\dfrac{\text{speed of P}}{\text{speed of Q}}$?
+
+      **A.** $\dfrac{1}{2}$
+
+      **B.** $\dfrac{1}{\sqrt{2}}$
+
+      **C.** $1$
+
+      **D.** $2$
+    answer: |
+      C
+    explanation: |
+      Equating gravitational and centripetal force: $\dfrac{GMm}{r^2} = \dfrac{mv^2}{r}$. The satellite's mass $m$ cancels, giving $v = \sqrt{\dfrac{GM}{r}}$, which depends only on the Earth's mass and the orbit radius. Same orbit, same speed.
+  - id: phy-orbits-kepler-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      The International Space Station orbits $420\ \text{km}$ above the Earth's surface. The Earth has mass $5.97\times10^{24}\ \text{kg}$ and radius $6.37\times10^{6}\ \text{m}$.
+
+      **(a)** Show that the orbital speed of the station is about $7.7\ \text{km s}^{-1}$. [3]
+
+      **(b)** Calculate the orbital period in minutes. [2]
+    answer: |
+      **(a)** $v = 7.66\times10^{3}\ \text{m s}^{-1}$
+
+      **(b)** $93$ minutes
+    explanation: |
+      **(a)** $r = 6.37\times10^{6} + 0.42\times10^{6} = 6.79\times10^{6}\ \text{m}$
+
+      Gravity provides the centripetal force: $\dfrac{GMm}{r^2} = \dfrac{mv^2}{r}$, so
+
+      $$v = \sqrt{\frac{GM}{r}} = \sqrt{\frac{6.67\times10^{-11}\times5.97\times10^{24}}{6.79\times10^{6}}} = 7.66\times10^{3}\ \text{m s}^{-1}$$
+
+      **(b)** $T = \dfrac{2\pi r}{v} = \dfrac{2\pi\times6.79\times10^{6}}{7.66\times10^{3}} = 5.57\times10^{3}\ \text{s} = 93\ \text{min}$
+
+      **Common mistake:** using $r = 420\ \text{km}$.
+  - id: phy-orbits-kepler-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A geostationary satellite stays above the same point on the Earth's equator.
+
+      **(a)** State the orbital period of a geostationary satellite. [1]
+
+      **(b)** Using $M_E = 5.97\times10^{24}\ \text{kg}$, calculate the radius of a geostationary orbit. [3]
+
+      **(c)** Suggest one reason why geostationary satellites are useful for communications. [1]
+    answer: |
+      **(a)** 24 hours ($8.64\times10^{4}\ \text{s}$)
+
+      **(b)** $4.2\times10^{7}\ \text{m}$
+
+      **(c)** Ground antennas can point in a fixed direction; continuous coverage of the same region.
+    explanation: |
+      **(a)** It must rotate with the Earth: one day, $T = 24\ \text{h} = 8.64\times10^{4}\ \text{s}$ (strictly one sidereal day, $\approx 23.9\ \text{h}$).
+
+      **(b)** From $\dfrac{GMm}{r^2} = m\dfrac{4\pi^2 r}{T^2}$:
+
+      $$r^3 = \frac{GMT^2}{4\pi^2} = \frac{6.67\times10^{-11}\times5.97\times10^{24}\times(8.64\times10^{4})^2}{4\pi^2} = 7.53\times10^{22}\ \text{m}^3$$
+
+      $$r = 4.22\times10^{7}\ \text{m}$$
+
+      (an altitude of about $3.6\times10^{7}\ \text{m}$, i.e. $36\ 000\ \text{km}$).
+
+      **(c)** Because the satellite appears stationary in the sky, receiving dishes do not need to track it and it gives continuous coverage of the same part of the Earth.
+  - id: phy-orbits-kepler-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Planet A orbits a star at radius $r$ with period $T$. Planet B orbits the same star in a circular orbit of radius $4r$. What is the period of B?
+
+      **A.** $2T$
+
+      **B.** $4T$
+
+      **C.** $8T$
+
+      **D.** $16T$
+    answer: |
+      C
+    explanation: |
+      Kepler's third law: $T^2 \propto r^3$, so $T \propto r^{3/2}$.
+
+      $$T_B = T \times 4^{3/2} = T \times 8 = 8T$$
+  - id: phy-orbits-kepler-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Io, a moon of Jupiter, has a circular orbit of radius $4.22\times10^{8}\ \text{m}$ and a period of $1.77$ days.
+
+      **(a)** Show that the mass of Jupiter is about $1.9\times10^{27}\ \text{kg}$. [4]
+
+      **(b)** Europa, another moon of Jupiter, has an orbital period of $3.55$ days. Determine the radius of Europa's orbit. [3]
+    answer: |
+      **(a)** $M_J = 1.90\times10^{27}\ \text{kg}$
+
+      **(b)** $6.7\times10^{8}\ \text{m}$
+    explanation: |
+      **(a)** $T = 1.77 \times 86400 = 1.53\times10^{5}\ \text{s}$
+
+      Gravity provides the centripetal force:
+
+      $$\frac{GM_Jm}{r^2} = \frac{4\pi^2 mr}{T^2} \Rightarrow M_J = \frac{4\pi^2 r^3}{GT^2}$$
+
+      $$M_J = \frac{4\pi^2 \times (4.22\times10^{8})^3}{6.67\times10^{-11}\times(1.53\times10^{5})^2} = 1.90\times10^{27}\ \text{kg}$$
+
+      **(b)** Both moons orbit Jupiter, so $\dfrac{T^2}{r^3}$ is the same:
+
+      $$r_E = r_I\left(\frac{T_E}{T_I}\right)^{2/3} = 4.22\times10^{8} \times \left(\frac{3.55}{1.77}\right)^{2/3} = 4.22\times10^{8}\times1.59 = 6.7\times10^{8}\ \text{m}$$
+
+      Note the ratio method means the days do not need converting to seconds.
+  - id: phy-orbits-kepler-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      **(a)** A planet of mass $m$ moves in a circular orbit of radius $r$ around a star of mass $M$. Show that $T^2 = \dfrac{4\pi^2}{GM}r^3$. [3]
+
+      **(b)** Astronomers measure the orbital radii and periods of several planets orbiting a distant star and plot $T^2$ against $r^3$. The graph is a straight line through the origin with gradient $1.50\times10^{-19}\ \text{s}^2\ \text{m}^{-3}$. Determine the mass of the star, and express it as a multiple of the Sun's mass, $1.99\times10^{30}\ \text{kg}$. [3]
+
+      **(c)** State why the masses of the planets cannot be found from this graph. [1]
+    answer: |
+      **(a)** See explanation.
+
+      **(b)** $3.9\times10^{30}\ \text{kg} \approx 2.0$ solar masses
+
+      **(c)** The planet's mass cancels from the equation.
+    explanation: |
+      **(a)** The gravitational force provides the centripetal force:
+
+      $$\frac{GMm}{r^2} = m\omega^2 r = m\left(\frac{2\pi}{T}\right)^2 r$$
+
+      Cancel $m$ and rearrange: $\dfrac{GM}{r^3} = \dfrac{4\pi^2}{T^2}$, so $T^2 = \dfrac{4\pi^2}{GM}r^3$.
+
+      **(b)** Gradient $= \dfrac{4\pi^2}{GM}$, so
+
+      $$M = \frac{4\pi^2}{G \times \text{gradient}} = \frac{39.5}{6.67\times10^{-11}\times1.50\times10^{-19}} = 3.9\times10^{30}\ \text{kg}$$
+
+      $\dfrac{3.9\times10^{30}}{1.99\times10^{30}} = 2.0$ solar masses.
+
+      **(c)** The orbiting mass $m$ cancels when the gravitational force is equated to the centripetal force, so the period does not depend on it.

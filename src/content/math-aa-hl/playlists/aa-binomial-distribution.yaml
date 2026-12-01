@@ -1,0 +1,283 @@
+id: aa-binomial-distribution
+title: The Binomial Distribution
+topic: aa-t4
+order: 9
+syllabus: "SL 4.8"
+level: SL
+description: >-
+  Fixed number of trials, two outcomes, same chance every time: spot a binomial, drive the GDC
+  like a pro, decode "at least" and "at most", and find n or p when the examiner hides them.
+tracks:
+  - id: aa-binomial-distribution-01
+    title: "Success or Failure: When Is It Binomial?"
+    description: "The four conditions behind B(n, p) and the everyday situations that fit them (and the ones that don't)."
+    style: podcast
+  - id: aa-binomial-distribution-02
+    title: "Where the Formula Comes From"
+    description: "Why the probability of exactly r successes is n choose r times p to the r times q to the n minus r."
+    style: podcast
+  - id: aa-binomial-distribution-03
+    title: "pdf or cdf? Driving Your GDC"
+    description: "Exactly-r versus up-to-r probabilities, and the calculator menus that give them in seconds."
+    style: podcast
+  - id: aa-binomial-distribution-04
+    title: "At Least, At Most, Fewer Than: Translating the Wording"
+    description: "Turning exam phrases into inequalities and complements without losing a value at the boundary."
+    style: podcast
+  - id: aa-binomial-distribution-05
+    title: "Mean, Variance and Hunting for n or p"
+    description: "np, np(1 - p), and solving for a missing parameter, including the classic 'how many trials' question."
+    style: podcast
+  - id: aa-binomial-distribution-06
+    title: "Binomial Inside Bigger Problems"
+    description: "Multi-stage Section B questions where one binomial probability becomes the p of another."
+    style: podcast
+questions:
+  - id: aa-binomial-distribution-q1
+    difficulty: easy
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      The random variable $X$ follows the distribution $\mathrm{B}(12,\, 0.3)$.
+
+      **(a)** Find $\mathrm{P}(X = 4)$.
+
+      **(b)** Find $\mathrm{P}(X \leq 4)$.
+    answer: |
+      **(a)** $0.231$
+
+      **(b)** $0.724$
+    explanation: |
+      **(a)** "Exactly 4" is a single value, so use the binomial **pdf**.
+
+      **GDC:** Binomial Pdf with $n = 12$, $p = 0.3$, $x = 4$ gives $0.23113\ldots$
+
+      By formula: $\binom{12}{4}(0.3)^4(0.7)^8 = 495 \times 0.0081 \times 0.05765\ldots \approx 0.231$.
+
+      **(b)** "At most 4" is a running total from $0$ to $4$, so use the binomial **cdf**.
+
+      **GDC:** Binomial Cdf with $n = 12$, $p = 0.3$, upper bound $x = 4$ gives $0.72365\ldots \approx 0.724$.
+
+      **Common mistake:** using the pdf for (b), which only gives the probability of exactly 4.
+  - id: aa-binomial-distribution-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The random variable $X \sim \mathrm{B}(n,\, p)$ has mean $6$ and variance $4.2$. Find the value of $p$ and the value of $n$.
+    answer: |
+      $p = 0.3$, $n = 20$
+    explanation: |
+      For a binomial distribution, $\mathrm{E}(X) = np$ and $\mathrm{Var}(X) = np(1-p)$.
+      $$np = 6, \qquad np(1-p) = 4.2.$$
+      Divide the second equation by the first:
+      $$1 - p = \frac{4.2}{6} = 0.7 \;\Rightarrow\; p = 0.3.$$
+      Then $n = \dfrac{6}{0.3} = 20$.
+
+      **Common mistake:** writing the variance as $np$ or as $\sqrt{np(1-p)}$. The standard deviation is the square root; the variance is $np(1-p)$ itself.
+  - id: aa-binomial-distribution-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A basketball player scores with 78% of her free throws, independently of all other throws. In a training session she takes 15 free throws.
+
+      **(a)** Find the probability that she scores at least 12 times.
+
+      **(b)** Find the probability that she scores more than 10 but fewer than 14 times.
+    answer: |
+      **(a)** $0.573$
+
+      **(b)** $0.655$
+    explanation: |
+      Let $X$ be the number of successful throws, $X \sim \mathrm{B}(15,\, 0.78)$.
+
+      **(a)** "At least 12" means $X \geq 12$. Use the complement:
+      $$\mathrm{P}(X \geq 12) = 1 - \mathrm{P}(X \leq 11) = 1 - 0.42737\ldots = 0.573.$$
+      **GDC:** Binomial Cdf, $n = 15$, $p = 0.78$, lower bound 12, upper bound 15 gives the same result directly.
+
+      **(b)** "More than 10 but fewer than 14" means $X \in \{11, 12, 13\}$:
+      $$\mathrm{P}(11 \leq X \leq 13) = \mathrm{P}(X \leq 13) - \mathrm{P}(X \leq 10) = 0.87411\ldots - 0.21947\ldots = 0.655.$$
+      **GDC:** Binomial Cdf with lower bound 11, upper bound 13.
+
+      **Common mistake:** computing $\mathrm{P}(X \leq 13) - \mathrm{P}(X \leq 11)$, which throws away $X = 11$. Write out the integer values first, then pick the bounds.
+  - id: aa-binomial-distribution-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A multiple-choice quiz has 20 questions, each with 4 options, exactly one of which is correct. Sam has not studied and guesses every answer at random.
+
+      **(a)** State **two** assumptions needed to model the number of correct answers with a binomial distribution.
+
+      **(b)** Write down the expected number of correct answers.
+
+      **(c)** Find the probability that Sam gets exactly 5 correct answers.
+
+      **(d)** The pass mark is 8. Find the probability that Sam passes.
+    answer: |
+      **(a)** Answers are independent of each other; the probability of a correct answer is the same ($0.25$) for every question.
+
+      **(b)** $5$
+
+      **(c)** $0.202$
+
+      **(d)** $0.102$
+    explanation: |
+      Let $X$ be the number of correct answers, $X \sim \mathrm{B}(20,\, 0.25)$.
+
+      **(a)** Any two of: a fixed number of trials (20); each trial has two outcomes (correct/incorrect); the guesses are **independent**; the probability of success is **constant**, $p = 0.25$.
+
+      **(b)** $\mathrm{E}(X) = np = 20 \times 0.25 = 5$.
+
+      **(c)** **GDC:** Binomial Pdf, $n = 20$, $p = 0.25$, $x = 5$: $\;\mathrm{P}(X = 5) = 0.20233\ldots \approx 0.202$.
+
+      **(d)** Passing means $X \geq 8$:
+      $$\mathrm{P}(X \geq 8) = 1 - \mathrm{P}(X \leq 7) = 1 - 0.89819\ldots = 0.102.$$
+      **Common mistake:** using $1 - \mathrm{P}(X \leq 8)$, which excludes exactly 8 correct, the lowest passing score.
+  - id: aa-binomial-distribution-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A particular type of seedling dies within its first week with probability $0.12$, independently of other seedlings. A gardener plants $n$ seedlings.
+
+      Find the least value of $n$ for which the probability that at least one seedling dies is greater than $0.95$.
+    answer: |
+      $n = 24$
+    explanation: |
+      Let $X$ be the number that die, $X \sim \mathrm{B}(n,\, 0.12)$.
+      $$\mathrm{P}(X \geq 1) = 1 - \mathrm{P}(X = 0) = 1 - 0.88^n.$$
+      We need
+      $$1 - 0.88^n > 0.95 \;\Rightarrow\; 0.88^n < 0.05.$$
+      Take logs (remember $\ln 0.88 < 0$, so the inequality flips when dividing):
+      $$n > \frac{\ln 0.05}{\ln 0.88} = 23.43\ldots$$
+      So the least integer is $n = 24$.
+
+      Check: $n = 23$ gives $1 - 0.88^{23} = 0.947 < 0.95$; $n = 24$ gives $1 - 0.88^{24} = 0.953 > 0.95$. ✓
+
+      **GDC alternative:** graph $y = 1 - 0.88^x$ and $y = 0.95$, or use a table of $1 - 0.88^x$ and read the first $x$ above 0.95.
+
+      **Common mistake:** rounding $23.43$ to $23$. "Least $n$" with a strict inequality always means rounding **up** to the next integer, then checking.
+  - id: aa-binomial-distribution-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      A seed company states that each of its tomato seeds germinates with probability $0.85$, independently of other seeds. Seeds are sold in packets of 20.
+
+      **(a)** Find the probability that, in a randomly chosen packet, at least 18 seeds germinate.
+
+      A packet is described as *excellent* if at least 18 of its seeds germinate.
+
+      **(b)** A gardener buys 6 packets. Find the probability that exactly 4 of the packets are excellent.
+
+      **(c)** In one packet, at least 16 seeds germinate. Find the probability that all 20 seeds germinate.
+
+      **(d)** Find the expected number of seeds that **fail** to germinate in a packet, and the standard deviation of this number.
+    answer: |
+      **(a)** $0.405$
+
+      **(b)** $0.143$
+
+      **(c)** $0.0467$
+
+      **(d)** Mean $3$, standard deviation $1.60$
+    explanation: |
+      Let $X$ be the number of seeds that germinate in a packet, $X \sim \mathrm{B}(20,\, 0.85)$.
+
+      **(a)**
+      $$\mathrm{P}(X \geq 18) = 1 - \mathrm{P}(X \leq 17) = 1 - 0.59510\ldots = 0.40490\ldots \approx 0.405.$$
+      **GDC:** Binomial Cdf, $n = 20$, $p = 0.85$, lower 18, upper 20.
+
+      **(b)** Now each **packet** is a trial with "success" = excellent, probability $0.40490\ldots$ Let $Y \sim \mathrm{B}(6,\, 0.40490\ldots)$:
+      $$\mathrm{P}(Y = 4) = \binom{6}{4}(0.40490\ldots)^4(0.59510\ldots)^2 = 0.14277\ldots \approx 0.143.$$
+      Store the answer to (a) in your GDC and use it as $p$, so you don't introduce rounding error.
+
+      **(c)** This is conditional probability:
+      $$\mathrm{P}(X = 20 \mid X \geq 16) = \frac{\mathrm{P}(X = 20)}{\mathrm{P}(X \geq 16)} = \frac{0.03875\ldots}{1 - 0.17015\ldots} = \frac{0.03875\ldots}{0.82984\ldots} = 0.0467.$$
+      (The event "$X = 20$" is inside "$X \geq 16$", so the intersection is just $X = 20$.)
+
+      **(d)** The number that fail is $F = 20 - X \sim \mathrm{B}(20,\, 0.15)$.
+      $$\mathrm{E}(F) = 20 \times 0.15 = 3, \qquad \sigma_F = \sqrt{20 \times 0.15 \times 0.85} = \sqrt{2.55} = 1.60.$$
+      **Common mistake:** in (b), using $p = 0.85$ again. The second binomial counts packets, so its success probability is the answer from (a).
+  - id: aa-binomial-distribution-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      The random variable $X \sim \mathrm{B}(6,\, p)$, where $0 < p < 1$. It is given that $\mathrm{P}(X = 4) = \mathrm{P}(X = 5)$.
+
+      **(a)** Show that $15(1 - p) = 6p$.
+
+      **(b)** Hence find the value of $p$.
+
+      **(c)** Find $\mathrm{E}(X)$ and $\mathrm{Var}(X)$.
+    answer: |
+      **(a)** $\binom{6}{4}p^4(1-p)^2 = \binom{6}{5}p^5(1-p)$ simplifies to $15(1-p) = 6p$
+
+      **(b)** $p = \dfrac{5}{7}$
+
+      **(c)** $\mathrm{E}(X) = \dfrac{30}{7}$, $\mathrm{Var}(X) = \dfrac{60}{49}$
+    explanation: |
+      **(a)** Write both probabilities with the binomial formula:
+      $$\binom{6}{4}p^4(1-p)^2 = \binom{6}{5}p^5(1-p)$$
+      $$15\,p^4(1-p)^2 = 6\,p^5(1-p).$$
+      Since $0 < p < 1$, we may divide both sides by $p^4(1-p)$, which is non-zero:
+      $$15(1-p) = 6p.$$
+
+      **(b)** $15 - 15p = 6p \Rightarrow 21p = 15 \Rightarrow p = \dfrac{15}{21} = \dfrac{5}{7}$.
+
+      **(c)**
+      $$\mathrm{E}(X) = np = 6 \cdot \frac{5}{7} = \frac{30}{7}, \qquad \mathrm{Var}(X) = np(1-p) = 6 \cdot \frac{5}{7} \cdot \frac{2}{7} = \frac{60}{49}.$$
+      **Common mistake:** cancelling without stating why it is allowed. In a "show that", mention that $p \neq 0$ and $p \neq 1$ so the factor you divide by is non-zero.
+  - id: aa-binomial-distribution-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 11
+    question: |
+      A factory produces phone chargers. Each charger is defective with probability $0.04$, independently of all others. Chargers are packed in boxes of 50.
+
+      **(a)** Find the probability that a box contains more than 3 defective chargers.
+
+      **(b)** An inspector opens boxes one at a time. Find the probability that the first box containing more than 3 defective chargers is the fifth box opened.
+
+      **(c)** A shipment contains 200 boxes. Find the expected number of boxes in the shipment that contain more than 3 defective chargers.
+
+      The factory improves its process so that the defect probability becomes $p$. The manager wants the probability that a box contains **no** defective chargers to be at least $0.2$.
+
+      **(d)** Find the greatest possible value of $p$.
+    answer: |
+      **(a)** $0.139$
+
+      **(b)** $0.0764$
+
+      **(c)** $27.8$
+
+      **(d)** $p = 0.0317$ (3 s.f.)
+    explanation: |
+      Let $D$ be the number of defective chargers in a box, $D \sim \mathrm{B}(50,\, 0.04)$.
+
+      **(a)**
+      $$\mathrm{P}(D > 3) = 1 - \mathrm{P}(D \leq 3) = 1 - 0.86086\ldots = 0.13913\ldots \approx 0.139.$$
+      **GDC:** Binomial Cdf, $n = 50$, $p = 0.04$, upper bound 3, then subtract from 1.
+
+      **(b)** Call a box "bad" if $D > 3$, with probability $q = 0.13913\ldots$ The first bad box being the fifth means four good boxes followed by one bad box:
+      $$(1 - q)^4\, q = (0.86086\ldots)^4 (0.13913\ldots) = 0.0764.$$
+
+      **(c)** The number of bad boxes is $\mathrm{B}(200,\, 0.13913\ldots)$, so its mean is
+      $$200 \times 0.13913\ldots = 27.8.$$
+
+      **(d)** $\mathrm{P}(D = 0) = (1 - p)^{50} \geq 0.2$:
+      $$1 - p \geq 0.2^{1/50} = 0.96832\ldots \;\Rightarrow\; p \leq 0.03167\ldots$$
+      So the greatest value is $p \approx 0.0317$.
+
+      **Common mistake:** in (b), using the binomial $\mathrm{P}(Y = 1)$ for 5 boxes. That allows the bad box to be in any position; here the order is fixed (it must be the fifth), so there is no $\binom{5}{1}$ factor.

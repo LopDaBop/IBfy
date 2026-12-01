@@ -1,0 +1,207 @@
+id: aa-implicit-differentiation
+title: Implicit Differentiation
+topic: aa-t5
+order: 8
+syllabus: "AHL 5.14"
+level: AHL
+description: >-
+  Circles, ellipses and curves that refuse to be written as y equals something. Differentiate
+  everything in place, collect the dy by dx terms, and find tangents to curves of any shape.
+tracks:
+  - id: aa-implicit-differentiation-01
+    title: "Implicit Differentiation: When y Won't Stand Alone"
+    description: "Why every y term picks up a dy by dx, explained with the chain rule and a circle."
+    style: podcast
+  - id: aa-implicit-differentiation-02
+    title: "Products, Exponentials and Mixed Terms"
+    description: "Differentiating xy, e to the xy and sine of x plus y without dropping a term."
+    style: podcast
+  - id: aa-implicit-differentiation-03
+    title: "Tangents, Normals, Horizontal and Vertical"
+    description: "Using the implicit derivative to find where a curve flattens out or stands up straight."
+    style: podcast
+  - id: aa-implicit-differentiation-04
+    title: "Logarithmic Differentiation and Second Derivatives"
+    description: "Taking logs to tame x to the power x, and differentiating dy by dx a second time."
+    style: podcast
+  - id: aa-implicit-differentiation-05
+    title: "Exam Traps: Constants, Products and Substituting Early"
+    description: "The small slips that cost marks and a checklist for implicit questions."
+    style: podcast
+questions:
+  - id: aa-implicit-differentiation-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The curve $C$ has equation $x^2 + y^2 = 25$.
+
+      **(a)** Find $\dfrac{dy}{dx}$ in terms of $x$ and $y$.
+
+      **(b)** Find the gradient of $C$ at the point $(3, 4)$.
+    answer: |
+      **(a)** $\dfrac{dy}{dx} = -\dfrac{x}{y}$
+
+      **(b)** $-\dfrac34$
+    explanation: |
+      **(a)** Differentiate each term with respect to $x$. The $y^2$ term needs the chain rule:
+      $$2x + 2y\frac{dy}{dx} = 0 \Rightarrow \frac{dy}{dx} = -\frac{x}{y}.$$
+
+      **(b)** At $(3, 4)$: $-\frac34$. (Check: the radius to $(3,4)$ has gradient $\frac43$, and the tangent is perpendicular to it.)
+  - id: aa-implicit-differentiation-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      The curve $x^3 + xy + y^2 = 7$ passes through the point $(1, 2)$.
+
+      **(a)** Find an expression for $\dfrac{dy}{dx}$.
+
+      **(b)** Find the gradient of the curve at $(1, 2)$.
+    answer: |
+      **(a)** $\dfrac{dy}{dx} = -\dfrac{3x^2 + y}{x + 2y}$
+
+      **(b)** $-1$
+    explanation: |
+      **(a)** Differentiate term by term; $xy$ needs the product rule:
+      $$3x^2 + \left(y + x\frac{dy}{dx}\right) + 2y\frac{dy}{dx} = 0.$$
+      Collect the $\frac{dy}{dx}$ terms:
+      $$\frac{dy}{dx}(x + 2y) = -(3x^2 + y) \Rightarrow \frac{dy}{dx} = -\frac{3x^2 + y}{x + 2y}.$$
+
+      **(b)** At $(1, 2)$: $-\frac{3 + 2}{1 + 4} = -1$.
+
+      **Common mistake:** differentiating $xy$ as $\frac{dy}{dx}$ or as $1\cdot\frac{dy}{dx}$. It is a product, so it gives $y + x\frac{dy}{dx}$.
+  - id: aa-implicit-differentiation-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The curve $x^2 - 3xy + y^2 = 5$ passes through the point $P(1, -1)$.
+
+      Find the equation of the normal to the curve at $P$.
+    answer: |
+      $y = -x$
+    explanation: |
+      Differentiate implicitly:
+      $$2x - 3\left(y + x\frac{dy}{dx}\right) + 2y\frac{dy}{dx} = 0 \Rightarrow \frac{dy}{dx}(2y - 3x) = 3y - 2x.$$
+      $$\frac{dy}{dx} = \frac{3y - 2x}{2y - 3x}.$$
+      At $(1, -1)$: $\frac{-3 - 2}{-2 - 3} = \frac{-5}{-5} = 1$.
+
+      Normal gradient $= -1$:
+      $$y + 1 = -(x - 1) \Rightarrow y = -x.$$
+  - id: aa-implicit-differentiation-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      A curve is defined by $e^{xy} + y = 2$.
+
+      **(a)** Show that the curve passes through $(0, 1)$.
+
+      **(b)** Find $\dfrac{dy}{dx}$ in terms of $x$ and $y$.
+
+      **(c)** Find the equation of the tangent to the curve at $(0, 1)$.
+    answer: |
+      **(a)** $e^0 + 1 = 2$
+
+      **(b)** $\dfrac{dy}{dx} = -\dfrac{ye^{xy}}{xe^{xy} + 1}$
+
+      **(c)** $y = 1 - x$
+    explanation: |
+      **(a)** $e^{0\cdot1} + 1 = 1 + 1 = 2$. ✓
+
+      **(b)** Chain rule on $e^{xy}$, with the product rule inside:
+      $$e^{xy}\left(y + x\frac{dy}{dx}\right) + \frac{dy}{dx} = 0 \Rightarrow \frac{dy}{dx}\left(xe^{xy} + 1\right) = -ye^{xy}.$$
+
+      **(c)** At $(0,1)$: $\frac{dy}{dx} = -\frac{1\cdot1}{0 + 1} = -1$, so $y = 1 - x$.
+  - id: aa-implicit-differentiation-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Let $y = x^x$, $x > 0$.
+
+      **(a)** By taking natural logarithms, show that $\dfrac{dy}{dx} = x^x(1 + \ln x)$.
+
+      **(b)** Find the exact coordinates of the stationary point of the curve.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\left(\dfrac1e, e^{-1/e}\right)$
+    explanation: |
+      **(a)** $\ln y = x\ln x$. Differentiate implicitly:
+      $$\frac1y\frac{dy}{dx} = \ln x + x\cdot\frac1x = \ln x + 1 \Rightarrow \frac{dy}{dx} = x^x(1 + \ln x).$$
+
+      **(b)** $x^x > 0$, so $\frac{dy}{dx} = 0 \iff \ln x = -1 \iff x = e^{-1}$.
+      Then $y = \left(e^{-1}\right)^{e^{-1}} = e^{-1/e}$.
+
+      **Common mistake:** using the power rule ($x\cdot x^{x-1}$) or the exponential rule ($x^x\ln x$). Neither applies when both base and exponent vary.
+  - id: aa-implicit-differentiation-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The curve $C$ has equation $x^2 + xy + y^2 = 12$.
+
+      **(a)** Find $\dfrac{dy}{dx}$ in terms of $x$ and $y$.
+
+      **(b)** Find the coordinates of the points on $C$ where the tangent is horizontal.
+
+      **(c)** Find the coordinates of the points on $C$ where the tangent is vertical.
+    answer: |
+      **(a)** $\dfrac{dy}{dx} = -\dfrac{2x + y}{x + 2y}$
+
+      **(b)** $(2, -4)$ and $(-2, 4)$
+
+      **(c)** $(4, -2)$ and $(-4, 2)$
+    explanation: |
+      **(a)** $2x + y + x\frac{dy}{dx} + 2y\frac{dy}{dx} = 0$, so $\frac{dy}{dx} = -\frac{2x + y}{x + 2y}$.
+
+      **(b)** Horizontal: numerator zero, so $y = -2x$. Substitute into $C$:
+      $$x^2 - 2x^2 + 4x^2 = 3x^2 = 12 \Rightarrow x = \pm2.$$
+      Points: $(2, -4)$ and $(-2, 4)$. (At these points $x + 2y = -6$ and $6$, both non-zero, so the gradient really is $0$.)
+
+      **(c)** Vertical: denominator zero, so $x = -2y$. Substitute:
+      $$4y^2 - 2y^2 + y^2 = 3y^2 = 12 \Rightarrow y = \pm2.$$
+      Points: $(-4, 2)$ and $(4, -2)$.
+
+      **Common mistake:** setting $\frac{dy}{dx} = 0$ and then solving $2x + y = 0$ *alone*, forgetting to substitute back into the curve to find actual points on it.
+  - id: aa-implicit-differentiation-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The ellipse $E$ has equation $x^2 + 4y^2 = 8$.
+
+      **(a)** Find the equation of the tangent to $E$ at the point $(2, 1)$.
+
+      **(b)** Show that $\dfrac{d^2y}{dx^2} = -\dfrac{1}{2y^3}$.
+
+      **(c)** Hence state, with a reason, whether the upper half of the ellipse is concave up or concave down.
+    answer: |
+      **(a)** $y = -\dfrac12 x + 2$
+
+      **(b)** Shown.
+
+      **(c)** Concave down, since $y > 0$ gives $\frac{d^2y}{dx^2} < 0$.
+    explanation: |
+      **(a)** $2x + 8y\frac{dy}{dx} = 0 \Rightarrow \frac{dy}{dx} = -\frac{x}{4y}$. At $(2,1)$: $-\frac{2}{4} = -\frac12$.
+      $$y - 1 = -\tfrac12(x - 2) \Rightarrow y = -\tfrac12x + 2.$$
+
+      **(b)** Differentiate $\frac{dy}{dx} = -\frac{x}{4y}$ with the quotient rule, remembering $y$ is a function of $x$:
+      $$\frac{d^2y}{dx^2} = -\frac{4y\cdot1 - x\cdot4\frac{dy}{dx}}{16y^2}.$$
+      Substitute $\frac{dy}{dx} = -\frac{x}{4y}$:
+      $$= -\frac{4y + \frac{x^2}{y}}{16y^2} = -\frac{4y^2 + x^2}{16y^3}.$$
+      Using the equation of the ellipse, $x^2 + 4y^2 = 8$:
+      $$\frac{d^2y}{dx^2} = -\frac{8}{16y^3} = -\frac{1}{2y^3}.$$
+
+      **(c)** On the upper half $y > 0$, so $\frac{d^2y}{dx^2} < 0$: concave down.
+
+      **Common mistake:** treating $y$ as a constant when differentiating $-\frac{x}{4y}$. The $\frac{dy}{dx}$ term in the quotient rule is essential.

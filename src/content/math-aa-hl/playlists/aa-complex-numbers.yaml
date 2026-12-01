@@ -1,0 +1,226 @@
+id: aa-complex-numbers
+title: Complex Numbers
+topic: aa-t1
+order: 8
+syllabus: "AHL 1.12"
+level: AHL
+description: >-
+  Meet i, the square root of negative one. Cartesian form, complex arithmetic, the
+  Argand diagram and quadratics that never touch the x-axis. Your gateway to HL.
+tracks:
+  - id: aa-complex-numbers-01
+    title: "Imagine That: The Square Root of Negative One"
+    description: "Why mathematicians invented i, powers of i, and writing numbers as a plus b i."
+    style: podcast
+  - id: aa-complex-numbers-02
+    title: "Complex Arithmetic and the Conjugate Trick"
+    description: "Adding, multiplying and dividing complex numbers, and why the conjugate makes division work."
+    style: podcast
+  - id: aa-complex-numbers-03
+    title: "The Argand Diagram: Complex Numbers Get a Map"
+    description: "Plotting complex numbers, modulus as distance, argument as angle, and quadrant traps."
+    style: podcast
+  - id: aa-complex-numbers-04
+    title: "Equating Real and Imaginary Parts"
+    description: "One complex equation, two real equations: solving for z and finding complex square roots."
+    style: podcast
+  - id: aa-complex-numbers-05
+    title: "Quadratics That Never Touch the Axis"
+    description: "Complex roots, conjugate pairs, and building a quadratic from a complex root."
+    style: podcast
+  - id: aa-complex-numbers-06
+    title: "Exam Strategy: Cartesian Complex Numbers"
+    description: "Question types, GDC complex mode, checking answers and a full worked walkthrough."
+    style: podcast
+questions:
+  - id: aa-complex-numbers-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Let $z = 3 - 2i$ and $w = 1 + 4i$. Find, in the form $a + bi$,
+
+      **(a)** $z + w$
+
+      **(b)** $zw$
+    answer: |
+      **(a)** $4 + 2i$
+
+      **(b)** $11 + 10i$
+    explanation: |
+      **(a)** Add real parts and imaginary parts separately: $(3 + 1) + (-2 + 4)i = 4 + 2i$.
+
+      **(b)** Expand and use $i^2 = -1$:
+      $$(3 - 2i)(1 + 4i) = 3 + 12i - 2i - 8i^2 = 3 + 10i + 8 = 11 + 10i.$$
+      **Common mistake:** writing $-8i^2 = -8$. Since $i^2 = -1$, $-8i^2 = +8$.
+  - id: aa-complex-numbers-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $z = -1 + \sqrt{3}\,i$. Find
+
+      **(a)** $|z|$
+
+      **(b)** $\arg z$, where $-\pi < \arg z \le \pi$.
+    answer: |
+      **(a)** $2$
+
+      **(b)** $\dfrac{2\pi}{3}$
+    explanation: |
+      **(a)** $|z| = \sqrt{(-1)^2 + (\sqrt{3})^2} = \sqrt{1 + 3} = 2$.
+
+      **(b)** $z$ is in the **second quadrant** (real part negative, imaginary part positive). The reference angle is $\arctan\frac{\sqrt{3}}{1} = \frac{\pi}{3}$, so
+      $$\arg z = \pi - \frac{\pi}{3} = \frac{2\pi}{3}.$$
+      **Common mistake:** computing $\arctan\left(\frac{\sqrt{3}}{-1}\right) = -\frac{\pi}{3}$ and stopping. That angle points into the fourth quadrant. Always sketch the point first.
+  - id: aa-complex-numbers-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Express $\dfrac{3 + 4i}{1 - 2i}$ in the form $a + bi$, where $a, b \in \mathbb{R}$.
+    answer: |
+      $-1 + 2i$
+    explanation: |
+      Multiply top and bottom by the conjugate of the denominator, $1 + 2i$:
+      $$\frac{(3 + 4i)(1 + 2i)}{(1 - 2i)(1 + 2i)} = \frac{3 + 6i + 4i + 8i^2}{1 + 4} = \frac{-5 + 10i}{5} = -1 + 2i.$$
+      **Check:** $(-1 + 2i)(1 - 2i) = -1 + 2i + 2i - 4i^2 = 3 + 4i$ ✓
+
+      **Common mistake:** dividing real by real and imaginary by imaginary, i.e. $\frac{3}{1} + \frac{4}{-2}i$. Division doesn't work that way.
+  - id: aa-complex-numbers-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Find the complex number $z$ such that $z + 2z^* = 6 - 3i$, where $z^*$ is the complex conjugate of $z$.
+    answer: |
+      $z = 2 + 3i$
+    explanation: |
+      Let $z = x + iy$, so $z^* = x - iy$. Then
+      $$x + iy + 2(x - iy) = 3x - iy = 6 - 3i.$$
+      Equating real parts: $3x = 6 \Rightarrow x = 2$. Equating imaginary parts: $-y = -3 \Rightarrow y = 3$.
+
+      So $z = 2 + 3i$. **Check:** $2 + 3i + 2(2 - 3i) = 6 - 3i$ ✓
+  - id: aa-complex-numbers-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Find the two square roots of $5 - 12i$, giving your answers in the form $a + bi$, where $a, b \in \mathbb{R}$.
+    answer: |
+      $3 - 2i$ and $-3 + 2i$
+    explanation: |
+      Let $(a + bi)^2 = 5 - 12i$. Expanding, $a^2 - b^2 + 2abi = 5 - 12i$, so
+      $$a^2 - b^2 = 5, \qquad 2ab = -12 \Rightarrow b = -\frac{6}{a}.$$
+      Substitute: $a^2 - \frac{36}{a^2} = 5 \Rightarrow a^4 - 5a^2 - 36 = 0 \Rightarrow (a^2 - 9)(a^2 + 4) = 0$.
+
+      Since $a$ is real, $a^2 = 9$, so $a = \pm 3$ and $b = \mp 2$.
+
+      The square roots are $3 - 2i$ and $-3 + 2i$.
+
+      **Shortcut check:** $a^2 + b^2 = |5 - 12i| = 13$; together with $a^2 - b^2 = 5$ this gives $a^2 = 9$, $b^2 = 4$ immediately.
+
+      **Common mistake:** rejecting $a^2 = -4$ is right, but forgetting the second root $-3 + 2i$ is not. Square roots always come in a $\pm$ pair.
+  - id: aa-complex-numbers-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $z = 1 + i$.
+
+      **(a)** Find $z^2$, $z^3$ and $z^4$ in the form $a + bi$.
+
+      **(b)** Find the real numbers $p$ and $q$ such that $z$ is a root of $z^2 + pz + q = 0$, and write down the other root.
+
+      **(c)** Plot $z$, $z^2$, $z^3$ and $z^4$ on an Argand diagram and describe the geometric effect of multiplying by $z$.
+    answer: |
+      **(a)** $z^2 = 2i$, $z^3 = -2 + 2i$, $z^4 = -4$
+
+      **(b)** $p = -2$, $q = 2$; other root $1 - i$
+
+      **(c)** Each multiplication by $z$ rotates anticlockwise by $\frac{\pi}{4}$ about the origin and scales the distance from the origin by $\sqrt{2}$.
+    explanation: |
+      **(a)** $z^2 = (1 + i)^2 = 1 + 2i + i^2 = 2i$.
+
+      $z^3 = z^2 \cdot z = 2i(1 + i) = 2i + 2i^2 = -2 + 2i$.
+
+      $z^4 = (z^2)^2 = (2i)^2 = 4i^2 = -4$.
+
+      **(b)** Substitute $z = 1 + i$: $2i + p(1 + i) + q = 0$, i.e. $(p + q) + (2 + p)i = 0$.
+
+      Imaginary part: $2 + p = 0 \Rightarrow p = -2$. Real part: $p + q = 0 \Rightarrow q = 2$.
+
+      The quadratic $z^2 - 2z + 2 = 0$ has real coefficients, so the other root is the conjugate $1 - i$. (Check: sum $= 2 = -p$, product $= 2 = q$.)
+
+      **(c)** The points are $(1, 1)$, $(0, 2)$, $(-2, 2)$, $(-4, 0)$. Their distances from $O$ are $\sqrt{2}, 2, 2\sqrt{2}, 4$ and their arguments are $\frac{\pi}{4}, \frac{\pi}{2}, \frac{3\pi}{4}, \pi$. So each multiplication by $z$ is a rotation by $\frac{\pi}{4}$ anticlockwise combined with an enlargement, scale factor $|z| = \sqrt{2}$, centre $O$.
+  - id: aa-complex-numbers-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Let $w = \dfrac{a + 2i}{1 - i}$, where $a \in \mathbb{R}$.
+
+      **(a)** Show that $w = \dfrac{a - 2}{2} + \dfrac{a + 2}{2}\,i$.
+
+      **(b)** Find the value of $a$ for which $w$ is purely imaginary, and write down $w$ in this case.
+
+      **(c)** Find the values of $a$ for which $|w| = \sqrt{10}$.
+
+      **(d)** For the negative value of $a$ found in (c), write down $w$ and state which quadrant of the Argand diagram it lies in.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $a = 2$, $w = 2i$
+
+      **(c)** $a = \pm 4$
+
+      **(d)** $w = -3 - i$, third quadrant.
+    explanation: |
+      **(a)** Multiply by $\frac{1 + i}{1 + i}$:
+      $$w = \frac{(a + 2i)(1 + i)}{(1 - i)(1 + i)} = \frac{a + ai + 2i + 2i^2}{2} = \frac{(a - 2) + (a + 2)i}{2}.$$
+
+      **(b)** Purely imaginary means real part zero: $\frac{a - 2}{2} = 0 \Rightarrow a = 2$. Then $w = \frac{4}{2}i = 2i$.
+
+      **(c)** $|w|^2 = \left(\frac{a - 2}{2}\right)^2 + \left(\frac{a + 2}{2}\right)^2 = \frac{(a^2 - 4a + 4) + (a^2 + 4a + 4)}{4} = \frac{2a^2 + 8}{4}$.
+
+      Set equal to $10$: $2a^2 + 8 = 40 \Rightarrow a^2 = 16 \Rightarrow a = \pm 4$.
+
+      **(d)** $a = -4$: $w = \frac{-6}{2} + \frac{-2}{2}i = -3 - i$. Both parts are negative, so $w$ lies in the third quadrant.
+
+      **Common mistake:** in (c), setting $|w| = 10$ instead of $|w|^2 = 10$.
+  - id: aa-complex-numbers-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Let $z = x + iy$, where $x, y \in \mathbb{R}$. Show that $z + z^*$ and $zz^*$ are both real.
+
+      **(b)** Find all complex numbers $z$ satisfying $z^2 + |z|^2 = 8 + 4i$.
+    answer: |
+      **(a)** Shown: $z + z^* = 2x$ and $zz^* = x^2 + y^2$.
+
+      **(b)** $z = 2 + i$ or $z = -2 - i$
+    explanation: |
+      **(a)** $z + z^* = (x + iy) + (x - iy) = 2x \in \mathbb{R}$.
+
+      $zz^* = (x + iy)(x - iy) = x^2 - i^2y^2 = x^2 + y^2 \in \mathbb{R}$.
+
+      **(b)** $z^2 = x^2 - y^2 + 2xyi$ and $|z|^2 = x^2 + y^2$. Adding:
+      $$2x^2 + 2xyi = 8 + 4i.$$
+      Real parts: $2x^2 = 8 \Rightarrow x = \pm 2$. Imaginary parts: $2xy = 4 \Rightarrow xy = 2$.
+
+      $x = 2 \Rightarrow y = 1$; $\ x = -2 \Rightarrow y = -1$.
+
+      So $z = 2 + i$ or $z = -2 - i$.
+
+      **Check:** $(2 + i)^2 + 5 = 3 + 4i + 5 = 8 + 4i$ ✓
+
+      **Common mistake:** treating $|z|^2$ as $z^2$. The modulus squared is always a real number, $x^2 + y^2$.

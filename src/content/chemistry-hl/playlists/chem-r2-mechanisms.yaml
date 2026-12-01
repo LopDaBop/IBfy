@@ -1,0 +1,211 @@
+id: chem-r2-mechanisms
+title: Reaction Mechanisms and the Rate-Determining Step
+topic: chem-r2
+order: 4
+syllabus: "R2.2 (AHL)"
+level: AHL
+description: >-
+  Most reactions happen in a series of elementary steps, and the slowest one sets the pace.
+  Link mechanisms to rate equations, molecularity and multi-step energy profiles.
+tracks:
+  - id: chem-r2-mechanisms-01
+    title: "One Step at a Time: Elementary Steps and Molecularity"
+    description: "Why three-particle collisions are rare and what an elementary step really is."
+    style: podcast
+  - id: chem-r2-mechanisms-02
+    title: "The Slowest Car in the Convoy: Rate-Determining Steps"
+    description: "How the slow step decides which species appear in the rate equation."
+    style: podcast
+  - id: chem-r2-mechanisms-03
+    title: "Intermediates vs Transition States on Energy Profiles"
+    description: "Valleys and peaks: drawing multi-step energy profiles correctly."
+    style: podcast
+  - id: chem-r2-mechanisms-04
+    title: "From Rate Equation to Mechanism (and Back)"
+    description: "Testing proposed mechanisms against experimental rate equations."
+    style: podcast
+  - id: chem-r2-mechanisms-05
+    title: "Catalysts Inside Mechanisms"
+    description: "Species that appear in the rate equation but not the overall equation."
+    style: podcast
+questions:
+  - id: chem-r2-mechanisms-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the molecularity of the elementary step $\ce{2NO2 -> NO3 + NO}$?
+
+      **A.** Unimolecular
+
+      **B.** Bimolecular
+
+      **C.** Termolecular
+
+      **D.** It cannot be determined without experimental data.
+    answer: |
+      **B**
+    explanation: |
+      Molecularity is the number of reactant particles colliding in an **elementary step** — here two $\ce{NO2}$ molecules. Because it is an elementary step (not an overall equation), the molecularity can be read directly from it.
+  - id: chem-r2-mechanisms-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which statement distinguishes an intermediate from a transition state?
+
+      **A.** An intermediate is at an energy maximum; a transition state is at a local minimum.
+
+      **B.** An intermediate can in principle be detected or isolated; a transition state has partially formed bonds and exists only at the energy maximum.
+
+      **C.** An intermediate appears in the overall equation; a transition state does not.
+
+      **D.** Only transition states appear in multi-step reactions.
+    answer: |
+      **B**
+    explanation: |
+      On an energy profile, intermediates sit in the "valleys" between steps (local minima); transition states are at the peaks. Intermediates are formed in one step and used up in a later one, so they do not appear in the overall equation.
+  - id: chem-r2-mechanisms-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      The reaction $\ce{NO2(g) + CO(g) -> NO(g) + CO2(g)}$ is thought to occur in two steps:
+
+      Step 1: $\ce{NO2 + NO2 -> NO3 + NO}$ (slow)
+
+      Step 2: $\ce{NO3 + CO -> NO2 + CO2}$ (fast)
+
+      **(a)** Show that the steps add up to the overall equation.
+
+      **(b)** Identify the intermediate.
+
+      **(c)** Deduce the rate equation.
+    answer: |
+      **(a)** Adding and cancelling one $\ce{NO2}$ and $\ce{NO3}$ gives $\ce{NO2 + CO -> NO + CO2}$.
+
+      **(b)** $\ce{NO3}$
+
+      **(c)** $\text{rate} = k[\ce{NO2}]^2$
+    explanation: |
+      **(a)** Sum: $\ce{2NO2 + NO3 + CO -> NO3 + NO + NO2 + CO2}$. Cancel $\ce{NO3}$ and one $\ce{NO2}$.
+
+      **(c)** The slow step involves two $\ce{NO2}$ molecules, so the rate depends on $[\ce{NO2}]^2$. CO only reacts in the fast step, so it is zero order.
+
+      **Common mistake:** writing $\text{rate} = k[\ce{NO2}][\ce{CO}]$ from the overall equation.
+  - id: chem-r2-mechanisms-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Sketch the energy profile for an exothermic reaction that proceeds in two steps where the first step is rate-determining. Label the intermediate, both transition states, the activation energy of the overall reaction and $\Delta H$.
+    answer: |
+      Two humps: the first hump is higher (larger $E_a$); an intermediate in the valley between them; products below reactants; $E_a$ measured from reactants to the top of the first (highest) hump; $\Delta H$ from reactants to products (downwards).
+    explanation: |
+      - The rate-determining step has the highest activation energy, so its transition state is the highest peak.
+      - The intermediate sits in a local minimum — higher than the reactants is typical but not essential.
+      - Each peak is a transition state (often written with a double-dagger symbol).
+      - Overall $\Delta H$ is negative, so the products end lower than the reactants.
+  - id: chem-r2-mechanisms-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      For $\ce{2NO(g) + Br2(g) -> 2NOBr(g)}$, the experimental rate equation is $\text{rate} = k[\ce{NO}]^2[\ce{Br2}]$.
+
+      A proposed mechanism is:
+
+      Step 1: $\ce{NO + Br2 <=> NOBr2}$ (fast, equilibrium)
+
+      Step 2: $\ce{NOBr2 + NO -> 2NOBr}$ (slow)
+
+      Explain why this mechanism is consistent with the rate equation.
+    answer: |
+      The slow step involves $\ce{NOBr2}$ and NO; $[\ce{NOBr2}]$ depends on $[\ce{NO}][\ce{Br2}]$ from the fast equilibrium, so overall rate ∝ $[\ce{NO}]^2[\ce{Br2}]$. The steps also add up to the overall equation.
+    explanation: |
+      The rate of step 2 $= k_2[\ce{NOBr2}][\ce{NO}]$. Because step 1 is a fast equilibrium, $[\ce{NOBr2}]$ is proportional to $[\ce{NO}][\ce{Br2}]$. Substituting gives $\text{rate} \propto [\ce{NO}]^2[\ce{Br2}]$.
+
+      This avoids a single termolecular collision of three particles, which would be very unlikely.
+  - id: chem-r2-mechanisms-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      For $\ce{2H2(g) + 2NO(g) -> N2(g) + 2H2O(g)}$ the rate equation is $\text{rate} = k[\ce{NO}]^2[\ce{H2}]$.
+
+      Two mechanisms are proposed.
+
+      **Mechanism I:** a single step in which two $\ce{H2}$ and two NO molecules collide.
+
+      **Mechanism II:**
+
+      Step 1: $\ce{2NO <=> N2O2}$ (fast)
+
+      Step 2: $\ce{N2O2 + H2 -> N2O + H2O}$ (slow)
+
+      Step 3: $\ce{N2O + H2 -> N2 + H2O}$ (fast)
+
+      **(a)** Give **two** reasons why Mechanism I is unlikely.
+
+      **(b)** Show that Mechanism II is consistent with both the overall equation and the rate equation.
+
+      **(c)** Identify all intermediates in Mechanism II.
+    answer: |
+      **(a)** A four-particle collision with the correct orientation is extremely improbable; and it would predict $\text{rate} = k[\ce{NO}]^2[\ce{H2}]^2$, which disagrees with the experimental order of 1 in $\ce{H2}$.
+
+      **(b)** Steps sum to the overall equation; the slow step involves $\ce{N2O2}$ (from 2NO) and one $\ce{H2}$, giving rate ∝ $[\ce{NO}]^2[\ce{H2}]$.
+
+      **(c)** $\ce{N2O2}$ and $\ce{N2O}$
+    explanation: |
+      **(b)** Sum: $\ce{2NO + N2O2 + H2 + N2O + H2 -> N2O2 + N2O + H2O + N2 + H2O}$, which cancels to $\ce{2NO + 2H2 -> N2 + 2H2O}$.
+
+      Species in the rate-determining step: $\ce{N2O2}$ and $\ce{H2}$. Since $\ce{N2O2}$ forms from 2 NO in a fast equilibrium, $[\ce{N2O2}] \propto [\ce{NO}]^2$. Step 3 is after the slow step, so the second $\ce{H2}$ does not appear in the rate equation.
+
+      **Common mistake:** saying "the mechanism is proved correct". Agreement with the rate equation only shows it is *consistent*; other mechanisms might fit too.
+  - id: chem-r2-mechanisms-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Hydrogen peroxide oxidises iodide ions in acid: $\ce{H2O2 + 2I- + 2H+ -> I2 + 2H2O}$.
+
+      The proposed mechanism is:
+
+      Step 1: $\ce{H2O2 + I- -> IO- + H2O}$ (slow)
+
+      Step 2: $\ce{IO- + H+ -> HIO}$ (fast)
+
+      Step 3: $\ce{HIO + I- + H+ -> I2 + H2O}$ (fast)
+
+      **(a)** Explain why the reaction is unlikely to occur in a single step.
+
+      **(b)** Deduce the rate equation predicted by this mechanism.
+
+      **(c)** Identify the intermediates.
+
+      **(d)** When $[\ce{H2O2}] = 0.010$ and $[\ce{I-}] = 0.020\ \text{mol dm}^{-3}$, the initial rate is $3.0 \times 10^{-6}\ \text{mol dm}^{-3}\ \text{s}^{-1}$. Calculate $k$ with units.
+
+      **(e)** Predict the effect on the rate of doubling $[\ce{H+}]$.
+    answer: |
+      **(a)** It would need five particles to collide simultaneously with correct orientation — extremely improbable.
+
+      **(b)** $\text{rate} = k[\ce{H2O2}][\ce{I-}]$
+
+      **(c)** $\ce{IO-}$ and HIO
+
+      **(d)** $k = 0.015\ \text{dm}^3\ \text{mol}^{-1}\ \text{s}^{-1}$
+
+      **(e)** No effect (zero order in $\ce{H+}$), as $\ce{H+}$ only reacts after the slow step.
+    explanation: |
+      **(b)** Only species in the rate-determining step (step 1) appear: one $\ce{H2O2}$ and one $\ce{I-}$.
+
+      **(d)** $$k = \frac{3.0 \times 10^{-6}}{0.010 \times 0.020} = \frac{3.0 \times 10^{-6}}{2.0 \times 10^{-4}} = 0.015\ \text{dm}^3\ \text{mol}^{-1}\ \text{s}^{-1}$$
+
+      **(e)** Within the range where this mechanism applies, changing $[\ce{H+}]$ does not change the rate of the slow step.

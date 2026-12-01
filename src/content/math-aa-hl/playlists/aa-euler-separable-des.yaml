@@ -1,0 +1,215 @@
+id: aa-euler-separable-des
+title: "Differential Equations: Euler's Method and Separation of Variables"
+topic: aa-t5
+order: 16
+syllabus: "AHL 5.18"
+level: AHL
+description: >-
+  Equations about change. Step along a slope field with Euler's method, then solve exactly by
+  separating variables, with growth, decay, cooling and logistic models along the way.
+tracks:
+  - id: aa-euler-separable-des-01
+    title: "Differential Equations: Equations About Change"
+    description: "What a differential equation is, what a solution looks like, and why there is a whole family of them."
+    style: podcast
+  - id: aa-euler-separable-des-02
+    title: "Slope Fields and Euler's Method: Walking the Gradient"
+    description: "Taking small straight steps along the tangent, organising the table and judging the error."
+    style: podcast
+  - id: aa-euler-separable-des-03
+    title: "Separating Variables: Sort Your x's From Your y's"
+    description: "Moving every y to one side and every x to the other, then integrating both sides."
+    style: podcast
+  - id: aa-euler-separable-des-04
+    title: "Growth, Decay, Cooling and Logistic Models"
+    description: "Modelling with rates proportional to something, and partial fractions for logistic growth."
+    style: podcast
+  - id: aa-euler-separable-des-05
+    title: "Exam Traps: Forgetting the Constant and Logs of Negatives"
+    description: "When to add the constant, handling the modulus, and making y the subject cleanly."
+    style: podcast
+questions:
+  - id: aa-euler-separable-des-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Solve the differential equation $\dfrac{dy}{dx} = 3x^2y$, given that $y = 2$ when $x = 0$. Give your answer in the form $y = f(x)$.
+    answer: |
+      $y = 2e^{x^3}$
+    explanation: |
+      Separate: $\frac1y\,dy = 3x^2\,dx$.
+
+      Integrate: $\ln|y| = x^3 + c$.
+
+      So $|y| = e^ce^{x^3}$, i.e. $y = Ae^{x^3}$ for a constant $A$.
+
+      $y(0) = 2 \Rightarrow A = 2$:
+      $$y = 2e^{x^3}.$$
+  - id: aa-euler-separable-des-q2
+    difficulty: easy
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Consider the differential equation $\dfrac{dy}{dx} = x + y$ with $y(0) = 1$.
+
+      **(a)** Use Euler's method with step length $h = 0.1$ to estimate $y(0.3)$.
+
+      **(b)** The exact solution is $y = 2e^x - x - 1$. Find the percentage error in your estimate.
+    answer: |
+      **(a)** $y(0.3) \approx 1.362$
+
+      **(b)** $2.69\%$
+    explanation: |
+      **(a)** Euler's method: $y_{n+1} = y_n + h\,f(x_n, y_n)$ with $f(x, y) = x + y$.
+
+      | $n$ | $x_n$ | $y_n$ | $f(x_n,y_n)$ | $y_{n+1}$ |
+      |---|---|---|---|---|
+      | 0 | 0 | 1 | 1 | 1.1 |
+      | 1 | 0.1 | 1.1 | 1.2 | 1.22 |
+      | 2 | 0.2 | 1.22 | 1.42 | 1.362 |
+
+      So $y(0.3) \approx 1.362$.
+
+      **(b)** Exact: $2e^{0.3} - 1.3 = 1.39972\ldots$
+      $$\text{Percentage error} = \frac{1.39972 - 1.362}{1.39972}\times100\% \approx 2.69\%.$$
+      Euler underestimates here because the solution curve is concave up: each tangent step falls below the curve.
+  - id: aa-euler-separable-des-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Solve $\dfrac{dy}{dx} = x\left(1 + y^2\right)$, given that $y = 1$ when $x = 0$.
+    answer: |
+      $y = \tan\left(\dfrac{x^2}{2} + \dfrac\pi4\right)$
+    explanation: |
+      Separate: $\frac{1}{1 + y^2}\,dy = x\,dx$.
+
+      Integrate: $\arctan y = \frac{x^2}{2} + c$.
+
+      $y(0) = 1$: $\arctan 1 = c \Rightarrow c = \frac\pi4$.
+      $$y = \tan\left(\frac{x^2}{2} + \frac\pi4\right).$$
+
+      **Common mistake:** writing $\arctan y = \frac{x^2}{2}$ and then "adding $C$" after taking $\tan$. The constant must be added at the integration step, inside the $\tan$.
+  - id: aa-euler-separable-des-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Solve $\dfrac{dy}{dx} = e^{x - y}$, given that $y = \ln2$ when $x = 0$.
+    answer: |
+      $y = \ln\left(e^x + 1\right)$
+    explanation: |
+      Use the index law $e^{x - y} = e^xe^{-y}$, then separate:
+      $$e^y\,dy = e^x\,dx \Rightarrow e^y = e^x + c.$$
+      At $x = 0$: $e^{\ln2} = 1 + c \Rightarrow 2 = 1 + c \Rightarrow c = 1$.
+      $$e^y = e^x + 1 \Rightarrow y = \ln\left(e^x + 1\right).$$
+
+      **Common mistake:** writing $y = x + \ln 1$ by "taking ln of each term". $\ln(e^x + 1) \neq x + \ln1$.
+  - id: aa-euler-separable-des-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A cup of tea cools in a room at a constant $20\,^\circ$C. Its temperature $T\,^\circ$C after $t$ minutes satisfies
+      $$\frac{dT}{dt} = -k(T - 20),$$
+      where $k$ is a positive constant. Initially $T = 90$, and after $10$ minutes $T = 60$.
+
+      **(a)** Show that $T = 20 + 70e^{-kt}$.
+
+      **(b)** Find the value of $k$.
+
+      **(c)** Find the time taken for the tea to cool to $30\,^\circ$C.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $k = \dfrac{1}{10}\ln\dfrac74 \approx 0.0560$
+
+      **(c)** $34.8$ minutes
+    explanation: |
+      **(a)** Separate: $\frac{1}{T - 20}\,dT = -k\,dt \Rightarrow \ln|T - 20| = -kt + c$.
+      So $T - 20 = Ae^{-kt}$. At $t = 0$: $70 = A$. Hence $T = 20 + 70e^{-kt}$.
+
+      **(b)** $60 = 20 + 70e^{-10k} \Rightarrow e^{-10k} = \frac47 \Rightarrow k = \frac{1}{10}\ln\frac74 \approx 0.05596$.
+
+      **(c)** $30 = 20 + 70e^{-kt} \Rightarrow e^{-kt} = \frac17 \Rightarrow t = \frac{\ln7}{k} \approx 34.8$ minutes.
+  - id: aa-euler-separable-des-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A population $P$ of fish in a lake is modelled by
+      $$\frac{dP}{dt} = 0.2P\left(1 - \frac{P}{1000}\right), \qquad P(0) = 100,$$
+      where $t$ is measured in years.
+
+      **(a)** Use Euler's method with step length $1$ to estimate $P(2)$.
+
+      **(b)** Show that $\dfrac{1000}{P(1000 - P)} = \dfrac1P + \dfrac{1}{1000 - P}$.
+
+      **(c)** Hence solve the differential equation to show that $P = \dfrac{1000}{1 + 9e^{-0.2t}}$.
+
+      **(d)** Find the time taken for the population to reach $500$.
+
+      **(e)** Find the percentage error in the estimate from part (a).
+    answer: |
+      **(a)** $138.8$ (approximately $139$)
+
+      **(b)**, **(c)** Shown.
+
+      **(d)** $5\ln9 \approx 11.0$ years
+
+      **(e)** $2.37\%$
+    explanation: |
+      **(a)** $P_{n+1} = P_n + 1\times0.2P_n\left(1 - \frac{P_n}{1000}\right)$:
+
+      $P_1 = 100 + 0.2(100)(0.9) = 118$.
+
+      $P_2 = 118 + 0.2(118)(0.882) = 118 + 20.8152 = 138.8152 \approx 138.8$.
+
+      **(b)** $\frac1P + \frac{1}{1000 - P} = \frac{(1000 - P) + P}{P(1000 - P)} = \frac{1000}{P(1000 - P)}$.
+
+      **(c)** Rewrite the equation: $\frac{dP}{dt} = \frac{0.2P(1000 - P)}{1000}$, so
+      $$\int\frac{1000}{P(1000 - P)}\,dP = \int0.2\,dt \Rightarrow \ln P - \ln(1000 - P) = 0.2t + c$$
+      (for $0 < P < 1000$). At $t = 0$: $c = \ln\frac{100}{900} = -\ln9$. So
+      $$\frac{P}{1000 - P} = \frac{e^{0.2t}}{9} \Rightarrow 9P = 1000e^{0.2t} - Pe^{0.2t} \Rightarrow P = \frac{1000e^{0.2t}}{9 + e^{0.2t}} = \frac{1000}{1 + 9e^{-0.2t}}.$$
+
+      **(d)** $500 = \frac{1000}{1 + 9e^{-0.2t}} \Rightarrow 9e^{-0.2t} = 1 \Rightarrow t = 5\ln9 \approx 11.0$ years.
+
+      **(e)** Exact $P(2) = \frac{1000}{1 + 9e^{-0.4}} \approx 142.19$. Error $= \frac{142.19 - 138.82}{142.19}\times100\% \approx 2.37\%$.
+
+      **Common mistake:** in (c), the integral of $\frac{1}{1000 - P}$ is $-\ln(1000 - P)$, not $+\ln(1000 - P)$. The inner derivative is $-1$.
+  - id: aa-euler-separable-des-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Consider the differential equation $\dfrac{dy}{dx} = 2x\left(y^2 - 1\right)$, with $y = 3$ when $x = 0$.
+
+      **(a)** Show that $\dfrac{1}{y^2 - 1} = \dfrac12\left(\dfrac{1}{y - 1} - \dfrac{1}{y + 1}\right)$.
+
+      **(b)** Hence show that $y = \dfrac{2 + e^{2x^2}}{2 - e^{2x^2}}$.
+
+      **(c)** Find the set of values of $x$ for which this solution is valid.
+    answer: |
+      **(a)**, **(b)** Shown.
+
+      **(c)** $|x| < \sqrt{\dfrac{\ln 2}{2}}$
+    explanation: |
+      **(a)** $\frac12\cdot\frac{(y + 1) - (y - 1)}{(y-1)(y+1)} = \frac12\cdot\frac{2}{y^2 - 1} = \frac{1}{y^2 - 1}$.
+
+      **(b)** Separate and integrate:
+      $$\frac12\int\left(\frac{1}{y-1} - \frac{1}{y+1}\right)dy = \int2x\,dx \Rightarrow \frac12\ln\left|\frac{y-1}{y+1}\right| = x^2 + c.$$
+      At $(0, 3)$: $\frac12\ln\frac12 = c$. Multiply by $2$ and exponentiate (with $y > 1$ near the initial point, so the fraction is positive):
+      $$\frac{y - 1}{y + 1} = \frac12e^{2x^2}.$$
+      Let $E = e^{2x^2}$: $2(y - 1) = E(y + 1) \Rightarrow y(2 - E) = 2 + E \Rightarrow y = \frac{2 + E}{2 - E}$.
+
+      **(c)** The denominator must not vanish, and the solution through $(0,3)$ is the branch containing $x = 0$, so we need $2 - e^{2x^2} > 0$:
+      $$e^{2x^2} < 2 \Rightarrow 2x^2 < \ln2 \Rightarrow |x| < \sqrt{\frac{\ln2}{2}} \approx 0.589.$$
+      As $|x|$ approaches this value, $y \to \infty$: the solution "blows up" in finite time.

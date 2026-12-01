@@ -1,0 +1,256 @@
+id: chem-mole
+title: "The Mole: Counting Particles by Mass"
+topic: chem-s1
+order: 5
+syllabus: "S1.4.1–S1.4.3"
+level: SL
+description: >-
+  Six episodes on the single most useful idea in chemistry: how to count
+  atoms you can never see by putting them on a balance. Avogadro, relative
+  masses, molar mass and every trap examiners love.
+tracks:
+  - id: chem-mole-01
+    title: Why Chemists Count by Weighing
+    description: "The mole as a chemist's dozen, and why six point oh two times ten to the twenty-three is the magic number."
+    style: podcast
+  - id: chem-mole-02
+    title: "The Carbon-12 Yardstick: Relative Masses"
+    description: "Relative atomic mass and relative formula mass, why they have no units, and where the decimals come from."
+    style: podcast
+  - id: chem-mole-03
+    title: "Molar Mass: The Bridge Between Grams and Moles"
+    description: "n equals m over M, the one triangle you will use in every paper."
+    style: podcast
+  - id: chem-mole-04
+    title: Particles Inside Particles
+    description: "Counting atoms inside molecules, ions inside formula units, and water inside hydrates."
+    style: podcast
+  - id: chem-mole-05
+    title: The Worked-Example Marathon
+    description: "Three exam-style problems talked through step by step, from grams to individual atoms and back."
+    style: podcast
+  - id: chem-mole-06
+    title: "Exam Strategy: Sig Figs, Units and Traps"
+    description: "How to lose zero marks on mole questions in Papers 1 and 2."
+    style: podcast
+questions:
+  - id: chem-mole-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the total number of atoms in $0.250\ \text{mol}$ of carbon dioxide, $\ce{CO2}$?
+
+      $L = 6.02 \times 10^{23}\ \text{mol}^{-1}$
+
+      **A.** $1.51 \times 10^{23}$
+
+      **B.** $4.52 \times 10^{23}$
+
+      **C.** $6.02 \times 10^{23}$
+
+      **D.** $1.81 \times 10^{24}$
+    answer: |
+      **B**
+    explanation: |
+      Number of molecules $= 0.250 \times 6.02 \times 10^{23} = 1.505 \times 10^{23}$.
+
+      Each $\ce{CO2}$ molecule contains 3 atoms, so the number of atoms $= 3 \times 1.505 \times 10^{23} = 4.52 \times 10^{23}$.
+
+      **Common mistake:** option A is the number of *molecules*, not atoms. Option D forgets to multiply by $0.250$.
+  - id: chem-mole-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which sample has the greatest mass?
+
+      **A.** $1.0\ \text{mol}$ of $\ce{H2O}$
+
+      **B.** $0.50\ \text{mol}$ of $\ce{CO2}$
+
+      **C.** $2.0\ \text{mol}$ of $\ce{CH4}$
+
+      **D.** $0.25\ \text{mol}$ of $\ce{NaCl}$
+    answer: |
+      **C**
+    explanation: |
+      Use $m = nM$ for each:
+
+      | Sample | $M$ / g mol$^{-1}$ | $m$ / g |
+      |---|---|---|
+      | A | 18.02 | 18.0 |
+      | B | 44.01 | 22.0 |
+      | C | 16.05 | 32.1 |
+      | D | 58.44 | 14.6 |
+
+      The largest amount (2.0 mol) of the lightest molecule still wins: $32.1\ \text{g}$.
+
+      **Common mistake:** choosing D because sodium chloride "feels heavy". Always multiply amount by molar mass.
+  - id: chem-mole-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Hydrated copper(II) sulfate has the formula $\ce{CuSO4.5H2O}$.
+
+      **(a)** Calculate the molar mass of hydrated copper(II) sulfate. **[1]**
+
+      **(b)** Calculate the amount, in mol, of hydrated copper(II) sulfate in a $5.00\ \text{g}$ sample. **[1]**
+
+      **(c)** Determine the number of water molecules in the $5.00\ \text{g}$ sample. **[2]**
+    answer: |
+      **(a)** $249.72\ \text{g mol}^{-1}$
+
+      **(b)** $0.0200\ \text{mol}$
+
+      **(c)** $6.03 \times 10^{22}$ water molecules
+    explanation: |
+      **(a)** $M = 63.55 + 32.07 + 4(16.00) + 5(18.02) = 249.72\ \text{g mol}^{-1}$
+
+      **(b)** $n = \dfrac{m}{M} = \dfrac{5.00}{249.72} = 0.0200\ \text{mol}$
+
+      **(c)** Each formula unit contains 5 water molecules:
+      $n(\ce{H2O}) = 5 \times 0.020022 = 0.10011\ \text{mol}$
+
+      $N = 0.10011 \times 6.02 \times 10^{23} = 6.03 \times 10^{22}$
+
+      **Common mistake:** using the molar mass of anhydrous $\ce{CuSO4}$ (159.62) — the water of crystallization is part of the solid you weighed.
+  - id: chem-mole-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 2
+    question: |
+      Calculate the mass, in g, of a single molecule of glucose, $\ce{C6H12O6}$.
+    answer: |
+      $2.99 \times 10^{-22}\ \text{g}$
+    explanation: |
+      $M(\ce{C6H12O6}) = 6(12.01) + 12(1.01) + 6(16.00) = 180.18\ \text{g mol}^{-1}$
+
+      One mole ($6.02 \times 10^{23}$ molecules) has a mass of $180.18\ \text{g}$, so one molecule has mass
+
+      $$\frac{180.18\ \text{g}}{6.02 \times 10^{23}} = 2.99 \times 10^{-22}\ \text{g}$$
+
+      **Common mistake:** multiplying by $L$ instead of dividing. Sanity check: a single molecule must have a *tiny* mass.
+  - id: chem-mole-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A sample of aluminium sulfate, $\ce{Al2(SO4)3}$, contains $3.61 \times 10^{23}$ sulfate ions.
+
+      Calculate the mass of the sample.
+    answer: |
+      $68.4\ \text{g}$
+    explanation: |
+      $n(\ce{SO4^2-}) = \dfrac{3.61 \times 10^{23}}{6.02 \times 10^{23}} = 0.5997\ \text{mol}$
+
+      There are 3 sulfate ions per formula unit, so $n(\ce{Al2(SO4)3}) = \dfrac{0.5997}{3} = 0.1999\ \text{mol}$
+
+      $M(\ce{Al2(SO4)3}) = 2(26.98) + 3[32.07 + 4(16.00)] = 342.17\ \text{g mol}^{-1}$
+
+      $m = 0.1999 \times 342.17 = 68.4\ \text{g}$
+
+      **Common mistake:** forgetting to divide by 3, which gives a mass three times too large ($205\ \text{g}$).
+  - id: chem-mole-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A $2.500\ \text{g}$ sample of an unknown metal chloride, $\ce{MCl2}$, is found by analysis to contain $1.597\ \text{g}$ of chlorine.
+
+      **(a)** Calculate the amount, in mol, of chlorine atoms in the sample. **[1]**
+
+      **(b)** Deduce the amount, in mol, of $\ce{MCl2}$ in the sample. **[1]**
+
+      **(c)** Determine the relative atomic mass of M and identify the metal. **[3]**
+
+      **(d)** Calculate the total number of chloride ions in the sample. **[1]**
+    answer: |
+      **(a)** $0.04505\ \text{mol}$
+
+      **(b)** $0.02252\ \text{mol}$
+
+      **(c)** $A_r = 40.1$; the metal is calcium
+
+      **(d)** $2.71 \times 10^{22}$
+    explanation: |
+      **(a)** $n(\ce{Cl}) = \dfrac{1.597}{35.45} = 0.04505\ \text{mol}$
+
+      **(b)** Two Cl per formula unit: $n(\ce{MCl2}) = \dfrac{0.04505}{2} = 0.02252\ \text{mol}$
+
+      **(c)** Mass of M $= 2.500 - 1.597 = 0.903\ \text{g}$
+
+      $A_r(\text{M}) = \dfrac{0.903}{0.02252} = 40.1$, which matches calcium ($40.08$), so the compound is $\ce{CaCl2}$.
+
+      **(d)** $N(\ce{Cl-}) = 0.04505 \times 6.02 \times 10^{23} = 2.71 \times 10^{22}$
+
+      **Common mistake:** in (c), dividing the mass of M by the amount of chlorine rather than the amount of $\ce{MCl2}$, which gives $A_r \approx 20$ and a nonsense identification.
+  - id: chem-mole-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Silicon crystallizes in a cubic structure. Each cubic unit cell has an edge length of $543.1\ \text{pm}$ and contains the equivalent of 8 silicon atoms. The density of silicon is $2.329\ \text{g cm}^{-3}$.
+
+      $1\ \text{pm} = 1 \times 10^{-10}\ \text{cm}$; $A_r(\ce{Si}) = 28.09$
+
+      **(a)** Calculate the volume, in $\text{cm}^3$, of one unit cell. **[1]**
+
+      **(b)** Calculate the mass, in g, of one silicon atom. **[2]**
+
+      **(c)** Hence determine a value for the Avogadro constant and compare it with the data booklet value. **[2]**
+    answer: |
+      **(a)** $1.602 \times 10^{-22}\ \text{cm}^3$
+
+      **(b)** $4.664 \times 10^{-23}\ \text{g}$
+
+      **(c)** $L = 6.023 \times 10^{23}\ \text{mol}^{-1}$, agreeing with $6.02 \times 10^{23}\ \text{mol}^{-1}$ (difference about 0.05%)
+    explanation: |
+      **(a)** $V = (543.1 \times 10^{-10}\ \text{cm})^3 = 1.602 \times 10^{-22}\ \text{cm}^3$
+
+      **(b)** Mass of unit cell $= \rho V = 2.329 \times 1.602 \times 10^{-22} = 3.731 \times 10^{-22}\ \text{g}$
+
+      Mass of one atom $= \dfrac{3.731 \times 10^{-22}}{8} = 4.664 \times 10^{-23}\ \text{g}$
+
+      **(c)** One mole of Si has a mass of $28.09\ \text{g}$, so
+
+      $$L = \frac{28.09\ \text{g mol}^{-1}}{4.664 \times 10^{-23}\ \text{g}} = 6.023 \times 10^{23}\ \text{mol}^{-1}$$
+
+      This agrees with the data booklet value to three significant figures.
+
+      **Common mistake:** converting pm to cm and then forgetting to *cube* the conversion factor, giving a volume wrong by many powers of ten.
+  - id: chem-mole-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A $10.00\ \text{g}$ mixture of sodium chloride and potassium chloride contains $5.200\ \text{g}$ of chlorine in total.
+
+      Determine the percentage by mass of sodium chloride in the mixture.
+    answer: |
+      $33.9\%$ sodium chloride by mass
+    explanation: |
+      Let the mass of $\ce{NaCl}$ be $x$ g, so the mass of $\ce{KCl}$ is $(10.00 - x)$ g.
+
+      $M(\ce{NaCl}) = 58.44$, $M(\ce{KCl}) = 74.55\ \text{g mol}^{-1}$
+
+      Each formula unit has one Cl, so the total amount of Cl is
+
+      $$\frac{x}{58.44} + \frac{10.00 - x}{74.55} = \frac{5.200}{35.45} = 0.14669$$
+
+      $$0.017112x + 0.134138 - 0.013414x = 0.14669$$
+
+      $$0.0036978x = 0.012552 \Rightarrow x = 3.39\ \text{g}$$
+
+      Percentage of $\ce{NaCl} = \dfrac{3.39}{10.00} \times 100 = 33.9\%$
+
+      **Common mistake:** rounding the intermediate values too early. The answer depends on a small difference ($0.14669 - 0.13414$), so keep at least four or five significant figures until the end.

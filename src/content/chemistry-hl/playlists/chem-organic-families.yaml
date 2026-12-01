@@ -1,0 +1,205 @@
+id: chem-organic-families
+title: "Organic Families: Formulas, Functional Groups & Homologous Series"
+topic: chem-s3
+order: 4
+syllabus: "S3.2"
+level: SL
+description: >-
+  Carbon's endless Lego kit, sorted. Six ways to draw a molecule, the functional groups that
+  give each family its personality, and why boiling points climb as chains get longer.
+tracks:
+  - id: chem-organic-families-01
+    title: "Carbon's Lego Kit: Why Organic Chemistry Is So Big"
+    description: "Catenation, four bonds per carbon, and the idea of a functional group as a molecule's personality."
+    style: podcast
+  - id: chem-organic-families-02
+    title: "Six Ways to Draw a Molecule"
+    description: "Molecular, empirical, full structural, condensed, skeletal and stereochemical formulas, and when to use each."
+    style: podcast
+  - id: chem-organic-families-03
+    title: "Meet the Families: Functional Groups"
+    description: "Hydroxyl, carbonyl, carboxyl, alkoxy, amino, amido, ester, halogeno and phenyl, and the classes they define."
+    style: podcast
+  - id: chem-organic-families-04
+    title: "Homologous Series: Same Family, Growing Chain"
+    description: "General formulas, the CH two step, saturated versus unsaturated, and gradual changes in properties."
+    style: podcast
+  - id: chem-organic-families-05
+    title: "Boiling Points Climb: Trends Down a Series"
+    description: "Chain length, branching and functional groups explained with intermolecular forces."
+    style: podcast
+  - id: chem-organic-families-06
+    title: "Exam Strategy: Spotting Groups in Big Molecules"
+    description: "How to scan a drug or natural product for functional groups without mixing up ester, ether and amide."
+    style: podcast
+questions:
+  - id: chem-organic-families-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which functional group is present in propanal, $\ce{CH3CH2CHO}$?
+
+      A. Hydroxyl
+      B. Carbonyl
+      C. Carboxyl
+      D. Ester
+    answer: |
+      B
+    explanation: |
+      $\ce{-CHO}$ is a carbonyl group ($\ce{C=O}$) at the end of the chain, which makes the compound an **aldehyde**. A carboxyl group would be $\ce{-COOH}$ and a hydroxyl group $\ce{-OH}$.
+  - id: chem-organic-families-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the empirical formula of butane, $\ce{C4H10}$?
+
+      A. $\ce{CH2}$
+      B. $\ce{C2H5}$
+      C. $\ce{C4H10}$
+      D. $\ce{CH3}$
+    answer: |
+      B
+    explanation: |
+      The empirical formula is the simplest whole-number ratio of atoms. $4:10$ simplifies (÷2) to $2:5$, so $\ce{C2H5}$.
+  - id: chem-organic-families-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which pair of compounds belongs to the same homologous series?
+
+      A. $\ce{CH3OH}$ and $\ce{CH3CH2OH}$
+      B. $\ce{CH3CHO}$ and $\ce{CH3COCH3}$
+      C. $\ce{C2H4}$ and $\ce{C2H6}$
+      D. $\ce{CH3COOH}$ and $\ce{HCOOCH3}$
+    answer: |
+      A
+    explanation: |
+      Members of a homologous series have the same functional group and general formula, and differ by $\ce{CH2}$. Methanol and ethanol are both alcohols ($\ce{C_nH_{2n+1}OH}$) differing by one $\ce{CH2}$.
+
+      - B: aldehyde and ketone (different functional groups).
+      - C: alkene and alkane.
+      - D: carboxylic acid and ester (they are isomers, $\ce{C2H4O2}$, not homologues).
+  - id: chem-organic-families-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      A compound has the condensed structural formula $\ce{CH3CH2COOCH3}$.
+
+      **(a)** Deduce its molecular formula and empirical formula. [2]
+
+      **(b)** Identify the functional group and the class of compound. [2]
+    answer: |
+      **(a)** Molecular formula $\ce{C4H8O2}$; empirical formula $\ce{C2H4O}$.
+
+      **(b)** Ester group, $\ce{-COO-}$; the compound is an ester (methyl propanoate).
+    explanation: |
+      **(a)** Count atoms: C: 1 + 1 + 1 + 1 = 4; H: 3 + 2 + 3 = 8; O: 2. Molecular formula $\ce{C4H8O2}$. Divide by the highest common factor (2): $\ce{C2H4O}$.
+
+      **(b)** The $\ce{-COO-}$ link with carbon on **both** sides of the single-bonded oxygen is an ester group (not a carboxyl group, which ends in $\ce{-COOH}$). Full structural formula: $\ce{CH3-CH2-C(=O)-O-CH3}$.
+
+      **Common mistake:** calling it a carboxylic acid because "COO" appears. Check what is attached to the second oxygen: H → acid; C → ester.
+  - id: chem-organic-families-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Boiling points of the first six straight-chain alkanes are given.
+
+      | Alkane | methane | ethane | propane | butane | pentane | hexane |
+      |---|---|---|---|---|---|---|
+      | Boiling point / °C | $-162$ | $-89$ | $-42$ | $-1$ | $36$ | $69$ |
+
+      **(a)** Describe and explain the trend in boiling point. [2]
+
+      **(b)** Predict the boiling point of heptane. [1]
+
+      **(c)** 2-methylpropane has the same molecular formula as butane but boils at $-12\ ^\circ\text{C}$. Explain this difference. [2]
+    answer: |
+      **(a)** Boiling point increases with chain length: each $\ce{CH2}$ adds more electrons (larger molar mass) and more surface contact, so London (dispersion) forces between molecules are stronger and more energy is needed to separate them.
+
+      **(b)** About $98\ ^\circ\text{C}$ (accept $90$–$105\ ^\circ\text{C}$).
+
+      **(c)** 2-methylpropane is branched and more compact, so it has a smaller surface area of contact between molecules; the London forces are weaker, giving a lower boiling point.
+    explanation: |
+      **(a)** Alkanes are non-polar, so the only intermolecular forces are London dispersion forces. These increase with the number of electrons and with contact area.
+
+      **(b)** The increments are $73, 47, 41, 37, 33$ °C — getting smaller. Extrapolate an increase of roughly $29$–$31$ °C: $69 + 30 \approx 99\ ^\circ\text{C}$ (actual value $98\ ^\circ\text{C}$).
+
+      **(c)** Same number of electrons ($\ce{C4H10}$), so the difference must come from shape. Branched molecules cannot pack as closely, so there are fewer points of contact.
+
+      **Common mistake:** saying "branching breaks covalent bonds more easily". Boiling only separates molecules; no covalent bonds are broken.
+  - id: chem-organic-families-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Compound Z has the condensed structural formula
+      $$\ce{HO-CH2-CH2-NH-CO-CH2-C6H4-CHO}$$
+      where $\ce{C6H4}$ is a benzene ring with two substituents.
+
+      **(a)** Identify **four** functional groups present in Z. [2]
+
+      **(b)** Deduce the molecular formula of Z. [2]
+
+      **(c)** State whether Z is saturated or unsaturated, and identify **two** groups in Z that can form hydrogen bonds with water molecules. [2]
+    answer: |
+      **(a)** Hydroxyl ($\ce{-OH}$), amido ($\ce{-CONH-}$), phenyl (benzene ring), carbonyl (aldehyde, $\ce{-CHO}$).
+
+      **(b)** $\ce{C11H13NO3}$
+
+      **(c)** Unsaturated. Any two of: hydroxyl group, amido N–H (or its C=O), aldehyde C=O.
+    explanation: |
+      **(a)** Read the chain left to right: $\ce{HO-}$ hydroxyl (alcohol); $\ce{-NH-CO-}$ amido (amide); $\ce{-C6H4-}$ phenyl; $\ce{-CHO}$ carbonyl in an aldehyde. Two correct = 1 mark.
+
+      **(b)** Count:
+      - C: 2 ($\ce{CH2CH2}$) + 1 ($\ce{CO}$) + 1 ($\ce{CH2}$) + 6 (ring) + 1 ($\ce{CHO}$) = 11
+      - H: 1 + 2 + 2 + 1 + 2 + 4 + 1 = 13
+      - N: 1; O: 1 + 1 + 1 = 3
+
+      **(c)** Unsaturated: it contains C=O double bonds and a benzene ring. Hydrogen bonds need N–H or O–H (donors) or lone pairs on N/O (acceptors): the O–H group and the N–H group both donate; the carbonyl oxygens accept.
+
+      **Common mistake:** labelling the $\ce{-NH-CO-}$ group as "amine + ketone". When N is bonded directly to a C=O, the whole unit is an **amido** group.
+  - id: chem-organic-families-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The alcohols form a homologous series.
+
+      **(a)** Deduce the general formula of the straight-chain alcohols (alkanols). [1]
+
+      **(b)** A member of this series has a molar mass of $88.17\ \text{g mol}^{-1}$. Determine its molecular formula. [2]
+
+      **(c)** Ethanol ($M = 46.08\ \text{g mol}^{-1}$) boils at $78\ ^\circ\text{C}$ while propane ($M = 44.11\ \text{g mol}^{-1}$) boils at $-42\ ^\circ\text{C}$. Explain the difference. [2]
+
+      **(d)** Explain why the solubility of alcohols in water decreases as the chain length increases. [2]
+    answer: |
+      **(a)** $\ce{C_nH_{2n+1}OH}$ (or $\ce{C_nH_{2n+2}O}$)
+
+      **(b)** $\ce{C5H11OH}$ ($\ce{C5H12O}$, a pentanol)
+
+      **(c)** Ethanol molecules form hydrogen bonds (via the O–H group) in addition to London forces; propane has only weak London forces. Similar molar masses mean London forces are comparable, so the hydrogen bonding accounts for ethanol's much higher boiling point.
+
+      **(d)** The OH group can hydrogen bond to water, but the non-polar hydrocarbon chain cannot; as the chain lengthens, the non-polar part dominates and disrupts water's hydrogen-bond network, so solubility decreases.
+    explanation: |
+      **(b)** Using $A_r$: C 12.01, H 1.01, O 16.00:
+      $$M = 12.01n + 1.01(2n+2) + 16.00 = 14.03n + 18.02$$
+      $$14.03n + 18.02 = 88.17 \;\Rightarrow\; n = \frac{70.15}{14.03} = 5.00$$
+      So $n = 5$: $\ce{C5H11OH}$.
+
+      **(c)** Compare like with like: similar molar mass → similar dispersion forces; the extra intermolecular force in ethanol (hydrogen bonding) needs much more energy to overcome.
+
+      **(d)** Short alcohols (methanol to propanol) are fully miscible with water; from butanol onwards solubility drops sharply.
+
+      **Common mistake:** in (c), saying "the O–H bond in ethanol must be broken". Boiling overcomes **intermolecular** hydrogen bonds, not the covalent O–H bond.

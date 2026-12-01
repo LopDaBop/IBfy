@@ -1,0 +1,222 @@
+id: phy-b5-current-resistance
+title: Current, Resistance & Resistivity
+topic: phy-b
+order: 7
+syllabus: "B.5"
+level: SL
+description: >-
+  Charge on the move. Current, potential difference and resistance from the ground up,
+  I–V characteristics of real components, resistivity, and the power that makes heaters glow.
+tracks:
+  - id: phy-b5-current-resistance-01
+    title: "Charge on the Move: What Current Really Is"
+    description: "Charge carriers, the coulomb, I equals delta q over delta t, and why electrons crawl but lamps light instantly."
+    style: podcast
+  - id: phy-b5-current-resistance-02
+    title: "Potential Difference: Energy per Coulomb"
+    description: "V equals W over q, the electronvolt, and the water-and-hills picture of a circuit."
+    style: podcast
+  - id: phy-b5-current-resistance-03
+    title: "Resistance and Ohm's Law: Reading I–V Graphs"
+    description: "R equals V over I, ohmic conductors, filament lamps and diodes, and finding resistance from a curve."
+    style: podcast
+  - id: phy-b5-current-resistance-04
+    title: "Resistivity: Wires, Lengths and Cross-Sections"
+    description: "R equals rho L over A, measuring resistivity in the lab, and what happens when you stretch a wire."
+    style: podcast
+  - id: phy-b5-current-resistance-05
+    title: Power and the Heating Effect
+    description: "P equals I V, I squared R and V squared over R, kettles, fuses and the kilowatt-hour."
+    style: podcast
+questions:
+  - id: phy-b5-current-resistance-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A lamp carries a constant current of $0.25\ \text{A}$ for $2.0$ minutes. How much charge flows through the lamp?
+
+      **A.** $0.50\ \text{C}$
+
+      **B.** $8.0\ \text{C}$
+
+      **C.** $30\ \text{C}$
+
+      **D.** $480\ \text{C}$
+    answer: |
+      **C**
+    explanation: |
+      $\Delta q = I\Delta t = 0.25 \times 120 = 30\ \text{C}$.
+      **Common mistake:** using $t = 2.0$ (minutes) gives option A.
+  - id: phy-b5-current-resistance-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      The potential difference across a filament lamp is gradually increased. Which statement best describes and explains the behaviour of its resistance?
+
+      **A.** It stays constant because the lamp is ohmic.
+
+      **B.** It decreases because more charge carriers are released.
+
+      **C.** It increases because the filament's temperature increases.
+
+      **D.** It increases because the current decreases.
+    answer: |
+      **C**
+    explanation: |
+      As the current increases, the filament heats up. The metal ions vibrate with larger amplitude, so the electrons collide with them more often, which increases resistance. The I–V graph curves towards the V axis. The current does not decrease (D); it increases, just less than proportionally.
+  - id: phy-b5-current-resistance-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A copper wire has length $25\ \text{m}$ and diameter $0.50\ \text{mm}$. The resistivity of copper is $1.7 \times 10^{-8}\ \Omega\ \text{m}$.
+
+      **(a)** Show that the resistance of the wire is about $2.2\ \Omega$. [3]
+
+      **(b)** The wire is connected to a $3.0\ \text{V}$ supply of negligible internal resistance. Calculate the power dissipated in the wire. [1]
+
+      **(c)** The same mass of copper is drawn out into a new wire of twice the length. Determine the resistance of the new wire. [2]
+    answer: |
+      **(a)** $R = 2.16\ \Omega$
+
+      **(b)** $4.2\ \text{W}$
+
+      **(c)** $8.7\ \Omega$ (four times the original)
+    explanation: |
+      **(a)** Cross-sectional area, using radius $r = 0.25 \times 10^{-3}\ \text{m}$:
+      $$A = \pi r^2 = \pi (0.25 \times 10^{-3})^2 = 1.96 \times 10^{-7}\ \text{m}^2.$$
+      $$R = \frac{\rho L}{A} = \frac{1.7 \times 10^{-8} \times 25}{1.96 \times 10^{-7}} = 2.16\ \Omega.$$
+
+      **(b)** $P = \dfrac{V^2}{R} = \dfrac{3.0^2}{2.16} = 4.2\ \text{W}$.
+
+      **(c)** The volume $AL$ is unchanged, so doubling $L$ halves $A$. Then $R = \rho L/A$ is multiplied by $2 \times 2 = 4$:
+      $$R_\text{new} = 4 \times 2.16 = 8.7\ \Omega.$$
+      **Common mistake:** using the diameter instead of the radius in $\pi r^2$, giving an area four times too large.
+  - id: phy-b5-current-resistance-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A heater is rated $2.0\ \text{kW}$ when connected to a $230\ \text{V}$ supply. It is connected to a $115\ \text{V}$ supply. Assume its resistance stays constant. What is its new power?
+
+      **A.** $0.50\ \text{kW}$
+
+      **B.** $1.0\ \text{kW}$
+
+      **C.** $2.0\ \text{kW}$
+
+      **D.** $4.0\ \text{kW}$
+    answer: |
+      **A**
+    explanation: |
+      With constant $R$, $P = \dfrac{V^2}{R} \propto V^2$. Halving the voltage divides the power by 4: $\dfrac{2.0}{4} = 0.50\ \text{kW}$.
+      **Common mistake:** assuming the current stays the same and choosing B.
+  - id: phy-b5-current-resistance-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A $12\ \text{V}$ car headlamp carries a current of $3.2\ \text{A}$.
+
+      **(a)** Calculate the number of electrons passing any point in the circuit each second. [2]
+
+      **(b)** Calculate the energy transferred to the lamp by each electron. Give your answer in joules and in electronvolts. [2]
+
+      **(c)** Calculate the resistance of the lamp when operating normally. [1]
+    answer: |
+      **(a)** $2.0 \times 10^{19}\ \text{s}^{-1}$
+
+      **(b)** $1.9 \times 10^{-18}\ \text{J}$ = $12\ \text{eV}$
+
+      **(c)** $3.8\ \Omega$
+    explanation: |
+      **(a)** Charge per second is $3.2\ \text{C}$. Each electron carries $e = 1.60 \times 10^{-19}\ \text{C}$:
+      $$N = \frac{3.2}{1.60 \times 10^{-19}} = 2.0 \times 10^{19}\ \text{electrons per second}.$$
+
+      **(b)** From $V = \dfrac{W}{q}$, $W = qV = 1.60 \times 10^{-19} \times 12 = 1.9 \times 10^{-18}\ \text{J}$. An electron moving through 1 V gains or loses 1 eV, so the energy is $12\ \text{eV}$.
+
+      **(c)** $R = \dfrac{V}{I} = \dfrac{12}{3.2} = 3.75 \approx 3.8\ \Omega$.
+  - id: phy-b5-current-resistance-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      The table gives the current $I$ in a filament lamp for different potential differences $V$ across it.
+
+      | $V$ / V | 0 | 1.0 | 2.0 | 3.0 | 4.0 | 5.0 | 6.0 |
+      |---|---|---|---|---|---|---|---|
+      | $I$ / A | 0 | 0.100 | 0.160 | 0.200 | 0.230 | 0.255 | 0.280 |
+
+      **(a)** Calculate the resistance of the lamp at $2.0\ \text{V}$ and at $6.0\ \text{V}$. [2]
+
+      **(b)** Explain, in terms of the microscopic behaviour of the filament, the change in resistance. [2]
+
+      **(c)** The lamp is connected in series with a $10\ \Omega$ resistor and a $6.0\ \text{V}$ supply of negligible internal resistance. Determine the current in the circuit and the power dissipated in the lamp. [4]
+    answer: |
+      **(a)** $12.5\ \Omega$ and $21\ \Omega$
+
+      **(b)** Higher current heats the filament; lattice ions vibrate more, so electrons collide more often and resistance rises.
+
+      **(c)** $I \approx 0.22\ \text{A}$; $P \approx 0.84\ \text{W}$ (lamp pd $\approx 3.8\ \text{V}$)
+    explanation: |
+      **(a)** $R = V/I$ at each point (not the gradient):
+      $$R_{2.0} = \frac{2.0}{0.160} = 12.5\ \Omega, \qquad R_{6.0} = \frac{6.0}{0.280} = 21.4\ \Omega.$$
+
+      **(b)** As the current increases, more energy is dissipated in the filament and its temperature rises. The positive ions in the metal lattice vibrate with larger amplitude, so the free electrons collide with them more frequently. This impedes the flow of charge, increasing the resistance.
+
+      **(c)** The same current $I$ flows through both components, and their pds add to 6.0 V:
+      $$V_\text{lamp} + 10I = 6.0.$$
+      Test the table: at $I = 0.200\ \text{A}$, $V_\text{lamp} + 10I = 3.0 + 2.0 = 5.0\ \text{V}$ (too small); at $I = 0.230\ \text{A}$, $4.0 + 2.3 = 6.3\ \text{V}$ (too big). Interpolating linearly between these points, $V_\text{lamp} = 3.0 + \dfrac{I - 0.200}{0.030}$, so
+      $$3.0 + \frac{I - 0.200}{0.030} + 10I = 6.0 \Rightarrow I = 0.223\ \text{A}, \quad V_\text{lamp} = 3.77\ \text{V}.$$
+      Power in the lamp: $P = VI = 3.77 \times 0.223 = 0.84\ \text{W}$.
+      (Graphically: draw the line $I = (6.0 - V)/10$ on the I–V graph; it crosses the lamp curve at the operating point.)
+      **Common mistake:** assuming the lamp has a fixed resistance (e.g. 21 Ω from the 6 V reading) and calculating $I = 6.0/31$. The lamp's resistance depends on its operating current.
+  - id: phy-b5-current-resistance-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A student measures the resistance $R$ of different lengths $L$ of a nichrome wire. The diameter of the wire is measured with a micrometer as $(0.32 \pm 0.01)\ \text{mm}$.
+
+      | $L$ / m | 0.200 | 0.400 | 0.600 | 0.800 | 1.000 |
+      |---|---|---|---|---|---|
+      | $R$ / Ω | 2.9 | 5.5 | 8.1 | 10.7 | 13.3 |
+
+      **(a)** Determine the gradient of the graph of $R$ against $L$. [2]
+
+      **(b)** Hence determine the resistivity of nichrome. [2]
+
+      **(c)** The uncertainty in the gradient is $\pm 3\%$. Determine the absolute uncertainty in the resistivity. [2]
+
+      **(d)** The graph does not pass through the origin. Suggest a reason, and state why the gradient method still gives a valid resistivity. [2]
+    answer: |
+      **(a)** $13.0\ \Omega\ \text{m}^{-1}$
+
+      **(b)** $1.0 \times 10^{-6}\ \Omega\ \text{m}$
+
+      **(c)** $\pm 0.1 \times 10^{-6}\ \Omega\ \text{m}$ (about 9%)
+
+      **(d)** Contact resistance of the connections/leads (about 0.3 Ω) adds a constant offset; it shifts the line but does not change the gradient.
+    explanation: |
+      **(a)** The points lie on a straight line:
+      $$\text{gradient} = \frac{13.3 - 2.9}{1.000 - 0.200} = \frac{10.4}{0.800} = 13.0\ \Omega\ \text{m}^{-1}.$$
+
+      **(b)** $R = \dfrac{\rho}{A}L$, so gradient $= \rho/A$ and $\rho = \text{gradient} \times A$:
+      $$A = \pi(0.16 \times 10^{-3})^2 = 8.04 \times 10^{-8}\ \text{m}^2,$$
+      $$\rho = 13.0 \times 8.04 \times 10^{-8} = 1.05 \times 10^{-6}\ \Omega\ \text{m}.$$
+
+      **(c)** Fractional uncertainty in $d$: $\dfrac{0.01}{0.32} = 3.1\%$. Area depends on $d^2$, so $6.3\%$. Adding the gradient's $3\%$ gives about $9\%$:
+      $$\Delta\rho = 0.09 \times 1.05 \times 10^{-6} \approx 0.1 \times 10^{-6}\ \Omega\ \text{m}.$$
+      So $\rho = (1.0 \pm 0.1) \times 10^{-6}\ \Omega\ \text{m}$.
+
+      **(d)** The intercept is about $2.9 - 13.0 \times 0.200 = 0.3\ \Omega$. This is a systematic error, such as the resistance of the crocodile clips, connecting leads, or an ohmmeter zero error. It adds the same amount to every reading, so it shifts the line up without changing its gradient; the resistivity found from the gradient is unaffected.
+      **Common mistake:** calculating $\rho$ from a single reading ($R \times A / L$), which includes the contact resistance and gives a value that varies with length.

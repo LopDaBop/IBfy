@@ -1,0 +1,175 @@
+id: chem-metallic-model
+title: The Metallic Model
+topic: chem-s2
+order: 7
+syllabus: "S2.3 · AHL transition elements"
+level: SL
+description: >-
+  A lattice of cations swimming in a sea of electrons. Why metals conduct, bend
+  instead of shatter, and why aluminium melts so much higher than sodium, with an
+  HL look at the d-electrons of transition metals.
+tracks:
+  - id: chem-metallic-model-01
+    title: "Cations in a Sea of Electrons"
+    description: "The metallic bond explained, and how the model accounts for conductivity, malleability and lustre."
+    style: podcast
+  - id: chem-metallic-model-02
+    title: "Stronger Metals: Charge and Radius"
+    description: "Why melting points rise from sodium to magnesium to aluminium and fall down group 1."
+    style: podcast
+  - id: chem-metallic-model-03
+    title: "Bend, Don't Break"
+    description: "Malleability and ductility compared with brittle ionic solids, with exam-ready explanations."
+    style: podcast
+  - id: chem-metallic-model-04
+    title: "HL: Transition Metals and Their d-Electrons"
+    description: "How delocalized d-electrons give transition metals high melting points, strength and density."
+    style: podcast
+  - id: chem-metallic-model-05
+    title: "Comparing Bonding Models in One Answer"
+    description: "Metallic vs ionic vs covalent: a single framework for explaining melting points and conductivity."
+    style: podcast
+questions:
+  - id: chem-metallic-model-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which statement best describes metallic bonding?
+
+      A. Electrostatic attraction between positive and negative ions
+
+      B. Electrostatic attraction between a lattice of cations and delocalized electrons
+
+      C. A shared pair of electrons between two metal nuclei
+
+      D. Attraction between instantaneous dipoles in metal atoms
+    answer: |
+      B
+    explanation: |
+      In the metallic model, metal atoms release their valence electrons into a "sea" of delocalized electrons. The bond is the electrostatic attraction between the lattice of positive ions and these delocalized electrons.
+      A describes ionic bonding, C covalent bonding and D London forces.
+  - id: chem-metallic-model-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which metal has the highest melting point?
+
+      A. $\ce{K}$
+
+      B. $\ce{Na}$
+
+      C. $\ce{Mg}$
+
+      D. $\ce{Al}$
+    answer: |
+      D
+    explanation: |
+      Metallic bonding is strongest when the cation charge is high (more delocalized electrons) and the ionic radius is small.
+      $\ce{Al^3+}$ has the highest charge and smallest radius of the four, so aluminium has the strongest metallic bonding and highest melting point ($660\ ^\circ\text{C}$).
+  - id: chem-metallic-model-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      The melting points of sodium, magnesium and aluminium are $98\ ^\circ\text{C}$, $650\ ^\circ\text{C}$ and $660\ ^\circ\text{C}$ respectively.
+
+      Explain why the melting point increases from sodium to aluminium.
+    answer: |
+      From Na to Al the cation charge increases ($+1$, $+2$, $+3$), so more delocalized electrons are released per atom, and the cation radius decreases; the electrostatic attraction between cations and delocalized electrons becomes stronger, so more energy is needed to melt the metal.
+    explanation: |
+      1. Charge on the metal ion increases: $\ce{Na+}$, $\ce{Mg^2+}$, $\ce{Al^3+}$ ✔
+      2. Number of delocalized electrons per atom increases (1, 2, 3) and ionic radius decreases ✔
+      3. Stronger electrostatic attraction between the cations and delocalized electrons → more energy needed to overcome metallic bonding ✔
+
+      **Common mistake:** referring to "intermolecular forces" in metals. Metals are giant lattices; melting overcomes metallic bonding.
+  - id: chem-metallic-model-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Copper is used for electrical wiring because it is a good conductor and is ductile.
+
+      **(a)** Explain why copper conducts electricity in the solid state. [2]
+
+      **(b)** Explain why copper can be drawn into wires without breaking. [2]
+    answer: |
+      **(a)** Delocalized electrons are free to move through the lattice and carry charge when a potential difference is applied.
+
+      **(b)** The layers of cations can slide over each other; the delocalized electrons move with them, so the non-directional metallic bonding is maintained.
+    explanation: |
+      **(a)** Copper has delocalized (mobile) electrons ✔ that drift towards the positive terminal, carrying current ✔.
+
+      **(b)** Metallic bonds are non-directional ✔; when force is applied, layers slide but the attraction between cations and the electron sea remains, so the lattice deforms rather than fractures ✔.
+
+      **Common mistake:** saying "ions move" to carry current in a solid metal. The cations are fixed; it is the electrons that move.
+  - id: chem-metallic-model-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      The melting points of the group 1 metals decrease down the group: Li $181\ ^\circ\text{C}$, Na $98\ ^\circ\text{C}$, K $63\ ^\circ\text{C}$, Rb $39\ ^\circ\text{C}$, Cs $29\ ^\circ\text{C}$.
+
+      Explain this trend.
+    answer: |
+      All have $+1$ ions and one delocalized electron per atom, but the ionic radius increases down the group, so the delocalized electrons are further from the nucleus and the metallic bond becomes weaker.
+    explanation: |
+      1. Each atom contributes one delocalized electron; ion charge is $+1$ throughout ✔
+      2. Ionic radius increases down the group (extra occupied shells) ✔
+      3. Greater distance between cation centres and delocalized electrons → weaker electrostatic attraction → less energy needed to melt ✔
+  - id: chem-metallic-model-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      *(HL)* The melting points of potassium, calcium and iron are $63\ ^\circ\text{C}$, $842\ ^\circ\text{C}$ and $1538\ ^\circ\text{C}$.
+
+      **(a)** Write the condensed electron configurations of K, Ca and Fe. [1]
+
+      **(b)** Explain why iron has a much higher melting point than calcium, with reference to the electrons involved in metallic bonding. [3]
+    answer: |
+      **(a)** K: $[\text{Ar}]4s^1$; Ca: $[\text{Ar}]4s^2$; Fe: $[\text{Ar}]3d^64s^2$
+
+      **(b)** In iron, both the $4s$ and $3d$ electrons can be delocalized, so there are more delocalized electrons per atom; iron's ions are also smaller (higher nuclear charge), so the attraction between the cations and the electron sea is much stronger.
+    explanation: |
+      **(a)** ✔ (all three needed)
+
+      **(b)**
+      - Transition elements have $3d$ and $4s$ electrons of similar energy ✔
+      - Both $3d$ and $4s$ electrons contribute to the sea of delocalized electrons, giving more delocalized electrons per atom than in Ca (which contributes only its two $4s$ electrons) ✔
+      - Higher nuclear charge makes the cations smaller; stronger electrostatic attraction → stronger metallic bonding → higher melting point ✔
+
+      **Common mistake:** claiming iron forms $\ce{Fe^8+}$ ions. The model only says more electrons are delocalized; the lattice is not made of highly charged ions.
+  - id: chem-metallic-model-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Magnesium and magnesium oxide are both solids at room temperature.
+
+      | Property | Mg | MgO |
+      |---|---|---|
+      | Melting point / $^\circ\text{C}$ | 650 | 2852 |
+      | Electrical conductivity (solid) | good | none |
+      | Electrical conductivity (molten) | good | good |
+      | Behaviour when hammered | flattens | shatters |
+
+      Use the metallic and ionic bonding models to explain each of the three differences in the table.
+    answer: |
+      Melting point: MgO has strong electrostatic attraction between $\ce{Mg^2+}$ and small $\ce{O^2-}$ ions throughout the lattice, stronger than the metallic bonding in Mg. Conductivity: Mg has delocalized electrons in both states; MgO ions are fixed in the solid but mobile when molten. Hammering: metal layers slide while bonding is maintained; in MgO displaced layers bring like charges together, which repel.
+    explanation: |
+      **Melting point (2 marks):** MgO is held by ionic bonding between $\ce{Mg^2+}$ and $\ce{O^2-}$ ✔, a very large lattice enthalpy due to high charges and small radii, which exceeds the cation–electron attraction in Mg metal ✔.
+
+      **Conductivity (2 marks):** Mg conducts through delocalized electrons in solid and liquid ✔. MgO has no delocalized electrons; ions cannot move in the solid but are free to move in the melt ✔.
+
+      **Hammering (2 marks):** Metallic bonding is non-directional, so layers of cations slide over each other without breaking the bonding ✔. In MgO, a shift of one layer puts ions of the same charge next to each other; repulsion splits the crystal ✔.
+
+      **Common mistake:** explaining MgO's conductivity when molten by "electrons becoming free". Molten ionic compounds conduct because ions become mobile.

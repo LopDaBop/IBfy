@@ -1,0 +1,203 @@
+id: aa-definite-integrals-area
+title: "Definite Integrals and Areas"
+topic: aa-t5
+order: 12
+syllabus: "SL 5.5 · SL 5.11"
+level: SL
+description: >-
+  Add up infinitely many thin strips and you get an area. Evaluate definite integrals exactly,
+  deal with regions below the axis, and find the area trapped between two curves.
+tracks:
+  - id: aa-definite-integrals-area-01
+    title: "The Definite Integral: Adding Up Infinitely Thin Strips"
+    description: "Rectangles under a curve, the limit that makes them exact, and the notation that comes with it."
+    style: podcast
+  - id: aa-definite-integrals-area-02
+    title: "The Fundamental Theorem: Why Antiderivatives Give Area"
+    description: "The surprising link between slopes and areas, and the square-bracket routine."
+    style: podcast
+  - id: aa-definite-integrals-area-03
+    title: "Areas Below the Axis: When Integrals Go Negative"
+    description: "Signed area versus actual area, and splitting the integral at the roots."
+    style: podcast
+  - id: aa-definite-integrals-area-04
+    title: "Area Between Two Curves"
+    description: "Top minus bottom, finding intersections and what happens when the curves swap places."
+    style: podcast
+  - id: aa-definite-integrals-area-05
+    title: "Properties of Integrals and GDC Power Moves"
+    description: "Linearity, reversing limits, unknown limits and numerical integration on Paper 2."
+    style: podcast
+questions:
+  - id: aa-definite-integrals-area-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Find the value of $\displaystyle\int_1^3(3x^2 - 2x)\,dx$.
+    answer: |
+      $18$
+    explanation: |
+      $$\int_1^3(3x^2 - 2x)\,dx = \Bigl[x^3 - x^2\Bigr]_1^3 = (27 - 9) - (1 - 1) = 18.$$
+  - id: aa-definite-integrals-area-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Find the exact value of
+
+      **(a)** $\displaystyle\int_0^{\pi/2}(\sin x + 2\cos x)\,dx$
+
+      **(b)** $\displaystyle\int_0^{\ln 2}e^{2x}\,dx$
+    answer: |
+      **(a)** $3$
+
+      **(b)** $\dfrac32$
+    explanation: |
+      **(a)**
+      $$\Bigl[-\cos x + 2\sin x\Bigr]_0^{\pi/2} = (0 + 2) - (-1 + 0) = 3.$$
+
+      **(b)**
+      $$\left[\tfrac12e^{2x}\right]_0^{\ln2} = \tfrac12e^{2\ln2} - \tfrac12 = \tfrac12(4) - \tfrac12 = \tfrac32.$$
+      (Using $e^{2\ln 2} = e^{\ln 4} = 4$.)
+
+      **Common mistake:** in (a), getting $-\cos 0 = 1$ wrong. $-\cos 0 = -1$, and subtracting it gives $+1$.
+  - id: aa-definite-integrals-area-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The curves $y = x^2$ and $y = 4x - x^2$ intersect at two points.
+
+      **(a)** Find the $x$-coordinates of the points of intersection.
+
+      **(b)** Find the area of the region enclosed by the two curves.
+    answer: |
+      **(a)** $x = 0$ and $x = 2$
+
+      **(b)** $\dfrac83$
+    explanation: |
+      **(a)** $x^2 = 4x - x^2 \Rightarrow 2x^2 - 4x = 0 \Rightarrow 2x(x - 2) = 0$, so $x = 0$ or $2$.
+
+      **(b)** Between $0$ and $2$, the top curve is $y = 4x - x^2$ (test $x = 1$: $3 > 1$).
+      $$\int_0^2\bigl[(4x - x^2) - x^2\bigr]dx = \int_0^2(4x - 2x^2)\,dx = \left[2x^2 - \tfrac23x^3\right]_0^2 = 8 - \tfrac{16}{3} = \tfrac83.$$
+  - id: aa-definite-integrals-area-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Let $f(x) = x^3 - 4x$.
+
+      **(a)** Find $\displaystyle\int_{-2}^{2}f(x)\,dx$.
+
+      **(b)** Find the total area enclosed between the graph of $f$ and the $x$-axis for $-2 \le x \le 2$.
+    answer: |
+      **(a)** $0$
+
+      **(b)** $8$
+    explanation: |
+      **(a)** $\left[\frac{x^4}{4} - 2x^2\right]_{-2}^{2} = (4 - 8) - (4 - 8) = 0$. (Also clear because $f$ is odd.)
+
+      **(b)** $f(x) = x(x-2)(x+2)$, which is positive on $(-2, 0)$ and negative on $(0, 2)$. Split at the root $x = 0$:
+      $$\int_{-2}^0 f\,dx = 0 - (4 - 8) = 4, \qquad \int_0^2 f\,dx = (4 - 8) - 0 = -4.$$
+      Total area $= 4 + |-4| = 8$.
+
+      **Common mistake:** answering $0$ for the area. A definite integral counts area below the axis as negative, so regions must be split at the roots.
+  - id: aa-definite-integrals-area-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      The region $R$ is enclosed by the curves $y = e^{x/2}$ and $y = 4 - x^2$.
+
+      **(a)** Find the $x$-coordinates of the points of intersection.
+
+      **(b)** Find the area of $R$.
+    answer: |
+      **(a)** $x \approx -1.90$ and $x \approx 1.41$
+
+      **(b)** $6.75$ (3 s.f.)
+    explanation: |
+      **(a)** Using the GDC to solve $e^{x/2} = 4 - x^2$: $x = -1.9009\ldots$ and $x = 1.4068\ldots$ Store these values unrounded.
+
+      **(b)** Between the intersections, $4 - x^2$ is on top (test $x = 0$: $4 > 1$).
+      $$\text{Area} = \int_{-1.9009}^{1.4068}\left(4 - x^2 - e^{x/2}\right)dx \approx 6.745 \approx 6.75.$$
+
+      **Common mistake:** rounding the limits to 2 s.f. before integrating, which can change the third significant figure of the answer.
+  - id: aa-definite-integrals-area-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Given that $\displaystyle\int_1^4 f(x)\,dx = 7$, find
+
+      **(a)** $\displaystyle\int_1^4\bigl(2f(x) + 3\bigr)\,dx$
+
+      **(b)** $\displaystyle\int_4^1 f(x)\,dx$
+
+      **(c)** $\displaystyle\int_0^3 f(x + 1)\,dx$
+
+      **(d)** the value of $k$ such that $\displaystyle\int_1^4\bigl(f(x) + kx\bigr)\,dx = 22$.
+    answer: |
+      **(a)** $23$
+
+      **(b)** $-7$
+
+      **(c)** $7$
+
+      **(d)** $k = 2$
+    explanation: |
+      **(a)** Linearity: $2\int_1^4f\,dx + \int_1^43\,dx = 14 + 3(4 - 1) = 23$.
+
+      **(b)** Swapping the limits changes the sign: $-7$.
+
+      **(c)** The graph of $f(x+1)$ is the graph of $f$ shifted $1$ unit left. Shifting both the curve and the interval $[1,4]$ to $[0,3]$ does not change the area, so the value is $7$. (Formally, substitute $u = x + 1$.)
+
+      **(d)** $7 + k\int_1^4x\,dx = 7 + k\left[\frac{x^2}{2}\right]_1^4 = 7 + k\cdot\frac{15}{2} = 22 \Rightarrow k = 2$.
+
+      **Common mistake:** in (a), writing $\int_1^4 3\,dx = 3$. The integral of a constant is the constant times the length of the interval.
+  - id: aa-definite-integrals-area-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Consider the curves $y = \sin x$ and $y = \cos x$ for $0 \le x \le 2\pi$.
+
+      **(a)** Find the $x$-coordinates of the points where the curves intersect.
+
+      **(b)** Show that the area of the region enclosed between the curves for $x$ between these two values is $2\sqrt2$.
+    answer: |
+      **(a)** $x = \dfrac\pi4$ and $x = \dfrac{5\pi}{4}$
+
+      **(b)** Shown.
+    explanation: |
+      **(a)** $\sin x = \cos x \Rightarrow \tan x = 1 \Rightarrow x = \frac\pi4, \frac{5\pi}4$.
+
+      **(b)** Between them, $\sin x \ge \cos x$ (test $x = \frac\pi2$: $1 > 0$).
+      $$\int_{\pi/4}^{5\pi/4}(\sin x - \cos x)\,dx = \Bigl[-\cos x - \sin x\Bigr]_{\pi/4}^{5\pi/4}.$$
+      At $\frac{5\pi}{4}$: $-\left(-\frac{\sqrt2}2\right) - \left(-\frac{\sqrt2}2\right) = \sqrt2$.
+      At $\frac\pi4$: $-\frac{\sqrt2}{2} - \frac{\sqrt2}{2} = -\sqrt2$.
+
+      Area $= \sqrt2 - (-\sqrt2) = 2\sqrt2$.
+  - id: aa-definite-integrals-area-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The region enclosed by the curve $y = x^2$ and the line $y = k$, where $k > 0$, has area $36$. Find the value of $k$.
+    answer: |
+      $k = 9$
+    explanation: |
+      The line meets the curve at $x = \pm\sqrt{k}$. The line is on top, and the region is symmetric about the $y$-axis:
+      $$\text{Area} = 2\int_0^{\sqrt k}(k - x^2)\,dx = 2\left[kx - \frac{x^3}{3}\right]_0^{\sqrt k} = 2\left(k^{3/2} - \frac{k^{3/2}}{3}\right) = \frac43k^{3/2}.$$
+      Set equal to $36$: $k^{3/2} = 27 \Rightarrow k = 27^{2/3} = 9$.
+
+      **Common mistake:** integrating $x^2$ instead of $k - x^2$, which gives the area *under* the parabola rather than between it and the line.

@@ -1,0 +1,218 @@
+id: aa-trig-equations
+title: Solving Trig Equations
+topic: aa-t3
+order: 8
+syllabus: "SL 3.8"
+level: SL
+description: >-
+  Find every solution, not just the one your calculator gives you. Unit-circle
+  hunting, stretched intervals, quadratics in sine and cosine, identity-powered
+  equations and GDC solving.
+tracks:
+  - id: aa-trig-equations-01
+    title: "Hunting Every Solution: The Unit Circle Method"
+    description: "Why sin x = 1/2 has infinitely many answers, and a reliable routine to find exactly the ones in your interval."
+    style: podcast
+  - id: aa-trig-equations-02
+    title: "Stretch the Interval: Equations Like sin 2x = k"
+    description: "Substitute, widen the interval, solve, then shrink back. The trick that stops you losing half your solutions."
+    style: podcast
+  - id: aa-trig-equations-03
+    title: "Quadratics in Disguise"
+    description: "Spotting and factorising equations like 2 sin squared x + 3 sin x − 2 = 0, and rejecting impossible roots."
+    style: podcast
+  - id: aa-trig-equations-04
+    title: "Identity First: Unlocking Equations with Double and Compound Angles"
+    description: "Using cos 2x, sin 2x and the Pythagorean identity to turn a messy equation into one trig function."
+    style: podcast
+  - id: aa-trig-equations-05
+    title: "When Algebra Fails: Solving Graphically on the GDC"
+    description: "Equations mixing trig with x, like 3 cos 2x = 2 − x, and how to find and present GDC solutions."
+    style: podcast
+  - id: aa-trig-equations-06
+    title: "Lost Solutions and Other Traps"
+    description: "Dividing by sin x, degree-radian mix-ups, endpoints and the classic exam slips, with a checklist to avoid them."
+    style: podcast
+questions:
+  - id: aa-trig-equations-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Solve $2\cos x = \sqrt{3}$ for $0 \le x \le 2\pi$.
+    answer: |
+      $x = \dfrac{\pi}{6}, \dfrac{11\pi}{6}$
+    explanation: |
+      $\cos x = \dfrac{\sqrt{3}}{2}$. The reference angle is $\dfrac{\pi}{6}$.
+
+      Cosine is positive in the first and fourth quadrants, so
+      $$x = \frac{\pi}{6} \quad\text{or}\quad x = 2\pi - \frac{\pi}{6} = \frac{11\pi}{6}.$$
+
+      **Common mistake:** giving $x = \dfrac{5\pi}{6}$ (that is where *sine* is $\dfrac{1}{2}$, and cosine there is negative).
+  - id: aa-trig-equations-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Solve $\tan x = -1$ for $0^\circ \le x \le 360^\circ$.
+    answer: |
+      $x = 135^\circ, 315^\circ$
+    explanation: |
+      The reference angle is $45^\circ$ since $\tan 45^\circ = 1$.
+
+      Tangent is negative in the second and fourth quadrants:
+      $$x = 180^\circ - 45^\circ = 135^\circ, \qquad x = 360^\circ - 45^\circ = 315^\circ.$$
+
+      Check: tangent has period $180^\circ$, and indeed $315^\circ = 135^\circ + 180^\circ$.
+  - id: aa-trig-equations-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Solve $\sin 2x = \dfrac{1}{2}$ for $0 \le x \le \pi$.
+    answer: |
+      $x = \dfrac{\pi}{12}, \dfrac{5\pi}{12}$
+    explanation: |
+      Let $u = 2x$. Since $0 \le x \le \pi$, the new interval is $0 \le u \le 2\pi$.
+
+      Solve $\sin u = \dfrac{1}{2}$: sine is positive in quadrants 1 and 2, so
+      $$u = \frac{\pi}{6}, \quad u = \pi - \frac{\pi}{6} = \frac{5\pi}{6}.$$
+      (The next solutions, $\dfrac{13\pi}{6}$ and $\dfrac{17\pi}{6}$, are bigger than $2\pi$.)
+
+      Divide by 2: $x = \dfrac{\pi}{12}, \dfrac{5\pi}{12}$.
+
+      **Common mistake:** solving $\sin u = \dfrac12$ only on $[0, \pi]$ instead of the stretched interval $[0, 2\pi]$. Here it happens not to lose anything, but with $\sin 2x = -\dfrac12$ it would lose every solution.
+  - id: aa-trig-equations-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Solve $2\sin^2 x + 3\sin x - 2 = 0$ for $0 \le x \le 2\pi$.
+    answer: |
+      $x = \dfrac{\pi}{6}, \dfrac{5\pi}{6}$
+    explanation: |
+      Treat it as a quadratic in $s = \sin x$: $2s^2 + 3s - 2 = 0$.
+
+      Factorise: $(2s - 1)(s + 2) = 0$, so $s = \dfrac{1}{2}$ or $s = -2$.
+
+      $\sin x = -2$ has **no solutions**, because $-1 \le \sin x \le 1$.
+
+      $\sin x = \dfrac{1}{2}$ gives $x = \dfrac{\pi}{6}$ or $x = \pi - \dfrac{\pi}{6} = \dfrac{5\pi}{6}$.
+
+      **Common mistake:** forgetting to state why $\sin x = -2$ is rejected. Examiners expect a brief reason.
+  - id: aa-trig-equations-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Show that the equation $2\cos^2 x + \sin x = 1$ can be written as $2\sin^2 x - \sin x - 1 = 0$.
+
+      **(b)** Hence solve $2\cos^2 x + \sin x = 1$ for $0 \le x \le 2\pi$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $x = \dfrac{\pi}{2}, \dfrac{7\pi}{6}, \dfrac{11\pi}{6}$
+    explanation: |
+      **(a)** Use $\cos^2 x = 1 - \sin^2 x$:
+      $$2(1 - \sin^2 x) + \sin x = 1 \;\Rightarrow\; 2 - 2\sin^2 x + \sin x - 1 = 0 \;\Rightarrow\; 2\sin^2 x - \sin x - 1 = 0.$$
+
+      **(b)** Factorise: $(2\sin x + 1)(\sin x - 1) = 0$.
+
+      * $\sin x = 1 \Rightarrow x = \dfrac{\pi}{2}$.
+      * $\sin x = -\dfrac{1}{2}$: reference angle $\dfrac{\pi}{6}$, sine negative in quadrants 3 and 4, so $x = \pi + \dfrac{\pi}{6} = \dfrac{7\pi}{6}$ and $x = 2\pi - \dfrac{\pi}{6} = \dfrac{11\pi}{6}$.
+
+      **Common mistake:** using $\cos^2 x = 1 + \sin^2 x$, or forgetting to distribute the $2$ across the bracket.
+  - id: aa-trig-equations-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Show that the equation $\sin 2x = \sin x$ can be written as $\sin x\,(2\cos x - 1) = 0$.
+
+      **(b)** Hence solve $\sin 2x = \sin x$ for $0 \le x \le 2\pi$.
+
+      **(c)** Hence, or otherwise, solve $\sin 4\theta = \sin 2\theta$ for $0 \le \theta \le \pi$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $x = 0, \dfrac{\pi}{3}, \pi, \dfrac{5\pi}{3}, 2\pi$
+
+      **(c)** $\theta = 0, \dfrac{\pi}{6}, \dfrac{\pi}{2}, \dfrac{5\pi}{6}, \pi$
+    explanation: |
+      **(a)** Using $\sin 2x = 2\sin x\cos x$:
+      $$2\sin x\cos x - \sin x = 0 \;\Rightarrow\; \sin x\,(2\cos x - 1) = 0.$$
+
+      **(b)** Either factor can be zero.
+
+      * $\sin x = 0 \Rightarrow x = 0, \pi, 2\pi$.
+      * $\cos x = \dfrac{1}{2} \Rightarrow x = \dfrac{\pi}{3}, \dfrac{5\pi}{3}$.
+
+      So there are **five** solutions: $0, \dfrac{\pi}{3}, \pi, \dfrac{5\pi}{3}, 2\pi$.
+
+      **(c)** Let $x = 2\theta$. Then the equation becomes $\sin 2x = \sin x$, and $0 \le \theta \le \pi$ means $0 \le x \le 2\pi$ — exactly part (b). Halve each answer:
+      $$\theta = 0, \frac{\pi}{6}, \frac{\pi}{2}, \frac{5\pi}{6}, \pi.$$
+
+      **Common mistake:** dividing both sides of $2\sin x\cos x = \sin x$ by $\sin x$. That throws away every solution with $\sin x = 0$. Always factorise instead of dividing by an expression that could be zero.
+  - id: aa-trig-equations-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Show that $\sqrt{3}\sin x + \cos x = 2\sin\left(x + \dfrac{\pi}{6}\right)$.
+
+      **(b)** Hence solve $\sqrt{3}\sin x + \cos x = \sqrt{2}$ for $0 \le x \le 2\pi$.
+
+      **(c)** Write down the maximum value of $\sqrt{3}\sin x + \cos x$ and find the smallest positive value of $x$ at which it occurs.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $x = \dfrac{\pi}{12}, \dfrac{7\pi}{12}$
+
+      **(c)** Maximum $2$, at $x = \dfrac{\pi}{3}$
+    explanation: |
+      **(a)** Expand with the compound angle formula:
+      $$2\sin\left(x + \frac{\pi}{6}\right) = 2\left(\sin x\cos\frac{\pi}{6} + \cos x\sin\frac{\pi}{6}\right) = 2\left(\frac{\sqrt{3}}{2}\sin x + \frac{1}{2}\cos x\right) = \sqrt{3}\sin x + \cos x.$$
+
+      **(b)** $2\sin\left(x + \dfrac{\pi}{6}\right) = \sqrt{2} \Rightarrow \sin\left(x + \dfrac{\pi}{6}\right) = \dfrac{\sqrt{2}}{2}$.
+
+      Let $u = x + \dfrac{\pi}{6}$. The interval becomes $\dfrac{\pi}{6} \le u \le \dfrac{13\pi}{6}$.
+
+      $\sin u = \dfrac{\sqrt2}{2}$ gives $u = \dfrac{\pi}{4}, \dfrac{3\pi}{4}$ (the next one, $\dfrac{9\pi}{4} = \dfrac{27\pi}{12}$, exceeds $\dfrac{13\pi}{6} = \dfrac{26\pi}{12}$).
+
+      So $x = \dfrac{\pi}{4} - \dfrac{\pi}{6} = \dfrac{\pi}{12}$ and $x = \dfrac{3\pi}{4} - \dfrac{\pi}{6} = \dfrac{7\pi}{12}$.
+
+      **(c)** The maximum of $2\sin(\ldots)$ is $2$, when $x + \dfrac{\pi}{6} = \dfrac{\pi}{2}$, i.e. $x = \dfrac{\pi}{3}$.
+
+      **Common mistake:** shifting the interval the wrong way, or not shifting it at all, so that $u = \dfrac{\pi}{4}$ is rejected or an extra solution sneaks in.
+  - id: aa-trig-equations-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Let $f(x) = 3\cos(2x)$ and $g(x) = 2 - x$, for $0 \le x \le \pi$.
+
+      **(a)** Find the $x$-coordinates of the points where the graphs of $f$ and $g$ intersect.
+
+      **(b)** Hence solve the inequality $3\cos(2x) > 2 - x$ for $0 \le x \le \pi$.
+    answer: |
+      **(a)** $x = 0.529$ and $x = 2.31$ (3 s.f.)
+
+      **(b)** $0 \le x < 0.529$ or $2.31 < x \le \pi$
+    explanation: |
+      **(a)** This equation mixes a trig function with a linear term, so it cannot be solved algebraically. On the GDC (radian mode) set $0 \le x \le \pi$ and graph
+      $$Y_1 = 3\cos(2X), \qquad Y_2 = 2 - X,$$
+      then use *intersect* twice: $x = 0.52920\ldots$ and $x = 2.30523\ldots$, so $x = 0.529$ and $x = 2.31$.
+
+      **(b)** Check which graph is on top in each region. At $x = 0$: $f(0) = 3 > g(0) = 2$. At $x = \dfrac{\pi}{2}$: $f = -3 < g \approx 0.43$. At $x = \pi$: $f = 3 > g \approx -1.14$.
+
+      So $f > g$ for $0 \le x < 0.529$ and for $2.31 < x \le \pi$.
+
+      **Common mistake:** reporting only the interval in the middle (where $f < g$), or including the intersection points themselves even though the inequality is strict.

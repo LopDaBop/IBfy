@@ -1,0 +1,229 @@
+id: chem-periodic-reactivity
+title: "Periodic Chemistry: Reactions, Oxides & Oxidation States"
+topic: chem-s3
+order: 2
+syllabus: "S3.1"
+level: SL
+description: >-
+  Trends you can see in a test tube: alkali metals racing across water, halogens stealing
+  electrons, oxides that turn solutions acidic or alkaline, and the oxidation-state bookkeeping
+  that names it all.
+tracks:
+  - id: chem-periodic-reactivity-01
+    title: "Fizz, Pop, Bang: Group 1 Meets Water"
+    description: "Why reactivity rises down group 1, the equations, and the observations examiners want."
+    style: podcast
+  - id: chem-periodic-reactivity-02
+    title: "Halogen Showdowns: Displacement Reactions"
+    description: "Why reactivity falls down group 17 and how a more reactive halogen bullies a halide out of solution."
+    style: podcast
+  - id: chem-periodic-reactivity-03
+    title: "Oxides on Trial: Basic or Acidic?"
+    description: "Metal oxides make alkalis, non-metal oxides make acids, and how to write every equation."
+    style: podcast
+  - id: chem-periodic-reactivity-04
+    title: "Acid Rain and Sour Seas"
+    description: "Sulfur and nitrogen oxides in the air, carbon dioxide in the oceans, and what they do to carbonate rock and shells."
+    style: podcast
+  - id: chem-periodic-reactivity-05
+    title: "Oxidation States: The Electron Bookkeeping System"
+    description: "The rules for assigning oxidation states and how Roman numerals make names unambiguous."
+    style: podcast
+  - id: chem-periodic-reactivity-06
+    title: "Exam Strategy: Equations, Observations and Roman Numerals"
+    description: "State symbols, colour changes, and the small details that cost marks in periodicity questions."
+    style: podcast
+questions:
+  - id: chem-periodic-reactivity-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the oxidation state of sulfur in $\ce{H2SO4}$?
+
+      A. $+2$
+      B. $+4$
+      C. $+6$
+      D. $-2$
+    answer: |
+      C
+    explanation: |
+      Hydrogen is $+1$ and oxygen is $-2$; the compound is neutral:
+      $$2(+1) + x + 4(-2) = 0 \;\Rightarrow\; x = +6.$$
+  - id: chem-periodic-reactivity-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which oxide dissolves in water to form an acidic solution?
+
+      A. $\ce{Na2O}$
+      B. $\ce{MgO}$
+      C. $\ce{SO3}$
+      D. $\ce{CaO}$
+    answer: |
+      C
+    explanation: |
+      Non-metal oxides are acidic: $\ce{SO3 + H2O -> H2SO4}$. The other three are metal oxides, which are basic and form hydroxides (alkaline solutions), e.g. $\ce{Na2O + H2O -> 2NaOH}$.
+  - id: chem-periodic-reactivity-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      A small piece of potassium is added to a trough of water.
+
+      **(a)** Write a balanced equation, including state symbols, for the reaction. [1]
+
+      **(b)** State **two** observations. [1]
+
+      **(c)** Explain why potassium reacts more vigorously than sodium. [2]
+    answer: |
+      **(a)** $\ce{2K(s) + 2H2O(l) -> 2KOH(aq) + H2(g)}$
+
+      **(b)** Any two: the metal floats / moves around on the surface; effervescence (bubbles); it melts into a ball; a lilac flame; the metal gets smaller and disappears.
+
+      **(c)** K has a larger atomic radius than Na (its outer electron is in $n = 4$, with more shielding), so the outer electron is less strongly attracted to the nucleus and is lost more easily (lower first ionization energy).
+    explanation: |
+      **(a)** Group 1 metals give a hydroxide and hydrogen. Balance H: two water molecules give two $\ce{OH-}$ and one $\ce{H2}$, so two K are needed.
+
+      **(b)** Observations must be things you *see* or *hear*. "Hydrogen is produced" is a deduction, not an observation; "bubbles/fizzing" is the observation. Both observations are needed for one mark.
+
+      **(c)** Reactivity of group 1 metals depends on how easily they lose their single valence electron. Down the group, the extra shell of electrons increases both distance and shielding, outweighing the larger nuclear charge.
+
+      **Common mistake:** writing the product as $\ce{K2O}$ or forgetting that the solution becomes alkaline because $\ce{KOH}$ forms.
+  - id: chem-periodic-reactivity-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Chlorine water is added to aqueous potassium bromide.
+
+      **(a)** Write the ionic equation for the reaction. [1]
+
+      **(b)** State the colour change observed. [1]
+
+      **(c)** Explain why no reaction occurs when iodine solution is added to aqueous potassium chloride. [2]
+    answer: |
+      **(a)** $\ce{Cl2(aq) + 2Br-(aq) -> 2Cl-(aq) + Br2(aq)}$
+
+      **(b)** Colourless (or very pale green) to yellow/orange.
+
+      **(c)** Iodine is a weaker oxidizing agent than chlorine: its larger atoms attract an incoming electron less strongly, so iodine cannot remove electrons from chloride ions.
+    explanation: |
+      **(a)** Potassium ions are spectators. Chlorine is reduced (0 → −1) and bromide is oxidized (−1 → 0).
+
+      **(b)** Aqueous KBr and dilute chlorine water are essentially colourless; bromine formed in water appears yellow to orange.
+
+      **(c)** Reactivity (oxidizing strength) decreases down group 17 because atomic radius and shielding increase, so the nucleus attracts an extra electron less strongly. A halogen can only displace a halide that is **below** it in the group. Iodine is below chlorine, so $\ce{I2 + 2Cl- ->}$ no reaction.
+
+      **Common mistake:** writing "chlorine displaces potassium". The halogen displaces the **halide ion**, not the metal.
+  - id: chem-periodic-reactivity-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      **(a)** Name the following compounds using oxidation numbers (Roman numerals): $\ce{FeCl3}$, $\ce{Cu2O}$, $\ce{MnO2}$. [3]
+
+      **(b)** Deduce the oxidation state of chromium in $\ce{Cr2O7^2-}$ and of nitrogen in $\ce{NH4+}$. [2]
+    answer: |
+      **(a)** iron(III) chloride; copper(I) oxide; manganese(IV) oxide
+
+      **(b)** Cr: $+6$; N: $-3$
+    explanation: |
+      **(a)**
+      - $\ce{FeCl3}$: $x + 3(-1) = 0$, so $x = +3$ → iron(III) chloride.
+      - $\ce{Cu2O}$: $2x + (-2) = 0$, so $x = +1$ → copper(I) oxide.
+      - $\ce{MnO2}$: $x + 2(-2) = 0$, so $x = +4$ → manganese(IV) oxide.
+
+      **(b)** For ions, the sum of oxidation states equals the charge:
+      - $\ce{Cr2O7^2-}$: $2x + 7(-2) = -2 \Rightarrow 2x = 12 \Rightarrow x = +6$.
+      - $\ce{NH4+}$: $x + 4(+1) = +1 \Rightarrow x = -3$.
+
+      **Common mistake:** in $\ce{Cu2O}$, giving copper(II) because the oxide ion is $2-$. Divide the total positive charge between the **two** copper atoms.
+  - id: chem-periodic-reactivity-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Write equations for the reactions of sodium oxide and of phosphorus(V) oxide, $\ce{P4O10}$, with water, and state the effect of each product on universal indicator. [3]
+
+      **(b)** Coal containing sulfur impurities is burned in a power station. Write equations to show how sulfuric acid can form in the atmosphere, starting from sulfur. [3]
+
+      **(c)** Write an equation for the reaction of this acid with limestone, $\ce{CaCO3}$, used in buildings. [1]
+    answer: |
+      **(a)** $\ce{Na2O(s) + H2O(l) -> 2NaOH(aq)}$, indicator turns blue/purple (alkaline);
+      $\ce{P4O10(s) + 6H2O(l) -> 4H3PO4(aq)}$, indicator turns red/orange (acidic).
+
+      **(b)** $\ce{S + O2 -> SO2}$; $\ce{2SO2 + O2 -> 2SO3}$; $\ce{SO3 + H2O -> H2SO4}$
+
+      **(c)** $\ce{CaCO3(s) + H2SO4(aq) -> CaSO4(s) + H2O(l) + CO2(g)}$
+    explanation: |
+      **(a)** Metal oxides contain oxide ions, $\ce{O^2-}$, which react with water to form $\ce{OH-}$: basic. Non-metal oxides are covalent and react with water to form acids.
+
+      Balancing $\ce{P4O10}$: 4 P need $4\,\ce{H3PO4}$, which contains 12 H, so 6 $\ce{H2O}$. Check O: $10 + 6 = 16 = 4 \times 4$ ✓.
+
+      **(b)** Sulfur burns to sulfur dioxide; in the atmosphere $\ce{SO2}$ is oxidized further to $\ce{SO3}$, which dissolves in water droplets. (Alternatively $\ce{SO2 + H2O -> H2SO3}$ gives sulfurous acid, which is later oxidized.)
+
+      **(c)** Acid + carbonate → salt + water + carbon dioxide. Calcium sulfate is only slightly soluble, but the stone still crumbles as the carbonate is consumed.
+
+      **Common mistake:** writing $\ce{P2O5}$ in an equation when the question gives $\ce{P4O10}$ — always use the formula provided, and balance with that.
+  - id: chem-periodic-reactivity-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** At the high temperatures inside a car engine, nitrogen and oxygen from the air react. Write equations to show the formation of nitrogen monoxide and its conversion into nitrogen dioxide. [2]
+
+      **(b)** Nitrogen dioxide reacts with oxygen and water in the atmosphere to form nitric acid. Write a balanced equation for this reaction. [1]
+
+      **(c)** Increasing atmospheric carbon dioxide is lowering the pH of the oceans. Write equations to show how dissolved $\ce{CO2}$ produces $\ce{H+}$ ions, and explain why this threatens organisms with calcium carbonate shells. [3]
+    answer: |
+      **(a)** $\ce{N2 + O2 -> 2NO}$; $\ce{2NO + O2 -> 2NO2}$
+
+      **(b)** $\ce{4NO2 + O2 + 2H2O -> 4HNO3}$
+
+      **(c)** $\ce{CO2(aq) + H2O(l) <=> H2CO3(aq)}$ and $\ce{H2CO3(aq) <=> H+(aq) + HCO3-(aq)}$. The extra $\ce{H+}$ reacts with carbonate ions ($\ce{H+ + CO3^2- -> HCO3-}$), lowering the carbonate concentration, so organisms find it harder to build shells and existing $\ce{CaCO3}$ can dissolve.
+    explanation: |
+      **(a)** $\ce{N2}$ has a strong triple bond, so the reaction only happens at the very high temperatures of combustion. NO is then oxidized in air.
+
+      **(b)** Balance N first (4 $\ce{NO2}$ → 4 $\ce{HNO3}$), then H (4 H needs 2 $\ce{H2O}$), then O: left $8 + 2 + 2 = 12$, right $4 \times 3 = 12$ ✓.
+
+      **(c)** Carbonic acid is a weak acid, so use equilibrium arrows. The key link to shells is that $\ce{H+}$ removes $\ce{CO3^2-}$; with less carbonate available, the equilibrium $\ce{CaCO3(s) <=> Ca^2+(aq) + CO3^2-(aq)}$ shifts right, so shells dissolve or cannot form.
+
+      **Common mistake:** saying "$\ce{CO2}$ is a strong acid" or using a one-way arrow for the ionization of carbonic acid.
+  - id: chem-periodic-reactivity-q8
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Potassium manganate(VII) reacts with concentrated hydrochloric acid:
+      $$\ce{2KMnO4 + 16HCl -> 2KCl + 2MnCl2 + 5Cl2 + 8H2O}$$
+
+      **(a)** Deduce the oxidation states of manganese in $\ce{KMnO4}$ and in $\ce{MnCl2}$. [2]
+
+      **(b)** Identify the element that is oxidized and the element that is reduced, giving the change in oxidation state for each. [2]
+
+      **(c)** Name $\ce{MnCl2}$ using a Roman numeral, and deduce the number of moles of electrons transferred when one mole of $\ce{Cl2}$ is formed. [2]
+    answer: |
+      **(a)** $+7$ in $\ce{KMnO4}$; $+2$ in $\ce{MnCl2}$
+
+      **(b)** Chlorine is oxidized ($-1 \to 0$); manganese is reduced ($+7 \to +2$).
+
+      **(c)** manganese(II) chloride; 2 mol of electrons per mol of $\ce{Cl2}$.
+    explanation: |
+      **(a)** $\ce{KMnO4}$: $+1 + x + 4(-2) = 0 \Rightarrow x = +7$ (hence the name manganate(VII)). $\ce{MnCl2}$: $x + 2(-1) = 0 \Rightarrow x = +2$.
+
+      **(b)** Oxidation = increase in oxidation state; reduction = decrease. Only 10 of the 16 Cl atoms change (those ending up in $\ce{Cl2}$); the other 6 stay at $-1$ in KCl and $\ce{MnCl2}$.
+
+      **(c)** Each Cl atom goes from $-1$ to $0$, losing one electron; $\ce{Cl2}$ contains two Cl atoms, so 2 mol $e^-$ per mol $\ce{Cl2}$.
+      Check: 5 $\ce{Cl2}$ × 2 = 10 electrons lost; 2 Mn × 5 = 10 electrons gained ✓.
+
+      **Common mistake:** claiming that hydrogen or oxygen changes oxidation state. H stays $+1$ and O stays $-2$ throughout.

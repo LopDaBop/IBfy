@@ -1,0 +1,225 @@
+id: phy-a5-spacetime-diagrams
+title: Spacetime Diagrams
+topic: phy-a
+order: 14
+syllabus: "A.5"
+level: AHL
+description: >-
+  Relativity on a single sheet of paper. Worldlines, light cones, tilted axes for moving
+  frames, and how to read simultaneity, time dilation and the twin paradox straight off a graph.
+tracks:
+  - id: phy-a5-spacetime-diagrams-01
+    title: "Drawing Spacetime: Worldlines and Light Cones"
+    description: "ct up, x across, light at 45 degrees, and what the shape of a worldline tells you."
+    style: podcast
+  - id: phy-a5-spacetime-diagrams-02
+    title: "Tilted Axes: Adding a Moving Frame"
+    description: "Drawing the ct prime and x prime axes, and why the angle is tan inverse of v over c."
+    style: podcast
+  - id: phy-a5-spacetime-diagrams-03
+    title: "Reading Simultaneity Off a Diagram"
+    description: "Lines of constant time in each frame, and why two observers slice spacetime differently."
+    style: podcast
+  - id: phy-a5-spacetime-diagrams-04
+    title: "Time Dilation and Length Contraction on Paper"
+    description: "Using hyperbolae and the spacetime interval to compare clocks and rulers between frames."
+    style: podcast
+  - id: phy-a5-spacetime-diagrams-05
+    title: "Causality, Twins and Exam Strategy"
+    description: "Timelike and spacelike separations, the twin paradox drawn out, and diagram exam tips."
+    style: podcast
+questions:
+  - id: phy-a5-spacetime-diagrams-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      On a spacetime diagram with $ct$ on the vertical axis and $x$ on the horizontal axis, what is the worldline of an object at rest in that frame?
+
+      **A.** A horizontal line
+      **B.** A vertical line
+      **C.** A line at $45^\circ$ to the axes
+      **D.** A curve
+    answer: |
+      **B**
+    explanation: |
+      An object at rest has constant $x$ while $ct$ increases, so its worldline is a vertical line parallel to the $ct$ axis.
+
+      A horizontal line (A) would mean being everywhere at one instant, which is impossible. A $45^\circ$ line (C) is the worldline of light. A curve (D) represents an accelerating object.
+
+      **Common mistake:** choosing A by thinking of an ordinary displacement–time graph with time on the horizontal axis. In spacetime diagrams, time goes up.
+  - id: phy-a5-spacetime-diagrams-q2
+    difficulty: easy
+    paper: 1
+    calculator: true
+    marks: 1
+    question: |
+      Frame S′ moves at $0.50c$ relative to frame S. On a spacetime diagram for S, what is the angle between the $ct$ axis and the $ct'$ axis?
+
+      **A.** $26.6^\circ$
+      **B.** $30.0^\circ$
+      **C.** $45.0^\circ$
+      **D.** $60.0^\circ$
+    answer: |
+      **A**
+    explanation: |
+      The $ct'$ axis is the worldline of the origin of S′, which moves at $v$. The angle $\theta$ from the $ct$ axis satisfies
+      $$\tan\theta = \frac{v}{c} = 0.50 \Rightarrow \theta = 26.6^\circ.$$
+      **Common mistake:** using $\sin\theta = v/c$ (giving B). The relationship is with the tangent: $x$ increases by $vt$ while $ct$ increases by $ct$.
+  - id: phy-a5-spacetime-diagrams-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A spacecraft leaves Earth at event O ($x = 0$, $ct = 0$) and travels at $0.40c$. Use units of light-years (ly) for both $x$ and $ct$. Two further events are:
+
+      P: $x = 2.0\ \text{ly}$, $ct = 5.0\ \text{ly}$
+      Q: $x = 4.0\ \text{ly}$, $ct = 3.0\ \text{ly}$
+
+      **(a)** Calculate the angle between the spacecraft's worldline and the $ct$ axis. [1]
+
+      **(b)** Show that P lies on the spacecraft's worldline. [1]
+
+      **(c)** Determine, with a reason, whether O could cause **(i)** P and **(ii)** Q. [2]
+
+      **(d)** Calculate the time between O and P measured by a clock on the spacecraft. [3]
+    answer: |
+      **(a)** $21.8^\circ$
+
+      **(b)** $x/ct = 2.0/5.0 = 0.40$, which matches the speed $0.40c$.
+
+      **(c)** **(i)** Yes: P is inside the light cone of O. **(ii)** No: Q is outside the light cone of O.
+
+      **(d)** $4.6\ \text{years}$
+    explanation: |
+      **(a)** $\tan\theta = 0.40 \Rightarrow \theta = 21.8^\circ$.
+
+      **(b)** Points on the worldline satisfy $x = 0.40\,ct$. For P: $0.40 \times 5.0 = 2.0\ \text{ly}$. ✓
+
+      **(c)** **(i)** For P, $|x| = 2.0 < ct = 5.0$: a signal slower than light can link O and P (timelike separation), so O can cause P.
+      **(ii)** For Q, $|x| = 4.0 > ct = 3.0$: even light could not get from O to Q in time (spacelike separation), so O cannot cause Q.
+
+      **(d)** The spacecraft is present at both O and P, so its clock measures the proper time, given by the invariant interval:
+      $$(c\Delta\tau)^2 = (ct)^2 - x^2 = 5.0^2 - 2.0^2 = 21\ \text{ly}^2 \Rightarrow c\Delta\tau = 4.58\ \text{ly}$$
+      so $\Delta\tau = 4.6\ \text{years}$. Check with $\gamma$: $\gamma(0.40) = 1.091$ and $5.0 / 1.091 = 4.58\ \text{years}$.
+
+      **Common mistake:** in (d), reading the $ct$ coordinate ($5.0\ \text{years}$) straight off the diagram. That is Earth's time, not the spacecraft's.
+  - id: phy-a5-spacetime-diagrams-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Frame S′ moves at $0.60c$ relative to frame S. The origins coincide. Event A is at the origin. Event B has coordinates $x = 5.0\ \text{m}$, $ct = 3.0\ \text{m}$ in S.
+
+      **(a)** Calculate the coordinates $x'$ and $ct'$ of event B in S′. [3]
+
+      **(b)** Hence state the relationship between events A and B in S′, and describe where B lies on a spacetime diagram showing the axes of S′. [2]
+
+      **(c)** State the gradient, relative to the $x$ axis, of the line on which all events simultaneous with A in S′ lie. [1]
+    answer: |
+      **(a)** $x' = 4.0\ \text{m}$, $ct' = 0$
+
+      **(b)** A and B are simultaneous in S′; B lies on the $x'$ axis.
+
+      **(c)** Gradient $= v/c = 0.60$ (angle $31^\circ$ above the $x$ axis).
+    explanation: |
+      **(a)** $\gamma = 1.25$. Using the Lorentz transformation in the form $ct' = \gamma(ct - \tfrac{v}{c}x)$ and $x' = \gamma(x - \tfrac{v}{c}ct)$:
+      $$ct' = 1.25(3.0 - 0.60 \times 5.0) = 1.25(0) = 0$$
+      $$x' = 1.25(5.0 - 0.60 \times 3.0) = 1.25 \times 3.2 = 4.0\ \text{m}.$$
+
+      **(b)** $ct' = 0$ for both A and B, so they are simultaneous in S′. B is on the $x'$ axis (the line $ct' = 0$), $4.0\ \text{m}$ from the origin in S′ units.
+
+      **(c)** The $x'$ axis is the set of events with $ct' = 0$, i.e. $ct = \tfrac{v}{c}x$. Its gradient on the $(x, ct)$ diagram is $0.60$, making an angle $\tan^{-1}0.60 = 31^\circ$ above the $x$ axis. B ($3.0/5.0 = 0.60$) lies on it. Lines of simultaneity in S′ are all parallel to this axis.
+
+      **Common mistake:** drawing the $x'$ axis tilted **below** the $x$ axis. Both primed axes tilt towards the $45^\circ$ light line.
+  - id: phy-a5-spacetime-diagrams-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two events are separated by a spacelike interval. Which statement is correct?
+
+      **A.** Different inertial observers may disagree about the order in which the events occur.
+      **B.** One event could have caused the other.
+      **C.** There is an inertial frame in which both events occur at the same place.
+      **D.** A light signal could travel from one event to the other.
+    answer: |
+      **A**
+    explanation: |
+      Spacelike separation means $|\Delta x| > c|\Delta t|$: the events lie outside each other's light cones. No signal, not even light, can link them, so B and D are wrong. There is no frame where they occur at the same place (that would require faster-than-light motion), so C is wrong. There **is** a frame where they are simultaneous, and frames on either side of it disagree about their order.
+
+      **Common mistake:** thinking disagreement about order breaks causality. It does not, because spacelike-separated events cannot be causally connected.
+  - id: phy-a5-spacetime-diagrams-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Twin A stays on Earth. Twin B travels to a star $6.0\ \text{ly}$ away (Earth frame) at $0.60c$ and immediately returns at $0.60c$. Use units of ly and years.
+
+      **(a)** Describe the worldlines of A and B on a spacetime diagram drawn in the Earth frame. [2]
+
+      **(b)** Calculate the total time for the trip in the Earth frame. [1]
+
+      **(c)** Use the spacetime interval to calculate B's proper time for the outward journey, and hence for the whole trip. [3]
+
+      **(d)** Explain, with reference to the diagram, why the situation is not symmetrical between the twins. [2]
+    answer: |
+      **(a)** A: vertical straight line along the $ct$ axis. B: a straight line from the origin to $(6.0, 10)$, tilted $31^\circ$ from the $ct$ axis, then a straight line back to $(0, 20)$: a "V" lying on its side.
+
+      **(b)** $20\ \text{years}$
+
+      **(c)** $8.0\ \text{years}$ outward; $16\ \text{years}$ total
+
+      **(d)** B's worldline bends at the turnaround: B changes from one inertial frame to another, while A stays in one inertial frame. Only A's worldline is straight, and a straight (inertial) worldline between two events has the longest proper time.
+    explanation: |
+      **(a)** A is at rest at $x = 0$, so A's worldline runs up the $ct$ axis. B moves at $0.60c$, so its outward worldline makes $\tan^{-1}0.60 = 31^\circ$ with the $ct$ axis, reaching the star at $x = 6.0\ \text{ly}$, $ct = 10\ \text{ly}$. The return worldline is a mirror image, meeting A's worldline again at $ct = 20\ \text{ly}$.
+
+      **(b)** Each leg: $6.0 / 0.60 = 10\ \text{years}$. Total $= 20\ \text{years}$.
+
+      **(c)** Outward leg: $(c\Delta\tau)^2 = (ct)^2 - x^2 = 10^2 - 6.0^2 = 64\ \text{ly}^2$, so $c\Delta\tau = 8.0\ \text{ly}$ and $\Delta\tau = 8.0\ \text{years}$. By symmetry the return leg is also $8.0\ \text{years}$. Total: $16\ \text{years}$. (Check: $\gamma(0.60) = 1.25$, $20 / 1.25 = 16$.)
+
+      **(d)** A remains in a single inertial frame throughout. B is in one inertial frame going out and a different one coming back, and must accelerate to switch. On the diagram, A's worldline is straight and B's is bent. B is younger by $4\ \text{years}$ on return.
+
+      **Common mistake:** arguing that "from B's point of view A is moving, so A should be younger". That ignores B's change of frame, which is what breaks the symmetry.
+  - id: phy-a5-spacetime-diagrams-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A clock is at rest at the origin of frame S′, which moves at $0.80c$ relative to frame S. The origins coincide at $t = t' = 0$, when the clock reads zero. Use units of light-seconds (ls) for distances, so that $ct$ is in ls when $t$ is in s.
+
+      Event E is the clock reading $t' = 6.0\ \text{s}$.
+
+      **(a)** State the coordinates of E in S′, and calculate its coordinates $x$ and $ct$ in S. [3]
+
+      **(b)** Show that the spacetime interval between the origin and E is the same in both frames. [2]
+
+      **(c)** Explain why the tick marks along the $ct'$ axis are more widely spaced on the S diagram than those along the $ct$ axis. [1]
+
+      **(d)** At E, a light signal is sent towards the observer at rest at the origin of S. Determine the time on the S clock when it arrives. [2]
+    answer: |
+      **(a)** In S′: $x' = 0$, $ct' = 6.0\ \text{ls}$. In S: $x = 8.0\ \text{ls}$, $ct = 10\ \text{ls}$.
+
+      **(b)** S: $10^2 - 8.0^2 = 36\ \text{ls}^2$; S′: $6.0^2 - 0 = 36\ \text{ls}^2$.
+
+      **(c)** A tick at $ct' = 1$ lies on the hyperbola $(ct)^2 - x^2 = 1$, which meets the tilted $ct'$ axis further from the origin than it meets the $ct$ axis.
+
+      **(d)** $t = 18\ \text{s}$
+    explanation: |
+      **(a)** The clock is at the origin of S′, so $x' = 0$, $ct' = 6.0\ \text{ls}$. With $\gamma = \dfrac{1}{\sqrt{1 - 0.64}} = \dfrac{5}{3}$ and the inverse transformations $x = \gamma(x' + \tfrac{v}{c}ct')$, $ct = \gamma(ct' + \tfrac{v}{c}x')$:
+      $$x = \tfrac{5}{3}(0 + 0.80 \times 6.0) = 8.0\ \text{ls}, \qquad ct = \tfrac{5}{3}(6.0 + 0) = 10\ \text{ls}.$$
+      (Time dilation: $10\ \text{s} = \gamma \times 6.0\ \text{s}$.)
+
+      **(b)** S: $(ct)^2 - x^2 = 100 - 64 = 36\ \text{ls}^2$. S′: $(ct')^2 - x'^2 = 36 - 0 = 36\ \text{ls}^2$. Invariant.
+
+      **(c)** Each tick of the S′ clock is an event with the same interval from the origin as the corresponding tick of an S clock: both lie on the same hyperbola $(ct)^2 - x^2 = \text{constant}$. The hyperbola crosses the vertical $ct$ axis at the closest point to the origin and crosses the tilted $ct'$ axis further out, so the S′ ticks appear more widely spaced. Equal intervals on the two axes are not equal lengths on the paper.
+
+      **(d)** The signal travels at $c$ from $x = 8.0\ \text{ls}$, taking $8.0\ \text{s}$. It is emitted at $t = 10\ \text{s}$, so it arrives at $t = 18\ \text{s}$. On the diagram this is a $45^\circ$ line from E back to the $ct$ axis at $ct = 18\ \text{ls}$.
+
+      **Common mistake:** reading the $ct$ coordinate of E as $6.0$ because that is what the moving clock reads. Coordinates in S must come from the Lorentz transformation, not from the clock's own reading.

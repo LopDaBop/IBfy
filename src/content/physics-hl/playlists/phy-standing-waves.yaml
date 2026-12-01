@@ -1,0 +1,236 @@
+id: phy-standing-waves
+title: Standing Waves and Resonance
+topic: phy-c
+order: 7
+syllabus: "C.4"
+level: SL
+description: >-
+  Guitar strings, flutes, wobbling bridges and car suspensions. How standing waves form,
+  harmonics in strings and pipes, resonance and the three flavours of damping.
+tracks:
+  - id: phy-standing-waves-01
+    title: "Standing Waves: Two Waves, One Pattern"
+    description: "How two opposite travelling waves lock into nodes and antinodes."
+    style: podcast
+  - id: phy-standing-waves-02
+    title: "Strings: Harmonics Between Fixed Ends"
+    description: "Boundary conditions, λ = 2L/n and why a guitar string sounds the way it does."
+    style: podcast
+  - id: phy-standing-waves-03
+    title: "Pipes: Open, Closed and the Missing Harmonics"
+    description: "Air columns, displacement antinodes at open ends and odd harmonics in closed pipes."
+    style: podcast
+  - id: phy-standing-waves-04
+    title: "Resonance: Pushing a Swing at Just the Right Time"
+    description: "Natural frequency, driving frequency and the resonance curve."
+    style: podcast
+  - id: phy-standing-waves-05
+    title: "Damping: Light, Heavy and Critical"
+    description: "How damping changes oscillations, resonance peaks and car suspension design."
+    style: podcast
+  - id: phy-standing-waves-06
+    title: Standing Waves and Resonance Exam Clinic
+    description: "Standing versus travelling waves table, resonance tube data and sketching rules."
+    style: podcast
+questions:
+  - id: phy-standing-waves-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the distance between two adjacent nodes in a standing wave of wavelength $\lambda$?
+
+      **A.** $\dfrac{\lambda}{4}$
+
+      **B.** $\dfrac{\lambda}{2}$
+
+      **C.** $\lambda$
+
+      **D.** $2\lambda$
+    answer: |
+      B
+    explanation: |
+      Adjacent nodes (and adjacent antinodes) are half a wavelength apart. A node and the nearest antinode are $\lambda/4$ apart.
+  - id: phy-standing-waves-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A string of length $0.60\ \text{m}$ is fixed at both ends. What is the wavelength of its first harmonic (fundamental)?
+
+      **A.** $0.30\ \text{m}$
+
+      **B.** $0.60\ \text{m}$
+
+      **C.** $1.2\ \text{m}$
+
+      **D.** $2.4\ \text{m}$
+    answer: |
+      C
+    explanation: |
+      Both ends are nodes. The simplest pattern has one loop, which is half a wavelength: $L = \lambda/2$, so $\lambda = 2L = 1.2\ \text{m}$.
+  - id: phy-standing-waves-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A guitar string has a vibrating length of $0.65\ \text{m}$. The speed of transverse waves on the string is $286\ \text{m s}^{-1}$.
+
+      **(a)** Calculate the frequency of the first harmonic. [2]
+
+      **(b)** Calculate the frequency of the third harmonic. [1]
+
+      **(c)** For the third harmonic, compare the phase of the motion of two points on the string that are $0.10\ \text{m}$ and $0.30\ \text{m}$ from one end. [2]
+    answer: |
+      **(a)** $220\ \text{Hz}$
+
+      **(b)** $660\ \text{Hz}$
+
+      **(c)** They are in antiphase (they lie in adjacent loops).
+    explanation: |
+      **(a)** $\lambda_1 = 2L = 1.30\ \text{m}$, so $f_1 = \dfrac{v}{\lambda_1} = \dfrac{286}{1.30} = 220\ \text{Hz}$
+
+      **(b)** For a string fixed at both ends all harmonics are present: $f_3 = 3f_1 = 660\ \text{Hz}$
+
+      **(c)** In the third harmonic there are three loops, each $0.65/3 = 0.217\ \text{m}$ long, with nodes at $0.217\ \text{m}$ and $0.433\ \text{m}$. The point at $0.10\ \text{m}$ is in the first loop; the point at $0.30\ \text{m}$ is in the second loop. In a standing wave, points in adjacent loops oscillate in antiphase (phase difference $\pi$); points within the same loop are in phase.
+  - id: phy-standing-waves-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A pipe of length $0.34\ \text{m}$ is closed at one end and open at the other. The speed of sound is $340\ \text{m s}^{-1}$.
+
+      **(a)** Calculate the frequency of the first harmonic. [2]
+
+      **(b)** Calculate the frequency of the next harmonic that the pipe can produce. [1]
+
+      **(c)** The closed end is opened. State the new first-harmonic frequency. [1]
+    answer: |
+      **(a)** $250\ \text{Hz}$
+
+      **(b)** $750\ \text{Hz}$
+
+      **(c)** $500\ \text{Hz}$
+    explanation: |
+      **(a)** Closed end: displacement node; open end: displacement antinode. The simplest pattern is a quarter wavelength: $L = \lambda/4$, so $\lambda = 1.36\ \text{m}$ and $f_1 = \dfrac{340}{1.36} = 250\ \text{Hz}$.
+
+      **(b)** A closed pipe supports only odd harmonics ($L = \lambda/4, 3\lambda/4, \dots$). Next: $3f_1 = 750\ \text{Hz}$.
+
+      **(c)** Open at both ends: antinodes at both ends, $L = \lambda/2$, $\lambda = 0.68\ \text{m}$, $f_1 = 500\ \text{Hz}$.
+
+      **Common mistake:** giving $500\ \text{Hz}$ in (b); the even harmonics are missing in a closed pipe.
+  - id: phy-standing-waves-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which describes a critically damped system that is displaced and released?
+
+      **A.** It oscillates with steadily decreasing amplitude.
+
+      **B.** It returns to equilibrium in the shortest possible time without oscillating.
+
+      **C.** It returns to equilibrium very slowly without oscillating.
+
+      **D.** It oscillates with constant amplitude.
+    answer: |
+      B
+    explanation: |
+      Critical damping is the amount of damping that returns the system to equilibrium as quickly as possible without overshooting. A is light (under-) damping, C is heavy (over-) damping, and D is undamped motion.
+  - id: phy-standing-waves-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A student holds a vibrating tuning fork of frequency $512\ \text{Hz}$ above a vertical tube whose lower end is in water. She slowly raises the tube to lengthen the air column. The first loud resonance occurs when the air column is $16.2\ \text{cm}$ long and the second when it is $49.6\ \text{cm}$ long.
+
+      **(a)** Explain why the sound becomes loud at certain lengths. [2]
+
+      **(b)** Determine the speed of sound in the air. [3]
+
+      **(c)** The antinode at the open end is actually slightly above the top of the tube. Use the data to estimate how far above. [2]
+    answer: |
+      **(a)** Standing waves form when the column length fits the fork's wavelength (resonance): the natural frequency of the air column equals the driving frequency.
+
+      **(b)** $342\ \text{m s}^{-1}$
+
+      **(c)** About $0.5\ \text{cm}$
+    explanation: |
+      **(a)** The fork drives the air column. When the column length matches a closed-pipe harmonic for that wavelength (node at the water surface, antinode near the open top), the column's natural frequency equals the driving frequency. Resonance occurs: reflected waves reinforce, a large-amplitude standing wave forms, and the sound is loud.
+
+      **(b)** Successive resonances in a closed pipe differ in length by half a wavelength (adding one more loop):
+
+      $$\frac{\lambda}{2} = 49.6 - 16.2 = 33.4\ \text{cm} \Rightarrow \lambda = 0.668\ \text{m}$$
+
+      $$v = f\lambda = 512 \times 0.668 = 342\ \text{m s}^{-1}$$
+
+      Using the difference cancels the unknown end effect.
+
+      **(c)** Ideally $L_1 + e = \lambda/4 = 16.7\ \text{cm}$, so $e = 16.7 - 16.2 = 0.5\ \text{cm}$.
+  - id: phy-standing-waves-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A $0.40\ \text{kg}$ mass hangs from a spring of spring constant $160\ \text{N m}^{-1}$. The top of the spring is attached to a vibration generator whose driving frequency can be varied from $1\ \text{Hz}$ to $6\ \text{Hz}$.
+
+      **(a)** Calculate the natural frequency of the mass–spring system. [2]
+
+      **(b)** Sketch a graph showing how the amplitude of oscillation of the mass varies with driving frequency when damping is light. On the same axes, sketch the graph for heavier damping. [3]
+
+      **(c)** Suggest why engineers add dampers to tall buildings in earthquake zones. [2]
+    answer: |
+      **(a)** $3.2\ \text{Hz}$
+
+      **(b)** Light damping: tall, sharp peak at about $3.2\ \text{Hz}$. Heavier damping: lower, broader peak at a slightly lower frequency; both curves below the light-damping curve everywhere.
+
+      **(c)** To reduce the amplitude at resonance if earthquake frequencies match the building's natural frequency.
+    explanation: |
+      **(a)** $T = 2\pi\sqrt{\dfrac{m}{k}} = 2\pi\sqrt{\dfrac{0.40}{160}} = 0.314\ \text{s}$, so $f_0 = \dfrac{1}{T} = 3.2\ \text{Hz}$.
+
+      **(b)** Key features:
+
+      - Both curves start at a small non-zero amplitude at low frequency and fall towards zero at high frequency.
+      - Light damping: a high, narrow peak at (very close to) $f_0 = 3.2\ \text{Hz}$.
+      - Heavier damping: a lower, wider peak, with the maximum shifted slightly to a lower frequency.
+      - The heavily damped curve lies below the lightly damped curve at all frequencies.
+
+      **(c)** Ground shaking during an earthquake can drive the building at frequencies close to its natural frequency, causing resonance and very large, destructive oscillations. Dampers remove energy from the oscillation each cycle, lowering and broadening the resonance peak so the maximum amplitude stays safe.
+  - id: phy-standing-waves-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A string of length $1.20\ \text{m}$ is fixed at both ends and driven by a vibrator. At a driving frequency of $100\ \text{Hz}$ a standing wave with four loops is seen.
+
+      **(a)** Calculate the speed of transverse waves on the string. [2]
+
+      **(b)** Determine the driving frequency at which three loops would be seen. [2]
+
+      **(c)** Compare a standing wave with a travelling wave in terms of (i) the amplitude of points along the wave and (ii) energy transfer. [3]
+    answer: |
+      **(a)** $60\ \text{m s}^{-1}$
+
+      **(b)** $75\ \text{Hz}$
+
+      **(c)** (i) Standing: amplitude varies from zero at nodes to maximum at antinodes; travelling: all points have the same amplitude. (ii) Standing: no net energy transfer along the string; travelling: energy is transferred in the direction of propagation.
+    explanation: |
+      **(a)** Four loops means $4 \times \dfrac{\lambda}{2} = 1.20\ \text{m}$, so $\lambda = 0.60\ \text{m}$.
+
+      $$v = f\lambda = 100 \times 0.60 = 60\ \text{m s}^{-1}$$
+
+      **(b)** Three loops: $\lambda = \dfrac{2 \times 1.20}{3} = 0.80\ \text{m}$. The wave speed depends on the string (tension and mass per length), not the frequency, so $f = \dfrac{60}{0.80} = 75\ \text{Hz}$.
+
+      **(c)** (i) In a standing wave the amplitude depends on position: zero at nodes, maximum at antinodes. In a (lossless) travelling wave every point oscillates with the same amplitude.
+
+      (ii) A standing wave stores energy in the string but there is no net transfer of energy along it; a travelling wave transfers energy from the source.
+
+      (Also: in a standing wave all points between adjacent nodes are in phase, whereas in a travelling wave the phase changes continuously along the wave.)

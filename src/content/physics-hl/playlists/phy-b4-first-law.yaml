@@ -1,0 +1,244 @@
+id: phy-b4-first-law
+title: First Law of Thermodynamics
+topic: phy-b
+order: 5
+syllabus: "B.4"
+level: AHL
+description: >-
+  Energy bookkeeping for gases. Q equals delta U plus W, areas under p–V graphs, and the four
+  classic processes, including the adiabatic squeeze that makes a bike pump hot.
+tracks:
+  - id: phy-b4-first-law-01
+    title: "The First Law: Energy Bookkeeping for Gases"
+    description: "Systems and surroundings, heat versus work, and Q equals delta U plus W with the IB sign convention."
+    style: podcast
+  - id: phy-b4-first-law-02
+    title: "Work Done by a Gas: Areas Under p–V Graphs"
+    description: "W equals p delta V for a piston, and why work is the area under any p–V curve."
+    style: podcast
+  - id: phy-b4-first-law-03
+    title: "Four Processes: Isovolumetric, Isobaric, Isothermal, Adiabatic"
+    description: "What stays constant in each, what the first law reduces to, and how each looks on a p–V diagram."
+    style: podcast
+  - id: phy-b4-first-law-04
+    title: Adiabatic Changes and p V to the Five Thirds
+    description: "Fast compressions, diesel engines and clouds, with the adiabatic equation for a monatomic ideal gas."
+    style: podcast
+  - id: phy-b4-first-law-05
+    title: Sign Conventions and Exam Traps
+    description: "Work done by versus on the gas, internal energy of a monatomic gas, and tabulating Q, delta U and W."
+    style: podcast
+questions:
+  - id: phy-b4-first-law-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A gas absorbs $500\ \text{J}$ of thermal energy and does $200\ \text{J}$ of work on its surroundings. What is the change in internal energy of the gas?
+
+      **A.** $-700\ \text{J}$
+
+      **B.** $-300\ \text{J}$
+
+      **C.** $+300\ \text{J}$
+
+      **D.** $+700\ \text{J}$
+    answer: |
+      **C**
+    explanation: |
+      First law: $Q = \Delta U + W$, where $W$ is work done **by** the gas.
+      $$\Delta U = Q - W = 500 - 200 = +300\ \text{J}.$$
+  - id: phy-b4-first-law-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      An ideal gas undergoes an isothermal expansion. Which statement is correct?
+
+      **A.** No thermal energy is transferred to the gas.
+
+      **B.** The internal energy of the gas increases.
+
+      **C.** The thermal energy transferred to the gas equals the work done by the gas.
+
+      **D.** The pressure of the gas stays constant.
+    answer: |
+      **C**
+    explanation: |
+      For an ideal gas the internal energy depends only on temperature. Isothermal means $\Delta T = 0$, so $\Delta U = 0$ and the first law gives $Q = W$. The gas does work as it expands, so it must absorb exactly that much thermal energy. The pressure falls ($pV$ = constant), so D is wrong.
+  - id: phy-b4-first-law-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      $0.20\ \text{mol}$ of a monatomic ideal gas expands at a constant pressure of $1.0 \times 10^{5}\ \text{Pa}$ from a volume of $2.0 \times 10^{-3}\ \text{m}^3$ to $3.0 \times 10^{-3}\ \text{m}^3$.
+
+      **(a)** Calculate the work done by the gas. [1]
+
+      **(b)** Determine the initial and final temperatures of the gas. [2]
+
+      **(c)** Determine the change in internal energy of the gas. [2]
+
+      **(d)** Calculate the thermal energy transferred to the gas. [1]
+    answer: |
+      **(a)** $100\ \text{J}$
+
+      **(b)** $120\ \text{K}$ and $180\ \text{K}$
+
+      **(c)** $+150\ \text{J}$
+
+      **(d)** $250\ \text{J}$
+    explanation: |
+      **(a)** $W = p\Delta V = 1.0 \times 10^{5} \times 1.0 \times 10^{-3} = 100\ \text{J}$.
+
+      **(b)** $T = \dfrac{pV}{nR}$:
+      $$T_1 = \frac{1.0 \times 10^5 \times 2.0 \times 10^{-3}}{0.20 \times 8.31} = 120\ \text{K}, \qquad T_2 = \frac{1.0 \times 10^5 \times 3.0 \times 10^{-3}}{0.20 \times 8.31} = 180\ \text{K}.$$
+
+      **(c)** $\Delta U = \tfrac{3}{2}nR\Delta T = 1.5 \times 0.20 \times 8.31 \times 60.2 = 150\ \text{J}$.
+      (Shortcut: $\tfrac{3}{2}nR\Delta T = \tfrac{3}{2}\Delta(pV) = 1.5 \times 100 = 150\ \text{J}$.)
+
+      **(d)** $Q = \Delta U + W = 150 + 100 = 250\ \text{J}$.
+      **Common mistake:** assuming $Q = W$ because "the gas is ideal". That only holds when the temperature is constant.
+  - id: phy-b4-first-law-q4
+    difficulty: medium
+    paper: 1
+    calculator: true
+    marks: 1
+    question: |
+      A monatomic ideal gas is compressed adiabatically to half its original volume. By what factor does its pressure increase?
+
+      **A.** $1.6$
+
+      **B.** $2.0$
+
+      **C.** $3.2$
+
+      **D.** $4.0$
+    answer: |
+      **C**
+    explanation: |
+      For an adiabatic change of a monatomic ideal gas, $pV^{5/3}$ is constant:
+      $$\frac{p_2}{p_1} = \left(\frac{V_1}{V_2}\right)^{5/3} = 2^{5/3} = 3.2.$$
+      Option B would be the isothermal result. The pressure rises more in an adiabatic compression because the temperature also rises.
+  - id: phy-b4-first-law-q5
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A monatomic ideal gas is initially at a pressure of $1.0 \times 10^{5}\ \text{Pa}$, temperature $300\ \text{K}$ and volume $4.0 \times 10^{-4}\ \text{m}^3$. It is compressed adiabatically to a volume of $1.0 \times 10^{-4}\ \text{m}^3$.
+
+      **(a)** Show that the final pressure is about $1.0 \times 10^{6}\ \text{Pa}$. [2]
+
+      **(b)** Determine the final temperature of the gas. [2]
+
+      **(c)** Determine the work done **on** the gas during the compression. [3]
+
+      **(d)** Outline why a real compression must be carried out quickly to be approximately adiabatic. [1]
+    answer: |
+      **(a)** $1.01 \times 10^{6}\ \text{Pa}$
+
+      **(b)** $760\ \text{K}$ (756 K)
+
+      **(c)** $91\ \text{J}$
+
+      **(d)** So there is no time for significant thermal energy transfer between the gas and the surroundings ($Q \approx 0$).
+    explanation: |
+      **(a)** $$p_2 = p_1\left(\frac{V_1}{V_2}\right)^{5/3} = 1.0 \times 10^{5} \times 4^{5/3} = 1.01 \times 10^{6}\ \text{Pa}.$$
+
+      **(b)** For a fixed amount of gas, $\dfrac{pV}{T}$ is constant:
+      $$T_2 = T_1 \times \frac{p_2V_2}{p_1V_1} = 300 \times \frac{1.01 \times 10^{6} \times 1.0 \times 10^{-4}}{1.0 \times 10^{5} \times 4.0 \times 10^{-4}} = 300 \times \frac{100.8}{40} = 756\ \text{K}.$$
+
+      **(c)** Adiabatic means $Q = 0$, so $0 = \Delta U + W$ and $W = -\Delta U$.
+      $$\Delta U = \tfrac{3}{2}nR\Delta T = \tfrac{3}{2}(p_2V_2 - p_1V_1) = 1.5 \times (100.8 - 40) = 91\ \text{J}.$$
+      So the work done **by** the gas is $-91\ \text{J}$, i.e. $91\ \text{J}$ of work is done **on** the gas.
+
+      **(d)** Thermal energy transfer through the walls takes time. If the compression is fast, there is negligible time for energy to flow out, so $Q \approx 0$ and all the work done on the gas increases its internal energy.
+      **Common mistake:** using $W = p\Delta V$ here. The pressure is not constant during an adiabatic change, so you must use the first law instead.
+  - id: phy-b4-first-law-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A fixed amount of monatomic ideal gas is taken from state A to state B and then to state C.
+
+      | State | $p$ / $10^5$ Pa | $V$ / $10^{-3}$ m$^3$ |
+      |---|---|---|
+      | A | 1.0 | 1.0 |
+      | B | 3.0 | 1.0 |
+      | C | 3.0 | 2.5 |
+
+      **(a)** Identify the type of process A → B and the type of process B → C. [1]
+
+      **(b)** Copy and complete the table, giving values in J. [5]
+
+      | Process | $Q$ | $\Delta U$ | $W$ (by gas) |
+      |---|---|---|---|
+      | A → B | | | |
+      | B → C | | | |
+
+      **(c)** The temperature at A is $300\ \text{K}$. Determine the temperature at C. [2]
+    answer: |
+      **(a)** A → B isovolumetric (isochoric); B → C isobaric.
+
+      **(b)**
+
+      | Process | $Q$ | $\Delta U$ | $W$ |
+      |---|---|---|---|
+      | A → B | 300 | 300 | 0 |
+      | B → C | 1125 | 675 | 450 |
+
+      **(c)** $2250\ \text{K}$ ($2.3 \times 10^{3}\ \text{K}$)
+    explanation: |
+      **(a)** Volume is constant from A to B; pressure is constant from B to C.
+
+      **(b)** For a monatomic ideal gas $\Delta U = \tfrac{3}{2}nR\Delta T = \tfrac{3}{2}\Delta(pV)$.
+      $p_AV_A = 100\ \text{J}$, $p_BV_B = 300\ \text{J}$, $p_CV_C = 750\ \text{J}$.
+
+      A → B: $W = 0$ (no volume change). $\Delta U = 1.5 \times (300 - 100) = 300\ \text{J}$. $Q = 300\ \text{J}$.
+
+      B → C: $W = p\Delta V = 3.0 \times 10^{5} \times 1.5 \times 10^{-3} = 450\ \text{J}$. $\Delta U = 1.5 \times (750 - 300) = 675\ \text{J}$. $Q = 675 + 450 = 1125\ \text{J}$.
+
+      **(c)** $T \propto pV$ for a fixed amount of gas:
+      $$T_C = 300 \times \frac{750}{100} = 2250\ \text{K}.$$
+      **Common mistake:** in B → C, forgetting that the temperature rises in an isobaric expansion, so $Q \neq W$. Most of the energy supplied goes into internal energy.
+  - id: phy-b4-first-law-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      $0.50\ \text{mol}$ of a monatomic ideal gas at $600\ \text{K}$ expands until its volume has doubled. Two different ways of doing this are compared: an isothermal expansion and an adiabatic expansion.
+
+      **(a)** By combining $pV^{5/3} = \text{constant}$ with the ideal gas equation, show that $TV^{2/3}$ is constant for an adiabatic change. [2]
+
+      **(b)** Determine the final temperature after the adiabatic expansion. [2]
+
+      **(c)** Determine the work done by the gas in the adiabatic expansion. [2]
+
+      **(d)** Sketch, on the same $p$–$V$ axes, the two expansions starting from the same initial state, and explain why the work done by the gas is greater in the isothermal expansion. [2]
+    answer: |
+      **(a)** Substitute $p = nRT/V$: $\dfrac{nRT}{V}V^{5/3} = nRTV^{2/3}$ = constant, so $TV^{2/3}$ is constant.
+
+      **(b)** $378\ \text{K}$
+
+      **(c)** $1.4 \times 10^{3}\ \text{J}$
+
+      **(d)** The adiabatic curve is steeper and lies below the isothermal curve, so the area under it is smaller.
+    explanation: |
+      **(a)** From $pV = nRT$, $p = \dfrac{nRT}{V}$. Then
+      $$pV^{5/3} = \frac{nRT}{V}V^{5/3} = nR\,TV^{2/3}.$$
+      Since $pV^{5/3}$ and $nR$ are constant, $TV^{2/3}$ is constant.
+
+      **(b)** $$T_2 = T_1\left(\frac{V_1}{V_2}\right)^{2/3} = 600 \times 2^{-2/3} = 378\ \text{K}.$$
+
+      **(c)** $Q = 0$, so $W = -\Delta U$:
+      $$\Delta U = \tfrac{3}{2}nR\Delta T = 1.5 \times 0.50 \times 8.31 \times (378 - 600) = -1.38 \times 10^{3}\ \text{J},$$
+      so the gas does $1.4 \times 10^{3}\ \text{J}$ of work, paid for entirely from its internal energy.
+
+      **(d)** Both curves start at the same point. In the isothermal expansion the pressure halves ($p \propto 1/V$); in the adiabatic expansion it falls to $2^{-5/3} \approx 0.31$ of its initial value, because the temperature also drops. The adiabatic curve is therefore steeper and lies below the isotherm at every larger volume. Work done is the area under the curve, so the isothermal expansion does more work. (In the isothermal case energy flows in from the surroundings to keep $T$ constant.)
+      **Common mistake:** sketching the adiabatic curve above the isotherm for an expansion. Above the isotherm is correct only for a *compression*, where the adiabatic gas heats up.

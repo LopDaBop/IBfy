@@ -1,0 +1,216 @@
+id: chem-naming-isomers
+title: "IUPAC Naming & Structural Isomers"
+topic: chem-s3
+order: 5
+syllabus: "S3.2"
+level: SL
+description: >-
+  Names that draw pictures: stem, prefix, suffix and locant, then the many molecules hiding
+  behind one molecular formula, and the primary–secondary–tertiary labels that predict how they react.
+tracks:
+  - id: chem-naming-isomers-01
+    title: "Names That Draw Pictures: The IUPAC System"
+    description: "Stem, suffix, prefix and number: decoding a name into a structure and back again."
+    style: podcast
+  - id: chem-naming-isomers-02
+    title: "Numbering, Prefixes and Suffixes"
+    description: "Longest chain, lowest locants, alphabetical substituents, and which groups get suffixes."
+    style: podcast
+  - id: chem-naming-isomers-03
+    title: "Same Formula, Different Molecule: Structural Isomers"
+    description: "Chain, position and functional group isomers, and a systematic way to find them all."
+    style: podcast
+  - id: chem-naming-isomers-04
+    title: "Primary, Secondary, Tertiary: Counting Carbon Neighbours"
+    description: "Classifying alcohols, halogenoalkanes and amines, and the trap where amines use a different rule."
+    style: podcast
+  - id: chem-naming-isomers-05
+    title: "Exam Strategy: Naming and Isomer-Hunting Without Losing Marks"
+    description: "Hyphens, commas, duplicate isomers drawn twice, and checking your answer by counting atoms."
+    style: podcast
+questions:
+  - id: chem-naming-isomers-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the IUPAC name of $\ce{CH3CH2CH2OH}$?
+
+      A. propan-2-ol
+      B. propan-1-ol
+      C. propanol-1
+      D. propanal
+    answer: |
+      B
+    explanation: |
+      Three carbons → *prop*; all single C–C bonds → *an*; hydroxyl group → suffix *-ol*; OH on carbon 1 → *propan-1-ol*. Propanal is the aldehyde $\ce{CH3CH2CHO}$; "propanol-1" is not IUPAC format (locant goes before the suffix).
+  - id: chem-naming-isomers-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      How is the alcohol $\ce{(CH3)3COH}$ classified?
+
+      A. Primary
+      B. Secondary
+      C. Tertiary
+      D. Quaternary
+    answer: |
+      C
+    explanation: |
+      The carbon bearing the OH group is bonded to **three** other carbon atoms (the three methyl groups), so it is a tertiary alcohol: 2-methylpropan-2-ol.
+  - id: chem-naming-isomers-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      How many structural isomers have the molecular formula $\ce{C5H12}$?
+
+      A. 2
+      B. 3
+      C. 4
+      D. 5
+    answer: |
+      B
+    explanation: |
+      - pentane, $\ce{CH3CH2CH2CH2CH3}$
+      - 2-methylbutane, $\ce{CH3CH(CH3)CH2CH3}$
+      - 2,2-dimethylpropane, $\ce{C(CH3)4}$
+
+      "3-methylbutane" or "1-methylbutane" are the same molecules as above, drawn differently.
+
+      **Common mistake:** counting a bent drawing of pentane as a new isomer. Rotating or bending a chain does not change connectivity.
+  - id: chem-naming-isomers-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      State the IUPAC name of each compound.
+
+      **(a)** $\ce{CH3CH(CH3)CH2CH3}$ [1]
+
+      **(b)** $\ce{CH3CH2CHBrCH3}$ [1]
+
+      **(c)** $\ce{CH3COCH2CH3}$ [1]
+
+      **(d)** $\ce{CH2=CHCH2CH3}$ [1]
+
+      **(e)** $\ce{CH3CH2CH2COOH}$ [1]
+    answer: |
+      **(a)** 2-methylbutane **(b)** 2-bromobutane **(c)** butan-2-one (butanone) **(d)** but-1-ene **(e)** butanoic acid
+    explanation: |
+      **(a)** Longest chain = 4 C (butane); methyl branch on C2 (numbering from the end nearer the branch).
+
+      **(b)** Halogens are named as prefixes: *bromo*. Br on C2 from either end → 2-bromobutane.
+
+      **(c)** Carbonyl in the middle of a 4-carbon chain → ketone, suffix *-one*, on C2. Because a 4-carbon ketone can only have C=O at C2, "butanone" is also accepted.
+
+      **(d)** C=C between C1 and C2 → but-1-ene (number to give the double bond the lowest locant).
+
+      **(e)** The carboxyl carbon is counted in the chain and is always C1: 4 C → butanoic acid.
+
+      **Common mistake:** in (e), calling it "propanoic acid" by not counting the carbon in COOH.
+  - id: chem-naming-isomers-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      Two compounds, P and Q, both have the molecular formula $\ce{C3H6O}$ and both contain a carbonyl group. P is an aldehyde and Q is a ketone.
+
+      **(a)** Give the condensed structural formula and IUPAC name of P and of Q. [2]
+
+      **(b)** State the type of structural isomerism shown by P and Q. [1]
+    answer: |
+      **(a)** P: $\ce{CH3CH2CHO}$, propanal; Q: $\ce{CH3COCH3}$, propanone.
+
+      **(b)** Functional group isomerism.
+    explanation: |
+      **(a)** Three carbons and a C=O. At the end of the chain → aldehyde (propanal). In the middle → ketone (propanone). Check H count: both have 6 H ✓.
+
+      **(b)** Same molecular formula, different functional groups (aldehyde vs ketone), so they are functional group isomers. They are **not** position isomers, because the functional groups are classified as different classes.
+  - id: chem-naming-isomers-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      There are four structural isomers with the molecular formula $\ce{C4H9Cl}$.
+
+      **(a)** Deduce the condensed structural formula and IUPAC name of each isomer. [4]
+
+      **(b)** Classify each isomer as a primary, secondary or tertiary halogenoalkane. [2]
+    answer: |
+      | Formula | Name | Class |
+      |---|---|---|
+      | $\ce{CH3CH2CH2CH2Cl}$ | 1-chlorobutane | primary |
+      | $\ce{CH3CH2CHClCH3}$ | 2-chlorobutane | secondary |
+      | $\ce{(CH3)2CHCH2Cl}$ | 1-chloro-2-methylpropane | primary |
+      | $\ce{(CH3)3CCl}$ | 2-chloro-2-methylpropane | tertiary |
+    explanation: |
+      **(a)** Systematic method: first list the carbon skeletons of $\ce{C4H10}$ — butane (straight) and 2-methylpropane (branched). Then place Cl on each **distinct** carbon:
+      - butane: C1 or C2 (C3 and C4 are equivalent to C2 and C1) → 2 isomers
+      - 2-methylpropane: a terminal CH3 carbon or the central carbon → 2 isomers
+
+      **(b)** Classify by the number of carbon atoms bonded to the carbon carrying the halogen:
+      - 1-chlorobutane: 1 → primary
+      - 2-chlorobutane: 2 → secondary
+      - 1-chloro-2-methylpropane: 1 → primary (the branch is further away)
+      - 2-chloro-2-methylpropane: 3 → tertiary
+
+      **Common mistake:** classifying 1-chloro-2-methylpropane as secondary because the molecule is branched. Only the carbon attached to Cl matters.
+  - id: chem-naming-isomers-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      The following compounds all have the molecular formula $\ce{C4H8O2}$:
+
+      W: $\ce{CH3CH2CH2COOH}$  X: $\ce{(CH3)2CHCOOH}$  Y: $\ce{CH3COOCH2CH3}$  Z: $\ce{CH3CH2COOCH3}$
+
+      **(a)** State the IUPAC name of each compound. [4]
+
+      **(b)** State the type of structural isomerism between (i) W and X, (ii) W and Y. [2]
+    answer: |
+      **(a)** W: butanoic acid; X: 2-methylpropanoic acid; Y: ethyl ethanoate; Z: methyl propanoate.
+
+      **(b)** (i) Chain isomerism; (ii) functional group isomerism.
+    explanation: |
+      **(a)**
+      - W: 4-carbon chain including the COOH carbon → butanoic acid.
+      - X: longest chain containing COOH has 3 C, with a methyl on C2 → 2-methylpropanoic acid.
+      - Esters are named *alkyl alkanoate*: the alkyl group is the part bonded to the single-bonded O; the alkanoate is the part containing C=O.
+        - Y: $\ce{CH3CO-}$ (ethanoate, 2 C) and $\ce{-CH2CH3}$ (ethyl) → ethyl ethanoate.
+        - Z: $\ce{CH3CH2CO-}$ (propanoate, 3 C) and $\ce{-CH3}$ (methyl) → methyl propanoate.
+
+      **(b)** (i) Same functional group (carboxyl), different carbon skeleton → chain isomers. (ii) Carboxylic acid vs ester → functional group isomers.
+
+      **Common mistake:** naming Y as "ethyl ethanoate" but Z as "propyl methanoate" by reading the formula left to right. Identify the C=O side first: that carbon chain is the *-oate* part.
+  - id: chem-naming-isomers-q8
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Deduce the condensed structural formulas of the **four** structural isomers of $\ce{C3H9N}$. [4]
+
+      **(b)** Classify each as a primary, secondary or tertiary amine, and explain why propan-2-amine is classified differently from propan-2-ol. [2]
+    answer: |
+      **(a)** $\ce{CH3CH2CH2NH2}$; $\ce{CH3CH(NH2)CH3}$; $\ce{CH3CH2NHCH3}$; $\ce{(CH3)3N}$
+
+      **(b)** Propan-1-amine and propan-2-amine: primary; $\ce{CH3CH2NHCH3}$ (N-methylethanamine): secondary; $\ce{(CH3)3N}$ (N,N-dimethylmethanamine): tertiary. Amines are classified by the number of carbon atoms bonded to the **nitrogen**, whereas alcohols are classified by the number of carbons bonded to the **carbon carrying the OH**. In propan-2-amine N is bonded to 1 C (primary), but in propan-2-ol the C–OH carbon is bonded to 2 C (secondary).
+    explanation: |
+      **(a)** Systematically vary how many carbons are on nitrogen:
+      - N bonded to one carbon: the $\ce{-NH2}$ can be on C1 or C2 of a propyl chain → 2 isomers.
+      - N bonded to two carbons: ethyl and methyl → $\ce{CH3CH2NHCH3}$.
+      - N bonded to three carbons: three methyls → $\ce{(CH3)3N}$.
+      Check each: 3 C, 9 H, 1 N ✓.
+
+      **(b)** The rule for amines counts alkyl groups on N (replacing H atoms of $\ce{NH3}$). This differs from the rule for alcohols and halogenoalkanes.
+
+      **Common mistake:** calling propan-2-amine a secondary amine by applying the alcohol rule.

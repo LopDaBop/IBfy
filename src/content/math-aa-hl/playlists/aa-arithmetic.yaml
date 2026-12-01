@@ -1,0 +1,189 @@
+id: aa-arithmetic
+title: Arithmetic Sequences & Series
+topic: aa-t1
+order: 1
+syllabus: "SL 1.1 · SL 1.2"
+level: SL
+description: >-
+  Standard form warm-up, then the steady staircase of arithmetic sequences: nth terms,
+  sums, sigma notation and the real-world patterns that grow by the same amount every step.
+tracks:
+  - id: aa-arithmetic-01
+    title: "Staircases of Numbers: The Arithmetic Sequence"
+    description: "Why adding the same amount every time gives the nth term formula, and how to use it."
+    style: podcast
+  - id: aa-arithmetic-02
+    title: "Gauss in the Classroom: Summing a Series Fast"
+    description: "The pairing trick behind both arithmetic series formulas and when to use each one."
+    style: podcast
+  - id: aa-arithmetic-03
+    title: "Sigma Notation Without Fear"
+    description: "Reading, writing and evaluating sums written with the Greek capital sigma."
+    style: podcast
+  - id: aa-arithmetic-04
+    title: "Standard Form and Sequences in the Wild"
+    description: "Numbers in the form a times ten to the k, plus seating plans, savings and stacking problems."
+    style: podcast
+  - id: aa-arithmetic-05
+    title: "Exam Traps: Hunting for n, u1 and d"
+    description: "Simultaneous equations, 'least n' questions and the off-by-one mistakes examiners love."
+    style: podcast
+questions:
+  - id: aa-arithmetic-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 2
+    question: |
+      An arithmetic sequence has first term $u_1 = 7$ and common difference $d = 4$. Find $u_{20}$.
+    answer: |
+      $u_{20} = 83$
+    explanation: |
+      Use $u_n = u_1 + (n-1)d$:
+      $$u_{20} = 7 + (20-1)(4) = 7 + 76 = 83.$$
+      **Common mistake:** using $n\,d$ instead of $(n-1)d$. The first term already "uses up" one position, so there are only 19 jumps of 4 between $u_1$ and $u_{20}$.
+  - id: aa-arithmetic-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 2
+    question: |
+      Calculate $(3.2 \times 10^{5}) \times (4 \times 10^{-2})$, giving your answer in the form $a \times 10^{k}$ where $1 \le a < 10$ and $k \in \mathbb{Z}$.
+    answer: |
+      $1.28 \times 10^{4}$
+    explanation: |
+      Multiply the number parts and add the powers of ten:
+      $$3.2 \times 4 = 12.8, \qquad 10^{5} \times 10^{-2} = 10^{3}.$$
+      So the product is $12.8 \times 10^{3}$. But $12.8$ is not between 1 and 10, so rewrite $12.8 = 1.28 \times 10^{1}$:
+      $$1.28 \times 10^{1} \times 10^{3} = 1.28 \times 10^{4}.$$
+      **Common mistake:** leaving the answer as $12.8 \times 10^3$, which is not in standard form and loses the final mark.
+  - id: aa-arithmetic-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      In an arithmetic sequence, $u_3 = 11$ and $u_{10} = 39$.
+
+      **(a)** Find the common difference $d$ and the first term $u_1$.
+
+      **(b)** Find $S_{15}$, the sum of the first 15 terms.
+    answer: |
+      **(a)** $d = 4$, $u_1 = 3$
+
+      **(b)** $S_{15} = 465$
+    explanation: |
+      **(a)** Write both terms using the general formula:
+      $$u_1 + 2d = 11, \qquad u_1 + 9d = 39.$$
+      Subtracting the first equation from the second gives $7d = 28$, so $d = 4$. Then $u_1 = 11 - 2(4) = 3$.
+
+      **(b)** Use $S_n = \frac{n}{2}\left(2u_1 + (n-1)d\right)$:
+      $$S_{15} = \frac{15}{2}\left(2(3) + 14(4)\right) = \frac{15}{2}(62) = 465.$$
+      **Common mistake:** writing $u_3 = u_1 + 3d$. The number of jumps is always one less than the position.
+  - id: aa-arithmetic-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Evaluate $\displaystyle\sum_{r=1}^{40} (3r - 5)$.
+    answer: |
+      $2260$
+    explanation: |
+      The terms are $-2, 1, 4, \dots$, an arithmetic sequence with $u_1 = 3(1) - 5 = -2$, $d = 3$ and $n = 40$ terms.
+
+      The last term is $u_{40} = 3(40) - 5 = 115$. Using $S_n = \frac{n}{2}(u_1 + u_n)$:
+      $$S_{40} = \frac{40}{2}(-2 + 115) = 20 \times 113 = 2260.$$
+      Alternative: split the sum, $3\sum r - \sum 5 = 3 \cdot \frac{40 \cdot 41}{2} - 5 \cdot 40 = 2460 - 200 = 2260$.
+
+      **Common mistake:** forgetting that the constant $-5$ is added 40 times, not once.
+  - id: aa-arithmetic-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Consider the arithmetic series $5 + 9 + 13 + \dots$
+
+      **(a)** Show that the sum of the first $n$ terms is $S_n = 2n^2 + 3n$.
+
+      **(b)** Find the least value of $n$ for which $S_n > 1000$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $n = 22$
+    explanation: |
+      **(a)** Here $u_1 = 5$ and $d = 4$, so
+      $$S_n = \frac{n}{2}\left(2(5) + (n-1)(4)\right) = \frac{n}{2}(4n + 6) = n(2n + 3) = 2n^2 + 3n.$$
+
+      **(b)** Solve $2n^2 + 3n > 1000$. The equation $2n^2 + 3n - 1000 = 0$ has positive root
+      $$n = \frac{-3 + \sqrt{9 + 8000}}{4} \approx 21.6.$$
+      Since $n$ must be a whole number and $S_n$ is increasing, check either side: $S_{21} = 2(441) + 63 = 945$ and $S_{22} = 2(484) + 66 = 1034$. So the least $n$ is $22$.
+
+      **Common mistake:** rounding $21.6$ down to $21$. You need the sum to *exceed* 1000, so always round up and check with a table on your GDC.
+  - id: aa-arithmetic-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A theatre has seats arranged in rows. The first row has 22 seats and each row after the first has 3 more seats than the row in front of it.
+
+      **(a)** Find the number of seats in row 15.
+
+      **(b)** Find the total number of seats in the first 15 rows.
+
+      **(c)** The theatre has exactly 1450 seats in total. Find the number of rows in the theatre.
+    answer: |
+      **(a)** $64$ seats
+
+      **(b)** $645$ seats
+
+      **(c)** $25$ rows
+    explanation: |
+      This is an arithmetic sequence with $u_1 = 22$, $d = 3$.
+
+      **(a)** $u_{15} = 22 + 14(3) = 64$.
+
+      **(b)** $S_{15} = \frac{15}{2}(22 + 64) = \frac{15}{2}(86) = 645$.
+
+      **(c)** Let there be $N$ rows. Then
+      $$\frac{N}{2}\left(2(22) + 3(N-1)\right) = 1450 \;\Rightarrow\; \frac{N}{2}(3N + 41) = 1450 \;\Rightarrow\; 3N^2 + 41N - 2900 = 0.$$
+      Solving (by GDC or the quadratic formula) gives $N = 25$ or $N = -\frac{116}{3}$. The number of rows must be a positive integer, so $N = 25$.
+
+      Check: $\frac{25}{2}(44 + 72) = \frac{25}{2}(116) = 1450$. ✓
+
+      **Common mistake:** in (c), setting $u_N = 1450$ instead of $S_N = 1450$. "Total" means a sum.
+  - id: aa-arithmetic-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The sum of the first $n$ terms of a sequence $\{u_n\}$ is given by $S_n = 3n^2 + 2n$, for $n \in \mathbb{Z}^+$.
+
+      **(a)** Write down $u_1$ and find $u_2$.
+
+      **(b)** Show that $u_n = 6n - 1$ and hence prove that the sequence is arithmetic.
+
+      **(c)** Find $\displaystyle\sum_{r=11}^{30} u_r$.
+    answer: |
+      **(a)** $u_1 = 5$, $u_2 = 11$
+
+      **(b)** Shown; common difference $6$.
+
+      **(c)** $2440$
+    explanation: |
+      **(a)** $u_1 = S_1 = 3 + 2 = 5$. Also $S_2 = 12 + 4 = 16$, so $u_2 = S_2 - S_1 = 11$.
+
+      **(b)** For $n \ge 2$, $u_n = S_n - S_{n-1}$:
+      $$u_n = 3n^2 + 2n - \left(3(n-1)^2 + 2(n-1)\right) = 3n^2 + 2n - 3n^2 + 6n - 3 - 2n + 2 = 6n - 1.$$
+      This also gives $u_1 = 5$, so it holds for all $n \ge 1$. Then
+      $$u_{n+1} - u_n = (6n + 5) - (6n - 1) = 6,$$
+      a constant, so the sequence is arithmetic with common difference $6$.
+
+      **(c)** $\sum_{r=11}^{30} u_r = S_{30} - S_{10} = (2700 + 60) - (300 + 20) = 2760 - 320 = 2440.$
+
+      Check: there are 20 terms from $u_{11} = 65$ to $u_{30} = 179$, so the sum is $\frac{20}{2}(65 + 179) = 2440$. ✓
+
+      **Common mistake:** computing $S_{30} - S_{11}$, which leaves out $u_{11}$. To keep terms 11 to 30 you subtract everything up to term 10.

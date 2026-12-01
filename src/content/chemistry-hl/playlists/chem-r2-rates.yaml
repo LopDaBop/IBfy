@@ -1,0 +1,208 @@
+id: chem-r2-rates
+title: "How Fast? Collision Theory and Rates"
+topic: chem-r2
+order: 2
+syllabus: "R2.2"
+level: SL
+description: >-
+  Particles must collide hard enough and the right way round. Measure rates, explain every
+  factor with collision theory, and read the Maxwell–Boltzmann curve like a pro.
+tracks:
+  - id: chem-r2-rates-01
+    title: "Collision Theory: Hit Hard, Hit Right"
+    description: "Frequency, energy and orientation: the three conditions behind every reaction rate."
+    style: podcast
+  - id: chem-r2-rates-02
+    title: "Speedometers for Reactions: Measuring Rate"
+    description: "Gas syringes, mass loss, colour change and tangents to curves."
+    style: podcast
+  - id: chem-r2-rates-03
+    title: "Turning the Dials: Concentration, Pressure and Surface Area"
+    description: "Why these factors change collision frequency but not collision energy."
+    style: podcast
+  - id: chem-r2-rates-04
+    title: "The Maxwell–Boltzmann Distribution and Temperature"
+    description: "Why a 10 degree rise can double a rate even though average speed barely changes."
+    style: podcast
+  - id: chem-r2-rates-05
+    title: "Catalysts: A Tunnel Through the Mountain"
+    description: "Alternative pathways, lower activation energy and what a catalyst does not change."
+    style: podcast
+  - id: chem-r2-rates-06
+    title: "Exam Clinic: Explaining Rate Changes for Full Marks"
+    description: "The exact phrases examiners look for: frequency of successful collisions and E greater than or equal to Ea."
+    style: podcast
+questions:
+  - id: chem-r2-rates-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which are the units of the rate of a reaction in solution?
+
+      **A.** $\text{mol dm}^{-3}$
+
+      **B.** $\text{mol dm}^{-3}\ \text{s}^{-1}$
+
+      **C.** $\text{s}^{-1}$
+
+      **D.** $\text{mol}^{-1}\ \text{dm}^{3}\ \text{s}^{-1}$
+    answer: |
+      **B**
+    explanation: |
+      Rate is the change in concentration per unit time: $\dfrac{\Delta[\text{X}]}{\Delta t}$, so the units are $\text{mol dm}^{-3}$ divided by s.
+  - id: chem-r2-rates-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which change increases the frequency of collisions but does **not** increase the proportion of collisions with energy greater than or equal to the activation energy?
+
+      **A.** Increasing the temperature
+
+      **B.** Adding a catalyst
+
+      **C.** Increasing the concentration of a reactant
+
+      **D.** Both increasing temperature and adding a catalyst
+    answer: |
+      **C**
+    explanation: |
+      More particles per unit volume means more collisions per second, but the energy distribution is unchanged. Temperature increases both frequency and the fraction with $E \ge E_a$; a catalyst lowers $E_a$, so a larger fraction of collisions is successful.
+  - id: chem-r2-rates-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Marble chips (calcium carbonate) react with excess hydrochloric acid and the volume of $\ce{CO2}$ is recorded with a gas syringe.
+
+      **(a)** Write a balanced equation, including state symbols.
+
+      **(b)** A tangent drawn to the curve at $t = 0$ passes through $(0\ \text{s}, 0\ \text{cm}^3)$ and $(20\ \text{s}, 48\ \text{cm}^3)$. Calculate the initial rate in $\text{cm}^3\ \text{s}^{-1}$.
+
+      **(c)** Explain why the gradient of the curve decreases with time.
+
+      **(d)** Describe how the curve would differ if the same mass of powdered calcium carbonate were used.
+    answer: |
+      **(a)** $\ce{CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g)}$
+
+      **(b)** $2.4\ \text{cm}^3\ \text{s}^{-1}$
+
+      **(c)** Reactants are used up, so their concentration (and the surface area of the chips) falls, giving fewer collisions per second.
+
+      **(d)** Steeper initial gradient, levelling off sooner, at the same final volume.
+    explanation: |
+      **(b)** Rate $=$ gradient of tangent $= \dfrac{48 - 0}{20 - 0} = 2.4\ \text{cm}^3\ \text{s}^{-1}$
+
+      **(d)** Powder has a much larger surface area, so collisions between acid particles and the solid are more frequent. The final volume depends only on the amount of $\ce{CaCO3}$ (the limiting reactant), which is unchanged.
+
+      **Common mistake:** drawing the powder curve higher at the end — same amount of limiting reactant, same amount of product.
+  - id: chem-r2-rates-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Sketch the Maxwell–Boltzmann distribution for a gas at temperature $T_1$ and at a higher temperature $T_2$. Use your sketch to explain why a small increase in temperature causes a large increase in rate.
+    answer: |
+      Curve for $T_2$: lower, broader peak shifted to the right; same area under the curve. The area beyond $E_a$ is much larger for $T_2$, so a much larger fraction of collisions has $E \ge E_a$.
+    explanation: |
+      Features for full marks:
+
+      - Axes: "number (or fraction) of particles" vs "kinetic energy"; curve starts at the origin and never touches the energy axis.
+      - $T_2$ peak is lower and to the right; total area unchanged (same number of particles).
+      - $E_a$ marked; shaded area to the right of $E_a$ clearly bigger for $T_2$.
+
+      Explanation: raising temperature increases collision frequency slightly, but the main effect is that the **proportion** of particles with energy $\ge E_a$ increases greatly, so the frequency of **successful** collisions rises a lot.
+
+      **Common mistake:** drawing the high-temperature curve with a taller peak, which would mean more particles.
+  - id: chem-r2-rates-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Hydrogen peroxide decomposes slowly: $\ce{2H2O2(aq) -> 2H2O(l) + O2(g)}$. Manganese(IV) oxide speeds up the reaction.
+
+      **(a)** Explain how a catalyst increases the rate, with reference to an energy profile.
+
+      **(b)** State the effect of the catalyst on $\Delta H$ and on the final volume of oxygen.
+    answer: |
+      **(a)** The catalyst provides an alternative reaction pathway with a lower activation energy, so a greater proportion of collisions have $E \ge E_a$ and the frequency of successful collisions increases.
+
+      **(b)** No effect on $\Delta H$; no effect on the final volume of $\ce{O2}$ (only reached sooner).
+    explanation: |
+      On the energy profile, the catalysed curve has a lower peak but starts and ends at the same enthalpy levels as the uncatalysed one, so $\Delta H$ is unchanged.
+
+      The catalyst is not used up and does not change the amount of $\ce{H2O2}$ available, so the amount of oxygen formed is the same.
+  - id: chem-r2-rates-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Four experiments were carried out at $298\ \text{K}$ with calcium carbonate and hydrochloric acid. In each case calcium carbonate is the limiting reactant.
+
+      | Exp | $\ce{CaCO3}$ | HCl |
+      |---|---|---|
+      | 1 | 1.00 g chips | $50.0\ \text{cm}^3$ of $1.00\ \text{mol dm}^{-3}$ |
+      | 2 | 1.00 g powder | $50.0\ \text{cm}^3$ of $1.00\ \text{mol dm}^{-3}$ |
+      | 3 | 1.00 g chips | $25.0\ \text{cm}^3$ of $2.00\ \text{mol dm}^{-3}$ |
+      | 4 | 0.50 g chips | $50.0\ \text{cm}^3$ of $1.00\ \text{mol dm}^{-3}$ |
+
+      **(a)** Show that calcium carbonate is limiting in Experiment 1.
+
+      **(b)** Calculate the volume of $\ce{CO2}$ (in $\text{cm}^3$) produced in Experiment 1 at $298\ \text{K}$ and $100\ \text{kPa}$.
+
+      **(c)** Compare the initial rate and the final volume of Experiments 2, 3 and 4 with Experiment 1, explaining each in terms of collision theory.
+    answer: |
+      **(a)** $n(\ce{CaCO3}) = 0.00999$ mol needs $0.0200$ mol HCl; $0.0500$ mol HCl present.
+
+      **(b)** $247\ \text{cm}^3$
+
+      **(c)** Exp 2: faster, same final volume. Exp 3: faster, same final volume. Exp 4: slightly slower (less surface area), half the final volume (124 cm³).
+    explanation: |
+      **(a)** $n(\ce{CaCO3}) = \dfrac{1.00}{100.09} = 9.99 \times 10^{-3}$ mol; it needs $2 \times 9.99 \times 10^{-3} = 0.0200$ mol HCl, and $0.0500 \times 1.00 = 0.0500$ mol is present, so HCl is in excess.
+
+      **(b)** $n(\ce{CO2}) = 9.99 \times 10^{-3}$ mol
+
+      $$V = \frac{nRT}{p} = \frac{9.99 \times 10^{-3} \times 8.31 \times 298}{1.00 \times 10^5} = 2.47 \times 10^{-4}\ \text{m}^3 = 247\ \text{cm}^3$$
+
+      **(c)**
+      - **Exp 2:** larger surface area → more frequent collisions between acid and solid → faster. Same amount of limiting $\ce{CaCO3}$ → same volume.
+      - **Exp 3:** same amount of HCl (0.0500 mol) but double the concentration → more frequent collisions → faster. HCl still in excess → same volume.
+      - **Exp 4:** half the mass of $\ce{CaCO3}$ → half the $\ce{CO2}$ ($\approx 124\ \text{cm}^3$); fewer chips means less surface area, so the initial rate is lower.
+  - id: chem-r2-rates-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Sodium thiosulfate reacts with hydrochloric acid to form a sulfur precipitate. The time for a cross under the flask to disappear was measured at different temperatures.
+
+      | Temperature / °C | 20 | 30 | 40 | 50 |
+      |---|---|---|---|---|
+      | Time / s | 80 | 42 | 22 | 12 |
+
+      **(a)** Explain why $\dfrac{1}{\text{time}}$ can be used as a measure of the rate.
+
+      **(b)** Calculate $\dfrac{1}{\text{time}}$ for each temperature and comment on the effect of a 10 °C rise.
+
+      **(c)** Identify **two** variables that must be controlled.
+
+      **(d)** Explain why the rate increases by more than the increase in collision frequency alone would predict.
+    answer: |
+      **(a)** The same amount of sulfur is needed each time to hide the cross, so rate ∝ amount/time ∝ 1/time.
+
+      **(b)** $0.0125$, $0.0238$, $0.0455$, $0.0833\ \text{s}^{-1}$; the rate roughly doubles (×1.8–1.9) for each 10 °C rise.
+
+      **(c)** Concentrations and volumes of both solutions; same flask/cross/observer; total volume.
+
+      **(d)** At higher temperature a much greater proportion of particles have $E \ge E_a$, so the frequency of successful collisions increases far more than the total collision frequency.
+    explanation: |
+      **(b)** Ratios: $0.0238/0.0125 = 1.9$; $0.0455/0.0238 = 1.9$; $0.0833/0.0455 = 1.8$.
+
+      **(d)** Collision frequency only increases by a few percent for a 10 K rise (speed ∝ $\sqrt{T}$). The shift of the Maxwell–Boltzmann curve increases the area beyond $E_a$ dramatically, and that is what roughly doubles the rate.

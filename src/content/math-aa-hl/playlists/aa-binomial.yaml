@@ -1,0 +1,210 @@
+id: aa-binomial
+title: Binomial Theorem
+topic: aa-t1
+order: 6
+syllabus: "SL 1.9 · AHL 1.10"
+level: SL
+description: >-
+  Pascal's triangle, the general term and every coefficient-hunting trick, then the HL
+  extension to negative and fractional powers. Expand anything, fear nothing.
+tracks:
+  - id: aa-binomial-01
+    title: "Pascal's Triangle Is a Pyramid of Choices"
+    description: "What (a+b)^n really means and why the coefficients are counting problems."
+    style: podcast
+  - id: aa-binomial-02
+    title: "The General Term: Your Swiss Army Knife"
+    description: "One formula to find any term or coefficient without writing out the whole expansion."
+    style: podcast
+  - id: aa-binomial-03
+    title: "Constant Terms and Powers of x Hiding in Fractions"
+    description: "Expansions with x and 1 over x, the term independent of x, and terms that don't exist."
+    style: podcast
+  - id: aa-binomial-04
+    title: "Two Brackets and Mystery Constants"
+    description: "Multiplying an expansion by another bracket, and finding unknown a, k or n from a coefficient."
+    style: podcast
+  - id: aa-binomial-05
+    title: "Beyond Whole Numbers: Fractional and Negative Powers"
+    description: "The HL extension: infinite expansions, when they are valid, and using them to approximate."
+    style: podcast
+  - id: aa-binomial-06
+    title: "Exam Strategy: Binomial Questions Decoded"
+    description: "Command terms, quick checks and a full Section B walkthrough."
+    style: podcast
+questions:
+  - id: aa-binomial-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Expand and simplify $(x + 2)^4$.
+    answer: |
+      $x^4 + 8x^3 + 24x^2 + 32x + 16$
+    explanation: |
+      The row of Pascal's triangle for $n = 4$ is $1, 4, 6, 4, 1$. The powers of $x$ go down from 4 while the powers of 2 go up from 0:
+      $$1\cdot x^4 + 4\cdot x^3(2) + 6\cdot x^2(2^2) + 4\cdot x(2^3) + 1\cdot(2^4)$$
+      $$= x^4 + 8x^3 + 24x^2 + 32x + 16.$$
+      **Quick check:** put $x = 1$. The left side is $3^4 = 81$ and the right side is $1 + 8 + 24 + 32 + 16 = 81$. ✓
+  - id: aa-binomial-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Find the coefficient of $x^4$ in the expansion of $(3x + 2)^6$.
+    answer: |
+      $4860$
+    explanation: |
+      The general term is $\binom{6}{r}(3x)^{6-r}(2)^{r}$. For $x^4$ we need $6 - r = 4$, so $r = 2$:
+      $$\binom{6}{2}(3x)^4(2)^2 = 15 \times 81x^4 \times 4 = 4860x^4.$$
+      **Common mistake:** writing $3x^4$ instead of $(3x)^4 = 81x^4$. The coefficient inside the bracket must be raised to the power too.
+  - id: aa-binomial-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Find the term independent of $x$ in the expansion of $\left(2x - \dfrac{1}{x^2}\right)^{9}$.
+    answer: |
+      $-5376$
+    explanation: |
+      The general term is
+      $$\binom{9}{r}(2x)^{9-r}\left(-x^{-2}\right)^{r} = \binom{9}{r}2^{9-r}(-1)^{r}x^{9-r-2r} = \binom{9}{r}2^{9-r}(-1)^{r}x^{9-3r}.$$
+      "Independent of $x$" means the power of $x$ is zero: $9 - 3r = 0 \Rightarrow r = 3$.
+      $$\binom{9}{3}2^{6}(-1)^{3} = 84 \times 64 \times (-1) = -5376.$$
+      **Common mistake:** losing the negative sign. Keep $(-1)^r$ in the general term until the very end.
+  - id: aa-binomial-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      In the expansion of $(1 + ax)^7$, where $a > 0$, the coefficient of $x^2$ is $84$.
+
+      **(a)** Find the value of $a$.
+
+      **(b)** Hence find the coefficient of $x^3$.
+    answer: |
+      **(a)** $a = 2$
+
+      **(b)** $280$
+    explanation: |
+      **(a)** The $x^2$ term is $\binom{7}{2}(ax)^2 = 21a^2x^2$. So $21a^2 = 84 \Rightarrow a^2 = 4 \Rightarrow a = 2$ (since $a > 0$).
+
+      **(b)** The $x^3$ term is $\binom{7}{3}(2x)^3 = 35 \times 8x^3 = 280x^3$. The coefficient is $280$.
+
+      **Common mistake:** writing $21a = 84$, forgetting that $a$ is squared along with $x$.
+  - id: aa-binomial-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Find the coefficient of $x^3$ in the expansion of $(2 - x)(1 + 3x)^6$.
+    answer: |
+      $945$
+    explanation: |
+      Only two products give $x^3$: $2 \times (\text{the } x^3 \text{ term})$ and $(-x) \times (\text{the } x^2 \text{ term})$.
+
+      From $(1 + 3x)^6$:
+      $$x^2: \ \binom{6}{2}(3x)^2 = 15 \times 9x^2 = 135x^2, \qquad x^3: \ \binom{6}{3}(3x)^3 = 20 \times 27x^3 = 540x^3.$$
+      So the coefficient of $x^3$ is $2(540) + (-1)(135) = 1080 - 135 = 945$.
+
+      **Common mistake:** multiplying only $2 \times 540$ and forgetting the cross term from $-x$.
+  - id: aa-binomial-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Find the first four terms, in ascending powers of $x$, of the expansion of $\sqrt{1 - 4x}$.
+
+      **(b)** State the set of values of $x$ for which the expansion is valid.
+
+      **(c)** By substituting $x = 0.01$ into your expansion, show that $\sqrt{6} \approx 2.44949$.
+    answer: |
+      **(a)** $1 - 2x - 2x^2 - 4x^3$
+
+      **(b)** $|x| < \frac{1}{4}$
+
+      **(c)** Shown.
+    explanation: |
+      **(a)** Use $(1 + u)^n = 1 + nu + \frac{n(n-1)}{2!}u^2 + \frac{n(n-1)(n-2)}{3!}u^3 + \dots$ with $n = \frac{1}{2}$, $u = -4x$:
+      $$1 + \tfrac{1}{2}(-4x) + \frac{\frac{1}{2}\left(-\frac{1}{2}\right)}{2}(16x^2) + \frac{\frac{1}{2}\left(-\frac{1}{2}\right)\left(-\frac{3}{2}\right)}{6}(-64x^3)$$
+      $$= 1 - 2x - \tfrac{1}{8}(16x^2) + \tfrac{1}{16}(-64x^3) = 1 - 2x - 2x^2 - 4x^3.$$
+
+      **(b)** Valid when $|u| < 1$, i.e. $|-4x| < 1 \Rightarrow |x| < \frac{1}{4}$.
+
+      **(c)** $x = 0.01$ is inside the interval of validity. Then
+      $$\sqrt{0.96} \approx 1 - 0.02 - 0.0002 - 0.000004 = 0.979796.$$
+      But $\sqrt{0.96} = \sqrt{\frac{96}{100}} = \frac{4\sqrt{6}}{10} = \frac{2\sqrt{6}}{5}$. So
+      $$\sqrt{6} \approx \frac{5}{2}(0.979796) = 2.44949.$$
+      **Common mistake:** forgetting to cube the $-4$ in the $x^3$ term: $(-4x)^3 = -64x^3$.
+  - id: aa-binomial-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Expand $(2 + x)^{-2}$ in ascending powers of $x$, up to and including the term in $x^3$.
+
+      **(b)** State the values of $x$ for which this expansion is valid.
+
+      **(c)** Hence find the coefficient of $x^3$ in the expansion of $\dfrac{1 + 3x}{(2 + x)^2}$.
+    answer: |
+      **(a)** $\frac{1}{4} - \frac{1}{4}x + \frac{3}{16}x^2 - \frac{1}{8}x^3$
+
+      **(b)** $|x| < 2$
+
+      **(c)** $\frac{7}{16}$
+    explanation: |
+      **(a)** First factor out the 2 so the bracket starts with 1:
+      $$(2 + x)^{-2} = 2^{-2}\left(1 + \tfrac{x}{2}\right)^{-2} = \tfrac{1}{4}\left(1 + \tfrac{x}{2}\right)^{-2}.$$
+      With $n = -2$ and $u = \frac{x}{2}$: $(1 + u)^{-2} = 1 - 2u + 3u^2 - 4u^3 + \dots$
+      $$\tfrac{1}{4}\left(1 - x + \tfrac{3}{4}x^2 - \tfrac{1}{2}x^3\right) = \tfrac{1}{4} - \tfrac{1}{4}x + \tfrac{3}{16}x^2 - \tfrac{1}{8}x^3.$$
+
+      **(b)** $\left|\frac{x}{2}\right| < 1 \Rightarrow |x| < 2$.
+
+      **(c)** Multiply by $(1 + 3x)$. The $x^3$ terms come from $1 \times \left(-\frac{1}{8}x^3\right)$ and $3x \times \frac{3}{16}x^2$:
+      $$-\frac{1}{8} + \frac{9}{16} = \frac{-2 + 9}{16} = \frac{7}{16}.$$
+      **Common mistake:** forgetting to raise the factored-out 2 to the power $-2$, i.e. writing $2\left(1 + \frac{x}{2}\right)^{-2}$.
+  - id: aa-binomial-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The first three terms in the expansion of $(1 + ax)^n$, in ascending powers of $x$, are $1 + 12x + 63x^2$, where $n \in \mathbb{Z}^+$.
+
+      **(a)** Show that $(n - 1)a = \frac{21}{2}$.
+
+      **(b)** Hence find the values of $a$ and $n$.
+
+      **(c)** Find the coefficient of $x^3$.
+
+      **(d)** Use the first four terms of the expansion to estimate $1.015^{8}$, giving your answer to 6 decimal places.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $a = \frac{3}{2}$, $n = 8$
+
+      **(c)** $189$
+
+      **(d)** $1.126489$
+    explanation: |
+      **(a)** Comparing coefficients: $na = 12$ and $\binom{n}{2}a^2 = \frac{n(n-1)}{2}a^2 = 63$.
+
+      Write the second as $\frac{(na)(n-1)a}{2} = 63$ and substitute $na = 12$:
+      $$\frac{12(n-1)a}{2} = 63 \Rightarrow 6(n-1)a = 63 \Rightarrow (n-1)a = \frac{21}{2}.$$
+
+      **(b)** Expand: $na - a = \frac{21}{2} \Rightarrow 12 - a = \frac{21}{2} \Rightarrow a = \frac{3}{2}$. Then $n = \frac{12}{a} = 8$.
+
+      **(c)** $\binom{8}{3}\left(\frac{3}{2}\right)^3 = 56 \times \frac{27}{8} = 189$.
+
+      **(d)** $1.015 = 1 + \frac{3}{2}x$ when $x = 0.01$. So
+      $$1.015^8 \approx 1 + 12(0.01) + 63(0.01)^2 + 189(0.01)^3 = 1 + 0.12 + 0.0063 + 0.000189 = 1.126489.$$
+      (The true value is $1.1264926\ldots$, so the approximation is very good because $x$ is small.)
+
+      **Common mistake:** in (d), substituting $x = 0.015$. The expansion is in terms of $x$, where $ax = 0.015$.

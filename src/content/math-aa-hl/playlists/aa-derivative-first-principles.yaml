@@ -1,0 +1,229 @@
+id: aa-derivative-first-principles
+title: "Limits, First Principles and Differentiability"
+topic: aa-t5
+order: 1
+syllabus: "SL 5.1 · AHL 5.12"
+level: AHL
+description: >-
+  Where calculus begins: zoom in on a curve until it turns straight, build the derivative
+  from first principles, and learn exactly when a function is continuous and differentiable.
+tracks:
+  - id: aa-derivative-first-principles-01
+    title: "Zooming In Until the Curve Goes Straight"
+    description: "Secants, tangents and limits: the one idea that the whole of differential calculus is built on."
+    style: podcast
+  - id: aa-derivative-first-principles-02
+    title: "First Principles, Step by Step"
+    description: "The difference quotient for x squared, x cubed and one over x, done slowly and cleanly."
+    style: podcast
+  - id: aa-derivative-first-principles-03
+    title: "Continuity: Can You Draw It Without Lifting Your Pen?"
+    description: "Left limits, right limits and function values: the three things that must agree."
+    style: podcast
+  - id: aa-derivative-first-principles-04
+    title: "Differentiability: Corners, Cusps and Jumps"
+    description: "Why the modulus function breaks at zero, and how to make piecewise functions join smoothly."
+    style: podcast
+  - id: aa-derivative-first-principles-05
+    title: "Exam Strategy: Writing First Principles Proofs That Score"
+    description: "Notation, the limit sign, and the exact lines examiners look for."
+    style: podcast
+questions:
+  - id: aa-derivative-first-principles-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Find the exact value of
+      $$\lim_{x \to 2} \frac{x^2 - 4}{x - 2}.$$
+    answer: |
+      $4$
+    explanation: |
+      Direct substitution gives $\frac{0}{0}$, so simplify first.
+
+      $$\frac{x^2-4}{x-2} = \frac{(x-2)(x+2)}{x-2} = x + 2 \quad (x \neq 2).$$
+
+      The limit only cares about values *near* $2$, not at $2$, so cancelling is allowed:
+      $$\lim_{x\to 2}(x+2) = 4.$$
+
+      **Common mistake:** writing "$\frac{0}{0} = 0$" or "undefined" and stopping. $\frac{0}{0}$ is a signal to simplify, not an answer.
+  - id: aa-derivative-first-principles-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Use differentiation from first principles to find $f'(x)$ for $f(x) = x^2 - 3x$.
+    answer: |
+      $f'(x) = 2x - 3$
+    explanation: |
+      Start from the definition
+      $$f'(x) = \lim_{h\to 0}\frac{f(x+h) - f(x)}{h}.$$
+
+      Compute the numerator:
+      $$f(x+h) - f(x) = (x+h)^2 - 3(x+h) - x^2 + 3x = 2xh + h^2 - 3h.$$
+
+      Divide by $h$ (allowed because $h \neq 0$ inside the limit):
+      $$\frac{2xh + h^2 - 3h}{h} = 2x + h - 3.$$
+
+      Let $h \to 0$:
+      $$f'(x) = 2x - 3.$$
+
+      **Common mistake:** dropping the "$\lim_{h\to0}$" on intermediate lines, or letting $h = 0$ *before* dividing (which gives $\frac{0}{0}$).
+  - id: aa-derivative-first-principles-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Prove from first principles that the derivative of $f(x) = \dfrac{1}{x}$, $x \neq 0$, is $f'(x) = -\dfrac{1}{x^2}$.
+    answer: |
+      Shown: $f'(x) = \lim_{h\to0} \dfrac{-1}{x(x+h)} = -\dfrac{1}{x^2}$.
+    explanation: |
+      $$f'(x) = \lim_{h\to0}\frac{\frac{1}{x+h} - \frac{1}{x}}{h}.$$
+
+      Combine the fractions in the numerator over the common denominator $x(x+h)$:
+      $$\frac{1}{x+h} - \frac{1}{x} = \frac{x - (x+h)}{x(x+h)} = \frac{-h}{x(x+h)}.$$
+
+      Divide by $h$:
+      $$\frac{-h}{x(x+h)} \cdot \frac{1}{h} = \frac{-1}{x(x+h)}.$$
+
+      Let $h \to 0$:
+      $$f'(x) = \frac{-1}{x \cdot x} = -\frac{1}{x^2}.$$
+
+      **Common mistake:** writing $\frac{1}{x+h} = \frac{1}{x} + \frac{1}{h}$. Fractions do not split over a sum in the denominator.
+  - id: aa-derivative-first-principles-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      The function $f$ is defined by
+      $$f(x) = \begin{cases} ax^2 + 3, & x \le 2 \\ 5x + b, & x > 2. \end{cases}$$
+      Given that $f$ is differentiable at $x = 2$, find the value of $a$ and the value of $b$.
+    answer: |
+      $a = \dfrac{5}{4}$, $b = -2$
+    explanation: |
+      Differentiable at $x=2$ requires **two** conditions: the pieces must meet (continuity) and their gradients must match.
+
+      **Gradients match.** For $x<2$, $f'(x) = 2ax$, so the left gradient is $4a$. For $x > 2$, $f'(x) = 5$.
+      $$4a = 5 \implies a = \frac{5}{4}.$$
+
+      **Continuity.** Left value: $4a + 3 = 5 + 3 = 8$. Right limit: $10 + b$.
+      $$10 + b = 8 \implies b = -2.$$
+
+      **Common mistake:** only matching the gradients. A function with a jump can have equal one-sided slopes but is not even continuous, so it cannot be differentiable.
+  - id: aa-derivative-first-principles-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $g(x) = |x - 3|$.
+
+      **(a)** Find $\displaystyle\lim_{h\to0^-}\frac{g(3+h) - g(3)}{h}$ and $\displaystyle\lim_{h\to0^+}\frac{g(3+h) - g(3)}{h}$.
+
+      **(b)** Hence state, with a reason, whether $g$ is differentiable at $x = 3$.
+    answer: |
+      **(a)** $-1$ and $1$
+
+      **(b)** Not differentiable at $x=3$: the one-sided limits are different.
+    explanation: |
+      **(a)** $g(3+h) - g(3) = |h| - 0 = |h|$, so the difference quotient is $\frac{|h|}{h}$.
+
+      For $h < 0$: $|h| = -h$, so $\frac{|h|}{h} = -1$, and the left limit is $-1$.
+
+      For $h > 0$: $|h| = h$, so $\frac{|h|}{h} = 1$, and the right limit is $1$.
+
+      **(b)** For $g'(3)$ to exist, the limit of the difference quotient must exist, which needs the left and right limits to be equal. Since $-1 \ne 1$, $g$ is not differentiable at $x = 3$ (the graph has a sharp corner there), even though $g$ is continuous at $x=3$.
+  - id: aa-derivative-first-principles-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Let $f(x) = \sqrt{x}$, $x > 0$.
+
+      **(a)** Show, from first principles, that $f'(x) = \dfrac{1}{2\sqrt{x}}$.
+
+      **(b)** Hence find the equation of the tangent to the graph of $f$ at the point where $x = 4$.
+
+      **(c)** Explain why $f$ is not differentiable at $x = 0$, even though $f(0)$ is defined.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $y = \dfrac{1}{4}x + 1$
+
+      **(c)** The difference quotient $\frac{\sqrt{h}}{h} = \frac{1}{\sqrt h} \to \infty$ as $h \to 0^+$, so no finite derivative exists (vertical tangent).
+    explanation: |
+      **(a)**
+      $$f'(x) = \lim_{h\to0}\frac{\sqrt{x+h}-\sqrt{x}}{h}.$$
+      Multiply top and bottom by the conjugate $\sqrt{x+h}+\sqrt{x}$:
+      $$\frac{(\sqrt{x+h}-\sqrt{x})(\sqrt{x+h}+\sqrt{x})}{h(\sqrt{x+h}+\sqrt{x})} = \frac{(x+h) - x}{h(\sqrt{x+h}+\sqrt{x})} = \frac{1}{\sqrt{x+h}+\sqrt{x}}.$$
+      Let $h\to0$:
+      $$f'(x) = \frac{1}{2\sqrt{x}}.$$
+
+      **(b)** At $x = 4$: $y = 2$ and the gradient is $\frac{1}{2\cdot 2} = \frac14$.
+      $$y - 2 = \tfrac14(x - 4) \implies y = \tfrac14 x + 1.$$
+
+      **(c)** At $x=0$ only a right-hand limit is possible: $\frac{f(h) - f(0)}{h} = \frac{\sqrt h}{h} = \frac{1}{\sqrt h}$, which grows without bound as $h\to0^+$. The limit does not exist as a finite number, so $f'(0)$ does not exist; geometrically the tangent at the origin is vertical.
+
+      **Common mistake:** in (a), expanding $\sqrt{x+h}$ as $\sqrt x + \sqrt h$. Use the conjugate instead.
+  - id: aa-derivative-first-principles-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Use first principles to show that the derivative of $x^3$ is $3x^2$.
+
+      **(b)** Given that $\displaystyle\lim_{h\to0}\frac{\sin h}{h} = 1$ and $\displaystyle\lim_{h\to0}\frac{\cos h - 1}{h} = 0$, prove from first principles that the derivative of $\sin x$ is $\cos x$.
+    answer: |
+      **(a)** $\dfrac{(x+h)^3 - x^3}{h} = 3x^2 + 3xh + h^2 \to 3x^2$.
+
+      **(b)** $\dfrac{\sin(x+h)-\sin x}{h} = \sin x\cdot\dfrac{\cos h - 1}{h} + \cos x\cdot\dfrac{\sin h}{h} \to \cos x$.
+    explanation: |
+      **(a)** Expand with the binomial theorem:
+      $$(x+h)^3 = x^3 + 3x^2h + 3xh^2 + h^3.$$
+      So
+      $$\frac{(x+h)^3 - x^3}{h} = \frac{3x^2h + 3xh^2 + h^3}{h} = 3x^2 + 3xh + h^2.$$
+      As $h\to0$ this tends to $3x^2$.
+
+      **(b)** Use the compound angle formula $\sin(x+h) = \sin x\cos h + \cos x \sin h$:
+      $$\frac{\sin(x+h) - \sin x}{h} = \frac{\sin x(\cos h - 1) + \cos x\sin h}{h} = \sin x\cdot\frac{\cos h - 1}{h} + \cos x\cdot\frac{\sin h}{h}.$$
+      $\sin x$ and $\cos x$ do not depend on $h$, so applying the given limits:
+      $$\lim_{h\to0}(\ldots) = \sin x\cdot 0 + \cos x \cdot 1 = \cos x.$$
+
+      **Common mistake:** in (b), forgetting to *group* the terms so that the two standard limits appear exactly as given. Examiners award the method marks for that rearrangement.
+  - id: aa-derivative-first-principles-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Let $f(x) = x|x|$ for $x \in \mathbb{R}$.
+
+      **(a)** Show, using the limit definition, that $f$ is differentiable at $x = 0$ and find $f'(0)$.
+
+      **(b)** Show that $f'(x) = 2|x|$ for all $x$.
+
+      **(c)** Hence determine whether $f'$ is differentiable at $x = 0$. Justify your answer.
+    answer: |
+      **(a)** $f'(0) = 0$
+
+      **(b)** Shown.
+
+      **(c)** No: $f'(x) = 2|x|$ has left derivative $-2$ and right derivative $2$ at $0$.
+    explanation: |
+      **(a)** $f(0) = 0$, so
+      $$\frac{f(0+h) - f(0)}{h} = \frac{h|h|}{h} = |h| \to 0 \text{ as } h \to 0$$
+      from both sides. The limit exists, so $f$ is differentiable at $0$ with $f'(0) = 0$.
+
+      **(b)** For $x > 0$: $f(x) = x^2$, so $f'(x) = 2x = 2|x|$.
+      For $x < 0$: $f(x) = -x^2$, so $f'(x) = -2x = 2|x|$.
+      At $x = 0$: $f'(0) = 0 = 2|0|$. Hence $f'(x) = 2|x|$ for all $x$.
+
+      **(c)** Apply the definition to $f'$ at $0$:
+      $$\frac{f'(h) - f'(0)}{h} = \frac{2|h|}{h},$$
+      which equals $-2$ for $h<0$ and $2$ for $h>0$. The one-sided limits differ, so $f'$ is **not** differentiable at $0$: $f$ is differentiable once at the origin but not twice.

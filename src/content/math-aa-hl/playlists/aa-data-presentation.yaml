@@ -1,0 +1,290 @@
+id: aa-data-presentation
+title: Histograms, Cumulative Frequency & Box Plots
+topic: aa-t4
+order: 2
+syllabus: "SL 4.2"
+level: SL
+description: >-
+  Turn a pile of numbers into a picture. Frequency tables, histograms, cumulative frequency curves,
+  quartiles and percentiles off a graph, box plots and the 1.5 IQR rule for outliers.
+tracks:
+  - id: aa-data-presentation-01
+    title: "Seeing the Shape: Frequency Tables and Histograms"
+    description: "Grouping data into classes, drawing honest histograms and reading symmetry and skew."
+    style: podcast
+  - id: aa-data-presentation-02
+    title: "The Cumulative Frequency Curve, Your Data's Running Total"
+    description: "Building the running total, plotting at upper class boundaries and why the curve is S-shaped."
+    style: podcast
+  - id: aa-data-presentation-03
+    title: "Medians, Quartiles and Percentiles Off a Graph"
+    description: "Reading across and down the curve to find the median, quartiles, percentiles and 'how many above'."
+    style: podcast
+  - id: aa-data-presentation-04
+    title: "Box Plots and the 1.5 IQR Rule"
+    description: "The five-number summary as a picture, plus the fence rule that decides who counts as an outlier."
+    style: podcast
+  - id: aa-data-presentation-05
+    title: "Comparing Two Distributions Like an Examiner"
+    description: "One comment on centre, one on spread, both in context: the formula for full marks."
+    style: podcast
+  - id: aa-data-presentation-06
+    title: "Exam Strategy: Graph Questions Without Losing Marks"
+    description: "Scales, plotting points, reading values with care and the accuracy examiners actually expect."
+    style: podcast
+questions:
+  - id: aa-data-presentation-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The five-number summary of a data set is
+
+      | Minimum | $Q_1$ | Median | $Q_3$ | Maximum |
+      |---|---|---|---|---|
+      | 12 | 20 | 26 | 31 | 49 |
+
+      **(a)** Write down the range.
+
+      **(b)** Find the interquartile range.
+
+      **(c)** Determine whether the maximum value is an outlier.
+    answer: |
+      **(a)** 37 **(b)** 11 **(c)** Yes, $49 > 47.5$
+    explanation: |
+      **(a)** Range $= 49 - 12 = 37$.
+
+      **(b)** $\text{IQR} = Q_3 - Q_1 = 31 - 20 = 11$.
+
+      **(c)** The upper fence is
+      $$Q_3 + 1.5 \times \text{IQR} = 31 + 16.5 = 47.5.$$
+      Since $49 > 47.5$, the maximum **is** an outlier. (The lower fence is $20 - 16.5 = 3.5$, and $12 > 3.5$, so the minimum is not.)
+
+      **Common mistake:** measuring 1.5 IQR from the median instead of from the quartiles. The fences are $Q_1 - 1.5\,\text{IQR}$ and $Q_3 + 1.5\,\text{IQR}$.
+  - id: aa-data-presentation-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      A group of students were asked how many siblings they have.
+
+      | Number of siblings | 0 | 1 | 2 | 3 | 4 |
+      |---|---|---|---|---|---|
+      | Frequency | 7 | 12 | 9 | 5 | 2 |
+
+      **(a)** Write down the number of students in the group.
+
+      **(b)** Write down the mode.
+
+      **(c)** Find the median.
+
+      **(d)** Find the number of students with at least two siblings.
+    answer: |
+      **(a)** 35 **(b)** 1 **(c)** 1 **(d)** 16
+    explanation: |
+      **(a)** $7 + 12 + 9 + 5 + 2 = 35$.
+
+      **(b)** The highest frequency is 12, for 1 sibling, so the mode is $1$.
+
+      **(c)** With $n = 35$, the median is the $\dfrac{35+1}{2} = 18$th value. Cumulative frequencies are $7, 19, 28, 33, 35$. The 8th to 19th values are all 1, so the 18th value is $1$.
+
+      **(d)** "At least two" means $2, 3$ or $4$: $9 + 5 + 2 = 16$.
+
+      **Common mistake:** giving the median as 2 because 2 is the "middle" of the values $0$ to $4$. The median is the middle *observation*, so you must use the frequencies.
+  - id: aa-data-presentation-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The data below are the ages, in years, of 15 people attending a family science workshop, in order.
+
+      $$3,\ 7,\ 8,\ 8,\ 10,\ 11,\ 12,\ 12,\ 13,\ 14,\ 15,\ 16,\ 18,\ 19,\ 34$$
+
+      **(a)** Find the median, the lower quartile and the upper quartile.
+
+      **(b)** Show that 34 is an outlier and that there is no outlier at the lower end.
+
+      **(c)** Describe what the box-and-whisker diagram for this data would look like, giving the positions of the ends of the whiskers.
+    answer: |
+      **(a)** Median 12, $Q_1 = 8$, $Q_3 = 16$
+
+      **(b)** Fences are $-4$ and $28$; $34 > 28$ and $3 > -4$.
+
+      **(c)** Box from 8 to 16 with a line at 12; left whisker to 3, right whisker to 19; 34 marked separately as an outlier (e.g. a cross).
+    explanation: |
+      **(a)** $n = 15$, so the median is the 8th value: $12$.
+
+      The lower half is the 7 values below the median: $3, 7, 8, 8, 10, 11, 12$, whose median is $Q_1 = 8$.
+
+      The upper half is the 7 values above the median: $13, 14, 15, 16, 18, 19, 34$, whose median is $Q_3 = 16$.
+
+      **(b)** $\text{IQR} = 16 - 8 = 8$ and $1.5 \times 8 = 12$.
+      $$\text{Lower fence} = 8 - 12 = -4,\qquad \text{Upper fence} = 16 + 12 = 28.$$
+      $34 > 28$, so 34 is an outlier. The smallest value is $3 > -4$, so there is no outlier at the lower end.
+
+      **(c)** The box runs from $Q_1 = 8$ to $Q_3 = 16$ with the median line at 12. The left whisker goes down to the minimum, 3. The right whisker goes to the **largest value that is not an outlier**, 19, and 34 is plotted on its own as a cross.
+
+      **Common mistake:** drawing the right whisker all the way to 34. When an outlier is shown separately, the whisker stops at the most extreme non-outlier.
+  - id: aa-data-presentation-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The times, $t$ minutes, that 80 students spent on a homework task are summarised below.
+
+      | Time | $t \le 10$ | $t \le 20$ | $t \le 30$ | $t \le 40$ | $t \le 50$ | $t \le 60$ |
+      |---|---|---|---|---|---|---|
+      | Cumulative frequency | 6 | 18 | 41 | 62 | 74 | 80 |
+
+      **(a)** Write down the number of students who spent more than 40 minutes.
+
+      **(b)** Complete a grouped frequency table for the classes $0 < t \le 10$, $10 < t \le 20$, …, $50 < t \le 60$, and write down the modal class.
+
+      **(c)** Write down the class containing the 90th percentile.
+
+      **(d)** Assuming the times are spread evenly within each class, estimate the median time.
+    answer: |
+      **(a)** 18
+
+      **(b)** Frequencies $6, 12, 23, 21, 12, 6$; modal class $20 < t \le 30$
+
+      **(c)** $40 < t \le 50$
+
+      **(d)** $\approx 29.6$ minutes
+    explanation: |
+      **(a)** 62 students took 40 minutes or less, so $80 - 62 = 18$ took more than 40 minutes.
+
+      **(b)** Subtract consecutive cumulative frequencies:
+
+      | Class | $0$–$10$ | $10$–$20$ | $20$–$30$ | $30$–$40$ | $40$–$50$ | $50$–$60$ |
+      |---|---|---|---|---|---|---|
+      | Frequency | 6 | 12 | 23 | 21 | 12 | 6 |
+
+      The largest frequency is 23, so the modal class is $20 < t \le 30$.
+
+      **(c)** The 90th percentile is the value below which 90% of the data lies: $0.9 \times 80 = 72$. The cumulative frequency passes 72 between $t = 40$ (62) and $t = 50$ (74), so it is in the class $40 < t \le 50$.
+
+      **(d)** The median is at cumulative frequency $\dfrac{80}{2} = 40$, which lies between $t = 20$ (18) and $t = 30$ (41). We need $40 - 18 = 22$ of the 23 students in that class:
+      $$\text{median} \approx 20 + \frac{22}{23} \times 10 \approx 20 + 9.57 = 29.6 \text{ minutes}.$$
+      This is exactly what you do when you read across from 40 on a cumulative frequency graph drawn with straight-line segments.
+
+      **Common mistake:** in (a), reading the frequency of one class instead of using the running total. "More than 40" means $80$ minus the cumulative frequency at 40.
+  - id: aa-data-presentation-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The marks in a test for two classes are summarised below.
+
+      | | Min | $Q_1$ | Median | $Q_3$ | Max |
+      |---|---|---|---|---|---|
+      | Class P | 31 | 52 | 60 | 66 | 82 |
+      | Class Q | 45 | 55 | 64 | 80 | 95 |
+
+      Compare the marks of the two classes, making **two** comments, one about centre and one about spread.
+    answer: |
+      Class Q has the higher median (64 vs 60), so Q scored higher on average. Class Q has the larger IQR (25 vs 14), so its marks are more spread out / less consistent.
+    explanation: |
+      **Centre:** compare the medians. Class Q's median (64) is higher than class P's (60), so a typical student in Q scored higher.
+
+      **Spread:** compare the interquartile ranges (the range is also acceptable but is sensitive to extreme values).
+      $$\text{IQR}_P = 66 - 52 = 14,\qquad \text{IQR}_Q = 80 - 55 = 25.$$
+      Class Q's middle 50% of marks are spread over a wider interval, so its marks are **less consistent** than class P's.
+
+      **Common mistake:** describing only one class ("Q has a median of 64"). Every comment must be a *comparison*, and should be in context ("marks", "students"), not just "the data".
+  - id: aa-data-presentation-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Nine values, written in increasing order, are
+
+      $$4,\ 6,\ 7,\ 9,\ 10,\ 12,\ 13,\ 15,\ x$$
+
+      where $x \ge 15$.
+
+      **(a)** Write down the median.
+
+      **(b)** Find the interquartile range.
+
+      **(c)** Find the largest integer value of $x$ for which $x$ is **not** an outlier.
+
+      It is now given that $x = 30$.
+
+      **(d)** Find the median of the data after the value 30 is removed.
+
+      **(e)** State, with a reason, how removing the value 30 affects the mean compared with the median.
+    answer: |
+      **(a)** 10 **(b)** 7.5 **(c)** 25 **(d)** 9.5 **(e)** The mean decreases by more ($\approx 2.3$) than the median (0.5), because the mean uses the size of every value.
+    explanation: |
+      **(a)** With $n = 9$ values, the median is the 5th value, $10$, whatever $x \ge 15$ is.
+
+      **(b)** Lower half: $4, 6, 7, 9$, so $Q_1 = \dfrac{6 + 7}{2} = 6.5$.
+
+      Upper half: $12, 13, 15, x$, so $Q_3 = \dfrac{13 + 15}{2} = 14$ (this does not depend on $x$ because $x \ge 15$).
+
+      $\text{IQR} = 14 - 6.5 = 7.5$.
+
+      **(c)** The upper fence is $14 + 1.5 \times 7.5 = 14 + 11.25 = 25.25$. The value $x$ is an outlier if $x > 25.25$, so the largest integer value that is not an outlier is $x = 25$.
+
+      **(d)** Removing 30 leaves 8 values: $4, 6, 7, 9, 10, 12, 13, 15$. The median is the mean of the 4th and 5th values:
+      $$\frac{9 + 10}{2} = 9.5.$$
+
+      **(e)** Mean with 30: $\dfrac{76 + 30}{9} = \dfrac{106}{9} \approx 11.8$. Mean without 30: $\dfrac{76}{8} = 9.5$. The mean falls by about $2.3$, while the median only falls by $0.5$. The mean depends on the actual size of every value, so an extreme value pulls it strongly; the median only depends on the order of the values.
+
+      **Common mistake:** in (c), answering 26 by rounding 25.25 up. A value equal to 26 is above the fence, so it *is* an outlier.
+  - id: aa-data-presentation-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      The masses, $m$ grams, of 200 apples from orchard A are summarised in the table.
+
+      | Mass | $m \le 100$ | $m \le 120$ | $m \le 140$ | $m \le 160$ | $m \le 180$ | $m \le 200$ | $m \le 220$ |
+      |---|---|---|---|---|---|---|---|
+      | Cumulative frequency | 8 | 30 | 74 | 136 | 178 | 194 | 200 |
+
+      A cumulative frequency graph is drawn by joining the points with straight line segments.
+
+      **(a)** Use the graph (or linear interpolation) to estimate **(i)** the median; **(ii)** the lower and upper quartiles; **(iii)** the interquartile range.
+
+      **(b)** Estimate the number of apples with a mass greater than 170 g.
+
+      **(c)** Apples heavier than the 90th percentile are sold as "premium". Estimate the minimum mass of a premium apple.
+
+      **(d)** For orchard B, the median mass is 152 g and the interquartile range is 22 g. Compare the masses of apples from the two orchards.
+    answer: |
+      **(a)(i)** $\approx 148$ g **(ii)** $Q_1 \approx 129$ g, $Q_3 \approx 167$ g **(iii)** $\approx 38$ g
+
+      **(b)** $\approx 43$ apples
+
+      **(c)** $\approx 183$ g (182.5)
+
+      **(d)** Orchard B has a slightly higher median (heavier apples on average) and a much smaller IQR (more consistent masses).
+    explanation: |
+      **(a)(i)** Median at cumulative frequency $100$, between $(140, 74)$ and $(160, 136)$:
+      $$140 + \frac{100 - 74}{136 - 74} \times 20 = 140 + \frac{26}{62} \times 20 \approx 148.4 \text{ g}.$$
+
+      **(ii)** $Q_1$ at cumulative frequency $50$, between $(120, 30)$ and $(140, 74)$:
+      $$120 + \frac{20}{44} \times 20 \approx 129.1 \text{ g}.$$
+      $Q_3$ at cumulative frequency $150$, between $(160, 136)$ and $(180, 178)$:
+      $$160 + \frac{14}{42} \times 20 \approx 166.7 \text{ g}.$$
+
+      **(iii)** $\text{IQR} \approx 166.7 - 129.1 \approx 37.6$ g, i.e. about 38 g.
+
+      **(b)** At $m = 170$ (halfway between 160 and 180) the cumulative frequency is about $136 + \tfrac{1}{2}(42) = 157$. So about $200 - 157 = 43$ apples are heavier than 170 g.
+
+      **(c)** The 90th percentile is at cumulative frequency $0.9 \times 200 = 180$, between $(180, 178)$ and $(200, 194)$:
+      $$180 + \frac{2}{16} \times 20 = 182.5 \text{ g}.$$
+
+      **(d)** *Centre:* the median for B (152 g) is a little higher than for A (about 148 g), so B's apples are slightly heavier on average.
+      *Spread:* the IQR for B (22 g) is much smaller than for A (about 38 g), so B's apple masses are more consistent.
+
+      **Common mistake:** using $\tfrac{n+1}{2} = 100.5$ for the median on a cumulative frequency graph. For grouped data on a cumulative frequency graph, use $\tfrac{n}{2}$, $\tfrac{n}{4}$ and $\tfrac{3n}{4}$; with large $n$ the difference is negligible anyway, and answers read from a graph are accepted within a small tolerance.

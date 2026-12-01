@@ -1,0 +1,204 @@
+id: phy-double-slit
+title: Superposition and Double-Slit Interference
+topic: phy-c
+order: 5
+syllabus: "C.3"
+level: SL
+description: >-
+  When waves overlap they add up. Path difference, coherence and Young's famous
+  double-slit experiment, with s = λD/d explained from scratch.
+tracks:
+  - id: phy-double-slit-01
+    title: "Superposition: When Waves Collide"
+    description: "The principle of superposition, constructive and destructive interference, and noise-cancelling headphones."
+    style: podcast
+  - id: phy-double-slit-02
+    title: "Path Difference: The Rule Behind Bright and Dark"
+    description: "nλ for constructive, (n + ½)λ for destructive, and why sources must be coherent."
+    style: podcast
+  - id: phy-double-slit-03
+    title: "Young's Double Slit: s = λD/d"
+    description: "The experiment that proved light is a wave, and how to measure a wavelength with a ruler."
+    style: podcast
+  - id: phy-double-slit-04
+    title: Interference in the Real World
+    description: "Loudspeakers, ripple tanks, microwaves and why two torches never interfere."
+    style: podcast
+  - id: phy-double-slit-05
+    title: Double-Slit Exam Workshop
+    description: "Fringe counting, uncertainties and what happens when you change λ, D or d."
+    style: podcast
+questions:
+  - id: phy-double-slit-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two coherent sources emit waves of wavelength $\lambda$ in phase. At point P the waves interfere destructively. Which could be the path difference at P?
+
+      **A.** $\lambda$
+
+      **B.** $1.5\lambda$
+
+      **C.** $2\lambda$
+
+      **D.** $3\lambda$
+    answer: |
+      B
+    explanation: |
+      For sources in phase, destructive interference occurs when the path difference is a half-integer number of wavelengths, $(n + \tfrac{1}{2})\lambda$. $1.5\lambda$ fits with $n = 1$. The others are whole numbers of wavelengths, giving constructive interference.
+  - id: phy-double-slit-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      In a Young's double-slit experiment the fringe spacing on the screen is $s$. The slit separation is doubled and the slit-to-screen distance is doubled. What is the new fringe spacing?
+
+      **A.** $\dfrac{s}{4}$
+
+      **B.** $\dfrac{s}{2}$
+
+      **C.** $s$
+
+      **D.** $4s$
+    answer: |
+      C
+    explanation: |
+      $s = \dfrac{\lambda D}{d}$. Doubling $D$ doubles $s$; doubling $d$ halves it. The two changes cancel, so the spacing is unchanged.
+  - id: phy-double-slit-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Light of wavelength $633\ \text{nm}$ from a laser passes through two narrow slits $0.25\ \text{mm}$ apart. An interference pattern is seen on a screen $2.0\ \text{m}$ away.
+
+      **(a)** Calculate the fringe spacing. [2]
+
+      **(b)** Calculate the distance on the screen between the centre of the central bright fringe and the centre of the fourth bright fringe on one side of it. [2]
+    answer: |
+      **(a)** $5.1\ \text{mm}$
+
+      **(b)** $20\ \text{mm}$
+    explanation: |
+      **(a)** $$s = \frac{\lambda D}{d} = \frac{633\times10^{-9} \times 2.0}{0.25\times10^{-3}} = 5.06\times10^{-3}\ \text{m} \approx 5.1\ \text{mm}$$
+
+      **(b)** The fourth bright fringe is 4 spacings from the central one: $4 \times 5.06 = 20.3\ \text{mm} \approx 20\ \text{mm}$.
+
+      **Common mistake:** converting mm with $10^{-6}$ or nm with $10^{-6}$; keep track: mm $= 10^{-3}$, nm $= 10^{-9}$.
+  - id: phy-double-slit-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Two loudspeakers connected to the same signal generator emit sound in phase with frequency $400\ \text{Hz}$. A listener at point P is $4.00\ \text{m}$ from one speaker and $4.85\ \text{m}$ from the other. The speed of sound is $340\ \text{m s}^{-1}$.
+
+      **(a)** Determine whether the listener hears a loud or quiet sound at P. [3]
+
+      **(b)** The frequency is changed to $600\ \text{Hz}$. Determine whether the sound at P is now loud or quiet. [2]
+    answer: |
+      **(a)** Loud (constructive interference, path difference $= 1.0\lambda$)
+
+      **(b)** Quiet (destructive interference, path difference $= 1.5\lambda$)
+    explanation: |
+      **(a)** $\lambda = \dfrac{v}{f} = \dfrac{340}{400} = 0.85\ \text{m}$
+
+      Path difference $= 4.85 - 4.00 = 0.85\ \text{m} = 1.0\lambda$. A whole number of wavelengths with in-phase sources gives constructive interference: loud.
+
+      **(b)** $\lambda = \dfrac{340}{600} = 0.567\ \text{m}$; $\dfrac{0.85}{0.567} = 1.5$. A path difference of $1.5\lambda$ gives destructive interference: quiet (not completely silent in practice because of reflections and unequal amplitudes at P).
+  - id: phy-double-slit-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the meaning of *coherent* when applied to two wave sources?
+
+      **A.** They have the same amplitude.
+
+      **B.** They have a constant phase difference.
+
+      **C.** They emit waves of different frequencies.
+
+      **D.** They are the same distance from the observer.
+    answer: |
+      B
+    explanation: |
+      Coherent sources have the same frequency and a constant phase difference. This is needed for a stable interference pattern. Equal amplitudes improve the contrast but are not required for coherence.
+  - id: phy-double-slit-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A student uses a double-slit arrangement to measure the wavelength of a laser. The data are:
+
+      | Quantity | Value |
+      |---|---|
+      | slit separation $d$ | $(0.60 \pm 0.02)\ \text{mm}$ |
+      | slit-to-screen distance $D$ | $(1.50 \pm 0.01)\ \text{m}$ |
+      | distance across 12 fringe spacings | $(18.0 \pm 0.5)\ \text{mm}$ |
+
+      **(a)** Explain why the student measures across 12 fringe spacings rather than one. [1]
+
+      **(b)** Calculate the wavelength of the light. [2]
+
+      **(c)** Determine the absolute uncertainty in the wavelength. [3]
+
+      **(d)** The whole apparatus is immersed in water of refractive index $1.33$. Calculate the new fringe spacing. [2]
+    answer: |
+      **(a)** Reduces the percentage uncertainty in the fringe spacing.
+
+      **(b)** $6.0\times10^{-7}\ \text{m}$ ($600\ \text{nm}$)
+
+      **(c)** $\pm 40\ \text{nm}$, so $\lambda = (600 \pm 40)\ \text{nm}$
+
+      **(d)** $1.1\ \text{mm}$
+    explanation: |
+      **(a)** The absolute uncertainty in reading the ruler is about the same whatever distance is measured, so measuring a larger distance (12 spacings) and dividing gives a much smaller percentage uncertainty in $s$.
+
+      **(b)** $s = \dfrac{18.0}{12} = 1.50\ \text{mm}$
+
+      $$\lambda = \frac{sd}{D} = \frac{1.50\times10^{-3} \times 0.60\times10^{-3}}{1.50} = 6.0\times10^{-7}\ \text{m}$$
+
+      **(c)** Fractional uncertainties add for a product/quotient:
+
+      $$\frac{\Delta\lambda}{\lambda} = \frac{0.5}{18.0} + \frac{0.02}{0.60} + \frac{0.01}{1.50} = 0.028 + 0.033 + 0.007 = 0.068$$
+
+      $\Delta\lambda = 0.068 \times 600\ \text{nm} = 41\ \text{nm} \approx 40\ \text{nm}$.
+
+      **(d)** In water the frequency is unchanged but the speed falls by a factor $1.33$, so $\lambda_\text{water} = 600/1.33 = 451\ \text{nm}$. As $s \propto \lambda$:
+
+      $$s_\text{water} = \frac{1.50}{1.33} = 1.13\ \text{mm} \approx 1.1\ \text{mm}$$
+  - id: phy-double-slit-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Two dippers S₁ and S₂, $3.0\ \text{cm}$ apart in a ripple tank, vibrate in phase at $12\ \text{Hz}$. The speed of the water waves is $0.18\ \text{m s}^{-1}$.
+
+      **(a)** Calculate the wavelength. [1]
+
+      **(b)** Point P is $10.5\ \text{cm}$ from S₁ and $12.75\ \text{cm}$ from S₂. State and explain what is observed at P. [3]
+
+      **(c)** Determine the number of points of maximum amplitude on the straight line between S₁ and S₂ (not including the sources themselves), and their spacing. [3]
+    answer: |
+      **(a)** $1.5\ \text{cm}$
+
+      **(b)** Minimal (near-zero) amplitude: path difference $= 1.5\lambda$, destructive interference.
+
+      **(c)** 3 maxima, spaced $0.75\ \text{cm}$ apart ($\lambda/2$).
+    explanation: |
+      **(a)** $\lambda = \dfrac{v}{f} = \dfrac{0.18}{12} = 0.015\ \text{m} = 1.5\ \text{cm}$
+
+      **(b)** Path difference $= 12.75 - 10.5 = 2.25\ \text{cm} = 1.5\lambda$. The waves arrive in antiphase (a crest meets a trough), so they interfere destructively and the water at P is almost still.
+
+      **(c)** For a point between the sources at distance $x$ from S₁, the path difference is $|(3.0 - x) - x| = |3.0 - 2x|\ \text{cm}$, which ranges from $0$ (at the midpoint) to $3.0\ \text{cm} = 2\lambda$ (at the sources).
+
+      Maxima need path difference $= 0, \lambda = 1.5\ \text{cm}$ (or $2\lambda$, only at the sources). So maxima at $x = 1.5\ \text{cm}$ (midpoint), $x = 0.75\ \text{cm}$ and $x = 2.25\ \text{cm}$: **3 maxima**.
+
+      Moving a distance $\Delta x$ changes the path difference by $2\Delta x$, so adjacent maxima are $\lambda/2 = 0.75\ \text{cm}$ apart (as in a standing wave between the sources).

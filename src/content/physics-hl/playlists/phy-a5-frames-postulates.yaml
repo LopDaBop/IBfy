@@ -1,0 +1,209 @@
+id: phy-a5-frames-postulates
+title: Reference Frames & Einstein's Postulates
+topic: phy-a
+order: 10
+syllabus: "A.5"
+level: AHL
+description: >-
+  Who is really moving? Inertial frames, Galilean transformations and the speed-of-light
+  problem that pushed Einstein to rewrite space and time with just two postulates.
+tracks:
+  - id: phy-a5-frames-postulates-01
+    title: "Who's Moving? Reference Frames and the Train Platform"
+    description: "Frames of reference, inertial frames, and why physics works the same on a smooth train."
+    style: podcast
+  - id: phy-a5-frames-postulates-02
+    title: "Galilean Transformations: Common-Sense Maths"
+    description: "x prime equals x minus v t, t prime equals t, and adding velocities the everyday way."
+    style: podcast
+  - id: phy-a5-frames-postulates-03
+    title: "The Light Problem: Maxwell Meets Galileo"
+    description: "Electromagnetism predicts one speed for light, and Galilean addition cannot cope."
+    style: podcast
+  - id: phy-a5-frames-postulates-04
+    title: "Einstein's Two Postulates"
+    description: "The same laws in every inertial frame, the same speed of light for every observer."
+    style: podcast
+  - id: phy-a5-frames-postulates-05
+    title: "Exam Strategy: Frames, Signs and Velocity Addition"
+    description: "Setting up S and S prime, choosing directions, and spotting when Galileo is good enough."
+    style: podcast
+questions:
+  - id: phy-a5-frames-postulates-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A train moves east at $25\ \text{m s}^{-1}$ relative to the ground. A passenger walks towards the back of the train at $1.5\ \text{m s}^{-1}$ relative to the train. According to Galilean relativity, what is the velocity of the passenger relative to the ground?
+
+      **A.** $26.5\ \text{m s}^{-1}$ east
+      **B.** $23.5\ \text{m s}^{-1}$ east
+      **C.** $23.5\ \text{m s}^{-1}$ west
+      **D.** $1.5\ \text{m s}^{-1}$ west
+    answer: |
+      **B**
+    explanation: |
+      Take east as positive. Galilean velocity addition: velocity relative to ground $=$ velocity relative to train $+$ velocity of train.
+      $$u = -1.5 + 25 = +23.5\ \text{m s}^{-1}$$
+      so $23.5\ \text{m s}^{-1}$ east.
+
+      **Common mistake:** adding the speeds (A). The passenger walks backwards, so the velocities have opposite signs.
+  - id: phy-a5-frames-postulates-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which of the following is one of the two postulates of special relativity?
+
+      **A.** Time passes at the same rate for all observers.
+      **B.** The speed of light in a vacuum is the same for all inertial observers.
+      **C.** Nothing can travel faster than sound in air.
+      **D.** Moving objects contract along their direction of motion.
+    answer: |
+      **B**
+    explanation: |
+      Einstein's postulates are: (1) the laws of physics are the same in all inertial reference frames, and (2) the speed of light in a vacuum, $c$, is the same for all inertial observers, whatever the motion of the source or observer.
+
+      A is false in special relativity (that is a Galilean assumption). D is a **consequence** of the postulates, not a postulate itself. C is irrelevant.
+
+      **Common mistake:** choosing D because length contraction is a famous relativistic result. Postulates are the starting assumptions; contraction and time dilation are derived from them.
+  - id: phy-a5-frames-postulates-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which of the following is **not** an inertial reference frame (to a good approximation)?
+
+      **A.** A car moving at constant velocity along a straight road
+      **B.** A spacecraft drifting far from all masses with its engines off
+      **C.** A playground roundabout rotating at a constant rate
+      **D.** A train moving at constant speed along a straight track
+    answer: |
+      **C**
+    explanation: |
+      An inertial frame is one that is not accelerating, so Newton's first law holds in it. A rotating roundabout is accelerating (centripetal acceleration), even at constant angular speed: an object released on it does not move in a straight line relative to it.
+
+      A, B and D all move with constant velocity, so they are (approximately) inertial.
+
+      **Common mistake:** thinking "constant rate" means no acceleration. Circular motion at constant speed still has a changing velocity.
+  - id: phy-a5-frames-postulates-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Frame S′ moves with velocity $+15\ \text{m s}^{-1}$ along the $x$-axis of frame S. The origins coincide at $t = t' = 0$. Galilean relativity applies.
+
+      **(a)** Event 1 occurs at $x = 500\ \text{m}$, $t = 20\ \text{s}$ in S. Calculate its coordinates in S′. [2]
+
+      **(b)** Event 2 occurs at $x = 800\ \text{m}$, $t = 30\ \text{s}$ in S. Calculate the spatial separation of the two events in S and in S′. [2]
+
+      **(c)** State which quantity relating the two events is the same in both frames according to Galilean relativity, and comment on your answer to (b). [2]
+    answer: |
+      **(a)** $x' = 200\ \text{m}$, $t' = 20\ \text{s}$
+
+      **(b)** $300\ \text{m}$ in S; $150\ \text{m}$ in S′
+
+      **(c)** The time interval ($10\ \text{s}$) is the same. The spatial separation differs because the events are not simultaneous and S′ moves during the interval.
+    explanation: |
+      **(a)** Galilean transformation: $x' = x - vt$, $t' = t$.
+      $$x' = 500 - 15 \times 20 = 500 - 300 = 200\ \text{m}, \qquad t' = 20\ \text{s}.$$
+
+      **(b)** Event 2 in S′: $x' = 800 - 15 \times 30 = 350\ \text{m}$, $t' = 30\ \text{s}$.
+      In S: $\Delta x = 800 - 500 = 300\ \text{m}$. In S′: $\Delta x' = 350 - 200 = 150\ \text{m}$.
+
+      **(c)** In Galilean relativity time is absolute: $\Delta t = \Delta t' = 10\ \text{s}$. The spatial separation is not invariant for non-simultaneous events, because $\Delta x' = \Delta x - v\Delta t = 300 - 150 = 150\ \text{m}$. (Lengths of objects, measured with both ends at the same time, would be the same in both frames.)
+
+      **Common mistake:** writing $x' = x + vt$. S′ moves forward, so positions measured in S′ are smaller.
+  - id: phy-a5-frames-postulates-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      A spacecraft moves away from Earth at $0.60c$ and emits a light pulse forwards.
+
+      **(a)** Predict the speed of the pulse measured by an observer on Earth using Galilean velocity addition. [1]
+
+      **(b)** State the speed actually measured by the Earth observer. [1]
+
+      **(c)** Explain why the result of (b) led physicists to conclude that the Galilean transformation cannot be correct for all speeds. [2]
+    answer: |
+      **(a)** $1.6c$
+
+      **(b)** $c$
+
+      **(c)** Maxwell's equations predict a single value of $c$ with no reference to the source or observer, and experiments confirm it is the same for all inertial observers; Galilean addition contradicts this, so the transformation must be replaced (by the Lorentz transformation).
+    explanation: |
+      **(a)** Galilean: $u = u' + v = c + 0.60c = 1.6c$.
+
+      **(b)** By the second postulate (and experiment), all inertial observers measure the speed of light in vacuum as $c$.
+
+      **(c)** Maxwell's theory of electromagnetism gives the speed of electromagnetic waves as $c = 1/\sqrt{\mu_0 \varepsilon_0}$, a value fixed by constants of nature and not by any frame. If Galilean addition held, light would have different speeds in different frames and the laws of electromagnetism would take different forms in different inertial frames. Experiments found no such dependence. Since the speed of light cannot both add like a ball's speed and be the same for everyone, the Galilean assumptions of absolute time and space had to go.
+
+      **Common mistake:** saying light "slows down" to compensate. Its speed is always $c$; it is our measurements of time and distance that change between frames.
+  - id: phy-a5-frames-postulates-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A train moves along a straight horizontal track at a constant $30\ \text{m s}^{-1}$ relative to the ground. A passenger throws a ball vertically upwards at $8.0\ \text{m s}^{-1}$ relative to the train and catches it at the same height. Air resistance is negligible.
+
+      **(a)** Describe the path of the ball as seen by **(i)** the passenger and **(ii)** an observer standing on the ground. [2]
+
+      **(b)** Determine the magnitude and direction of the initial velocity of the ball relative to the ground. [2]
+
+      **(c)** Calculate the time of flight, and state whether it differs between the two frames in Galilean relativity. [2]
+
+      **(d)** Calculate the horizontal distance the ball travels relative to the ground, and explain why the passenger still catches it. [2]
+    answer: |
+      **(a)** **(i)** Straight up and down. **(ii)** A parabola.
+
+      **(b)** $31\ \text{m s}^{-1}$ at $15^\circ$ above the horizontal
+
+      **(c)** $1.6\ \text{s}$; the same in both frames.
+
+      **(d)** $49\ \text{m}$; the passenger also moves $49\ \text{m}$ in that time, because ball and passenger share the same horizontal velocity.
+    explanation: |
+      **(a)** In the train frame the ball has no horizontal velocity, so it moves vertically up and down. In the ground frame it has horizontal velocity $30\ \text{m s}^{-1}$ as well, so it follows a parabolic projectile path.
+
+      **(b)** Galilean addition of perpendicular components:
+      $$u = \sqrt{30^2 + 8.0^2} = 31.0\ \text{m s}^{-1}, \qquad \theta = \tan^{-1}\frac{8.0}{30} = 14.9^\circ$$
+      above the horizontal, in the direction of the train's motion.
+
+      **(c)** Vertical motion is identical in both frames: $t = \dfrac{2u_y}{g} = \dfrac{2 \times 8.0}{9.81} = 1.63\ \text{s}$. In Galilean relativity $t' = t$, so both observers agree. Both also measure the same acceleration, $9.81\ \text{m s}^{-2}$ downwards, so Newton's laws work identically in both inertial frames.
+
+      **(d)** Horizontal distance $= 30 \times 1.63 = 48.9\ \text{m} \approx 49\ \text{m}$. The passenger moves with the train at the same $30\ \text{m s}^{-1}$, so travels the same $49\ \text{m}$ and is underneath the ball when it comes down.
+
+      **Common mistake:** thinking the ball should "fall behind" the passenger. With no air resistance, nothing changes the ball's horizontal velocity, which it shares with the train.
+  - id: phy-a5-frames-postulates-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      A long straight wire carries a steady current. In the laboratory frame the wire is electrically neutral. A positive charge moves parallel to the wire, in the same direction and at the same speed as the drifting electrons, and experiences a magnetic force directed away from the wire.
+
+      **(a)** Consider the frame in which the positive charge is at rest. State why there can be no magnetic force on the charge in this frame. [1]
+
+      **(b)** Explain, using the first postulate of special relativity, why the charge must still accelerate away from the wire in this frame. [2]
+
+      **(c)** Outline how special relativity accounts for this force in the charge's rest frame. [2]
+    answer: |
+      **(a)** A magnetic force requires the charge to be moving ($F = qvB\sin\theta$); here $v = 0$.
+
+      **(b)** Whether the charge accelerates away from the wire is a physical outcome that all inertial observers must agree on, since the laws of physics are the same in all inertial frames.
+
+      **(c)** In the charge's frame, the positive ions move and the electrons are at rest; length contraction changes the spacing of each, so the wire is no longer neutral but has a net positive charge per unit length, which produces an electric force repelling the positive charge.
+    explanation: |
+      **(a)** The magnetic force on a charge is $F = qvB\sin\theta$. In the charge's rest frame $v = 0$, so the magnetic force is zero.
+
+      **(b)** The first postulate says the laws of physics are the same in every inertial frame. Whether the charge ends up further from the wire is a physical fact, not a matter of viewpoint, so it must also accelerate away from the wire in its own rest frame. There must be some other force.
+
+      **(c)** In the lab frame the positive ions are at rest and the electrons drift. In the charge's frame the electrons are at rest and the positive ions move. Their spacings are length-contracted by different amounts in the two frames: in the charge's frame, the spacing of the moving positive ions is contracted while the spacing of the (now stationary) electrons is expanded compared with the lab. The positive charge per unit length rises and the negative charge per unit length falls, so the wire carries a net positive charge. This produces an **electric** field, and the electric force on the positive charge repels it from the wire, matching the lab-frame prediction. What one observer calls a magnetic force, another calls an electric force.
+
+      **Common mistake:** concluding that the force "disappears" in the other frame. Forces may be described differently, but the physical outcome is the same in all inertial frames.

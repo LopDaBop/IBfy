@@ -1,0 +1,237 @@
+id: phy-b4-entropy-engines
+title: Entropy, the Second Law & Heat Engines
+topic: phy-b
+order: 6
+syllabus: "B.4"
+level: AHL
+description: >-
+  Why coffee cools but never spontaneously reheats. Entropy as counting microstates, the
+  second law in its many forms, and the Carnot limit on every engine ever built.
+tracks:
+  - id: phy-b4-entropy-engines-01
+    title: "Why Heat Flows One Way: The Second Law"
+    description: "Irreversibility, the Clausius and Kelvin–Planck statements, and why no engine can be perfect."
+    style: podcast
+  - id: phy-b4-entropy-engines-02
+    title: "Entropy: Counting Microstates"
+    description: "S equals k B ln Omega, shuffled cards, and why disorder is overwhelmingly more likely."
+    style: podcast
+  - id: phy-b4-entropy-engines-03
+    title: Delta S Equals Delta Q over T
+    description: "Calculating entropy changes for melting, boiling and heat flowing between reservoirs."
+    style: podcast
+  - id: phy-b4-entropy-engines-04
+    title: Heat Engines and Cyclic Processes
+    description: "Hot reservoir, cold reservoir, useful work, and the area enclosed by a p–V loop."
+    style: podcast
+  - id: phy-b4-entropy-engines-05
+    title: "The Carnot Cycle: Nature's Speed Limit on Efficiency"
+    description: "Two isotherms and two adiabats, and why efficiency can never beat one minus T cold over T hot."
+    style: podcast
+  - id: phy-b4-entropy-engines-06
+    title: Fridges, Heat Pumps and Exam Strategy
+    description: "Running engines backwards, entropy bookkeeping, and the explain questions examiners love."
+    style: podcast
+questions:
+  - id: phy-b4-entropy-engines-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A Carnot engine operates between reservoirs at $327\ ^\circ\text{C}$ and $27\ ^\circ\text{C}$. What is its efficiency?
+
+      **A.** $0.08$
+
+      **B.** $0.50$
+
+      **C.** $0.92$
+
+      **D.** $1.0$
+    answer: |
+      **B**
+    explanation: |
+      Convert to kelvin: $T_h = 600\ \text{K}$, $T_c = 300\ \text{K}$.
+      $$\eta_\text{Carnot} = 1 - \frac{T_c}{T_h} = 1 - \frac{300}{600} = 0.50.$$
+      **Common mistake:** using Celsius gives $1 - 27/327 = 0.92$ (option C).
+  - id: phy-b4-entropy-engines-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which statement is the Clausius form of the second law of thermodynamics?
+
+      **A.** Energy cannot be created or destroyed.
+
+      **B.** No heat engine operating in a cycle can convert thermal energy completely into work.
+
+      **C.** Thermal energy cannot spontaneously transfer from a colder body to a hotter body.
+
+      **D.** The entropy of a system always increases.
+    answer: |
+      **C**
+    explanation: |
+      The Clausius statement is about the **direction** of thermal energy flow: it cannot flow spontaneously from cold to hot (a fridge needs work to do this). B is the Kelvin–Planck statement. A is the first law. D is wrong as written: the entropy of an *isolated* system never decreases, but the entropy of an open system can decrease (e.g. water freezing in a freezer).
+  - id: phy-b4-entropy-engines-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      $0.50\ \text{kg}$ of ice at $0\ ^\circ\text{C}$ melts in a room whose air is at $20\ ^\circ\text{C}$. The specific latent heat of fusion of ice is $3.34 \times 10^{5}\ \text{J kg}^{-1}$. Assume the room is so large that its temperature does not change.
+
+      **(a)** Calculate the change in entropy of the ice as it melts. [2]
+
+      **(b)** Calculate the change in entropy of the room air. [2]
+
+      **(c)** Explain how your answers are consistent with the second law of thermodynamics. [2]
+    answer: |
+      **(a)** $+612\ \text{J K}^{-1}$
+
+      **(b)** $-570\ \text{J K}^{-1}$
+
+      **(c)** Total entropy change $\approx +42\ \text{J K}^{-1} > 0$; for the isolated system (ice + room) entropy increases, as required for an irreversible process.
+    explanation: |
+      **(a)** Energy absorbed: $Q = mL = 0.50 \times 3.34 \times 10^{5} = 1.67 \times 10^{5}\ \text{J}$, at constant $T = 273\ \text{K}$:
+      $$\Delta S_\text{ice} = \frac{Q}{T} = \frac{1.67 \times 10^{5}}{273} = +612\ \text{J K}^{-1}.$$
+
+      **(b)** The room loses the same energy at $293\ \text{K}$:
+      $$\Delta S_\text{room} = \frac{-1.67 \times 10^{5}}{293} = -570\ \text{J K}^{-1}.$$
+
+      **(c)** The ice and room together form an isolated system. Total change $= 612 - 570 = +42\ \text{J K}^{-1}$. The second law requires the total entropy of an isolated system not to decrease; it increases here because energy flowed irreversibly across a finite temperature difference. The room's entropy does decrease, which is allowed because the room on its own is not isolated.
+      **Common mistake:** using °C in $\Delta S = \Delta Q/T$. With $T = 0\ ^\circ\text{C}$ you would divide by zero.
+  - id: phy-b4-entropy-engines-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      In each cycle, a heat engine takes in $2.4\ \text{kJ}$ of thermal energy from a hot reservoir at $800\ \text{K}$ and releases $1.6\ \text{kJ}$ to a cold reservoir at $300\ \text{K}$. The engine completes $25$ cycles per second.
+
+      **(a)** Calculate the work done by the engine per cycle. [1]
+
+      **(b)** Calculate the efficiency of the engine. [1]
+
+      **(c)** Calculate the useful output power. [1]
+
+      **(d)** Determine the maximum possible efficiency for an engine working between these reservoirs, and comment on your answer to (b). [3]
+    answer: |
+      **(a)** $0.80\ \text{kJ}$
+
+      **(b)** $0.33$
+
+      **(c)** $20\ \text{kW}$
+
+      **(d)** $0.625$; the real engine's efficiency is lower because of irreversible processes (friction, heat losses, finite temperature differences).
+    explanation: |
+      **(a)** Energy conservation over one cycle ($\Delta U = 0$): $W = Q_h - Q_c = 2.4 - 1.6 = 0.80\ \text{kJ}$.
+
+      **(b)** $\eta = \dfrac{W}{Q_h} = \dfrac{0.80}{2.4} = 0.33$.
+
+      **(c)** $P = 0.80 \times 10^{3} \times 25 = 2.0 \times 10^{4}\ \text{W}$.
+
+      **(d)** $$\eta_\text{Carnot} = 1 - \frac{300}{800} = 0.625.$$
+      The actual efficiency (0.33) is about half the Carnot limit. This is consistent with the second law: no real engine can reach the Carnot efficiency, because real processes are irreversible (friction, turbulent flow, energy transfer across finite temperature differences).
+  - id: phy-b4-entropy-engines-q5
+    difficulty: medium
+    paper: 1
+    calculator: true
+    marks: 1
+    question: |
+      The number of microstates available to a system doubles. What is the change in the entropy of the system?
+
+      **A.** $9.6 \times 10^{-24}\ \text{J K}^{-1}$
+
+      **B.** $1.4 \times 10^{-23}\ \text{J K}^{-1}$
+
+      **C.** $2.8 \times 10^{-23}\ \text{J K}^{-1}$
+
+      **D.** $0.69\ \text{J K}^{-1}$
+    answer: |
+      **A**
+    explanation: |
+      $S = k_B\ln\Omega$, so
+      $$\Delta S = k_B\ln\Omega_2 - k_B\ln\Omega_1 = k_B\ln\frac{\Omega_2}{\Omega_1} = 1.38 \times 10^{-23} \times \ln 2 = 9.6 \times 10^{-24}\ \text{J K}^{-1}.$$
+      Option C wrongly doubles the entropy instead of adding $k_B\ln 2$.
+  - id: phy-b4-entropy-engines-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      A monatomic ideal gas is taken around the cycle A → B → C → D → A.
+
+      | State | $p$ / $10^5$ Pa | $V$ / $10^{-3}$ m$^3$ |
+      |---|---|---|
+      | A | 2.0 | 1.0 |
+      | B | 2.0 | 3.0 |
+      | C | 1.0 | 3.0 |
+      | D | 1.0 | 1.0 |
+
+      **(a)** Calculate the net work done by the gas in one cycle. [1]
+
+      **(b)** Determine the thermal energy transferred in each of the four stages, stating whether it enters or leaves the gas. [5]
+
+      **(c)** Hence calculate the efficiency of this cycle. [2]
+
+      **(d)** The temperature at D is $150\ \text{K}$. Determine the efficiency of a Carnot engine working between the highest and lowest temperatures of the cycle, and suggest why it is larger than your answer to (c). [2]
+    answer: |
+      **(a)** $200\ \text{J}$
+
+      **(b)** A→B: $1000\ \text{J}$ in; B→C: $450\ \text{J}$ out; C→D: $500\ \text{J}$ out; D→A: $150\ \text{J}$ in
+
+      **(c)** $0.17$
+
+      **(d)** $0.83$; the rectangular cycle exchanges thermal energy over a range of temperatures, not only at the extreme temperatures.
+    explanation: |
+      **(a)** Net work = area enclosed by the rectangle $= (2.0 - 1.0) \times 10^{5} \times (3.0 - 1.0) \times 10^{-3} = 200\ \text{J}$ (positive because the cycle runs clockwise).
+
+      **(b)** Use $\Delta U = \tfrac{3}{2}\Delta(pV)$ and $Q = \Delta U + W$. Values of $pV$: A $200\ \text{J}$, B $600\ \text{J}$, C $300\ \text{J}$, D $100\ \text{J}$.
+
+      | Stage | $W$ / J | $\Delta U$ / J | $Q$ / J |
+      |---|---|---|---|
+      | A→B (isobaric) | $+400$ | $+600$ | $+1000$ (in) |
+      | B→C (isovolumetric) | $0$ | $-450$ | $-450$ (out) |
+      | C→D (isobaric) | $-200$ | $-300$ | $-500$ (out) |
+      | D→A (isovolumetric) | $0$ | $+150$ | $+150$ (in) |
+
+      Check: net $Q = 1150 - 950 = 200\ \text{J}$ = net $W$, and net $\Delta U = 0$. ✓
+
+      **(c)** Efficiency uses the total thermal energy **input**:
+      $$\eta = \frac{W_\text{net}}{Q_\text{in}} = \frac{200}{1150} = 0.17.$$
+
+      **(d)** $T \propto pV$, so $T_B = 150 \times \dfrac{600}{100} = 900\ \text{K}$ (highest) and $T_D = 150\ \text{K}$ (lowest):
+      $$\eta_\text{Carnot} = 1 - \frac{150}{900} = 0.83.$$
+      The Carnot cycle takes in all its energy at the highest temperature and rejects it all at the lowest. This cycle absorbs energy while the gas is at lower temperatures and rejects some at higher temperatures, which generates extra entropy and lowers the efficiency.
+      **Common mistake:** using the net thermal energy (200 J) or only the A→B input (1000 J) as the denominator. All the energy that enters the gas must be counted.
+  - id: phy-b4-entropy-engines-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      $1.0\ \text{kg}$ of water at $80\ ^\circ\text{C}$ is mixed with $1.0\ \text{kg}$ of water at $20\ ^\circ\text{C}$ in an insulated container. The specific heat capacity of water is $4200\ \text{J kg}^{-1}\ \text{K}^{-1}$.
+
+      **(a)** State the final temperature of the mixture. [1]
+
+      **(b)** By using the average temperature of each sample during the process, estimate the entropy change of **(i)** the hot water and **(ii)** the cold water. [4]
+
+      **(c)** Hence estimate the total entropy change and explain, with reference to microstates, why the process is irreversible. [2]
+    answer: |
+      **(a)** $50\ ^\circ\text{C}$
+
+      **(b)** **(i)** $-373\ \text{J K}^{-1}$ **(ii)** $+409\ \text{J K}^{-1}$
+
+      **(c)** $\approx +36\ \text{J K}^{-1}$; the mixed state has vastly more microstates, so a spontaneous return to the separated state is overwhelmingly improbable.
+    explanation: |
+      **(a)** Equal masses of the same substance, so the final temperature is the mean: $50\ ^\circ\text{C}$.
+
+      **(b)** Energy transferred: $Q = mc\Delta T = 1.0 \times 4200 \times 30 = 1.26 \times 10^{5}\ \text{J}$.
+      **(i)** The hot water cools from 353 K to 323 K; average $\approx 338\ \text{K}$:
+      $$\Delta S_h \approx \frac{-1.26 \times 10^{5}}{338} = -373\ \text{J K}^{-1}.$$
+      **(ii)** The cold water warms from 293 K to 323 K; average $\approx 308\ \text{K}$:
+      $$\Delta S_c \approx \frac{+1.26 \times 10^{5}}{308} = +409\ \text{J K}^{-1}.$$
+
+      **(c)** $\Delta S_\text{total} \approx 409 - 373 = +36\ \text{J K}^{-1}$. The cold water gains more entropy than the hot water loses because the same energy is received at a lower temperature. Since $S = k_B\ln\Omega$, an increase of $36\ \text{J K}^{-1}$ means the number of microstates increases by a factor of $e^{36/k_B}$, an unimaginably large number. The reverse process (the water spontaneously separating into hot and cold halves) is not forbidden by energy conservation, but it is so improbable that it never happens: the process is irreversible.
+      **Common mistake:** concluding that the entropy changes cancel because the same amount of energy is involved. $\Delta S$ depends on the temperature at which the energy is transferred.

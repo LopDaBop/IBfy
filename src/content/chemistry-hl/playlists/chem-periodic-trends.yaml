@@ -1,0 +1,267 @@
+id: chem-periodic-trends
+title: "Periodic Table: Structure & Trends"
+topic: chem-s3
+order: 1
+syllabus: "S3.1"
+level: SL
+description: >-
+  The periodic table as a map you can read: periods, groups and blocks, then the tug of war
+  between nuclear charge, shielding and distance that drives every trend in radius,
+  ionization energy, electron affinity and electronegativity.
+tracks:
+  - id: chem-periodic-trends-01
+    title: "The Map Before the Journey: Periods, Groups and Blocks"
+    description: "How electron configurations build the shape of the periodic table, and what a position tells you."
+    style: podcast
+  - id: chem-periodic-trends-02
+    title: "Tug of War: Nuclear Charge, Shielding and Distance"
+    description: "The three-factor toolkit that explains every periodic trend in one sentence each."
+    style: podcast
+  - id: chem-periodic-trends-03
+    title: "Shrinking Atoms, Swelling Ions"
+    description: "Atomic radius across and down, why cations shrink, why anions swell, and isoelectronic series."
+    style: podcast
+  - id: chem-periodic-trends-04
+    title: "Holding On and Letting In: Ionization Energy and Electron Affinity"
+    description: "How hard it is to remove an electron, how much energy is released when one is added, and the dips in the pattern."
+    style: podcast
+  - id: chem-periodic-trends-05
+    title: "Electronegativity and the Metal to Non-metal Slide"
+    description: "Pauling values, why fluorine wins, and how metallic character fades across a period."
+    style: podcast
+  - id: chem-periodic-trends-06
+    title: "Exam Strategy: Explaining Trends for Full Marks"
+    description: "The three-step explanation examiners reward, data booklet look-ups, and the classic wording traps."
+    style: podcast
+questions:
+  - id: chem-periodic-trends-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which element is found in period 3 and group 15 of the periodic table?
+
+      A. Nitrogen
+      B. Phosphorus
+      C. Sulfur
+      D. Arsenic
+    answer: |
+      B
+    explanation: |
+      Period 3 means the outer electrons are in the third energy level ($n = 3$). Group 15 means five valence electrons, configuration ending $3s^2\,3p^3$. That is phosphorus, $1s^2\,2s^2\,2p^6\,3s^2\,3p^3$.
+
+      Nitrogen is group 15 but period 2; arsenic is group 15 but period 4; sulfur is period 3 but group 16.
+  - id: chem-periodic-trends-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      An element has the electron configuration $1s^2\,2s^2\,2p^6\,3s^2\,3p^4$. Which describes its position in the periodic table?
+
+      A. Period 3, group 4, s-block
+      B. Period 3, group 16, p-block
+      C. Period 4, group 16, p-block
+      D. Period 2, group 14, p-block
+    answer: |
+      B
+    explanation: |
+      - The highest occupied main energy level is $n = 3$, so it is in **period 3**.
+      - The last electron enters a **p** sublevel, so it is in the **p-block**.
+      - It has $3s^2\,3p^4$ = 6 valence electrons, which in the 1–18 numbering is **group 16** (sulfur).
+
+      **Common mistake:** writing "group 4" because there are four p electrons. For the p-block, group number = 10 + number of valence electrons (here $10 + 6 = 16$).
+  - id: chem-periodic-trends-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which sequence shows the atoms in order of **increasing** atomic radius?
+
+      A. $\ce{Na} < \ce{Mg} < \ce{Al}$
+      B. $\ce{F} < \ce{O} < \ce{N}$
+      C. $\ce{K} < \ce{Na} < \ce{Li}$
+      D. $\ce{Cl} < \ce{F} < \ce{Br}$
+    answer: |
+      B
+    explanation: |
+      Across a period, nuclear charge increases while shielding stays roughly constant (same inner shells), so the outer electrons are pulled closer and atomic radius **decreases**: N > O > F. Written as increasing, that is F < O < N.
+
+      - A is reversed (radius decreases from Na to Al).
+      - C is reversed (radius increases down group 1).
+      - D puts F above Cl, but F is the smallest halogen.
+  - id: chem-periodic-trends-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Explain why the radius of a sodium ion, $\ce{Na+}$, is smaller than the radius of a sodium atom. [2]
+
+      **(b)** Explain why the radius of a chloride ion, $\ce{Cl-}$, is larger than the radius of a chlorine atom. [2]
+    answer: |
+      **(a)** $\ce{Na+}$ has lost its only $3s$ electron, so it has one fewer occupied energy level ($2,8$ instead of $2,8,1$); the same 11 protons now attract fewer electrons, which are pulled closer.
+
+      **(b)** $\ce{Cl-}$ has one extra electron in the same energy level; increased electron–electron repulsion with the same nuclear charge (17 protons) makes the electron cloud expand.
+    explanation: |
+      **(a)** Two ideas earn the two marks:
+      1. Loss of the outer shell: Na is $2,8,1$; $\ce{Na+}$ is $2,8$, so the outermost electrons are now in $n = 2$, much closer to the nucleus.
+      2. The proton-to-electron ratio rises (11 protons, 10 electrons), so each electron feels a stronger net pull.
+
+      **(b)** Two ideas:
+      1. Chlorine gains an electron into the **same** third energy level ($2,8,7 \to 2,8,8$); no new shell is added.
+      2. 17 protons now hold 18 electrons; greater repulsion between electrons and a lower effective pull per electron cause the ion to be larger.
+
+      **Common mistake:** saying "the nucleus attracts the electrons more/less" without stating the cause (shell lost, or more electrons for the same number of protons). Examiners want the reason, not just the outcome.
+  - id: chem-periodic-trends-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      The species $\ce{N^3-}$, $\ce{O^2-}$, $\ce{F-}$, $\ce{Na+}$ and $\ce{Mg^2+}$ are isoelectronic.
+
+      **(a)** State what is meant by *isoelectronic*. [1]
+
+      **(b)** Arrange the species in order of increasing radius and explain your order. [2]
+    answer: |
+      **(a)** They have the same number of electrons (10) and the same electron configuration, $1s^2\,2s^2\,2p^6$.
+
+      **(b)** $\ce{Mg^2+} < \ce{Na+} < \ce{F-} < \ce{O^2-} < \ce{N^3-}$. Nuclear charge increases from N (7) to Mg (12) while the number of electrons stays at 10, so the electrons are pulled in more strongly and the radius decreases.
+    explanation: |
+      **(a)** Count electrons: N has 7, so $\ce{N^3-}$ has 10; O has 8, $\ce{O^2-}$ has 10; F 9 → 10; Na 11 → 10; Mg 12 → 10. All have the neon configuration.
+
+      **(b)** With identical electron arrangements, shielding is the same for all five. The only variable is the number of protons:
+
+      | Species | Protons | Electrons |
+      |---|---|---|
+      | $\ce{N^3-}$ | 7 | 10 |
+      | $\ce{O^2-}$ | 8 | 10 |
+      | $\ce{F-}$ | 9 | 10 |
+      | $\ce{Na+}$ | 11 | 10 |
+      | $\ce{Mg^2+}$ | 12 | 10 |
+
+      More protons for the same 10 electrons means stronger attraction and a smaller ion, so $\ce{Mg^2+}$ is smallest and $\ce{N^3-}$ is largest.
+
+      **Common mistake:** ordering by charge sign alone ("anions are big, cations are small") without referring to nuclear charge. The mark is for the explanation.
+  - id: chem-periodic-trends-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      Data for the first electron affinity of some group 17 elements are shown.
+
+      | Element | First electron affinity / kJ mol$^{-1}$ |
+      |---|---|
+      | F | $-328$ |
+      | Cl | $-349$ |
+      | Br | $-325$ |
+      | I | $-295$ |
+
+      **(a)** Define *first electron affinity*. [2]
+
+      **(b)** Write an equation, including state symbols, for the first electron affinity of chlorine. [1]
+
+      **(c)** Explain the general trend in first electron affinity from chlorine to iodine. [2]
+
+      **(d)** Suggest why the first electron affinity of fluorine is less exothermic than that of chlorine. [1]
+
+      **(e)** The second electron affinity of oxygen is $+753\ \text{kJ mol}^{-1}$. Explain why it is endothermic. [1]
+    answer: |
+      **(a)** The enthalpy change when one mole of electrons is added to one mole of gaseous atoms to form one mole of gaseous 1− ions.
+
+      **(b)** $\ce{Cl(g) + e- -> Cl-(g)}$
+
+      **(c)** Less exothermic down the group: the atoms get larger (more occupied shells, more shielding), so the incoming electron is further from the nucleus and attracted less strongly; less energy is released.
+
+      **(d)** Fluorine is very small, so the added electron enters a crowded $n = 2$ level and experiences strong repulsion from the existing electrons, offsetting some of the attraction.
+
+      **(e)** The electron is being added to a negative ion, $\ce{O-}$, so energy must be supplied to overcome the repulsion between the ion and the incoming electron.
+    explanation: |
+      **(a)** Key words for the marks: *one mole*, *gaseous atoms*, *gaseous 1− ions*, *enthalpy change / energy released*. Both "gaseous" and "per mole" are commonly dropped.
+
+      **(b)** One electron, one atom, everything gaseous: $\ce{Cl(g) + e- -> Cl-(g)}$. Using $\ce{Cl2}$ or omitting the (g) loses the mark.
+
+      **(c)** Down the group from Cl to I:
+      - an extra occupied shell each step increases the atomic radius,
+      - inner electrons shield the nucleus,
+      - so the attraction between the nucleus and the incoming electron decreases, and the value becomes less negative ($-349 \to -325 \to -295$).
+
+      **(d)** Fluorine breaks the trend. Its $2p$ sublevel is compact; adding an electron to such a small, electron-dense region causes significant electron–electron repulsion, so less energy is released overall than for chlorine.
+
+      **(e)** The first electron affinity of oxygen is exothermic, but the second involves $\ce{O-(g) + e- -> O^2-(g)}$. The negatively charged ion repels the electron, so work must be done: the process is endothermic.
+
+      **Common mistake:** in (c), saying "the nuclear charge decreases down the group". It actually *increases*; the effect is outweighed by greater distance and shielding.
+  - id: chem-periodic-trends-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      The first ionization energies of the period 3 elements are given.
+
+      | Element | Na | Mg | Al | Si | P | S | Cl | Ar |
+      |---|---|---|---|---|---|---|---|---|
+      | First IE / kJ mol$^{-1}$ | 496 | 738 | 578 | 787 | 1012 | 1000 | 1251 | 1521 |
+
+      **(a)** Explain the general increase in first ionization energy across period 3. [2]
+
+      **(b)** Explain why the first ionization energy of aluminium is lower than that of magnesium. [2]
+
+      **(c)** Explain why the first ionization energy of sulfur is lower than that of phosphorus. [2]
+
+      **(d)** Predict, with a reason, whether the first ionization energy of potassium is higher or lower than $496\ \text{kJ mol}^{-1}$. [1]
+    answer: |
+      **(a)** Nuclear charge increases across the period while electrons are added to the same main energy level (similar shielding), so the outer electrons are held more tightly and atoms get smaller.
+
+      **(b)** The electron removed from Al is in a $3p$ sublevel, which is higher in energy (and slightly further out, shielded by the $3s$ electrons) than the $3s$ electron removed from Mg.
+
+      **(c)** In S ($3p^4$) the electron removed comes from a doubly occupied $3p$ orbital; repulsion between the paired electrons makes it easier to remove than an electron from the half-filled, singly occupied $3p$ orbitals of P ($3p^3$).
+
+      **(d)** Lower: the outer electron of K is in the $4s$ sublevel, further from the nucleus and more shielded than the $3s$ electron of Na.
+    explanation: |
+      **(a)** From Na (11 protons) to Ar (18 protons), each step adds one proton and one electron to the $n = 3$ level. Shielding by the inner $1s^2\,2s^2\,2p^6$ electrons is almost unchanged, so the effective attraction on the outer electrons increases and more energy is needed to remove one.
+
+      **(b)** Configurations: Mg $[\ce{Ne}]\,3s^2$; Al $[\ce{Ne}]\,3s^2\,3p^1$. The $3p$ electron is in a higher-energy sublevel and is partly shielded by the filled $3s$ pair, so less energy is needed to remove it, even though Al has one more proton.
+
+      **(c)** Orbital diagrams:
+      - P: $3p$ ↑ ↑ ↑ (three unpaired electrons)
+      - S: $3p$ ↑↓ ↑ ↑ (one pair)
+
+      The paired electron in S experiences extra repulsion from its partner, which outweighs the increase of one proton, so its IE (1000) is slightly below that of P (1012).
+
+      **(d)** K, $[\ce{Ar}]\,4s^1$, has its outer electron one shell further out with an extra shell of shielding. Data booklet value: $419\ \text{kJ mol}^{-1}$, lower than Na.
+
+      **Common mistake:** in (c), saying "half-filled sublevels are extra stable" with no mention of **electron pairing and repulsion**. The examiner wants the repulsion explanation.
+  - id: chem-periodic-trends-q8
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Element X has the electron configuration $[\ce{Kr}]\,5s^2$.
+
+      **(a)** Deduce the period, group and block of X. [2]
+
+      **(b)** Predict, with reasons, how the atomic radius and the first ionization energy of X compare with those of calcium. [2]
+
+      **(c)** Predict the formulas of the oxide and the chloride of X, and state the acid–base nature of the oxide. [2]
+    answer: |
+      **(a)** Period 5, group 2, s-block (X is strontium).
+
+      **(b)** X has a larger atomic radius and a lower first ionization energy than Ca, because its outer electrons are in the $n = 5$ level (one main energy level further out than Ca's $4s$), with more shielding, so they are attracted less strongly.
+
+      **(c)** Oxide $\ce{XO}$, chloride $\ce{XCl2}$; the oxide is basic.
+    explanation: |
+      **(a)** Outer electrons are $5s^2$: highest $n = 5$ gives period 5; two valence s electrons give group 2; the last electron enters an s sublevel, so s-block.
+
+      **(b)** Ca is $[\ce{Ar}]\,4s^2$. X's valence electrons occupy $n = 5$, one main level further from the nucleus than Ca's $n = 4$. The extra inner shell increases shielding. Although X has more protons, distance and shielding dominate:
+      - atomic radius: X > Ca
+      - first IE: X < Ca
+
+      **(c)** Group 2 elements form $\ce{X^2+}$ ions. With $\ce{O^2-}$: $\ce{XO}$. With $\ce{Cl-}$: $\ce{XCl2}$. Metal oxides are basic; it reacts with water to form a hydroxide, $\ce{XO + H2O -> X(OH)2}$, giving an alkaline solution.
+
+      **Common mistake:** predicting $\ce{XO2}$ by confusing the charge on X with the number of oxide ions. Balance charges: one $\ce{X^2+}$ to one $\ce{O^2-}$.

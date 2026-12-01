@@ -1,0 +1,232 @@
+id: phy-shm
+title: Simple Harmonic Motion
+topic: phy-c
+order: 1
+syllabus: "C.1"
+level: SL
+description: >-
+  The full SHM story in six episodes: the restoring-force rule, omega and period,
+  springs and pendulums, energy sloshing back and forth, worked examples and an exam clinic.
+tracks:
+  - id: phy-shm-01
+    title: "The Restoring Force Rule: What Makes Motion Simple Harmonic"
+    description: "Why acceleration proportional to minus displacement is the heartbeat of every oscillator."
+    style: podcast
+  - id: phy-shm-02
+    title: Omega, Period and Frequency
+    description: "Angular frequency without a wheel, isochronous oscillators and the x, v, a graphs."
+    style: podcast
+  - id: phy-shm-03
+    title: Springs and Pendulums, the Two Classic Timekeepers
+    description: "Deriving T = 2π√(m/k) and T = 2π√(l/g), and why the pendulum ignores its mass."
+    style: podcast
+  - id: phy-shm-04
+    title: Energy Sloshing Back and Forth
+    description: "Kinetic and potential energy trading places, and why energy graphs run at double speed."
+    style: podcast
+  - id: phy-shm-05
+    title: "Worked Examples: From Graphs to Numbers"
+    description: "Three exam-style problems talked through line by line."
+    style: podcast
+  - id: phy-shm-06
+    title: "SHM Exam Clinic: Traps, Graphs and the Data Booklet"
+    description: "Definitions that score, sketching rules, rapid-fire practice and command terms."
+    style: podcast
+questions:
+  - id: phy-shm-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which statement defines simple harmonic motion (SHM)?
+
+      **A.** The velocity is proportional to the displacement from equilibrium and in the opposite direction.
+
+      **B.** The acceleration is proportional to the displacement from equilibrium and in the same direction.
+
+      **C.** The acceleration is proportional to the displacement from equilibrium and directed towards equilibrium.
+
+      **D.** The period is proportional to the amplitude.
+    answer: |
+      C
+    explanation: |
+      The defining condition is $a = -\omega^2 x$: acceleration (or restoring force) is proportional to the displacement from equilibrium and always directed back towards the equilibrium position (the minus sign).
+
+      - A uses velocity, not acceleration.
+      - B has the wrong direction — that would push the object further away.
+      - D is false: in SHM the period is independent of amplitude (isochronous).
+  - id: phy-shm-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A mass on a spring oscillates with period $T$. The mass is replaced by one that is four times larger. The spring is unchanged. What is the new period?
+
+      **A.** $\dfrac{T}{2}$
+
+      **B.** $T$
+
+      **C.** $2T$
+
+      **D.** $4T$
+    answer: |
+      C
+    explanation: |
+      $T = 2\pi\sqrt{\dfrac{m}{k}}$, so $T \propto \sqrt{m}$.
+
+      Multiplying $m$ by 4 multiplies $T$ by $\sqrt{4} = 2$, giving $2T$.
+
+      **Common mistake:** choosing B by confusing the spring with a simple pendulum, whose period does not depend on mass.
+  - id: phy-shm-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A simple pendulum has length $0.80\ \text{m}$.
+
+      **(a)** Calculate its period on Earth, where $g = 9.81\ \text{m s}^{-2}$.
+
+      **(b)** The same pendulum is taken to the Moon, where $g = 1.62\ \text{m s}^{-2}$. Calculate its period there.
+
+      **(c)** State one condition required for the formula you used to be valid.
+    answer: |
+      **(a)** $1.8\ \text{s}$ ($1.79\ \text{s}$)
+
+      **(b)** $4.4\ \text{s}$
+
+      **(c)** Small amplitude (angle of swing less than about $10^\circ$); light, inextensible string.
+    explanation: |
+      **(a)** $T = 2\pi\sqrt{\dfrac{l}{g}} = 2\pi\sqrt{\dfrac{0.80}{9.81}} = 2\pi \times 0.2856 = 1.79\ \text{s}$
+
+      **(b)** $T = 2\pi\sqrt{\dfrac{0.80}{1.62}} = 2\pi \times 0.7027 = 4.42\ \text{s} \approx 4.4\ \text{s}$
+
+      Alternatively, $T \propto 1/\sqrt{g}$, so $T_\text{Moon} = 1.79 \times \sqrt{9.81/1.62} = 1.79 \times 2.46 = 4.4\ \text{s}$.
+
+      **(c)** The derivation uses $\sin\theta \approx \theta$, which only holds for small angles. The bob should also be small compared with $l$ and the string should have negligible mass.
+  - id: phy-shm-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      An object performs SHM with amplitude $5.0\ \text{cm}$ and frequency $2.0\ \text{Hz}$.
+
+      **(a)** Calculate the angular frequency $\omega$.
+
+      **(b)** Calculate the magnitude of the maximum acceleration of the object.
+
+      **(c)** Determine the acceleration of the object when its displacement is $-2.0\ \text{cm}$.
+    answer: |
+      **(a)** $12.6\ \text{rad s}^{-1}$ ($4\pi\ \text{rad s}^{-1}$)
+
+      **(b)** $7.9\ \text{m s}^{-2}$
+
+      **(c)** $+3.2\ \text{m s}^{-2}$ (directed towards equilibrium)
+    explanation: |
+      **(a)** $\omega = 2\pi f = 2\pi \times 2.0 = 4\pi = 12.6\ \text{rad s}^{-1}$
+
+      **(b)** The maximum acceleration occurs at maximum displacement:
+
+      $$a_\text{max} = \omega^2 x_0 = (4\pi)^2 \times 0.050 = 158 \times 0.050 = 7.9\ \text{m s}^{-2}$$
+
+      **(c)** $a = -\omega^2 x = -158 \times (-0.020) = +3.2\ \text{m s}^{-2}$
+
+      The positive sign shows the acceleration points back towards equilibrium.
+
+      **Common mistake:** squaring $f$ instead of $\omega$, or leaving the amplitude in centimetres.
+  - id: phy-shm-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      The graph of acceleration $a$ against displacement $x$ for an oscillating object is a straight line through the origin with gradient $-400\ \text{s}^{-2}$. What is the frequency of the oscillation?
+
+      **A.** $\dfrac{10}{\pi}\ \text{Hz}$
+
+      **B.** $\dfrac{20}{\pi}\ \text{Hz}$
+
+      **C.** $20\ \text{Hz}$
+
+      **D.** $40\pi\ \text{Hz}$
+    answer: |
+      A
+    explanation: |
+      Gradient $= -\omega^2$, so $\omega^2 = 400\ \text{s}^{-2}$ and $\omega = 20\ \text{rad s}^{-1}$.
+
+      $$f = \frac{\omega}{2\pi} = \frac{20}{2\pi} = \frac{10}{\pi} \approx 3.2\ \text{Hz}$$
+
+      **Common mistake:** answering C by confusing $\omega$ with $f$.
+  - id: phy-shm-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A light spring hangs vertically. A mass of $0.25\ \text{kg}$ is attached and the spring extends by $0.12\ \text{m}$ to a new equilibrium position. The mass is then pulled down a further $0.040\ \text{m}$ and released.
+
+      **(a)** Calculate the spring constant $k$. [2]
+
+      **(b)** Show that the period of oscillation is about $0.7\ \text{s}$. [2]
+
+      **(c)** Determine the maximum speed of the mass. [2]
+
+      **(d)** The spring is replaced by a light elastic cord with the same stiffness, so the equilibrium position is unchanged. The mass is now pulled down $0.15\ \text{m}$ below equilibrium and released. Explain why the motion is not simple harmonic. [2]
+    answer: |
+      **(a)** $20\ \text{N m}^{-1}$ ($20.4\ \text{N m}^{-1}$)
+
+      **(b)** $T = 0.695\ \text{s}$
+
+      **(c)** $0.36\ \text{m s}^{-1}$
+
+      **(d)** The mass rises above the cord's natural length, where the cord goes slack; the force is then just the weight, which is not proportional to displacement.
+    explanation: |
+      **(a)** At equilibrium $ke = mg$:
+
+      $$k = \frac{mg}{e} = \frac{0.25 \times 9.81}{0.12} = 20.4\ \text{N m}^{-1}$$
+
+      **(b)** $T = 2\pi\sqrt{\dfrac{m}{k}} = 2\pi\sqrt{\dfrac{0.25}{20.4}} = 2\pi \times 0.1106 = 0.695\ \text{s} \approx 0.7\ \text{s}$
+
+      (Equivalently $T = 2\pi\sqrt{e/g}$.)
+
+      **(c)** The amplitude is $0.040\ \text{m}$ (measured from the new equilibrium). Using energy, $\tfrac{1}{2}kx_0^2 = \tfrac{1}{2}mv_\text{max}^2$:
+
+      $$v_\text{max} = x_0\sqrt{\frac{k}{m}} = 0.040 \times \sqrt{\frac{20.4}{0.25}} = 0.040 \times 9.04 = 0.36\ \text{m s}^{-1}$$
+
+      **(d)** If the motion were SHM the mass would rise $0.15\ \text{m}$ above equilibrium, i.e. $0.03\ \text{m}$ above the cord's natural length (the static extension is only $0.12\ \text{m}$). A cord cannot push, so when it is shorter than its natural length it goes slack and the only force on the mass is its weight. The acceleration is then constant ($g$ downwards) rather than proportional to the displacement from equilibrium, so the motion is not SHM.
+
+      **Common mistake:** using the total extension $0.16\ \text{m}$ as the amplitude in (c).
+  - id: phy-shm-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A student investigates how the period $T$ of a simple pendulum depends on its length $l$. For each length she times 20 oscillations. She plots a graph of $T^2$ against $l$ and obtains a straight line through the origin with gradient $(4.05 \pm 0.08)\ \text{s}^2\ \text{m}^{-1}$.
+
+      **(a)** Explain why she times 20 oscillations rather than one. [2]
+
+      **(b)** Explain why a graph of $T^2$ against $l$ is expected to be a straight line through the origin. [2]
+
+      **(c)** Determine the value of $g$ and its absolute uncertainty. [3]
+    answer: |
+      **(a)** Reduces the fractional (percentage) uncertainty in $T$ caused by reaction time.
+
+      **(b)** $T^2 = \dfrac{4\pi^2}{g}\,l$, which has the form $y = mx$.
+
+      **(c)** $g = (9.7 \pm 0.2)\ \text{m s}^{-2}$
+    explanation: |
+      **(a)** The reaction-time uncertainty in starting and stopping the stopwatch is roughly the same (about $0.1$–$0.2\ \text{s}$) whatever is timed. Spread over 20 periods, the absolute uncertainty in one period is 20 times smaller, so the fractional uncertainty in $T$ is reduced.
+
+      **(b)** Squaring $T = 2\pi\sqrt{l/g}$ gives $T^2 = \left(\dfrac{4\pi^2}{g}\right) l$. Since $4\pi^2/g$ is constant, $T^2 \propto l$: a straight line through the origin with gradient $4\pi^2/g$.
+
+      **(c)** $g = \dfrac{4\pi^2}{\text{gradient}} = \dfrac{39.48}{4.05} = 9.75\ \text{m s}^{-2}$
+
+      Fractional uncertainty of the gradient: $\dfrac{0.08}{4.05} = 0.0198 \approx 2\%$. Since $g$ is a constant divided by the gradient, $g$ has the same fractional uncertainty:
+
+      $$\Delta g = 0.0198 \times 9.75 = 0.19 \approx 0.2\ \text{m s}^{-2}$$
+
+      So $g = (9.7 \pm 0.2)\ \text{m s}^{-2}$ (the value is rounded to match the precision of the uncertainty).

@@ -1,0 +1,253 @@
+id: phy-a4-angular-momentum
+title: Moment of Inertia & Angular Momentum
+topic: phy-a
+order: 9
+syllabus: "A.4"
+level: AHL
+description: >-
+  Spinning skaters, flywheels and rolling balls. Moment of inertia, torque equals I alpha,
+  angular momentum and its conservation, angular impulse and rotational kinetic energy.
+tracks:
+  - id: phy-a4-angular-momentum-01
+    title: "Moment of Inertia: Mass That Resists Spinning"
+    description: "Why where the mass sits matters as much as how much there is."
+    style: podcast
+  - id: phy-a4-angular-momentum-02
+    title: "Newton's Second Law Goes Round: Torque Equals I Alpha"
+    description: "The rotational F equals m a, with wheels, pulleys and strings wrapped round drums."
+    style: podcast
+  - id: phy-a4-angular-momentum-03
+    title: "Angular Momentum and the Spinning Skater"
+    description: "L equals I omega and why it stays constant when no external torque acts."
+    style: podcast
+  - id: phy-a4-angular-momentum-04
+    title: "Angular Impulse: Torque Over Time"
+    description: "Change in angular momentum equals torque times time, and the area under a torque-time graph."
+    style: podcast
+  - id: phy-a4-angular-momentum-05
+    title: "Rolling Without Slipping: Energy Shared Two Ways"
+    description: "Translational plus rotational kinetic energy, v equals omega r, and the race down a ramp."
+    style: podcast
+  - id: phy-a4-angular-momentum-06
+    title: "Exam Strategy: Which Conservation Law?"
+    description: "When angular momentum is conserved but kinetic energy is not, and how to tell."
+    style: podcast
+questions:
+  - id: phy-a4-angular-momentum-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two small spheres, each of mass $0.50\ \text{kg}$, are fixed to the ends of a light rod. The rod rotates about an axis through its midpoint, perpendicular to the rod. Each sphere is $0.20\ \text{m}$ from the axis. What is the moment of inertia of the system about this axis?
+
+      **A.** $0.020\ \text{kg m}^2$
+      **B.** $0.040\ \text{kg m}^2$
+      **C.** $0.080\ \text{kg m}^2$
+      **D.** $0.20\ \text{kg m}^2$
+    answer: |
+      **B**
+    explanation: |
+      For point masses $I = \sum m r^2$:
+      $$I = 2 \times (0.50)(0.20)^2 = 2 \times 0.020 = 0.040\ \text{kg m}^2.$$
+      **Common mistake:** forgetting to square the distance, or counting only one sphere (giving A).
+  - id: phy-a4-angular-momentum-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A flywheel has moment of inertia $0.80\ \text{kg m}^2$ and rotates at $50\ \text{rad s}^{-1}$. What is its rotational kinetic energy?
+
+      **A.** $20\ \text{J}$
+      **B.** $40\ \text{J}$
+      **C.** $1000\ \text{J}$
+      **D.** $2000\ \text{J}$
+    answer: |
+      **C**
+    explanation: |
+      $$E_k = \tfrac{1}{2} I \omega^2 = \tfrac{1}{2}(0.80)(50)^2 = 0.40 \times 2500 = 1000\ \text{J}.$$
+      **Common mistake:** forgetting the one half (giving D), or not squaring $\omega$ (giving A).
+  - id: phy-a4-angular-momentum-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      An ice skater spinning freely pulls her arms in. Her moment of inertia decreases from $3.6\ \text{kg m}^2$ to $1.2\ \text{kg m}^2$. Friction with the ice is negligible. What happens to her angular velocity and to her rotational kinetic energy?
+
+      | | Angular velocity | Rotational kinetic energy |
+      |---|---|---|
+      | **A.** | multiplied by 3 | unchanged |
+      | **B.** | multiplied by 3 | multiplied by 3 |
+      | **C.** | multiplied by 3 | multiplied by 9 |
+      | **D.** | multiplied by $\sqrt{3}$ | multiplied by 3 |
+    answer: |
+      **B**
+    explanation: |
+      No external torque acts about the vertical axis, so angular momentum $L = I\omega$ is conserved. $I$ falls by a factor of 3, so $\omega$ rises by a factor of 3.
+
+      Rotational kinetic energy can be written $E_k = \dfrac{L^2}{2I}$. $L$ is constant and $I$ is divided by 3, so $E_k$ is multiplied by 3.
+
+      The extra energy comes from the work the skater's muscles do pulling her arms inwards.
+
+      **Common mistake:** assuming kinetic energy is conserved (A). Angular momentum is conserved; kinetic energy is not.
+  - id: phy-a4-angular-momentum-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A uniform disc of mass $2.0\ \text{kg}$ and radius $0.15\ \text{m}$ is free to rotate about a fixed frictionless axle through its centre. The moment of inertia of a uniform disc is $\tfrac{1}{2}MR^2$. A light string wound round the rim is pulled with a constant tension of $6.0\ \text{N}$. The disc starts from rest.
+
+      **(a)** Calculate the moment of inertia of the disc. [1]
+
+      **(b)** Determine the angular acceleration of the disc. [2]
+
+      **(c)** Calculate the time for the disc to reach an angular velocity of $100\ \text{rad s}^{-1}$. [1]
+
+      **(d)** Determine the length of string unwound in this time, and show that the work done by the tension equals the rotational kinetic energy gained. [3]
+    answer: |
+      **(a)** $0.0225\ \text{kg m}^2$
+
+      **(b)** $40\ \text{rad s}^{-2}$
+
+      **(c)** $2.5\ \text{s}$
+
+      **(d)** $19\ \text{m}$ (18.75 m); work $= 113\ \text{J}$ = rotational KE $= 113\ \text{J}$
+    explanation: |
+      **(a)** $I = \tfrac{1}{2}(2.0)(0.15)^2 = 0.0225\ \text{kg m}^2$.
+
+      **(b)** The tension acts tangentially at the rim, so $\tau = FR = 6.0 \times 0.15 = 0.90\ \text{N m}$. Then
+      $$\alpha = \frac{\tau}{I} = \frac{0.90}{0.0225} = 40\ \text{rad s}^{-2}.$$
+
+      **(c)** $t = \dfrac{\omega_f - \omega_i}{\alpha} = \dfrac{100}{40} = 2.5\ \text{s}$.
+
+      **(d)** Angle turned: $\Delta\theta = \tfrac{1}{2}\alpha t^2 = \tfrac{1}{2}(40)(2.5)^2 = 125\ \text{rad}$.
+      Length of string $= R\,\Delta\theta = 0.15 \times 125 = 18.75\ \text{m} \approx 19\ \text{m}$.
+      Work done by tension $= F s = 6.0 \times 18.75 = 112.5\ \text{J}$.
+      Rotational KE $= \tfrac{1}{2}I\omega^2 = \tfrac{1}{2}(0.0225)(100)^2 = 112.5\ \text{J}$. These agree, as expected for a frictionless axle.
+
+      **Common mistake:** using the mass $M$ instead of $I$ in the rotational second law.
+  - id: phy-a4-angular-momentum-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A playground roundabout has moment of inertia $250\ \text{kg m}^2$ about its vertical axle and is initially at rest. A parent pushes tangentially on the rim, at radius $1.5\ \text{m}$, with a constant force of $80\ \text{N}$ for $4.0\ \text{s}$. Friction at the axle is negligible.
+
+      **(a)** Calculate the angular impulse delivered to the roundabout. [2]
+
+      **(b)** Determine the angular velocity of the roundabout after the push. [1]
+
+      A child of mass $30\ \text{kg}$ then steps onto the rim from the ground, with no angular momentum of her own. Treat the child as a point mass at $1.5\ \text{m}$.
+
+      **(c)** Calculate the new angular velocity. [2]
+
+      **(d)** Calculate the kinetic energy lost when the child steps on, and suggest what happens to it. [2]
+    answer: |
+      **(a)** $480\ \text{N m s}$
+
+      **(b)** $1.92\ \text{rad s}^{-1}$
+
+      **(c)** $1.51\ \text{rad s}^{-1}$
+
+      **(d)** $98\ \text{J}$; transferred to internal energy (thermal energy, sound) by friction between the child's feet and the roundabout.
+    explanation: |
+      **(a)** Torque $\tau = F r = 80 \times 1.5 = 120\ \text{N m}$.
+      Angular impulse $= \tau \Delta t = 120 \times 4.0 = 480\ \text{N m s}$.
+
+      **(b)** Angular impulse equals change in angular momentum. Starting from rest, $L = 480\ \text{kg m}^2\,\text{s}^{-1}$:
+      $$\omega = \frac{L}{I} = \frac{480}{250} = 1.92\ \text{rad s}^{-1}.$$
+
+      **(c)** No external torque about the axle, so $L$ is conserved. New moment of inertia:
+      $$I' = 250 + 30(1.5)^2 = 250 + 67.5 = 317.5\ \text{kg m}^2$$
+      $$\omega' = \frac{480}{317.5} = 1.51\ \text{rad s}^{-1}.$$
+
+      **(d)** Using $E_k = \dfrac{L^2}{2I}$:
+      $$E_{\text{before}} = \frac{480^2}{2 \times 250} = 460.8\ \text{J}, \qquad E_{\text{after}} = \frac{480^2}{2 \times 317.5} = 362.8\ \text{J}.$$
+      Loss $= 98\ \text{J}$. This is like a totally inelastic collision: the child's feet must be brought up to the roundabout's speed by friction, which transfers energy to internal energy.
+
+      **Common mistake:** assuming kinetic energy is conserved and getting a different $\omega'$. Use conservation of angular momentum.
+  - id: phy-a4-angular-momentum-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A solid sphere and a thin hoop are released from rest at the top of the same slope. Both roll without slipping down a vertical height of $1.2\ \text{m}$. The moment of inertia of a solid sphere is $\tfrac{2}{5}MR^2$ and of a thin hoop is $MR^2$.
+
+      **(a)** Show that the speed of the sphere at the bottom is given by $v = \sqrt{\dfrac{10gh}{7}}$, and calculate this speed. [3]
+
+      **(b)** Calculate the speed of the hoop at the bottom. [1]
+
+      **(c)** Calculate the fraction of the sphere's kinetic energy at the bottom that is rotational. [2]
+
+      **(d)** Explain why the sphere reaches the bottom first, and determine the ratio $\dfrac{t_{\text{hoop}}}{t_{\text{sphere}}}$. [2]
+    answer: |
+      **(a)** $4.1\ \text{m s}^{-1}$
+
+      **(b)** $3.4\ \text{m s}^{-1}$
+
+      **(c)** $\tfrac{2}{7} \approx 0.29$
+
+      **(d)** It has a larger acceleration because less of its energy goes into rotation; ratio $= \sqrt{10/7} = 1.2$.
+    explanation: |
+      **(a)** Rolling without slipping means $v = \omega R$, and static friction does no work, so mechanical energy is conserved:
+      $$Mgh = \tfrac{1}{2}Mv^2 + \tfrac{1}{2}I\omega^2 = \tfrac{1}{2}Mv^2 + \tfrac{1}{2}\left(\tfrac{2}{5}MR^2\right)\frac{v^2}{R^2} = \tfrac{7}{10}Mv^2.$$
+      So $v = \sqrt{\dfrac{10gh}{7}} = \sqrt{\dfrac{10 \times 9.81 \times 1.2}{7}} = 4.1\ \text{m s}^{-1}$. Mass and radius cancel.
+
+      **(b)** For the hoop: $Mgh = \tfrac{1}{2}Mv^2 + \tfrac{1}{2}MR^2 \dfrac{v^2}{R^2} = Mv^2$, so
+      $$v = \sqrt{gh} = \sqrt{9.81 \times 1.2} = 3.4\ \text{m s}^{-1}.$$
+
+      **(c)** Rotational KE $= \tfrac{1}{5}Mv^2$; total $= \tfrac{7}{10}Mv^2$. Fraction $= \dfrac{1/5}{7/10} = \dfrac{2}{7} = 0.29$.
+
+      **(d)** Both start from rest and accelerate uniformly over the same distance, so the average speed is half the final speed and $t \propto 1/v_{\text{final}}$. The sphere puts a smaller share of its energy into rotation, so it gets a larger translational speed and arrives first.
+      $$\frac{t_{\text{hoop}}}{t_{\text{sphere}}} = \frac{v_{\text{sphere}}}{v_{\text{hoop}}} = \sqrt{\frac{10/7}{1}} = 1.2.$$
+
+      **Common mistake:** thinking the heavier or larger object wins. For rolling without slipping, only the shape (the factor in $I = kMR^2$) matters.
+  - id: phy-a4-angular-momentum-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      Disc A, of moment of inertia $0.060\ \text{kg m}^2$, spins freely at $40\ \text{rad s}^{-1}$ on a frictionless vertical axle. Disc B, of moment of inertia $0.020\ \text{kg m}^2$ and initially not rotating, is dropped onto A so that they share the same axle. Friction between the discs makes them reach a common angular velocity.
+
+      **(a)** Calculate the common angular velocity. [2]
+
+      **(b)** Calculate the kinetic energy transferred to internal energy. [2]
+
+      While the discs slip, the frictional torque between them is constant at $0.15\ \text{N m}$.
+
+      **(c)** Determine the time taken to reach the common angular velocity. [2]
+
+      **(d)** Calculate the angle through which A turns relative to B during this time, and use it to show that the work done against friction agrees with your answer to (b). [3]
+    answer: |
+      **(a)** $30\ \text{rad s}^{-1}$
+
+      **(b)** $12\ \text{J}$
+
+      **(c)** $4.0\ \text{s}$
+
+      **(d)** Relative angle $80\ \text{rad}$; work $= 0.15 \times 80 = 12\ \text{J}$, matching (b).
+    explanation: |
+      **(a)** The friction torques between the discs are internal; there is no external torque, so angular momentum is conserved:
+      $$(0.060)(40) = (0.060 + 0.020)\,\omega \Rightarrow \omega = \frac{2.4}{0.080} = 30\ \text{rad s}^{-1}.$$
+
+      **(b)**
+      $$E_{\text{before}} = \tfrac{1}{2}(0.060)(40)^2 = 48\ \text{J}, \qquad E_{\text{after}} = \tfrac{1}{2}(0.080)(30)^2 = 36\ \text{J}.$$
+      Energy transferred $= 12\ \text{J}$.
+
+      **(c)** Angular impulse on B equals its change in angular momentum:
+      $$\tau\,\Delta t = I_B\,\Delta\omega_B \Rightarrow \Delta t = \frac{0.020 \times 30}{0.15} = 4.0\ \text{s}.$$
+      (Check with A: $0.060 \times 10 / 0.15 = 4.0\ \text{s}$.)
+
+      **(d)** Each disc has uniform angular acceleration, so use average angular velocity.
+      A: $\Delta\theta_A = \dfrac{40 + 30}{2} \times 4.0 = 140\ \text{rad}$.
+      B: $\Delta\theta_B = \dfrac{0 + 30}{2} \times 4.0 = 60\ \text{rad}$.
+      Relative slip angle $= 140 - 60 = 80\ \text{rad}$.
+      Work done against friction $= \tau \times \Delta\theta_{\text{rel}} = 0.15 \times 80 = 12\ \text{J}$, which matches (b).
+
+      **Common mistake:** assuming kinetic energy is conserved in this "rotational collision". It is a rotational inelastic collision: $L$ is conserved, $E_k$ is not.

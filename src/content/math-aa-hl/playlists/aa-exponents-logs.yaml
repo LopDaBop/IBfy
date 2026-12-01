@@ -1,0 +1,181 @@
+id: aa-exponents-logs
+title: Exponents & Logarithms
+topic: aa-t1
+order: 4
+syllabus: "SL 1.5 · SL 1.7"
+level: SL
+description: >-
+  The rules of powers, and logarithms as the button that undoes them. Laws of logs,
+  change of base and every flavour of exponential equation.
+tracks:
+  - id: aa-exponents-logs-01
+    title: "Powers, and the Question Logs Answer"
+    description: "The exponent laws from scratch, fractional powers, and a logarithm as 'what power?'."
+    style: podcast
+  - id: aa-exponents-logs-02
+    title: "Logarithms Are Just Questions"
+    description: "Converting between exponential and log form, log base 10 and natural log."
+    style: podcast
+  - id: aa-exponents-logs-03
+    title: "The Laws of Logs and Change of Base"
+    description: "Product, quotient and power laws, where they come from, and switching bases."
+    style: podcast
+  - id: aa-exponents-logs-04
+    title: "Solving Exponential and Log Equations"
+    description: "Taking logs of both sides, hidden quadratics, and checking for invalid solutions."
+    style: podcast
+  - id: aa-exponents-logs-05
+    title: "Exam Traps: Log Mistakes That Cost Marks"
+    description: "The fake laws students invent, domain issues and exact-answer formats."
+    style: podcast
+questions:
+  - id: aa-exponents-logs-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 2
+    question: |
+      Simplify $\left(8x^{6}\right)^{\frac{2}{3}}$.
+    answer: |
+      $4x^{4}$
+    explanation: |
+      Apply the power to each factor:
+      $$8^{\frac{2}{3}} = \left(\sqrt[3]{8}\right)^2 = 2^2 = 4, \qquad \left(x^6\right)^{\frac{2}{3}} = x^{6 \times \frac{2}{3}} = x^4.$$
+      So the answer is $4x^4$.
+
+      **Common mistake:** applying the power only to $x^6$ and leaving the $8$ alone, or multiplying $8 \times \frac{2}{3}$.
+  - id: aa-exponents-logs-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 2
+    question: |
+      Write down the value of
+
+      **(a)** $\log_2 32$
+
+      **(b)** $\log_{10} 0.001$
+    answer: |
+      **(a)** $5$
+
+      **(b)** $-3$
+    explanation: |
+      A logarithm asks "what power?".
+
+      **(a)** $2^{5} = 32$, so $\log_2 32 = 5$.
+
+      **(b)** $0.001 = 10^{-3}$, so $\log_{10} 0.001 = -3$.
+  - id: aa-exponents-logs-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Given that $\log_a 2 = p$ and $\log_a 3 = q$, express in terms of $p$ and $q$
+
+      **(a)** $\log_a 72$
+
+      **(b)** $\log_a \dfrac{\sqrt{3}}{16}$
+    answer: |
+      **(a)** $3p + 2q$
+
+      **(b)** $\dfrac{q}{2} - 4p$
+    explanation: |
+      **(a)** $72 = 8 \times 9 = 2^3 \times 3^2$, so
+      $$\log_a 72 = \log_a 2^3 + \log_a 3^2 = 3\log_a 2 + 2\log_a 3 = 3p + 2q.$$
+
+      **(b)** $$\log_a \frac{3^{1/2}}{2^4} = \tfrac{1}{2}\log_a 3 - 4\log_a 2 = \frac{q}{2} - 4p.$$
+      **Common mistake:** writing $\log_a 72 = \log_a 8 \times \log_a 9$. The log of a product is the *sum* of the logs.
+  - id: aa-exponents-logs-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Solve the equation $\log_2 x + \log_2 (x - 6) = 4$.
+    answer: |
+      $x = 8$
+    explanation: |
+      Combine the logs with the product law:
+      $$\log_2\left(x(x - 6)\right) = 4 \Rightarrow x(x - 6) = 2^4 = 16.$$
+      So $x^2 - 6x - 16 = 0$, which factorises as $(x - 8)(x + 2) = 0$, giving $x = 8$ or $x = -2$.
+
+      Check the domain: both $\log_2 x$ and $\log_2(x - 6)$ need positive arguments, so $x > 6$. Reject $x = -2$.
+
+      Answer: $x = 8$. (Check: $\log_2 8 + \log_2 2 = 3 + 1 = 4$ ✓)
+
+      **Common mistake:** keeping $x = -2$. Always check solutions of log equations in the *original* equation.
+  - id: aa-exponents-logs-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Solve $3^{2x+1} = 5^{x}$, giving your answer in the form $x = \dfrac{\ln a}{\ln b}$, where $a, b \in \mathbb{Q}^+$.
+    answer: |
+      $x = \dfrac{\ln 3}{\ln \frac{5}{9}}$ (equivalently $x = -\dfrac{\ln 3}{\ln \frac{9}{5}}$)
+    explanation: |
+      Take natural logs of both sides and bring the powers down:
+      $$(2x + 1)\ln 3 = x\ln 5.$$
+      Collect the $x$ terms:
+      $$2x\ln 3 - x\ln 5 = -\ln 3 \Rightarrow x(\ln 9 - \ln 5) = -\ln 3 \Rightarrow x = \frac{-\ln 3}{\ln \frac{9}{5}} = \frac{\ln 3}{\ln \frac{5}{9}}.$$
+      (Numerically $x \approx -1.87$.)
+
+      **Common mistake:** writing $\ln 3^{2x+1}$ as $2x + 1 \cdot \ln 3$ without brackets, which loses the $\ln 3$ on the $2x$ term.
+  - id: aa-exponents-logs-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Show that the equation $4^{x} - 3\left(2^{x+1}\right) + 8 = 0$ can be written as $y^2 - 6y + 8 = 0$, where $y = 2^{x}$.
+
+      **(b)** Hence solve $4^{x} - 3\left(2^{x+1}\right) + 8 = 0$.
+
+      **(c)** Solve $9^{x} - 3^{x+1} - 10 = 0$, giving your answer in exact form.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $x = 1$ or $x = 2$
+
+      **(c)** $x = \log_3 5 = \dfrac{\ln 5}{\ln 3}$
+    explanation: |
+      **(a)** $4^x = (2^2)^x = (2^x)^2 = y^2$ and $2^{x+1} = 2 \cdot 2^x = 2y$. So the equation becomes
+      $$y^2 - 3(2y) + 8 = 0 \Rightarrow y^2 - 6y + 8 = 0.$$
+
+      **(b)** $(y - 2)(y - 4) = 0$, so $y = 2$ or $y = 4$. Then $2^x = 2 \Rightarrow x = 1$ and $2^x = 4 \Rightarrow x = 2$.
+
+      **(c)** Let $y = 3^x$. Then $9^x = y^2$ and $3^{x+1} = 3y$:
+      $$y^2 - 3y - 10 = 0 \Rightarrow (y - 5)(y + 2) = 0.$$
+      $y = -2$ is impossible because $3^x > 0$ for all real $x$. So $3^x = 5$, giving $x = \log_3 5 = \dfrac{\ln 5}{\ln 3}$.
+
+      **Common mistake:** writing $4^x = 4 \cdot 2^x$ or $2^{x+1} = 2^x + 2$. Use the exponent laws exactly.
+  - id: aa-exponents-logs-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Show that $\log_{9} x = \frac{1}{2}\log_{3} x$ for $x > 0$.
+
+      **(b)** Hence solve $\log_3 x + \log_9 x + \log_{27} x = \dfrac{11}{2}$.
+
+      **(c)** Solve $\log_2 x = 3\log_x 2$, for $x > 0$, $x \neq 1$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $x = 27$
+
+      **(c)** $x = 2^{\sqrt{3}}$ or $x = 2^{-\sqrt{3}}$
+    explanation: |
+      **(a)** By the change of base formula,
+      $$\log_9 x = \frac{\log_3 x}{\log_3 9} = \frac{\log_3 x}{2}.$$
+
+      **(b)** Similarly $\log_{27} x = \frac{\log_3 x}{3}$. Let $L = \log_3 x$:
+      $$L + \frac{L}{2} + \frac{L}{3} = \frac{11}{6}L = \frac{11}{2} \Rightarrow L = 3 \Rightarrow x = 3^3 = 27.$$
+
+      **(c)** Let $t = \log_2 x$. By change of base, $\log_x 2 = \dfrac{\log_2 2}{\log_2 x} = \dfrac{1}{t}$. The equation becomes
+      $$t = \frac{3}{t} \Rightarrow t^2 = 3 \Rightarrow t = \pm\sqrt{3}.$$
+      So $x = 2^{\sqrt{3}}$ or $x = 2^{-\sqrt{3}}$. Both are positive and not equal to 1, so both are valid.
+
+      **Common mistake:** in (c), taking only the positive square root.

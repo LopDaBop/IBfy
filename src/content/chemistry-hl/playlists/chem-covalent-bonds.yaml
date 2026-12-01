@@ -1,0 +1,203 @@
+id: chem-covalent-bonds
+title: Covalent Bonds & Lewis Formulas
+topic: chem-s2
+order: 2
+syllabus: "S2.2"
+level: SL
+description: >-
+  Two nuclei, one shared pair, and a whole world of molecules. Lewis formulas,
+  multiple bonds, coordination bonds, polarity, and the giant covalent structures
+  hiding inside diamond, graphite and sand.
+tracks:
+  - id: chem-covalent-bonds-01
+    title: "A Tug of War Nobody Wins"
+    description: "What a covalent bond really is, and how to draw Lewis formulas that obey the octet rule."
+    style: podcast
+  - id: chem-covalent-bonds-02
+    title: "Single, Double, Triple"
+    description: "Multiple bonds, and why shorter bonds are stronger bonds."
+    style: podcast
+  - id: chem-covalent-bonds-03
+    title: "When One Atom Brings Both Electrons"
+    description: "Coordination bonds in ammonium, hydronium, carbon monoxide, and the incomplete octets of boron and beryllium."
+    style: podcast
+  - id: chem-covalent-bonds-04
+    title: "Electronegativity and the Lopsided Bond"
+    description: "Using Pauling electronegativity values to predict bond polarity and partial charges."
+    style: podcast
+  - id: chem-covalent-bonds-05
+    title: "Giant Covalent: Diamond, Graphite and Friends"
+    description: "The allotropes of carbon, silicon and silicon dioxide, and how structure explains properties."
+    style: podcast
+  - id: chem-covalent-bonds-06
+    title: "Lewis Formula Exam Clinic"
+    description: "A step-by-step routine for any Lewis formula, plus the traps examiners love."
+    style: podcast
+questions:
+  - id: chem-covalent-bonds-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      How many lone pairs of electrons are on the nitrogen atom and on each fluorine atom in $\ce{NF3}$?
+
+      | | Nitrogen | Each fluorine |
+      |---|---|---|
+      | A. | 0 | 3 |
+      | B. | 1 | 3 |
+      | C. | 1 | 2 |
+      | D. | 2 | 3 |
+    answer: |
+      B
+    explanation: |
+      N has 5 valence electrons: 3 are used in N–F bonds, leaving 1 lone pair.
+      Each F has 7 valence electrons: 1 is used in the bond, leaving 6 = 3 lone pairs.
+  - id: chem-covalent-bonds-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which bond is the most polar?
+
+      A. C–H
+
+      B. N–H
+
+      C. O–H
+
+      D. F–F
+    answer: |
+      C
+    explanation: |
+      Bond polarity increases with the electronegativity difference (data booklet, Pauling values):
+      C–H: $2.6 - 2.2 = 0.4$; N–H: $3.0 - 2.2 = 0.8$; O–H: $3.4 - 2.2 = 1.2$; F–F: $0$.
+      O–H has the largest difference, so it is the most polar.
+  - id: chem-covalent-bonds-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      The table shows data for three carbon–carbon bonds.
+
+      | Bond | Bond length / pm | Bond enthalpy / kJ mol$^{-1}$ |
+      |---|---|---|
+      | C–C | 154 | 346 |
+      | C=C | 134 | 614 |
+      | C≡C | 120 | 839 |
+
+      **(a)** Describe the relationship between bond length and bond strength shown by these data. [1]
+
+      **(b)** Explain this relationship in terms of the electrons in the bond. [2]
+    answer: |
+      **(a)** The shorter the bond, the stronger it is (greater bond enthalpy).
+
+      **(b)** More shared pairs between the two nuclei means greater electron density between them; the nuclei are attracted more strongly to the shared electrons, pulled closer together, and more energy is needed to break the bond.
+    explanation: |
+      **(a)** As bond order increases from 1 to 3, bond length decreases (154 → 120 pm) and bond enthalpy increases (346 → 839 kJ mol$^{-1}$). ✔
+
+      **(b)** A covalent bond is the electrostatic attraction between a shared pair of electrons and the positively charged nuclei. ✔ A triple bond has three shared pairs, so there is more negative charge between the nuclei, a stronger attraction, a shorter internuclear distance and a larger bond enthalpy. ✔
+
+      **Common mistake:** claiming the triple bond is "three times as strong" as a single bond. $839 < 3 \times 346 = 1038$: the second and third bonds (pi bonds) are each weaker than the first.
+  - id: chem-covalent-bonds-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      **(a)** Draw the Lewis formula of the hydronium ion, $\ce{H3O+}$. [1]
+
+      **(b)** Explain how a coordination bond forms in this ion and state how, once formed, it compares with the other O–H bonds. [2]
+    answer: |
+      **(a)** O bonded to three H atoms by single bonds, one lone pair on O, the whole structure in square brackets with a + charge outside.
+
+      **(b)** The O atom of water donates its lone pair to an $\ce{H+}$ ion (which has no electrons), so both shared electrons come from oxygen; once formed it is identical to the other two O–H bonds.
+    explanation: |
+      **(a)** Count valence electrons: $6 + 3(1) - 1 = 8$ electrons = 4 pairs. Three bonding pairs (O–H) and one lone pair on O. Brackets and the overall charge must be shown. ✔
+
+      **(b)** A coordination (dative) bond is a covalent bond in which both electrons of the shared pair come from the same atom. ✔ Water's oxygen donates a lone pair to the empty orbital of $\ce{H+}$. After formation all three O–H bonds have the same length and strength — you cannot tell which one was dative. ✔
+
+      **Common mistake:** forgetting the brackets and charge on a Lewis formula of an ion, or leaving two lone pairs on O (that would be 10 electrons in total).
+  - id: chem-covalent-bonds-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Graphite and diamond are both allotropes of carbon.
+
+      **(a)** Outline what is meant by the term *allotropes*. [1]
+
+      **(b)** Explain why graphite conducts electricity but diamond does not. [2]
+
+      **(c)** Suggest why graphite is used as a lubricant. [1]
+    answer: |
+      **(a)** Different structural forms of the same element in the same physical state.
+
+      **(b)** In graphite each C forms three covalent bonds, leaving one delocalized electron per atom that can move between the layers' planes; in diamond each C uses all four valence electrons in bonds, so there are no mobile electrons.
+
+      **(c)** Weak London (dispersion) forces between the layers allow them to slide over each other.
+    explanation: |
+      **(a)** For example diamond, graphite, graphene and fullerene ($\ce{C60}$) are all solid carbon with different bonding arrangements. ✔
+
+      **(b)** Graphite: each carbon is covalently bonded to 3 others in hexagonal layers; the fourth electron is delocalized across the layer, so charge can flow along the layers. ✔ Diamond: each carbon is tetrahedrally bonded to 4 others, all electrons are localized in bonds. ✔
+
+      **(c)** Layers are held together only by weak intermolecular forces, so they slide easily. ✔
+
+      **Common mistake:** saying graphite conducts because of "free ions" or that the layers are joined by covalent bonds.
+  - id: chem-covalent-bonds-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Boron trifluoride, $\ce{BF3}$, reacts with ammonia, $\ce{NH3}$, to form a single product, $\ce{H3NBF3}$.
+
+      **(a)** Draw the Lewis formula of $\ce{BF3}$ and state why boron is described as having an *incomplete octet*. [2]
+
+      **(b)** Explain, with reference to electron pairs, how the product forms. [2]
+
+      **(c)** Suggest why a similar reaction does not occur between $\ce{NH3}$ and methane, $\ce{CH4}$. [1]
+    answer: |
+      **(a)** B single-bonded to three F atoms, each F with three lone pairs, no lone pair on B; B has only 6 electrons in its valence shell.
+
+      **(b)** N donates its lone pair to the empty orbital on B, forming a coordination (dative) covalent bond.
+
+      **(c)** C in methane already has a complete octet / no empty low-energy orbital to accept a lone pair.
+    explanation: |
+      **(a)** Boron has 3 valence electrons, each used in a B–F bond: 3 bonding pairs = 6 electrons around B. ✔✔
+
+      **(b)** Nitrogen in $\ce{NH3}$ has a lone pair. ✔ It is donated into the vacant orbital on boron, so both electrons of the new N–B bond come from N: a coordination bond. Boron now has an octet. ✔
+
+      **(c)** Carbon in $\ce{CH4}$ has four bonding pairs (8 electrons) and cannot accept another pair. ✔
+
+      **Common mistake:** drawing a B=F double bond to "complete" boron's octet. The accepted IB Lewis formula for $\ce{BF3}$ has three single bonds and an incomplete octet.
+  - id: chem-covalent-bonds-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Silicon dioxide, $\ce{SiO2}$, melts at about $1700\ ^\circ\text{C}$, whereas carbon dioxide, $\ce{CO2}$, sublimes at $-78\ ^\circ\text{C}$.
+
+      **(a)** Describe the structure and bonding in solid silicon dioxide. [2]
+
+      **(b)** Explain the large difference between the melting/sublimation temperatures of the two oxides. [3]
+
+      **(c)** Using electronegativity values from the data booklet, deduce which bond, Si–O or C–O, is more polar. [1]
+    answer: |
+      **(a)** Giant covalent (network) lattice: each Si bonded tetrahedrally to 4 O atoms, each O bonded to 2 Si atoms, by strong covalent bonds.
+
+      **(b)** Melting $\ce{SiO2}$ requires breaking many strong covalent bonds; subliming $\ce{CO2}$ only overcomes weak intermolecular (London) forces between discrete molecules — the C=O bonds are not broken.
+
+      **(c)** Si–O ($\Delta\chi = 1.5$) is more polar than C–O ($\Delta\chi = 0.8$).
+    explanation: |
+      **(a)** $\ce{SiO2}$ is a covalent network: $\ce{SiO4}$ tetrahedra share every oxygen corner, giving a ratio Si : O of 1 : 2. ✔✔
+
+      **(b)** $\ce{CO2}$ is simple molecular: strong covalent C=O bonds *within* molecules, weak London dispersion forces *between* molecules. ✔ Changing state of $\ce{CO2}$ only overcomes these weak forces, requiring little energy. ✔ In $\ce{SiO2}$ there are no separate molecules, so covalent bonds throughout the lattice must be broken, requiring a lot of energy. ✔
+
+      **(c)** $\chi(\text{O}) - \chi(\text{Si}) = 3.4 - 1.9 = 1.5$; $\chi(\text{O}) - \chi(\text{C}) = 3.4 - 2.6 = 0.8$. Si–O is more polar. ✔
+
+      **Common mistake:** writing "$\ce{SiO2}$ has stronger intermolecular forces". It has no molecules at all — say covalent bonds are broken.

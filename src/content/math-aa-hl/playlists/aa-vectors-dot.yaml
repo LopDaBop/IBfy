@@ -1,0 +1,278 @@
+id: aa-vectors-dot
+title: Vectors and the Scalar Product
+topic: aa-t3
+order: 10
+syllabus: "AHL 3.12 · AHL 3.13"
+level: AHL
+description: >-
+  Arrows with a size and a direction: vector algebra, position and displacement
+  vectors, unit vectors, and the dot product that measures how much two
+  directions agree.
+tracks:
+  - id: aa-vectors-dot-01
+    title: "Arrows with Attitude: What a Vector Really Is"
+    description: "Magnitude plus direction, geometric arrows versus column vectors, and why adding vectors is just walking one journey after another."
+    style: podcast
+  - id: aa-vectors-dot-02
+    title: "i, j, k and Column Vectors: The Algebra of Arrows"
+    description: "Base vectors, adding, subtracting, scalar multiples, the zero vector and negative vectors in two and three dimensions."
+    style: podcast
+  - id: aa-vectors-dot-03
+    title: "Position vs Displacement: Getting from A to B"
+    description: "Position vectors, the displacement AB = b − a, midpoints and using vectors to prove geometric facts."
+    style: podcast
+  - id: aa-vectors-dot-04
+    title: "Magnitude, Unit Vectors and Rescaling"
+    description: "Finding lengths in 3D, normalising a vector to length one, and building a vector of any chosen length in a given direction."
+    style: podcast
+  - id: aa-vectors-dot-05
+    title: "The Dot Product: How Much Do Two Arrows Agree?"
+    description: "Two formulas for the scalar product, what its sign tells you, and the properties you can use in proofs."
+    style: podcast
+  - id: aa-vectors-dot-06
+    title: "Perpendicular, Parallel and the Angle Between Vectors"
+    description: "Dot product zero means perpendicular, scalar multiples mean parallel, and the cosine formula for the angle."
+    style: podcast
+  - id: aa-vectors-dot-07
+    title: "Exam Strategy: Vector Geometry Without Coordinates"
+    description: "Proving facts about parallelograms and rhombuses with a and c, and the setup habits that earn method marks."
+    style: podcast
+questions:
+  - id: aa-vectors-dot-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $\mathbf{a} = \begin{pmatrix} 2 \\ -1 \\ 3 \end{pmatrix}$ and $\mathbf{b} = \begin{pmatrix} -1 \\ 4 \\ 2 \end{pmatrix}$.
+
+      **(a)** Find $2\mathbf{a} - \mathbf{b}$.
+
+      **(b)** Find $|\mathbf{a} - \mathbf{b}|$.
+    answer: |
+      **(a)** $\begin{pmatrix} 5 \\ -6 \\ 4 \end{pmatrix}$
+
+      **(b)** $\sqrt{35}$
+    explanation: |
+      **(a)** Work component by component:
+      $$2\mathbf{a} - \mathbf{b} = \begin{pmatrix} 4 \\ -2 \\ 6 \end{pmatrix} - \begin{pmatrix} -1 \\ 4 \\ 2 \end{pmatrix} = \begin{pmatrix} 5 \\ -6 \\ 4 \end{pmatrix}.$$
+
+      **(b)** $\mathbf{a} - \mathbf{b} = \begin{pmatrix} 3 \\ -5 \\ 1 \end{pmatrix}$, so
+      $$|\mathbf{a} - \mathbf{b}| = \sqrt{3^2 + (-5)^2 + 1^2} = \sqrt{35}.$$
+
+      **Common mistake:** subtracting a negative incorrectly: $2 - (-1) = 3$, not $1$.
+  - id: aa-vectors-dot-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $\mathbf{v} = 2\mathbf{i} - 6\mathbf{j} + 3\mathbf{k}$.
+
+      **(a)** Find a unit vector in the direction of $\mathbf{v}$.
+
+      **(b)** Hence find a vector of magnitude $21$ in the opposite direction to $\mathbf{v}$.
+    answer: |
+      **(a)** $\dfrac{1}{7}(2\mathbf{i} - 6\mathbf{j} + 3\mathbf{k})$
+
+      **(b)** $-6\mathbf{i} + 18\mathbf{j} - 9\mathbf{k}$
+    explanation: |
+      **(a)** $|\mathbf{v}| = \sqrt{4 + 36 + 9} = \sqrt{49} = 7$. Divide by the magnitude to normalise:
+      $$\hat{\mathbf{v}} = \frac{1}{7}(2\mathbf{i} - 6\mathbf{j} + 3\mathbf{k}) = \frac27\mathbf{i} - \frac67\mathbf{j} + \frac37\mathbf{k}.$$
+
+      **(b)** Multiply the unit vector by $-21$ (length $21$, reversed direction):
+      $$-21\cdot\frac17(2\mathbf{i} - 6\mathbf{j} + 3\mathbf{k}) = -3(2\mathbf{i} - 6\mathbf{j} + 3\mathbf{k}) = -6\mathbf{i} + 18\mathbf{j} - 9\mathbf{k}.$$
+
+      **Common mistake:** multiplying $\mathbf{v}$ itself by $21$, which gives a vector of length $147$.
+  - id: aa-vectors-dot-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      The points $A$, $B$ and $C$ have coordinates $A(1, 0, 2)$, $B(3, -1, 4)$ and $C(2, 3, 1)$.
+
+      **(a)** Find $\overrightarrow{AB}$ and $\overrightarrow{AC}$.
+
+      **(b)** Find the exact value of $\cos B\hat{A}C$.
+    answer: |
+      **(a)** $\overrightarrow{AB} = \begin{pmatrix} 2 \\ -1 \\ 2 \end{pmatrix}$, $\overrightarrow{AC} = \begin{pmatrix} 1 \\ 3 \\ -1 \end{pmatrix}$
+
+      **(b)** $-\dfrac{1}{\sqrt{11}}$ $\left(= -\dfrac{\sqrt{11}}{11}\right)$
+    explanation: |
+      **(a)** Displacement = end minus start:
+      $$\overrightarrow{AB} = \mathbf{b} - \mathbf{a} = \begin{pmatrix} 2 \\ -1 \\ 2 \end{pmatrix}, \qquad \overrightarrow{AC} = \mathbf{c} - \mathbf{a} = \begin{pmatrix} 1 \\ 3 \\ -1 \end{pmatrix}.$$
+
+      **(b)** The angle at $A$ is between the two vectors **leaving** $A$.
+      $$\overrightarrow{AB}\cdot\overrightarrow{AC} = 2 - 3 - 2 = -3, \quad |\overrightarrow{AB}| = 3, \quad |\overrightarrow{AC}| = \sqrt{11}.$$
+      $$\cos B\hat{A}C = \frac{-3}{3\sqrt{11}} = -\frac{1}{\sqrt{11}}.$$
+      The negative value tells you the angle is obtuse.
+
+      **Common mistake:** using $\overrightarrow{BA}$ with $\overrightarrow{AC}$ (one arrow in, one arrow out), which flips the sign and gives the supplementary angle.
+  - id: aa-vectors-dot-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Find the value of $p$ for which $\begin{pmatrix} p \\ 2 \\ -1 \end{pmatrix}$ and $\begin{pmatrix} 3 \\ p \\ 4 \end{pmatrix}$ are perpendicular.
+
+      **(b)** Find the value of $q$ for which $\begin{pmatrix} q \\ 2 \\ -1 \end{pmatrix}$ is parallel to $\begin{pmatrix} 6 \\ -4 \\ 2 \end{pmatrix}$.
+    answer: |
+      **(a)** $p = \dfrac{4}{5}$
+
+      **(b)** $q = -3$
+    explanation: |
+      **(a)** Perpendicular means the scalar product is zero:
+      $$3p + 2p - 4 = 0 \;\Rightarrow\; 5p = 4 \;\Rightarrow\; p = \frac45.$$
+
+      **(b)** Parallel means one is a scalar multiple of the other. Compare the components we know: $2 = k(-4)$ and $-1 = k(2)$ both give $k = -\dfrac12$. Then
+      $$q = -\frac12 \times 6 = -3.$$
+
+      **Common mistake:** setting the scalar product equal to zero for *parallel* vectors. Zero dot product means perpendicular; parallel means scalar multiple (or $|\mathbf{u}\cdot\mathbf{v}| = |\mathbf{u}||\mathbf{v}|$).
+  - id: aa-vectors-dot-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Find the angle between the vectors $\mathbf{u} = 3\mathbf{i} - 2\mathbf{j} + \mathbf{k}$ and $\mathbf{v} = \mathbf{i} + 4\mathbf{j} - 2\mathbf{k}$, giving your answer in degrees.
+    answer: |
+      $114^\circ$ (3 s.f.)
+    explanation: |
+      $$\mathbf{u}\cdot\mathbf{v} = 3(1) + (-2)(4) + 1(-2) = -7$$
+      $$|\mathbf{u}| = \sqrt{9 + 4 + 1} = \sqrt{14}, \qquad |\mathbf{v}| = \sqrt{1 + 16 + 4} = \sqrt{21}$$
+      $$\cos\theta = \frac{-7}{\sqrt{14}\sqrt{21}} = -0.40824\ldots \;\Rightarrow\; \theta = 114.09\ldots^\circ \approx 114^\circ.$$
+
+      GDC: degree mode, then $\cos^{-1}\!\left(-7/\sqrt{294}\right)$.
+
+      **Common mistake:** giving the acute angle $66^\circ$. The angle between two *vectors* can be obtuse; only for the angle between two *lines* do you take the acute one.
+  - id: aa-vectors-dot-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 11
+    question: |
+      $OABC$ is a parallelogram with $\overrightarrow{OA} = \mathbf{a}$ and $\overrightarrow{OC} = \mathbf{c}$.
+
+      **(a)** Express $\overrightarrow{OB}$ and $\overrightarrow{AC}$ in terms of $\mathbf{a}$ and $\mathbf{c}$.
+
+      **(b)** Show that $\overrightarrow{OB}\cdot\overrightarrow{AC} = |\mathbf{c}|^2 - |\mathbf{a}|^2$.
+
+      **(c)** Hence show that if $OABC$ is a rhombus, its diagonals are perpendicular.
+
+      Now let $\mathbf{a} = \begin{pmatrix} 2 \\ 1 \\ -2 \end{pmatrix}$ and $\mathbf{c} = \begin{pmatrix} -1 \\ 2 \\ 2 \end{pmatrix}$.
+
+      **(d)** Show that $OABC$ is a rhombus and find the exact value of $\cos A\hat{O}C$.
+
+      **(e)** Hence find the exact area of $OABC$.
+    answer: |
+      **(a)** $\overrightarrow{OB} = \mathbf{a} + \mathbf{c}$, $\overrightarrow{AC} = \mathbf{c} - \mathbf{a}$
+
+      **(b)** Shown.
+
+      **(c)** Shown.
+
+      **(d)** $|\mathbf{a}| = |\mathbf{c}| = 3$; $\cos A\hat{O}C = -\dfrac{4}{9}$
+
+      **(e)** $\sqrt{65}$
+    explanation: |
+      **(a)** To reach $B$, go along $\mathbf{a}$ then along $\overrightarrow{AB} = \overrightarrow{OC} = \mathbf{c}$: $\overrightarrow{OB} = \mathbf{a} + \mathbf{c}$. Also $\overrightarrow{AC} = \overrightarrow{AO} + \overrightarrow{OC} = \mathbf{c} - \mathbf{a}$.
+
+      **(b)** The scalar product distributes like multiplication, and $\mathbf{a}\cdot\mathbf{c} = \mathbf{c}\cdot\mathbf{a}$:
+      $$(\mathbf{a} + \mathbf{c})\cdot(\mathbf{c} - \mathbf{a}) = \mathbf{a}\cdot\mathbf{c} - \mathbf{a}\cdot\mathbf{a} + \mathbf{c}\cdot\mathbf{c} - \mathbf{c}\cdot\mathbf{a} = |\mathbf{c}|^2 - |\mathbf{a}|^2.$$
+
+      **(c)** In a rhombus all sides are equal, so $|\mathbf{a}| = |\mathbf{c}|$. Then $\overrightarrow{OB}\cdot\overrightarrow{AC} = 0$, and since neither diagonal is the zero vector, the diagonals are perpendicular.
+
+      **(d)** $|\mathbf{a}| = \sqrt{4 + 1 + 4} = 3$ and $|\mathbf{c}| = \sqrt{1 + 4 + 4} = 3$. Adjacent sides are equal, so the parallelogram is a rhombus.
+      $$\cos A\hat{O}C = \frac{\mathbf{a}\cdot\mathbf{c}}{|\mathbf{a}||\mathbf{c}|} = \frac{-2 + 2 - 4}{9} = -\frac49.$$
+
+      **(e)** $\sin A\hat{O}C = \sqrt{1 - \dfrac{16}{81}} = \dfrac{\sqrt{65}}{9}$ (positive, since the angle is between $0$ and $\pi$).
+      $$\text{Area} = |\mathbf{a}||\mathbf{c}|\sin A\hat{O}C = 3 \times 3 \times \frac{\sqrt{65}}{9} = \sqrt{65}.$$
+
+      **Common mistake:** in (b), writing $\mathbf{a}\cdot\mathbf{c} - \mathbf{c}\cdot\mathbf{a}$ as something non-zero, or treating $\mathbf{a}\cdot\mathbf{a}$ as a vector instead of the number $|\mathbf{a}|^2$.
+  - id: aa-vectors-dot-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      The points $A(0, 1, 2)$, $B(2, 3, 1)$ and $C(t, 0, 3)$ are vertices of a triangle, where $t \in \mathbb{R}$.
+
+      **(a)** Find $\overrightarrow{AB}$ and $\overrightarrow{AC}$.
+
+      **(b)** Given that $B\hat{A}C = 90^\circ$, find the value of $t$.
+
+      **(c)** For this value of $t$, find the exact area of triangle $ABC$.
+
+      **(d)** Find the exact value of $\cos A\hat{B}C$.
+    answer: |
+      **(a)** $\overrightarrow{AB} = \begin{pmatrix} 2 \\ 2 \\ -1 \end{pmatrix}$, $\overrightarrow{AC} = \begin{pmatrix} t \\ -1 \\ 1 \end{pmatrix}$
+
+      **(b)** $t = \dfrac{3}{2}$
+
+      **(c)** $\dfrac{3\sqrt{17}}{4}$
+
+      **(d)** $\dfrac{6}{\sqrt{53}}$
+    explanation: |
+      **(a)** $\overrightarrow{AB} = \mathbf{b} - \mathbf{a} = \begin{pmatrix} 2 \\ 2 \\ -1 \end{pmatrix}$ and $\overrightarrow{AC} = \mathbf{c} - \mathbf{a} = \begin{pmatrix} t \\ -1 \\ 1 \end{pmatrix}$.
+
+      **(b)** Right angle at $A$ means $\overrightarrow{AB}\cdot\overrightarrow{AC} = 0$:
+      $$2t - 2 - 1 = 0 \;\Rightarrow\; t = \frac32.$$
+
+      **(c)** $|\overrightarrow{AB}| = \sqrt{4 + 4 + 1} = 3$ and $|\overrightarrow{AC}| = \sqrt{\frac94 + 1 + 1} = \sqrt{\frac{17}{4}} = \frac{\sqrt{17}}{2}$.
+
+      For a right angle at $A$, the two legs are base and height:
+      $$\text{Area} = \frac12 \times 3 \times \frac{\sqrt{17}}{2} = \frac{3\sqrt{17}}{4}.$$
+
+      **(d)** Use the vectors leaving $B$: $\overrightarrow{BA} = \begin{pmatrix} -2 \\ -2 \\ 1 \end{pmatrix}$, $\overrightarrow{BC} = \begin{pmatrix} -\frac12 \\ -3 \\ 2 \end{pmatrix}$.
+      $$\overrightarrow{BA}\cdot\overrightarrow{BC} = 1 + 6 + 2 = 9, \qquad |\overrightarrow{BC}| = \sqrt{\tfrac14 + 9 + 4} = \frac{\sqrt{53}}{2}.$$
+      $$\cos A\hat{B}C = \frac{9}{3 \times \frac{\sqrt{53}}{2}} = \frac{6}{\sqrt{53}}.$$
+
+      **Check:** by Pythagoras $BC^2 = 9 + \frac{17}{4} = \frac{53}{4}$ ✓, and in the right-angled triangle $\cos A\hat{B}C = \dfrac{AB}{BC} = \dfrac{3}{\sqrt{53}/2}$ ✓.
+
+      **Common mistake:** using $\overrightarrow{AB}$ and $\overrightarrow{BC}$ in (d); that pair is "head-to-tail" and gives the exterior angle at $B$.
+  - id: aa-vectors-dot-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A constant force $\mathbf{F} = \begin{pmatrix} 3 \\ -1 \\ 2 \end{pmatrix}$ newtons moves a small object in a straight line from $P(1, 0, 2)$ to $Q(5, 2, -1)$, where distances are in metres. The work done, in joules, is $\mathbf{F}\cdot\overrightarrow{PQ}$.
+
+      **(a)** Find $\overrightarrow{PQ}$.
+
+      **(b)** Find the work done.
+
+      **(c)** Find the angle between $\mathbf{F}$ and $\overrightarrow{PQ}$.
+
+      **(d)** Find the component of $\mathbf{F}$ in the direction of $\overrightarrow{PQ}$ (the scalar projection).
+
+      **(e)** Write $\mathbf{F}$ as the sum of a vector parallel to $\overrightarrow{PQ}$ and a vector perpendicular to $\overrightarrow{PQ}$.
+    answer: |
+      **(a)** $\begin{pmatrix} 4 \\ 2 \\ -3 \end{pmatrix}$
+
+      **(b)** $4$ J
+
+      **(c)** $78.5^\circ$
+
+      **(d)** $0.743$ N
+
+      **(e)** $\mathbf{F} = \dfrac{4}{29}\begin{pmatrix} 4 \\ 2 \\ -3 \end{pmatrix} + \dfrac{1}{29}\begin{pmatrix} 71 \\ -37 \\ 70 \end{pmatrix}$
+    explanation: |
+      **(a)** $\overrightarrow{PQ} = \mathbf{q} - \mathbf{p} = \begin{pmatrix} 4 \\ 2 \\ -3 \end{pmatrix}$.
+
+      **(b)** $\mathbf{F}\cdot\overrightarrow{PQ} = 12 - 2 - 6 = 4$ J.
+
+      **(c)** $|\mathbf{F}| = \sqrt{14}$, $|\overrightarrow{PQ}| = \sqrt{29}$:
+      $$\cos\theta = \frac{4}{\sqrt{14}\sqrt{29}} \;\Rightarrow\; \theta = 78.5^\circ \text{ (3 s.f.)}.$$
+
+      **(d)** Scalar projection $= |\mathbf{F}|\cos\theta = \dfrac{\mathbf{F}\cdot\overrightarrow{PQ}}{|\overrightarrow{PQ}|} = \dfrac{4}{\sqrt{29}} = 0.743$ N.
+
+      **(e)** Parallel part: (scalar projection) $\times$ (unit vector along $\overrightarrow{PQ}$)
+      $$\frac{4}{\sqrt{29}}\cdot\frac{1}{\sqrt{29}}\begin{pmatrix} 4 \\ 2 \\ -3 \end{pmatrix} = \frac{4}{29}\begin{pmatrix} 4 \\ 2 \\ -3 \end{pmatrix}.$$
+      Perpendicular part: what is left over,
+      $$\mathbf{F} - \frac{4}{29}\begin{pmatrix} 4 \\ 2 \\ -3 \end{pmatrix} = \frac{1}{29}\begin{pmatrix} 87 - 16 \\ -29 - 8 \\ 58 + 12 \end{pmatrix} = \frac{1}{29}\begin{pmatrix} 71 \\ -37 \\ 70 \end{pmatrix}.$$
+      **Check:** $\begin{pmatrix} 71 \\ -37 \\ 70 \end{pmatrix}\cdot\begin{pmatrix} 4 \\ 2 \\ -3 \end{pmatrix} = 284 - 74 - 210 = 0$ ✓.
+
+      **Common mistake:** in (d), dividing by $|\mathbf{F}|$ instead of $|\overrightarrow{PQ}|$. You project *onto* $\overrightarrow{PQ}$, so divide by its length.

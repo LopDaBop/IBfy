@@ -1,0 +1,218 @@
+id: phy-b2-greenhouse
+title: Greenhouse Effect & Earth's Energy Balance
+topic: phy-b
+order: 3
+syllabus: "B.2"
+level: SL
+description: >-
+  Sunlight in, infrared out. Albedo, emissivity, the solar constant and the factor of four,
+  plus the molecular physics of why a trace of CO2 keeps the planet warm.
+tracks:
+  - id: phy-b2-greenhouse-01
+    title: "Earth's Energy Budget: Sunlight In, Infrared Out"
+    description: "Conservation of energy for a whole planet, and why Earth would be frozen without an atmosphere."
+    style: podcast
+  - id: phy-b2-greenhouse-02
+    title: "Albedo and Emissivity: Reflect, Absorb, Emit"
+    description: "Two ratios that decide a planet's temperature, from fresh snow to dark oceans."
+    style: podcast
+  - id: phy-b2-greenhouse-03
+    title: The Solar Constant and the Factor of Four
+    description: "Why the average incoming intensity is S over four, explained with a shadow and a sphere."
+    style: podcast
+  - id: phy-b2-greenhouse-04
+    title: "Why CO2 Traps Heat: Molecular Resonance"
+    description: "Vibrating bonds, infrared absorption and the greenhouse gases methane, water, CO2 and nitrous oxide."
+    style: podcast
+  - id: phy-b2-greenhouse-05
+    title: Energy Balance Models and the Enhanced Greenhouse Effect
+    description: "A one-layer atmosphere model, feedbacks, and what adding greenhouse gases does to surface temperature."
+    style: podcast
+questions:
+  - id: phy-b2-greenhouse-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Radiation of intensity $800\ \text{W m}^{-2}$ is incident on a surface, and $240\ \text{W m}^{-2}$ is reflected. What is the albedo of the surface?
+
+      **A.** $0.30$
+
+      **B.** $0.70$
+
+      **C.** $3.3$
+
+      **D.** $560\ \text{W m}^{-2}$
+    answer: |
+      **A**
+    explanation: |
+      Albedo is the ratio of reflected (scattered) power to incident power. It has no unit:
+      $$\alpha = \frac{240}{800} = 0.30.$$
+      Option B is the fraction absorbed, not reflected.
+  - id: phy-b2-greenhouse-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which gas in the atmosphere is **not** a greenhouse gas?
+
+      **A.** Methane, $\text{CH}_4$
+
+      **B.** Water vapour, $\text{H}_2\text{O}$
+
+      **C.** Nitrogen, $\text{N}_2$
+
+      **D.** Dinitrogen monoxide, $\text{N}_2\text{O}$
+    answer: |
+      **C**
+    explanation: |
+      Greenhouse gases absorb infrared radiation because their molecular vibrations can change the molecule's charge distribution (dipole moment). A symmetric two-atom molecule like $\text{N}_2$ (or $\text{O}_2$) has no such vibrational mode, so it does not absorb significantly in the infrared, even though it makes up most of the atmosphere.
+  - id: phy-b2-greenhouse-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      The solar constant is $S = 1361\ \text{W m}^{-2}$. The mean albedo of the Earth is $0.30$.
+
+      **(a)** Explain why the mean intensity of solar radiation incident on the Earth's surface, averaged over the whole planet and over time, is $\dfrac{S}{4}$. [2]
+
+      **(b)** Calculate the mean intensity absorbed by the Earth. [2]
+
+      **(c)** Assuming the Earth emits as a black body and has no atmosphere, determine its equilibrium surface temperature. [2]
+    answer: |
+      **(a)** The Earth intercepts radiation over a disc of area $\pi R^2$, but this is spread over the whole surface area $4\pi R^2$ as it rotates.
+
+      **(b)** $238\ \text{W m}^{-2}$
+
+      **(c)** $255\ \text{K}$ (about $-18\ ^\circ\text{C}$)
+    explanation: |
+      **(a)** Seen from the Sun, the Earth blocks radiation like a flat disc of area $\pi R^2$, so the power intercepted is $S\pi R^2$. Because the Earth rotates, this power is shared over the entire spherical surface of area $4\pi R^2$. The mean intensity is
+      $$\frac{S\pi R^2}{4\pi R^2} = \frac{S}{4}.$$
+
+      **(b)** A fraction $1 - \alpha = 0.70$ is absorbed:
+      $$I = 0.70 \times \frac{1361}{4} = 238\ \text{W m}^{-2}.$$
+
+      **(c)** In equilibrium, emitted intensity = absorbed intensity: $\sigma T^4 = 238$, so
+      $$T = \left(\frac{238}{5.67 \times 10^{-8}}\right)^{1/4} = 255\ \text{K}.$$
+      The actual mean surface temperature is about 288 K; the difference of roughly 33 K is due to the greenhouse effect.
+      **Common mistake:** dividing by 2 (only half the Earth is lit) instead of 4. The day side is a hemisphere of area $2\pi R^2$, but it is not facing the Sun head-on everywhere; the disc argument gives the correct factor of 4.
+  - id: phy-b2-greenhouse-q4
+    difficulty: medium
+    paper: 1
+    calculator: true
+    marks: 1
+    question: |
+      A surface of area $2.0\ \text{m}^2$ has an emissivity of $0.60$ and is at a temperature of $300\ \text{K}$. What is the power it radiates?
+
+      **A.** $330\ \text{W}$
+
+      **B.** $550\ \text{W}$
+
+      **C.** $920\ \text{W}$
+
+      **D.** $1500\ \text{W}$
+    answer: |
+      **B**
+    explanation: |
+      $$P = e\sigma A T^4 = 0.60 \times 5.67 \times 10^{-8} \times 2.0 \times 300^4 = 551\ \text{W} \approx 550\ \text{W}.$$
+      Option C is the black-body value ($e = 1$).
+  - id: phy-b2-greenhouse-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      **(a)** The mean surface temperature of the Earth is $288\ \text{K}$. Calculate the wavelength at which the Earth's emission peaks, and state the region of the electromagnetic spectrum. [2]
+
+      **(b)** Incoming solar radiation peaks at about $500\ \text{nm}$. Explain, with reference to the wavelengths involved and the behaviour of molecules, how greenhouse gases cause the Earth's surface to be warmer than it would be without them. [4]
+    answer: |
+      **(a)** $1.0 \times 10^{-5}\ \text{m}$ ($10\ \mu\text{m}$), infrared
+
+      **(b)** Atmosphere is largely transparent to visible sunlight; surface absorbs it and re-emits infrared; IR frequencies match natural vibration frequencies of greenhouse molecules so they absorb by resonance; they re-emit in all directions, some back to the surface, which gains extra energy and warms until balance is restored.
+    explanation: |
+      **(a)** Wien's law:
+      $$\lambda_{\max} = \frac{2.9 \times 10^{-3}}{288} = 1.0 \times 10^{-5}\ \text{m},$$
+      which is in the infrared.
+
+      **(b)** Marking points:
+      - Short-wavelength (visible) radiation from the Sun passes through the atmosphere mostly unabsorbed and is absorbed by the surface.
+      - The warm surface emits long-wavelength infrared radiation.
+      - The frequency of this infrared matches natural frequencies of vibration (bending/stretching of bonds) of molecules such as $\text{CO}_2$, $\text{H}_2\text{O}$, $\text{CH}_4$ and $\text{N}_2\text{O}$, so they absorb it by **resonance**.
+      - The molecules re-emit infrared in all directions, so a significant fraction returns to the surface. The surface receives more energy than from the Sun alone, so its equilibrium temperature is higher.
+      **Common mistake:** saying the gases "trap" or "reflect" heat. They absorb and re-radiate infrared, partly back towards the ground.
+  - id: phy-b2-greenhouse-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A simple energy balance model treats the atmosphere as a single layer at uniform temperature $T_a$ with emissivity $e$. The layer is transparent to sunlight but absorbs a fraction $e$ of the infrared emitted by the surface. It emits $e\sigma T_a^4$ per unit area both upwards and downwards. The surface, at $288\ \text{K}$, behaves as a black body and absorbs a mean solar intensity of $238\ \text{W m}^{-2}$.
+
+      **(a)** Calculate the intensity emitted by the surface. [1]
+
+      **(b)** By considering the energy balance of the surface, determine the intensity radiated downwards by the atmosphere. [2]
+
+      **(c)** By considering the energy leaving the top of the atmosphere, show that $e \approx 0.78$. [3]
+
+      **(d)** Determine $T_a$. [2]
+
+      **(e)** Suggest the effect on the surface temperature of increasing $e$ through added greenhouse gases. [1]
+    answer: |
+      **(a)** $390\ \text{W m}^{-2}$
+
+      **(b)** $152\ \text{W m}^{-2}$
+
+      **(c)** $e = 0.78$
+
+      **(d)** $242\ \text{K}$
+
+      **(e)** The surface temperature increases (enhanced greenhouse effect).
+    explanation: |
+      **(a)** $I = \sigma T^4 = 5.67 \times 10^{-8} \times 288^4 = 390\ \text{W m}^{-2}$.
+
+      **(b)** Surface balance: energy in = energy out, so
+      $$238 + I_\text{down} = 390 \Rightarrow I_\text{down} = 152\ \text{W m}^{-2}.$$
+
+      **(c)** At the top of the atmosphere, outgoing = incoming absorbed solar $= 238\ \text{W m}^{-2}$. Outgoing consists of the surface infrared that is not absorbed, $(1-e) \times 390$, plus the upward emission of the atmosphere, which equals the downward emission, $152$:
+      $$(1 - e) \times 390 + 152 = 238 \Rightarrow 1 - e = \frac{86}{390} = 0.22 \Rightarrow e = 0.78.$$
+
+      **(d)** $e\sigma T_a^4 = 152$:
+      $$T_a = \left(\frac{152}{0.78 \times 5.67 \times 10^{-8}}\right)^{1/4} = 242\ \text{K}.$$
+
+      Check of the atmosphere's own balance: it absorbs $0.78 \times 390 = 304\ \text{W m}^{-2}$ and emits $2 \times 152 = 304\ \text{W m}^{-2}$. ✓
+
+      **(e)** A larger $e$ means more surface infrared is absorbed and more is re-radiated downwards. To restore balance the surface must warm, so its temperature rises.
+      **Common mistake:** forgetting that the layer radiates from both of its faces, so it loses $2e\sigma T_a^4$ in total.
+  - id: phy-b2-greenhouse-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Mars orbits the Sun at a mean distance $1.52$ times the Earth–Sun distance. The solar constant at Earth is $1361\ \text{W m}^{-2}$. The albedo of Mars is $0.25$.
+
+      **(a)** Show that the solar constant at Mars is about $590\ \text{W m}^{-2}$. [2]
+
+      **(b)** Determine the equilibrium surface temperature of Mars, assuming it emits as a black body and has no greenhouse effect. [3]
+
+      **(c)** The measured mean surface temperature of Mars is close to your answer to (b), even though its atmosphere is about $95\%$ carbon dioxide. Suggest why. [2]
+    answer: |
+      **(a)** $589\ \text{W m}^{-2}$
+
+      **(b)** $210\ \text{K}$
+
+      **(c)** The Martian atmosphere is extremely thin (very low pressure), so there are few CO2 molecules per unit area and little infrared is absorbed.
+    explanation: |
+      **(a)** Intensity follows an inverse-square law with distance:
+      $$S_\text{Mars} = \frac{1361}{1.52^2} = 589\ \text{W m}^{-2}.$$
+
+      **(b)** Mean absorbed intensity:
+      $$I = (1 - 0.25) \times \frac{589}{4} = 110\ \text{W m}^{-2}.$$
+      Setting $\sigma T^4 = 110$:
+      $$T = \left(\frac{110}{5.67 \times 10^{-8}}\right)^{1/4} = 210\ \text{K}.$$
+
+      **(c)** Although the atmosphere is mostly $\text{CO}_2$, its total mass is tiny (surface pressure is less than 1% of Earth's). The total number of absorbing molecules above each square metre is small, so the atmosphere's effective emissivity is low and very little infrared is re-radiated back down. What matters is the amount of greenhouse gas, not its percentage.
+      **Common mistake:** in (a) dividing by 1.52 instead of $1.52^2$.

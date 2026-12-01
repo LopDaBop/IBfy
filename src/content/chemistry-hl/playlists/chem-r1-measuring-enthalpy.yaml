@@ -1,0 +1,243 @@
+id: chem-r1-measuring-enthalpy
+title: Measuring Enthalpy Changes
+topic: chem-r1
+order: 1
+syllabus: "R1.1"
+level: SL
+description: >-
+  Where does the heat go? Systems, surroundings, energy profiles and the coffee-cup
+  calorimetry that turns a thermometer reading into a value of delta H.
+tracks:
+  - id: chem-r1-measuring-enthalpy-01
+    title: "Heat Has to Go Somewhere: Systems and Surroundings"
+    description: "Energy conservation, exothermic vs endothermic, and why the thermometer reads the surroundings."
+    style: podcast
+  - id: chem-r1-measuring-enthalpy-02
+    title: "Reading Energy Profiles Like a Map"
+    description: "Reactants, products, activation energy and what 'more stable' really means."
+    style: podcast
+  - id: chem-r1-measuring-enthalpy-03
+    title: "Standard Conditions and the Meaning of Delta H"
+    description: "Why chemists agree on 100 kPa and a fixed temperature before comparing enthalpy changes."
+    style: podcast
+  - id: chem-r1-measuring-enthalpy-04
+    title: "Coffee-Cup Calorimetry: q Equals m c Delta T"
+    description: "Turning a temperature change into joules, then into kilojoules per mole."
+    style: podcast
+  - id: chem-r1-measuring-enthalpy-05
+    title: "Worked Examples: Neutralisation, Dissolving and Displacement"
+    description: "Three classic calorimetry experiments talked through line by line."
+    style: podcast
+  - id: chem-r1-measuring-enthalpy-06
+    title: "Why Your Answer Is Always Too Small: Errors in Calorimetry"
+    description: "Heat loss, extrapolated temperature-time graphs and how to evaluate an experiment."
+    style: podcast
+questions:
+  - id: chem-r1-measuring-enthalpy-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which statement is correct for an exothermic reaction carried out in aqueous solution?
+
+      **A.** $\Delta H$ is positive and the temperature of the solution decreases.
+
+      **B.** The products are less stable than the reactants.
+
+      **C.** $\Delta H$ is negative and the temperature of the solution increases.
+
+      **D.** Energy is transferred from the surroundings to the system.
+    answer: |
+      **C**
+    explanation: |
+      In an exothermic reaction the system (the reacting chemicals) loses enthalpy, so $\Delta H < 0$. That energy is transferred **to** the surroundings (the water, the beaker, the thermometer), so the measured temperature rises.
+
+      - A describes an endothermic reaction.
+      - B is wrong: exothermic products sit **lower** on the energy profile, so they are more stable.
+      - D is the definition of endothermic.
+
+      **Common mistake:** thinking the thermometer measures the system. It measures the surroundings.
+  - id: chem-r1-measuring-enthalpy-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      How much energy is needed to raise the temperature of $50.0\ \text{g}$ of water by $12.0\ \text{K}$?
+      ($c = 4.18\ \text{J g}^{-1}\ \text{K}^{-1}$)
+
+      **A.** $0.251\ \text{kJ}$
+
+      **B.** $2.51\ \text{kJ}$
+
+      **C.** $25.1\ \text{kJ}$
+
+      **D.** $2508\ \text{kJ}$
+    answer: |
+      **B**
+    explanation: |
+      $$q = mc\Delta T = 50.0 \times 4.18 \times 12.0 = 2508\ \text{J} = 2.51\ \text{kJ}$$
+
+      D is the right number with the wrong unit (joules written as kilojoules). A temperature change of 12.0 K is the same as 12.0 °C, so no conversion is needed.
+  - id: chem-r1-measuring-enthalpy-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      $50.0\ \text{cm}^3$ of $1.00\ \text{mol dm}^{-3}$ hydrochloric acid was mixed with $50.0\ \text{cm}^3$ of $1.00\ \text{mol dm}^{-3}$ sodium hydroxide in a polystyrene cup. The temperature rose by $6.7\ ^{\circ}\text{C}$.
+
+      **(a)** Calculate the energy released, in J. State **two** assumptions you made.
+
+      **(b)** Calculate the enthalpy change of neutralisation, in $\text{kJ mol}^{-1}$.
+    answer: |
+      **(a)** $2.8 \times 10^3\ \text{J}$ (2801 J); assumes density of solution $= 1.00\ \text{g cm}^{-3}$ and $c$ of solution $=$ that of water (also: no heat lost to surroundings / cup).
+
+      **(b)** $\Delta H = -56\ \text{kJ mol}^{-1}$
+    explanation: |
+      **(a)** Total volume $= 100.0\ \text{cm}^3$, so mass $\approx 100.0\ \text{g}$ (density of water).
+
+      $$q = 100.0 \times 4.18 \times 6.7 = 2800.6\ \text{J}$$
+
+      **(b)** $\ce{HCl + NaOH -> NaCl + H2O}$, so the amount of water formed is
+
+      $$n = 0.0500\ \text{dm}^3 \times 1.00\ \text{mol dm}^{-3} = 0.0500\ \text{mol}$$
+
+      $$\Delta H = -\frac{2800.6\ \text{J}}{0.0500\ \text{mol}} = -56\,012\ \text{J mol}^{-1} \approx -56\ \text{kJ mol}^{-1}$$
+
+      The temperature change has 2 significant figures, so the answer is given to 2 s.f. The sign is negative because the temperature rose (exothermic).
+
+      **Common mistake:** using only 50.0 g of water. Both solutions are heated, so the mass is 100.0 g.
+  - id: chem-r1-measuring-enthalpy-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A student dissolved $4.00\ \text{g}$ of ammonium nitrate, $\ce{NH4NO3}$, in $50.0\ \text{g}$ of water. The temperature fell from $21.4\ ^{\circ}\text{C}$ to $15.2\ ^{\circ}\text{C}$.
+
+      **(a)** State whether the dissolving process is exothermic or endothermic.
+
+      **(b)** Calculate the enthalpy change of solution of ammonium nitrate, in $\text{kJ mol}^{-1}$.
+    answer: |
+      **(a)** Endothermic.
+
+      **(b)** $\Delta H = +26\ \text{kJ mol}^{-1}$
+    explanation: |
+      **(a)** The temperature of the surroundings (the water) fell, so energy moved from the surroundings into the system: endothermic, $\Delta H > 0$.
+
+      **(b)** $\Delta T = 21.4 - 15.2 = 6.2\ \text{K}$
+
+      $$q = 50.0 \times 4.18 \times 6.2 = 1295.8\ \text{J}$$
+
+      $M(\ce{NH4NO3}) = 2(14.01) + 4(1.01) + 3(16.00) = 80.06\ \text{g mol}^{-1}$
+
+      $$n = \frac{4.00}{80.06} = 0.04996\ \text{mol}$$
+
+      $$\Delta H = +\frac{1295.8}{0.04996} = +25\,935\ \text{J mol}^{-1} \approx +26\ \text{kJ mol}^{-1}$$
+
+      **Common mistake:** writing a negative sign because "the temperature went down so the number is negative". A fall in temperature means a **positive** $\Delta H$.
+  - id: chem-r1-measuring-enthalpy-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      The conversion of diamond into graphite has $\Delta H^{\ominus} = -1.9\ \text{kJ mol}^{-1}$.
+
+      **(a)** Sketch and annotate an energy profile for this conversion, labelling $\Delta H$ and the activation energy.
+
+      **(b)** Deduce which allotrope is more stable and explain why diamond jewellery does not turn into graphite at room temperature.
+    answer: |
+      **(a)** Graphite (product) drawn slightly below diamond (reactant); large hump between them labelled $E_a$; downward arrow from diamond level to graphite level labelled $\Delta H = -1.9\ \text{kJ mol}^{-1}$.
+
+      **(b)** Graphite is more (energetically) stable; the activation energy is very large, so the rate at room temperature is negligible.
+    explanation: |
+      **(a)** Because $\Delta H$ is negative, the product (graphite) must be drawn **lower** than the reactant (diamond). The activation energy is measured from the reactant level up to the top of the curve. Marks are usually given for: correct relative levels, labelled axes (enthalpy / reaction progress), $E_a$ arrow from reactants to peak, $\Delta H$ arrow from reactants to products.
+
+      **(b)** Lower enthalpy means greater energetic stability, so graphite is more stable. However, converting diamond to graphite requires breaking a huge network of strong C–C covalent bonds first, so $E_a$ is very high. Almost no particles have enough energy at 298 K, so the reaction is thermodynamically favourable but kinetically extremely slow.
+
+      **Common mistake:** confusing *energetically stable* with *unreactive*. Stability compares enthalpies; how fast something reacts depends on $E_a$.
+  - id: chem-r1-measuring-enthalpy-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A spirit burner containing ethanol, $\ce{C2H5OH}$, was used to heat $200.0\ \text{g}$ of water in a copper can. The temperature of the water rose from $20.5\ ^{\circ}\text{C}$ to $41.0\ ^{\circ}\text{C}$ and the mass of ethanol burned was $0.920\ \text{g}$.
+
+      **(a)** Calculate the energy absorbed by the water, in kJ.
+
+      **(b)** Calculate the enthalpy of combustion of ethanol, in $\text{kJ mol}^{-1}$.
+
+      **(c)** The literature value is $-1367\ \text{kJ mol}^{-1}$. Calculate the percentage error.
+
+      **(d)** Suggest **two** reasons for the difference and one improvement to the method.
+    answer: |
+      **(a)** $17.1\ \text{kJ}$
+
+      **(b)** $-858\ \text{kJ mol}^{-1}$
+
+      **(c)** $37\ \%$
+
+      **(d)** Heat lost to surroundings (air, can, burner); incomplete combustion (soot on the can); evaporation of ethanol from the wick. Improvement: use a draught shield / lid / insulate the can, or put the flame closer to the can.
+    explanation: |
+      **(a)** $\Delta T = 41.0 - 20.5 = 20.5\ \text{K}$
+
+      $$q = 200.0 \times 4.18 \times 20.5 = 17\,138\ \text{J} = 17.1\ \text{kJ}$$
+
+      **(b)** $M(\ce{C2H5OH}) = 2(12.01) + 6(1.01) + 16.00 = 46.08\ \text{g mol}^{-1}$
+
+      $$n = \frac{0.920}{46.08} = 0.01997\ \text{mol}$$
+
+      $$\Delta H_c = -\frac{17.138\ \text{kJ}}{0.01997\ \text{mol}} = -858\ \text{kJ mol}^{-1}$$
+
+      **(c)** $$\%\ \text{error} = \frac{|{-1367} - ({-858})|}{1367} \times 100 = 37\ \%$$
+
+      **(d)** All the main errors make the experimental value *less exothermic*: energy heats the air and the can instead of the water, and incomplete combustion releases less energy than complete combustion. Evaporated ethanol counts as "burned" in the mass loss but releases no heat into the water.
+
+      **Common mistake:** forgetting the negative sign in (b) — combustion is always exothermic.
+  - id: chem-r1-measuring-enthalpy-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Excess zinc powder was added to $25.0\ \text{cm}^3$ of $0.500\ \text{mol dm}^{-3}$ copper(II) sulfate solution at $t = 4.0$ min. The temperature was recorded every 30 s.
+
+      | Feature of the temperature–time graph | Value |
+      |---|---|
+      | Steady temperature before addition | $21.0\ ^{\circ}\text{C}$ |
+      | Highest temperature recorded | $43.5\ ^{\circ}\text{C}$ |
+      | Cooling line extrapolated back to $t = 4.0$ min | $45.6\ ^{\circ}\text{C}$ |
+
+      **(a)** Write the ionic equation for the reaction.
+
+      **(b)** Explain why the cooling line is extrapolated back to the time of mixing.
+
+      **(c)** Calculate the enthalpy change for the reaction, in $\text{kJ mol}^{-1}$.
+
+      **(d)** Explain why zinc is used in excess and why its mass is not needed in the calculation.
+    answer: |
+      **(a)** $\ce{Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)}$
+
+      **(b)** To correct for heat lost while the reaction was still occurring: it estimates the temperature that would have been reached if the reaction were instantaneous with no heat loss.
+
+      **(c)** $\Delta H = -206\ \text{kJ mol}^{-1}$
+
+      **(d)** So that all the $\ce{Cu^2+}$ reacts (copper sulfate is the limiting reactant); the amount reacting is fixed by $n(\ce{Cu^2+})$.
+    explanation: |
+      **(b)** The mixture starts losing heat to the surroundings as soon as it is warmer than the room. By the time the highest reading is taken, some energy has already escaped, so $43.5\ ^{\circ}\text{C}$ underestimates the true maximum. Extrapolating the (linear) cooling curve back to $t = 4.0$ min compensates for this.
+
+      **(c)** $\Delta T = 45.6 - 21.0 = 24.6\ \text{K}$
+
+      $$q = 25.0 \times 4.18 \times 24.6 = 2570.7\ \text{J}$$
+
+      $$n(\ce{Cu^2+}) = 0.0250 \times 0.500 = 0.0125\ \text{mol}$$
+
+      $$\Delta H = -\frac{2570.7}{0.0125} = -205\,656\ \text{J mol}^{-1} \approx -206\ \text{kJ mol}^{-1}$$
+
+      **(d)** The enthalpy change is per mole of reaction, and the limiting reactant decides how many moles react. With zinc in excess, every $\ce{Cu^2+}$ ion reacts, so $n = 0.0125$ mol. The zinc powder is a solid with small mass, and it is assumed not to change the heat capacity of the solution.
+
+      **Common mistake:** using $\Delta T = 43.5 - 21.0$. Always use the extrapolated value when the question gives one.

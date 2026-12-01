@@ -1,0 +1,304 @@
+id: aa-probability-basics
+title: Probability Basics and Diagrams
+topic: aa-t4
+order: 5
+syllabus: "SL 4.5 · SL 4.6"
+level: SL
+description: >-
+  Sample spaces, relative frequency, complements and expected counts, then the
+  three diagrams that do the heavy lifting: tables, Venns and trees. The
+  foundation every later probability question stands on.
+tracks:
+  - id: aa-probability-basics-01
+    title: Counting Your Way to Certainty
+    description: "Trials, outcomes, sample spaces and why probability is just careful counting."
+    style: podcast
+  - id: aa-probability-basics-02
+    title: "Relative Frequency: Let the Experiment Talk"
+    description: "Estimating probabilities from data and predicting expected numbers of occurrences."
+    style: podcast
+  - id: aa-probability-basics-03
+    title: Grids, Tables and Two Dice
+    description: "Sample space diagrams and tables of outcomes for two-stage experiments."
+    style: podcast
+  - id: aa-probability-basics-04
+    title: Venn Diagrams and the Addition Rule
+    description: "Why P(A or B) subtracts the overlap, and what mutually exclusive really means."
+    style: podcast
+  - id: aa-probability-basics-05
+    title: Tree Diagrams Without the Tangles
+    description: "Multiply along branches, add between branches, and handle 'without replacement'."
+    style: podcast
+  - id: aa-probability-basics-06
+    title: "Exam Strategy: Pick the Right Picture"
+    description: "How to choose between a table, a Venn and a tree in the first thirty seconds."
+    style: podcast
+questions:
+  - id: aa-probability-basics-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Two fair four-sided dice, each numbered 1, 2, 3, 4, are rolled and the scores are added.
+
+      **(a)** Find the probability that the total is 5.
+
+      **(b)** Find the probability that the total is at least 6.
+    answer: |
+      **(a)** $\frac{1}{4}$
+
+      **(b)** $\frac{3}{8}$
+    explanation: |
+      There are $4 \times 4 = 16$ equally likely outcomes. A sample space grid helps:
+
+      | + | 1 | 2 | 3 | 4 |
+      |---|---|---|---|---|
+      | **1** | 2 | 3 | 4 | 5 |
+      | **2** | 3 | 4 | 5 | 6 |
+      | **3** | 4 | 5 | 6 | 7 |
+      | **4** | 5 | 6 | 7 | 8 |
+
+      **(a)** A total of 5 appears 4 times (the anti-diagonal), so $P = \frac{4}{16} = \frac{1}{4}$.
+
+      **(b)** Totals 6, 7, 8 appear $3 + 2 + 1 = 6$ times, so $P = \frac{6}{16} = \frac{3}{8}$.
+
+      **Common mistake:** listing the totals 2 to 8 and saying each has probability $\frac{1}{7}$. The totals are not equally likely; the 16 ordered outcomes are.
+  - id: aa-probability-basics-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      A spinner is spun 200 times and lands on red 46 times.
+
+      **(a)** Write down an estimate for the probability that the spinner lands on red.
+
+      **(b)** Write down an estimate for the probability that it does **not** land on red.
+
+      **(c)** The spinner is spun a further 600 times. Find the expected number of times it lands on red.
+    answer: |
+      **(a)** $0.23$
+
+      **(b)** $0.77$
+
+      **(c)** $138$
+    explanation: |
+      **(a)** Relative frequency $= \frac{46}{200} = 0.23$.
+
+      **(b)** Complement: $1 - 0.23 = 0.77$.
+
+      **(c)** Expected number $= np = 600 \times 0.23 = 138$.
+
+      **Common mistake:** rounding the expected number to "about 140" or insisting it must be a whole number of a specific kind. An expected value is $np$ exactly; here it happens to be an integer, but it need not be.
+  - id: aa-probability-basics-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      For two events $A$ and $B$, $P(A) = 0.4$, $P(B) = 0.35$ and $P(A \cup B) = 0.6$.
+
+      **(a)** Find $P(A \cap B)$.
+
+      **(b)** Find $P(A' \cap B')$.
+
+      **(c)** State, with a reason, whether $A$ and $B$ are mutually exclusive.
+    answer: |
+      **(a)** $0.15$
+
+      **(b)** $0.4$
+
+      **(c)** Not mutually exclusive, since $P(A \cap B) \neq 0$.
+    explanation: |
+      **(a)** Rearrange the addition rule $P(A \cup B) = P(A) + P(B) - P(A \cap B)$:
+      $$P(A \cap B) = 0.4 + 0.35 - 0.6 = 0.15.$$
+
+      **(b)** "Neither $A$ nor $B$" is the complement of "$A$ or $B$":
+      $$P(A' \cap B') = 1 - P(A \cup B) = 1 - 0.6 = 0.4.$$
+
+      **(c)** Mutually exclusive means the events cannot happen together, i.e. $P(A \cap B) = 0$. Here $P(A \cap B) = 0.15 \neq 0$, so they are **not** mutually exclusive.
+
+      **Common mistake:** writing $P(A' \cap B') = P(A')P(B') = 0.6 \times 0.65$. That only works for independent events, and we have not been told they are independent.
+  - id: aa-probability-basics-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      In a class of 30 students, 17 study Spanish, 12 study French and 6 study neither language.
+
+      **(a)** Find the number of students who study both languages.
+
+      **(b)** A student is chosen at random. Find the probability that the student studies exactly one of the two languages.
+
+      **(c)** Two different students are chosen at random. Find the probability that both study French but not Spanish.
+    answer: |
+      **(a)** $5$
+
+      **(b)** $\frac{19}{30}$
+
+      **(c)** $\frac{7}{145}$
+    explanation: |
+      **(a)** Let $x$ study both. Counting each region once:
+      $$(17 - x) + x + (12 - x) + 6 = 30 \implies 35 - x = 30 \implies x = 5.$$
+
+      The Venn diagram regions are: Spanish only $12$, both $5$, French only $7$, neither $6$ (total $30$ ✓).
+
+      **(b)** Exactly one language: $12 + 7 = 19$ students, so $P = \frac{19}{30}$.
+
+      **(c)** "French but not Spanish" has 7 students. Choosing without replacement:
+      $$\frac{7}{30} \times \frac{6}{29} = \frac{42}{870} = \frac{7}{145}.$$
+
+      **Common mistake:** in (c) using $\frac{7}{30} \times \frac{7}{30}$. Two *different* students means the second choice is from 29 people, 6 of whom are left in the region.
+  - id: aa-probability-basics-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      A bag contains 5 red marbles and 3 blue marbles. Two marbles are taken from the bag at random, one after the other, without replacement.
+
+      **(a)** Draw a tree diagram to represent this information.
+
+      **(b)** Find the probability that both marbles are the same colour.
+
+      **(c)** Find the probability that at least one marble is blue.
+    answer: |
+      **(a)** First draw: R $\frac58$, B $\frac38$. After R: R $\frac47$, B $\frac37$. After B: R $\frac57$, B $\frac27$.
+
+      **(b)** $\frac{13}{28}$
+
+      **(c)** $\frac{9}{14}$
+    explanation: |
+      **(a)** First branch: $P(R) = \frac{5}{8}$, $P(B) = \frac{3}{8}$. On the second draw one marble has gone, so the denominators become 7:
+
+      - after red: $P(R) = \frac{4}{7}$, $P(B) = \frac{3}{7}$
+      - after blue: $P(R) = \frac{5}{7}$, $P(B) = \frac{2}{7}$
+
+      **(b)** Multiply along branches, add the two paths:
+      $$P(RR) + P(BB) = \frac{5}{8}\cdot\frac{4}{7} + \frac{3}{8}\cdot\frac{2}{7} = \frac{20}{56} + \frac{6}{56} = \frac{26}{56} = \frac{13}{28}.$$
+
+      **(c)** Use the complement of "no blue" (both red):
+      $$1 - P(RR) = 1 - \frac{20}{56} = \frac{36}{56} = \frac{9}{14}.$$
+
+      **Common mistake:** listing "at least one blue" as $RB + BR$ only and forgetting $BB$. The complement route avoids this.
+  - id: aa-probability-basics-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      Two fair six-sided dice are rolled. The **score** is the absolute difference between the two numbers shown.
+
+      **(a)** Complete a sample space diagram showing all possible scores.
+
+      **(b)** Find **(i)** the probability that the score is 0; **(ii)** the probability that the score is at least 3.
+
+      **(c)** The dice are rolled 90 times. Find the expected number of times the score is 0.
+
+      A player wins a prize if the score is at least 3 **or** both dice show an even number.
+
+      **(d)** Find the probability that the player wins a prize.
+    answer: |
+      **(a)** 6 by 6 grid of $|a-b|$ (see explanation).
+
+      **(b)** **(i)** $\frac{1}{6}$ **(ii)** $\frac{1}{3}$
+
+      **(c)** $15$
+
+      **(d)** $\frac{19}{36}$
+    explanation: |
+      **(a)**
+
+      | | 1 | 2 | 3 | 4 | 5 | 6 |
+      |---|---|---|---|---|---|---|
+      | **1** | 0 | 1 | 2 | 3 | 4 | 5 |
+      | **2** | 1 | 0 | 1 | 2 | 3 | 4 |
+      | **3** | 2 | 1 | 0 | 1 | 2 | 3 |
+      | **4** | 3 | 2 | 1 | 0 | 1 | 2 |
+      | **5** | 4 | 3 | 2 | 1 | 0 | 1 |
+      | **6** | 5 | 4 | 3 | 2 | 1 | 0 |
+
+      **(b)(i)** Six zeros on the diagonal: $\frac{6}{36} = \frac{1}{6}$.
+
+      **(b)(ii)** Scores 3, 4, 5 occur $6 + 4 + 2 = 12$ times: $\frac{12}{36} = \frac{1}{3}$.
+
+      **(c)** $90 \times \frac{1}{6} = 15$.
+
+      **(d)** Let $E$ = score at least 3 and $F$ = both even. $F$ has $3 \times 3 = 9$ outcomes. The outcomes in both $E$ and $F$ are $(2,6)$ and $(6,2)$ only (all other even pairs differ by 0 or 2). So
+      $$P(E \cup F) = \frac{12}{36} + \frac{9}{36} - \frac{2}{36} = \frac{19}{36}.$$
+
+      **Common mistake:** adding $\frac{12}{36} + \frac{9}{36}$ and double-counting $(2,6)$ and $(6,2)$. Always check the overlap before using "or".
+  - id: aa-probability-basics-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      Ana and Ben take turns shooting at a target, with Ana going first. The first person to hit the target wins and the game stops. On each of her shots Ana hits with probability $0.3$; on each of his shots Ben hits with probability $0.4$. All shots are independent.
+
+      **(a)** Show that the probability that Ana wins on her second shot is $0.126$.
+
+      **(b)** Find the probability that Ana wins the game.
+
+      **(c)** Find the least number $n$ such that the probability that nobody has hit the target after each player has taken $n$ shots is less than $0.01$.
+    answer: |
+      **(a)** $0.7 \times 0.6 \times 0.3 = 0.126$
+
+      **(b)** $\frac{15}{29} \approx 0.517$
+
+      **(c)** $n = 6$
+    explanation: |
+      **(a)** Ana misses ($0.7$), Ben misses ($0.6$), Ana hits ($0.3$):
+      $$0.7 \times 0.6 \times 0.3 = 0.126.$$
+
+      **(b)** One full "round" with both missing has probability $0.7 \times 0.6 = 0.42$. Ana wins on her $k$th shot with probability $0.3 \times 0.42^{k-1}$, so
+      $$P(\text{Ana wins}) = 0.3 + 0.3(0.42) + 0.3(0.42)^2 + \dots = \frac{0.3}{1 - 0.42} = \frac{0.3}{0.58} = \frac{15}{29} \approx 0.517.$$
+
+      **(c)** No hit after $n$ rounds: $0.42^n < 0.01$. Taking logs,
+      $$n > \frac{\ln 0.01}{\ln 0.42} \approx 5.31,$$
+      so $n = 6$. Check: $0.42^5 \approx 0.0131$, $0.42^6 \approx 0.00549$.
+
+      **Common mistake:** forgetting that the inequality flips when dividing by $\ln 0.42 < 0$, or answering $n = 5$ by rounding $5.31$ down.
+  - id: aa-probability-basics-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      In a survey of 100 students, 40 play football ($F$), 35 play tennis ($T$) and 30 swim ($S$). 12 play football and tennis, 10 play football and swim, 8 play tennis and swim, and 4 do all three.
+
+      **(a)** Draw a Venn diagram to represent this information, showing the number of students in each region.
+
+      **(b)** A student is chosen at random. Find the probability that the student does exactly two of the three sports.
+
+      **(c)** Find the probability that a randomly chosen student plays tennis or swims but does not play football.
+
+      **(d)** Two students are chosen at random. Find the probability that neither of them does any of the three sports.
+    answer: |
+      **(a)** All three 4; $F\cap T$ only 8; $F \cap S$ only 6; $T \cap S$ only 4; $F$ only 22; $T$ only 19; $S$ only 16; none 21.
+
+      **(b)** $0.18$
+
+      **(c)** $0.39$
+
+      **(d)** $\frac{7}{165}$
+    explanation: |
+      **(a)** Work from the centre outwards.
+
+      - All three: $4$
+      - $F \cap T$ only: $12 - 4 = 8$; $F \cap S$ only: $10 - 4 = 6$; $T \cap S$ only: $8 - 4 = 4$
+      - $F$ only: $40 - 8 - 6 - 4 = 22$
+      - $T$ only: $35 - 8 - 4 - 4 = 19$
+      - $S$ only: $30 - 6 - 4 - 4 = 16$
+      - Inside the circles: $4 + 8 + 6 + 4 + 22 + 19 + 16 = 79$, so none: $100 - 79 = 21$.
+
+      **(b)** Exactly two: $8 + 6 + 4 = 18$, so $P = \frac{18}{100} = 0.18$.
+
+      **(c)** Regions in $T \cup S$ but outside $F$: $T$ only $19$, $S$ only $16$, $T\cap S$ only $4$. Total $39$, so $P = 0.39$.
+
+      **(d)** Without replacement:
+      $$\frac{21}{100} \times \frac{20}{99} = \frac{420}{9900} = \frac{7}{165}.$$
+
+      **Common mistake:** in (a) subtracting $12$, $10$ and $8$ from the single-sport totals without first removing the centre, which double-subtracts the 4 students who do everything.

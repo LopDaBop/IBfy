@@ -1,0 +1,243 @@
+id: aa-integration-by-parts
+title: Integration by Parts
+topic: aa-t5
+order: 14
+syllabus: "AHL 5.16"
+level: AHL
+description: >-
+  The product rule played in reverse. Learn to choose u like a pro, integrate ln x and arctan x
+  on their own, peel off powers with repeated parts and escape the loop with e to the x sin x.
+tracks:
+  - id: aa-integration-by-parts-01
+    title: "Integration by Parts: The Product Rule Played Backwards"
+    description: "Where the formula comes from, what it is for, and a first full worked example with x e to the x."
+    style: podcast
+  - id: aa-integration-by-parts-02
+    title: "LIATE: Choosing Your u Like a Pro"
+    description: "Logs, inverse trig, algebra, trig, exponentials: the priority list and why it works."
+    style: podcast
+  - id: aa-integration-by-parts-03
+    title: "The Sneaky Ones: ln x and arctan x on Their Own"
+    description: "Multiply by one and let dv be dx: integrating functions that have no obvious partner."
+    style: podcast
+  - id: aa-integration-by-parts-04
+    title: "Repeated Parts: Peeling Off Powers"
+    description: "x squared e to the x, the tabular shortcut and keeping the signs straight."
+    style: podcast
+  - id: aa-integration-by-parts-05
+    title: "The Loop: When the Integral Comes Back Around"
+    description: "e to the x sine x, solving for the integral like an unknown, and reduction formulas."
+    style: podcast
+  - id: aa-integration-by-parts-06
+    title: "Exam Strategy: Definite Integrals by Parts and Show-That Questions"
+    description: "Evaluating the boundary term, areas and volumes that need parts, and presenting the working."
+    style: podcast
+questions:
+  - id: aa-integration-by-parts-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Find $\displaystyle\int xe^{2x}\,dx$.
+    answer: |
+      $\dfrac{x}{2}e^{2x} - \dfrac14e^{2x} + C$
+    explanation: |
+      Use $\int u\,\frac{dv}{dx}\,dx = uv - \int v\,\frac{du}{dx}\,dx$ with
+
+      - $u = x$, so $\frac{du}{dx} = 1$
+      - $\frac{dv}{dx} = e^{2x}$, so $v = \frac12e^{2x}$
+
+      $$\int xe^{2x}\,dx = \frac x2e^{2x} - \int\frac12e^{2x}\,dx = \frac x2e^{2x} - \frac14e^{2x} + C.$$
+
+      Check: differentiating gives $\frac12e^{2x} + xe^{2x} - \frac12e^{2x} = xe^{2x}$. ✓
+
+      **Common mistake:** choosing $u = e^{2x}$. Then $v = \frac{x^2}{2}$ and the new integral $\int x^2 e^{2x}\,dx$ is *harder* than the original.
+  - id: aa-integration-by-parts-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Find $\displaystyle\int x\cos x\,dx$.
+
+      **(b)** Hence find the exact value of $\displaystyle\int_0^{\pi/2}x\cos x\,dx$.
+    answer: |
+      **(a)** $x\sin x + \cos x + C$
+
+      **(b)** $\dfrac\pi2 - 1$
+    explanation: |
+      **(a)** $u = x$, $\frac{dv}{dx} = \cos x$, so $\frac{du}{dx} = 1$ and $v = \sin x$:
+      $$\int x\cos x\,dx = x\sin x - \int\sin x\,dx = x\sin x + \cos x + C.$$
+
+      **(b)**
+      $$\Bigl[x\sin x + \cos x\Bigr]_0^{\pi/2} = \left(\frac\pi2 + 0\right) - (0 + 1) = \frac\pi2 - 1.$$
+
+      **Common mistake:** $-\int\sin x\,dx = -(-\cos x) = +\cos x$. Losing this double negative is the most common slip.
+  - id: aa-integration-by-parts-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Find $\displaystyle\int x^2\ln x\,dx$.
+
+      **(b)** Hence show that $\displaystyle\int_1^e x^2\ln x\,dx = \frac{2e^3 + 1}{9}$.
+    answer: |
+      **(a)** $\dfrac{x^3}{3}\ln x - \dfrac{x^3}{9} + C$
+
+      **(b)** Shown.
+    explanation: |
+      **(a)** Logs come first in LIATE, so $u = \ln x$ and $\frac{dv}{dx} = x^2$:
+      $\frac{du}{dx} = \frac1x$, $v = \frac{x^3}{3}$.
+      $$\int x^2\ln x\,dx = \frac{x^3}{3}\ln x - \int\frac{x^3}{3}\cdot\frac1x\,dx = \frac{x^3}{3}\ln x - \int\frac{x^2}{3}\,dx = \frac{x^3}{3}\ln x - \frac{x^3}{9} + C.$$
+
+      **(b)**
+      $$\left[\frac{x^3}{3}\ln x - \frac{x^3}{9}\right]_1^e = \left(\frac{e^3}{3} - \frac{e^3}{9}\right) - \left(0 - \frac19\right) = \frac{2e^3}{9} + \frac19 = \frac{2e^3 + 1}{9}.$$
+
+      **Common mistake:** choosing $\frac{dv}{dx} = \ln x$. You would need $\int\ln x\,dx$ first, making the problem much longer.
+  - id: aa-integration-by-parts-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** By writing $\arctan x$ as $1\cdot\arctan x$, find $\displaystyle\int\arctan x\,dx$.
+
+      **(b)** Hence find the exact value of $\displaystyle\int_0^1\arctan x\,dx$.
+    answer: |
+      **(a)** $x\arctan x - \dfrac12\ln\left(1 + x^2\right) + C$
+
+      **(b)** $\dfrac\pi4 - \dfrac12\ln2$
+    explanation: |
+      **(a)** $u = \arctan x$, $\frac{dv}{dx} = 1$, so $\frac{du}{dx} = \frac{1}{1 + x^2}$, $v = x$:
+      $$\int\arctan x\,dx = x\arctan x - \int\frac{x}{1 + x^2}\,dx.$$
+      The remaining integral has the numerator as half the derivative of the denominator:
+      $$\int\frac{x}{1 + x^2}\,dx = \frac12\ln\left(1 + x^2\right).$$
+      So $\int\arctan x\,dx = x\arctan x - \frac12\ln(1 + x^2) + C$.
+
+      **(b)**
+      $$\left[x\arctan x - \tfrac12\ln(1+x^2)\right]_0^1 = \frac\pi4 - \frac12\ln2 - 0.$$
+  - id: aa-integration-by-parts-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Use integration by parts twice to find $\displaystyle\int x^2e^x\,dx$.
+
+      **(b)** Hence find the exact value of $\displaystyle\int_0^1x^2e^x\,dx$.
+    answer: |
+      **(a)** $e^x\left(x^2 - 2x + 2\right) + C$
+
+      **(b)** $e - 2$
+    explanation: |
+      **(a)** First application, $u = x^2$, $\frac{dv}{dx} = e^x$:
+      $$\int x^2e^x\,dx = x^2e^x - \int2xe^x\,dx.$$
+      Second application on $\int 2xe^x\,dx$, with $u = 2x$, $\frac{dv}{dx} = e^x$:
+      $$\int2xe^x\,dx = 2xe^x - \int2e^x\,dx = 2xe^x - 2e^x.$$
+      Combine, taking care with the minus sign in front of the bracket:
+      $$\int x^2e^x\,dx = x^2e^x - (2xe^x - 2e^x) + C = e^x(x^2 - 2x + 2) + C.$$
+
+      **(b)** $e(1 - 2 + 2) - e^0(0 - 0 + 2) = e - 2$.
+
+      **Common mistake:** writing $x^2e^x - 2xe^x - 2e^x$. The second integral is *subtracted*, so its $-2e^x$ becomes $+2e^x$.
+  - id: aa-integration-by-parts-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $I = \displaystyle\int e^x\sin x\,dx$.
+
+      **(a)** Show that $I = \dfrac{e^x}{2}(\sin x - \cos x) + C$.
+
+      **(b)** Hence find the exact value of $\displaystyle\int_0^\pi e^x\sin x\,dx$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\dfrac{e^\pi + 1}{2}$
+    explanation: |
+      **(a)** Apply parts with $u = \sin x$, $\frac{dv}{dx} = e^x$:
+      $$I = e^x\sin x - \int e^x\cos x\,dx.$$
+      Apply parts again **with the same choice of roles** ($u = \cos x$, $\frac{dv}{dx} = e^x$):
+      $$\int e^x\cos x\,dx = e^x\cos x - \int e^x(-\sin x)\,dx = e^x\cos x + I.$$
+      Substitute back:
+      $$I = e^x\sin x - e^x\cos x - I \Rightarrow 2I = e^x(\sin x - \cos x) \Rightarrow I = \frac{e^x}{2}(\sin x - \cos x) + C.$$
+
+      **(b)**
+      $$\left[\frac{e^x}{2}(\sin x - \cos x)\right]_0^\pi = \frac{e^\pi}{2}(0 + 1) - \frac12(0 - 1) = \frac{e^\pi + 1}{2}.$$
+
+      **Common mistake:** switching roles on the second application (taking $u = e^x$). That simply undoes the first step and returns $I = I$.
+  - id: aa-integration-by-parts-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Let $I_n = \displaystyle\int_0^1x^ne^x\,dx$ for $n \in \mathbb{N}$.
+
+      **(a)** Find the value of $I_0$.
+
+      **(b)** Show that $I_n = e - nI_{n-1}$ for $n \ge 1$.
+
+      **(c)** Hence find the exact values of $I_1$, $I_2$ and $I_3$.
+
+      **(d)** Show that $0 < I_n \le \dfrac{e}{n+1}$ for $n \ge 1$, and hence find $\displaystyle\lim_{n\to\infty}I_n$.
+    answer: |
+      **(a)** $e - 1$
+
+      **(b)** Shown.
+
+      **(c)** $I_1 = 1$, $I_2 = e - 2$, $I_3 = 6 - 2e$
+
+      **(d)** Shown; the limit is $0$.
+    explanation: |
+      **(a)** $I_0 = \int_0^1e^x\,dx = e - 1$.
+
+      **(b)** Parts with $u = x^n$, $\frac{dv}{dx} = e^x$:
+      $$I_n = \Bigl[x^ne^x\Bigr]_0^1 - \int_0^1nx^{n-1}e^x\,dx = (e - 0) - nI_{n-1} = e - nI_{n-1}.$$
+      (For $n \ge 1$, $0^n = 0$, so the lower boundary term vanishes.)
+
+      **(c)**
+      - $I_1 = e - 1\cdot I_0 = e - (e - 1) = 1$
+      - $I_2 = e - 2I_1 = e - 2$
+      - $I_3 = e - 3I_2 = e - 3e + 6 = 6 - 2e$
+
+      (Check: $6 - 2e \approx 0.563$, which is positive and less than $I_2 \approx 0.718$, as expected.)
+
+      **(d)** On $0 < x \le 1$ the integrand $x^ne^x$ is positive, so $I_n > 0$. Also $e^x \le e$ on $[0,1]$, so $x^ne^x \le ex^n$ and
+      $$I_n \le e\int_0^1x^n\,dx = \frac{e}{n+1}.$$
+      Since $\frac{e}{n+1} \to 0$ and $I_n$ is squeezed between $0$ and $\frac{e}{n+1}$, $\displaystyle\lim_{n\to\infty}I_n = 0$.
+
+      (The recurrence alone is a poor way to see this: $I_n = e - nI_{n-1}$ multiplies by a large $n$, so it amplifies any rounding error badly.)
+
+      **Common mistake:** in (b), forgetting to evaluate the boundary term $\bigl[x^ne^x\bigr]_0^1$, or writing it as $e - 1$.
+  - id: aa-integration-by-parts-q8
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      The region $R$ is enclosed by the curve $y = x\sin x$ and the $x$-axis for $0 \le x \le \pi$.
+
+      **(a)** Show that the area of $R$ is $\pi$.
+
+      **(b)** Show that $\displaystyle\int_0^\pi x\sin2x\,dx = -\frac\pi2$.
+
+      **(c)** The region $R$ is rotated through $2\pi$ about the $x$-axis. Show that the volume of the solid formed is $\dfrac{\pi^4}{6} - \dfrac{\pi^2}{4}$.
+    answer: |
+      **(a)**, **(b)**, **(c)** Shown.
+    explanation: |
+      **(a)** $x\sin x \ge 0$ on $[0, \pi]$. Parts with $u = x$, $\frac{dv}{dx} = \sin x$:
+      $$\int_0^\pi x\sin x\,dx = \Bigl[-x\cos x\Bigr]_0^\pi + \int_0^\pi\cos x\,dx = \pi + \Bigl[\sin x\Bigr]_0^\pi = \pi.$$
+
+      **(b)** $u = x$, $\frac{dv}{dx} = \sin2x$, $v = -\frac12\cos2x$:
+      $$\int_0^\pi x\sin2x\,dx = \left[-\frac x2\cos2x\right]_0^\pi + \frac12\int_0^\pi\cos2x\,dx = -\frac\pi2 + \frac12\left[\frac{\sin2x}{2}\right]_0^\pi = -\frac\pi2.$$
+
+      **(c)** $V = \pi\int_0^\pi x^2\sin^2x\,dx$. Use $\sin^2x = \frac12(1 - \cos2x)$:
+      $$\int_0^\pi x^2\sin^2x\,dx = \frac12\int_0^\pi x^2\,dx - \frac12\int_0^\pi x^2\cos2x\,dx = \frac{\pi^3}{6} - \frac12J.$$
+      For $J = \int_0^\pi x^2\cos2x\,dx$, parts with $u = x^2$, $v = \frac12\sin2x$:
+      $$J = \left[\frac{x^2}{2}\sin2x\right]_0^\pi - \int_0^\pi x\sin2x\,dx = 0 - \left(-\frac\pi2\right) = \frac\pi2.$$
+      So $\int_0^\pi x^2\sin^2x\,dx = \frac{\pi^3}{6} - \frac\pi4$ and
+      $$V = \pi\left(\frac{\pi^3}{6} - \frac{\pi}{4}\right) = \frac{\pi^4}{6} - \frac{\pi^2}{4} \approx 13.8.$$

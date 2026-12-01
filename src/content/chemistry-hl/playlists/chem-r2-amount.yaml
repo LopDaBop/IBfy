@@ -1,0 +1,226 @@
+id: chem-r2-amount
+title: "How Much? Stoichiometry, Yield and Atom Economy"
+topic: chem-r2
+order: 1
+syllabus: "R2.1"
+level: SL
+description: >-
+  Balanced equations are recipes. Use mole ratios to find limiting reactants, theoretical
+  and percentage yields, and judge how green a reaction is with atom economy.
+tracks:
+  - id: chem-r2-amount-01
+    title: "Recipes for Molecules: Balanced Equations and Mole Ratios"
+    description: "Why coefficients count particles, not grams, and the three-step mole method."
+    style: podcast
+  - id: chem-r2-amount-02
+    title: "Running Out First: The Limiting Reactant"
+    description: "Sandwiches, burgers and how to spot which reactant decides the yield."
+    style: podcast
+  - id: chem-r2-amount-03
+    title: "Theoretical vs Actual: Percentage Yield"
+    description: "Where product goes missing in real experiments and how to calculate yield."
+    style: podcast
+  - id: chem-r2-amount-04
+    title: "Atom Economy: How Many of Your Atoms Make It?"
+    description: "A green chemistry measure that has nothing to do with yield."
+    style: podcast
+  - id: chem-r2-amount-05
+    title: "Exam Clinic: Multi-Step Stoichiometry Without Panic"
+    description: "Gases, solutions and masses in one question, with clean layout and sensible significant figures."
+    style: podcast
+questions:
+  - id: chem-r2-amount-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Aluminium reacts with oxygen (unbalanced): $\ce{Al + O2 -> Al2O3}$. What is the sum of the coefficients when the equation is balanced with the smallest whole numbers?
+
+      **A.** 5
+
+      **B.** 7
+
+      **C.** 9
+
+      **D.** 11
+    answer: |
+      **C**
+    explanation: |
+      $\ce{4Al + 3O2 -> 2Al2O3}$, so $4 + 3 + 2 = 9$.
+
+      Balance O first: 2 in $\ce{O2}$ and 3 in $\ce{Al2O3}$ have lowest common multiple 6, giving $3\ \ce{O2}$ and $2\ \ce{Al2O3}$, then $4\ \ce{Al}$.
+  - id: chem-r2-amount-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which reaction has an atom economy of 100% for the desired product (shown in brackets)?
+
+      **A.** $\ce{C6H12O6 -> 2C2H5OH + 2CO2}$ (ethanol)
+
+      **B.** $\ce{C2H4 + H2O -> C2H5OH}$ (ethanol)
+
+      **C.** $\ce{CaCO3 -> CaO + CO2}$ (calcium oxide)
+
+      **D.** $\ce{Zn + 2HCl -> ZnCl2 + H2}$ (hydrogen)
+    answer: |
+      **B**
+    explanation: |
+      Atom economy is 100% when the desired product is the **only** product. Addition reactions such as the hydration of ethene have no by-products. All the other reactions produce a second substance that is wasted.
+  - id: chem-r2-amount-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      $5.00\ \text{g}$ of magnesium ribbon is added to $100.0\ \text{cm}^3$ of $1.00\ \text{mol dm}^{-3}$ hydrochloric acid.
+
+      $$\ce{Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)}$$
+
+      **(a)** Determine the limiting reactant.
+
+      **(b)** Calculate the volume of hydrogen produced at STP, in $\text{dm}^3$. (Molar volume of an ideal gas at STP $= 22.7\ \text{dm}^3\ \text{mol}^{-1}$.)
+    answer: |
+      **(a)** HCl is limiting.
+
+      **(b)** $1.14\ \text{dm}^3$
+    explanation: |
+      **(a)** $n(\ce{Mg}) = \dfrac{5.00}{24.31} = 0.206\ \text{mol}$; $n(\ce{HCl}) = 0.1000 \times 1.00 = 0.100\ \text{mol}$.
+
+      To react all the Mg needs $2 \times 0.206 = 0.411$ mol HCl, but only 0.100 mol is present, so HCl runs out first.
+
+      **(b)** $n(\ce{H2}) = \tfrac{1}{2} n(\ce{HCl}) = 0.0500\ \text{mol}$
+
+      $$V = 0.0500 \times 22.7 = 1.135 \approx 1.14\ \text{dm}^3$$
+
+      **Common mistake:** comparing the raw amounts (0.206 vs 0.100) without using the 1 : 2 ratio.
+  - id: chem-r2-amount-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      $6.00\ \text{g}$ of ethanoic acid is heated under reflux with excess ethanol and an acid catalyst. After purification, $6.25\ \text{g}$ of ethyl ethanoate is obtained.
+
+      $$\ce{CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O}$$
+
+      Calculate the percentage yield.
+    answer: |
+      $71.0\ \%$
+    explanation: |
+      $M(\ce{CH3COOH}) = 60.06$; $M(\ce{CH3COOC2H5}) = 88.12\ \text{g mol}^{-1}$
+
+      $$n(\text{acid}) = \frac{6.00}{60.06} = 0.0999\ \text{mol} = n(\text{ester})_{\text{theoretical}}$$
+
+      Theoretical mass $= 0.0999 \times 88.12 = 8.80\ \text{g}$
+
+      $$\%\ \text{yield} = \frac{6.25}{8.80} \times 100 = 71.0\ \%$$
+
+      The reaction is an equilibrium, and some product is lost during separation, so the yield is well below 100%.
+  - id: chem-r2-amount-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Ethanol can be manufactured by fermentation, $\ce{C6H12O6 -> 2C2H5OH + 2CO2}$, or by hydration of ethene, $\ce{C2H4 + H2O -> C2H5OH}$.
+
+      **(a)** Calculate the atom economy of the fermentation route.
+
+      **(b)** State the atom economy of the hydration route.
+
+      **(c)** Suggest why fermentation is still used despite its lower atom economy.
+    answer: |
+      **(a)** $51.1\ \%$
+
+      **(b)** $100\ \%$
+
+      **(c)** Glucose comes from a renewable resource (crops), whereas ethene comes from crude oil; it also runs at low temperature and pressure.
+    explanation: |
+      **(a)** $$\text{atom economy} = \frac{\text{mass of desired product}}{\text{total mass of reactants}} \times 100 = \frac{2 \times 46.08}{180.18} \times 100 = 51.1\ \%$$
+
+      **(c)** Atom economy is only one measure of how "green" a process is. Renewability of feedstock and energy use also matter.
+
+      **Common mistake:** confusing atom economy with percentage yield. A reaction can have a 100% yield and still a low atom economy.
+  - id: chem-r2-amount-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Titanium is extracted by reducing titanium(IV) chloride with magnesium:
+
+      $$\ce{TiCl4(g) + 2Mg(l) -> Ti(s) + 2MgCl2(l)}$$
+
+      In one batch, $380\ \text{kg}$ of $\ce{TiCl4}$ reacts with $100\ \text{kg}$ of magnesium.
+
+      **(a)** Determine the limiting reactant.
+
+      **(b)** Calculate the theoretical mass of titanium, in kg.
+
+      **(c)** $88.0\ \text{kg}$ of titanium is obtained. Calculate the percentage yield.
+
+      **(d)** Calculate the atom economy for titanium and suggest how the process could be made more sustainable.
+    answer: |
+      **(a)** $\ce{TiCl4}$
+
+      **(b)** $95.9\ \text{kg}$
+
+      **(c)** $91.8\ \%$
+
+      **(d)** $20.1\ \%$; electrolyse the $\ce{MgCl2}$ to regenerate Mg (and $\ce{Cl2}$, which can be reused to make $\ce{TiCl4}$).
+    explanation: |
+      **(a)** $M(\ce{TiCl4}) = 47.87 + 4(35.45) = 189.67\ \text{g mol}^{-1}$
+
+      $n(\ce{TiCl4}) = \dfrac{380\,000}{189.67} = 2004\ \text{mol}$; $n(\ce{Mg}) = \dfrac{100\,000}{24.31} = 4114\ \text{mol}$
+
+      Mg required $= 2 \times 2004 = 4007$ mol $< 4114$, so Mg is in excess and $\ce{TiCl4}$ is limiting.
+
+      **(b)** $n(\ce{Ti}) = 2004\ \text{mol}$; mass $= 2004 \times 47.87 = 95\,907\ \text{g} = 95.9\ \text{kg}$
+
+      **(c)** $\dfrac{88.0}{95.9} \times 100 = 91.8\ \%$
+
+      **(d)** $$\frac{47.87}{189.67 + 2(24.31)} \times 100 = \frac{47.87}{238.29} \times 100 = 20.1\ \%$$
+
+      Recycling the by-product raises the effective atom economy of the whole process.
+  - id: chem-r2-amount-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A car airbag inflates when sodium azide decomposes:
+
+      $$\ce{2NaN3(s) -> 2Na(s) + 3N2(g)}$$
+
+      **(a)** The bag must fill with $60.0\ \text{dm}^3$ of nitrogen at $298\ \text{K}$ and $1.10 \times 10^5\ \text{Pa}$. Calculate the mass of sodium azide required. ($R = 8.31\ \text{J K}^{-1}\ \text{mol}^{-1}$)
+
+      **(b)** The sodium formed is dangerous, so potassium nitrate is included to remove it:
+
+      $$\ce{10Na + 2KNO3 -> K2O + 5Na2O + N2}$$
+
+      Calculate the minimum mass of $\ce{KNO3}$ needed to react with all the sodium from (a).
+
+      **(c)** State one reason why the actual volume of gas in the bag will be greater than $60.0\ \text{dm}^3$.
+    answer: |
+      **(a)** $116\ \text{g}$ (115.5 g)
+
+      **(b)** $35.9\ \text{g}$
+
+      **(c)** The second reaction produces additional $\ce{N2}$ (and the gas is hot just after the reaction).
+    explanation: |
+      **(a)** Convert to SI: $V = 60.0\ \text{dm}^3 = 0.0600\ \text{m}^3$.
+
+      $$n(\ce{N2}) = \frac{pV}{RT} = \frac{1.10 \times 10^5 \times 0.0600}{8.31 \times 298} = 2.665\ \text{mol}$$
+
+      $n(\ce{NaN3}) = \tfrac{2}{3} \times 2.665 = 1.777\ \text{mol}$
+
+      $M(\ce{NaN3}) = 22.99 + 3(14.01) = 65.02\ \text{g mol}^{-1}$, so mass $= 1.777 \times 65.02 = 115.5 \approx 116\ \text{g}$
+
+      **(b)** $n(\ce{Na}) = n(\ce{NaN3}) = 1.777$ mol; $n(\ce{KNO3}) = \tfrac{2}{10} \times 1.777 = 0.3554$ mol
+
+      $M(\ce{KNO3}) = 101.11\ \text{g mol}^{-1}$, mass $= 0.3554 \times 101.11 = 35.9\ \text{g}$
+
+      **Common mistake:** using $V$ in $\text{dm}^3$ with $p$ in Pa — the answer comes out 1000 times too big.

@@ -1,0 +1,232 @@
+id: aa-radians
+title: Radians, Arcs and Sectors
+topic: aa-t3
+order: 4
+syllabus: "SL 3.4"
+level: SL
+description: >-
+  Measure angles the way mathematicians actually do. Radians make arc length and
+  sector area beautifully simple, from pizza slices to overlapping circles.
+tracks:
+  - id: aa-radians-01
+    title: Why We Measure Angles in Radius-Lengths
+    description: "What one radian really is, and how to flip between degrees and radians in your head."
+    style: podcast
+  - id: aa-radians-02
+    title: "Arc Length: Walking Around the Pizza Crust"
+    description: "Arc length is radius times angle, and why that only works in radians."
+    style: podcast
+  - id: aa-radians-03
+    title: "Sector Area: Your Slice of the Pie"
+    description: "Half r squared theta as a fraction of the whole circle, plus perimeter questions."
+    style: podcast
+  - id: aa-radians-04
+    title: "Segments, Chords and Overlapping Circles"
+    description: "Sector minus triangle, chord lengths, and the lens-shaped overlap of two circles."
+    style: podcast
+  - id: aa-radians-05
+    title: "Radian Exam Traps: Calculator Modes and Optimisation"
+    description: "Mode errors, simultaneous sector equations and the classic maximum-area sector."
+    style: podcast
+questions:
+  - id: aa-radians-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      **(a)** Convert $150^\circ$ to radians, giving your answer as a multiple of $\pi$.
+
+      **(b)** Convert $\dfrac{7\pi}{4}$ radians to degrees.
+    answer: |
+      **(a)** $\dfrac{5\pi}{6}$
+
+      **(b)** $315^\circ$
+    explanation: |
+      Use $\pi\text{ rad} = 180^\circ$.
+
+      **(a)** $150 \times \dfrac{\pi}{180} = \dfrac{150\pi}{180} = \dfrac{5\pi}{6}$.
+
+      **(b)** $\dfrac{7\pi}{4} \times \dfrac{180}{\pi} = \dfrac{7 \times 180}{4} = 315^\circ$.
+
+      **Tip:** think of $\frac{\pi}{4} = 45^\circ$, so $\frac{7\pi}{4} = 7 \times 45^\circ$.
+  - id: aa-radians-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      A sector of a circle has radius $9\text{ cm}$ and angle $\dfrac{2\pi}{3}$ radians.
+
+      **(a)** Find the arc length of the sector.
+
+      **(b)** Find the area of the sector.
+
+      Give your answers in terms of $\pi$.
+    answer: |
+      **(a)** $6\pi\text{ cm}$
+
+      **(b)** $27\pi\text{ cm}^2$
+    explanation: |
+      **(a)** $l = r\theta = 9 \times \dfrac{2\pi}{3} = 6\pi$.
+
+      **(b)** $A = \dfrac{1}{2}r^2\theta = \dfrac{1}{2}(81)\left(\dfrac{2\pi}{3}\right) = 27\pi$.
+
+      **Common mistake:** using $\frac{1}{2}r\theta$ or $r^2\theta$. Check: a full circle ($\theta = 2\pi$) must give $\pi r^2$, and $\frac{1}{2}r^2(2\pi) = \pi r^2$.
+  - id: aa-radians-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      A sector $OAB$ of a circle with centre $O$ has radius $8\text{ cm}$ and perimeter $28\text{ cm}$.
+
+      **(a)** Find the angle $A\hat{O}B$ in radians.
+
+      **(b)** Find the area of the sector.
+    answer: |
+      **(a)** $1.5$ radians
+
+      **(b)** $48\text{ cm}^2$
+    explanation: |
+      **(a)** The perimeter is two radii plus the arc: $8 + 8 + 8\theta = 28 \Rightarrow 8\theta = 12 \Rightarrow \theta = 1.5$.
+
+      **(b)** $A = \dfrac{1}{2}(8^2)(1.5) = 48\text{ cm}^2$.
+
+      **Common mistake:** setting the arc length equal to $28$. The perimeter of a sector includes **both** straight edges.
+  - id: aa-radians-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      A sector of a circle has area $75\text{ cm}^2$ and arc length $15\text{ cm}$.
+
+      Find the radius of the circle and the angle of the sector in radians.
+    answer: |
+      $r = 10\text{ cm}$, $\theta = 1.5$ radians
+    explanation: |
+      We have $\frac{1}{2}r^2\theta = 75$ and $r\theta = 15$.
+
+      Rewrite the area as $\frac{1}{2}r(r\theta) = 75$ and substitute $r\theta = 15$:
+
+      $$\frac{1}{2}r(15) = 75 \Rightarrow r = 10$$
+
+      Then $\theta = \dfrac{15}{10} = 1.5$.
+
+      **Tip:** spotting $r\theta$ inside $\frac12 r^2\theta$ turns a pair of simultaneous equations into one line.
+  - id: aa-radians-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A circle has centre $O$ and radius $10\text{ cm}$. The chord $[AB]$ subtends an angle of $1.2$ radians at $O$.
+
+      **(a)** Find the length of the chord $[AB]$.
+
+      **(b)** Find the area of the minor segment cut off by $[AB]$.
+
+      **(c)** Find the perimeter of the minor segment.
+    answer: |
+      **(a)** $11.3\text{ cm}$
+
+      **(b)** $13.4\text{ cm}^2$
+
+      **(c)** $23.3\text{ cm}$
+    explanation: |
+      **(a)** Cosine rule in triangle $OAB$ (calculator in **radians**):
+
+      $$AB^2 = 10^2 + 10^2 - 2(10)(10)\cos 1.2 = 127.53\ldots \Rightarrow AB = 11.292\ldots \approx 11.3$$
+
+      (Equivalently $AB = 2 \times 10\sin 0.6$.)
+
+      **(b)** Segment $=$ sector $-$ triangle:
+
+      $$\frac{1}{2}(10^2)(1.2) - \frac{1}{2}(10^2)\sin 1.2 = 60 - 46.601\ldots = 13.398\ldots \approx 13.4\text{ cm}^2$$
+
+      **(c)** Arc $= 10 \times 1.2 = 12$. Perimeter $= 12 + 11.292\ldots = 23.29\ldots \approx 23.3\text{ cm}$.
+
+      **Common mistake:** calculator in degree mode: $\sin 1.2^\circ$ is tiny and gives a segment area of about $59$, which is nearly the whole sector.
+  - id: aa-radians-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      A sector $OAB$ has radius $r\text{ cm}$ and angle $\theta$ radians. Its perimeter is $20\text{ cm}$.
+
+      **(a)** Show that $\theta = \dfrac{20 - 2r}{r}$.
+
+      **(b)** Show that the area of the sector is $A = 10r - r^2$.
+
+      **(c)** Find the maximum possible area of the sector, and the values of $r$ and $\theta$ at which it occurs.
+
+      **(d)** State, with a reason, the range of possible values of $r$ given that $0 < \theta < 2\pi$.
+    answer: |
+      **(a)** Shown
+
+      **(b)** Shown
+
+      **(c)** Maximum area $25\text{ cm}^2$ when $r = 5$, $\theta = 2$
+
+      **(d)** $\dfrac{10}{1+\pi} < r < 10$
+    explanation: |
+      **(a)** Perimeter: $2r + r\theta = 20 \Rightarrow r\theta = 20 - 2r \Rightarrow \theta = \dfrac{20-2r}{r}$.
+
+      **(b)** $A = \dfrac{1}{2}r^2\theta = \dfrac{1}{2}r^2 \cdot \dfrac{20-2r}{r} = \dfrac{1}{2}r(20-2r) = 10r - r^2$.
+
+      **(c)** Complete the square: $A = 25 - (r-5)^2$, so the maximum is $25$ when $r = 5$. (Or $\frac{dA}{dr} = 10 - 2r = 0$.)
+
+      Then $\theta = \dfrac{20-10}{5} = 2$ radians.
+
+      **(d)** $\theta > 0 \Rightarrow 20 - 2r > 0 \Rightarrow r < 10$.
+
+      $\theta < 2\pi \Rightarrow 20 - 2r < 2\pi r \Rightarrow 20 < r(2 + 2\pi) \Rightarrow r > \dfrac{10}{1+\pi}$.
+
+      So $\dfrac{10}{1+\pi} < r < 10$.
+
+      **Common mistake:** in (d), forgetting the upper limit on $\theta$: a sector cannot have an angle bigger than a full turn.
+  - id: aa-radians-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      Two circles, each of radius $6\text{ cm}$, have centres $P$ and $Q$ with $PQ = 8\text{ cm}$. The circles intersect at points $A$ and $B$.
+
+      **(a)** Show that $A\hat{P}B = 1.68$ radians, correct to three significant figures.
+
+      **(b)** Find the area of the region inside both circles.
+
+      **(c)** Find the perimeter of the region inside both circles.
+
+      **(d)** Find the area of the region inside at least one of the circles.
+    answer: |
+      **(a)** $A\hat{P}B = 2\arccos\frac{2}{3} = 1.68$
+
+      **(b)** $24.8\text{ cm}^2$
+
+      **(c)** $20.2\text{ cm}$
+
+      **(d)** $201\text{ cm}^2$
+    explanation: |
+      **(a)** Let $M$ be the midpoint of $[PQ]$; by symmetry $AM \perp PQ$ and $PM = 4$. In right triangle $PMA$:
+
+      $$\cos(A\hat{P}M) = \frac{4}{6} = \frac{2}{3} \Rightarrow A\hat{P}M = 0.84106\ldots$$
+
+      So $A\hat{P}B = 2(0.84106\ldots) = 1.6821\ldots \approx 1.68$.
+
+      **(b)** The overlap consists of two identical segments (one from each circle) on either side of $[AB]$. With $\alpha = 1.6821\ldots$:
+
+      $$\text{one segment} = \frac{1}{2}(6^2)(\alpha - \sin\alpha) = 18(1.6821\ldots - 0.99380\ldots) = 12.389\ldots$$
+
+      Overlap $= 2 \times 12.389\ldots = 24.779\ldots \approx 24.8\text{ cm}^2$.
+
+      **(c)** The boundary is two arcs, each $6\alpha = 10.092\ldots$. Perimeter $= 20.185\ldots \approx 20.2\text{ cm}$.
+
+      **(d)** Inside at least one circle $=$ both areas minus the overlap counted twice:
+
+      $$2\pi(6^2) - 24.779\ldots = 226.19\ldots - 24.779\ldots = 201.41\ldots \approx 201\text{ cm}^2$$
+
+      **Common mistake:** in (b), using the sector area only. The overlap is bounded by arcs on both sides, so you need sector **minus** triangle for each circle.
