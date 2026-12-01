@@ -1,0 +1,186 @@
+id: chem-r3-ka-kb
+title: "Ka, Kb and Weak Acid Calculations"
+topic: chem-r3
+order: 2
+syllabus: "R3.1 (AHL)"
+level: AHL
+description: >-
+  Put a number on weakness. Ka, Kb, pKa and pKb, the Kw bridge between conjugates, weak acid
+  and weak base pH calculations and why some salt solutions are not neutral.
+tracks:
+  - id: chem-r3-ka-kb-01
+    title: "Ka and Kb: Putting a Number on Weakness"
+    description: "Equilibrium constants for acid and base dissociation, and what their sizes mean."
+    style: podcast
+  - id: chem-r3-ka-kb-02
+    title: "pKa, pKb and the Kw Bridge"
+    description: "pOH, pKa plus pKb equals 14, and why a weak acid has a stronger conjugate base."
+    style: podcast
+  - id: chem-r3-ka-kb-03
+    title: "Calculating pH of Weak Acids and Bases"
+    description: "The square-root shortcut, its assumptions and when to check them."
+    style: podcast
+  - id: chem-r3-ka-kb-04
+    title: "Salt Solutions: Not Always Neutral"
+    description: "Predicting and calculating the pH of salts from weak acids or weak bases."
+    style: podcast
+  - id: chem-r3-ka-kb-05
+    title: "Exam Clinic: Approximations and pOH Shortcuts"
+    description: "Data booklet pKa tables, sensible decimal places and multi-step pH problems."
+    style: podcast
+questions:
+  - id: chem-r3-ka-kb-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which acid is the strongest?
+
+      **A.** Acid W, $\text{p}K_a = 4.76$
+
+      **B.** Acid X, $\text{p}K_a = 3.75$
+
+      **C.** Acid Y, $\text{p}K_a = 9.89$
+
+      **D.** Acid Z, $\text{p}K_a = 4.20$
+    answer: |
+      **B**
+    explanation: |
+      $\text{p}K_a = -\log_{10}K_a$, so the **smallest** $\text{p}K_a$ corresponds to the **largest** $K_a$ — the greatest extent of dissociation.
+  - id: chem-r3-ka-kb-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Ethanoic acid has $\text{p}K_a = 4.76$ at 298 K. What is $\text{p}K_b$ of the ethanoate ion at 298 K?
+
+      **A.** 4.76
+
+      **B.** 9.24
+
+      **C.** 9.76
+
+      **D.** 18.76
+    answer: |
+      **B**
+    explanation: |
+      For a conjugate pair at 298 K, $K_a \times K_b = K_w$, so $\text{p}K_a + \text{p}K_b = 14.00$.
+
+      $\text{p}K_b = 14.00 - 4.76 = 9.24$
+  - id: chem-r3-ka-kb-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      Calculate the pH of $0.100\ \text{mol dm}^{-3}$ ethanoic acid at 298 K. ($K_a = 1.74 \times 10^{-5}$)
+    answer: |
+      pH 2.88
+    explanation: |
+      $\ce{CH3COOH <=> CH3COO- + H+}$, with $[\ce{H+}] = [\ce{CH3COO-}] = x$.
+
+      Assume $x \ll 0.100$, so $[\ce{CH3COOH}] \approx 0.100$:
+
+      $$K_a = \frac{x^2}{0.100} \Rightarrow x = \sqrt{1.74 \times 10^{-5} \times 0.100} = 1.32 \times 10^{-3}$$
+
+      $\text{pH} = -\log(1.32 \times 10^{-3}) = 2.88$
+
+      Check: $1.32 \times 10^{-3}$ is 1.3% of 0.100, so the approximation is valid.
+  - id: chem-r3-ka-kb-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A $0.0500\ \text{mol dm}^{-3}$ solution of a monoprotic weak acid, HA, has pH 3.10. Calculate $K_a$ and $\text{p}K_a$.
+    answer: |
+      $K_a = 1.3 \times 10^{-5}$; $\text{p}K_a = 4.89$
+    explanation: |
+      $[\ce{H+}] = 10^{-3.10} = 7.94 \times 10^{-4} = [\ce{A-}]$
+
+      $$K_a = \frac{(7.94 \times 10^{-4})^2}{0.0500 - 7.94 \times 10^{-4}} = \frac{6.31 \times 10^{-7}}{0.0492} = 1.28 \times 10^{-5}$$
+
+      $\text{p}K_a = -\log(1.28 \times 10^{-5}) = 4.89$
+
+      (Using the approximation $[\ce{HA}] \approx 0.0500$ gives $1.26 \times 10^{-5}$, pK$_a$ 4.90 — also accepted.)
+  - id: chem-r3-ka-kb-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Ammonia has $\text{p}K_b = 4.75$ at 298 K.
+
+      **(a)** Write the equation for the reaction of ammonia with water and the expression for $K_b$.
+
+      **(b)** Calculate the pH of $0.200\ \text{mol dm}^{-3}$ aqueous ammonia.
+    answer: |
+      **(a)** $\ce{NH3 + H2O <=> NH4+ + OH-}$; $K_b = \dfrac{[\ce{NH4+}][\ce{OH-}]}{[\ce{NH3}]}$
+
+      **(b)** pH 11.28
+    explanation: |
+      **(b)** $K_b = 10^{-4.75} = 1.78 \times 10^{-5}$
+
+      $$[\ce{OH-}] = \sqrt{K_b \times c} = \sqrt{1.78 \times 10^{-5} \times 0.200} = 1.89 \times 10^{-3}$$
+
+      $\text{pOH} = 2.72$; $\text{pH} = 14.00 - 2.72 = 11.28$
+
+      **Common mistake:** stopping at the pOH, or using $K_b$ as if it were $K_a$.
+  - id: chem-r3-ka-kb-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      **(a)** Predict, with an equation where relevant, whether aqueous solutions of the following salts are acidic, neutral or alkaline: **(i)** sodium chloride, **(ii)** ammonium chloride, **(iii)** sodium ethanoate.
+
+      **(b)** Calculate the pH of $0.150\ \text{mol dm}^{-3}$ sodium ethanoate at 298 K. ($\text{p}K_a$ of ethanoic acid $= 4.76$)
+    answer: |
+      **(a)(i)** Neutral; **(ii)** acidic: $\ce{NH4+ <=> NH3 + H+}$; **(iii)** alkaline: $\ce{CH3COO- + H2O <=> CH3COOH + OH-}$
+
+      **(b)** pH 8.97
+    explanation: |
+      **(a)** NaCl comes from a strong acid and a strong base: neither ion reacts with water. $\ce{NH4+}$ is the conjugate acid of a weak base, so it donates protons to water. Ethanoate is the conjugate base of a weak acid, so it accepts protons from water, releasing $\ce{OH-}$.
+
+      **(b)** $\text{p}K_b = 14.00 - 4.76 = 9.24$, $K_b = 5.75 \times 10^{-10}$
+
+      $$[\ce{OH-}] = \sqrt{5.75 \times 10^{-10} \times 0.150} = 9.29 \times 10^{-6}$$
+
+      $\text{pOH} = 5.03$, so $\text{pH} = 14.00 - 5.03 = 8.97$
+  - id: chem-r3-ka-kb-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Methanoic acid, HCOOH, has $\text{p}K_a = 3.75$ at 298 K.
+
+      **(a)** Calculate the pH of $0.0100\ \text{mol dm}^{-3}$ methanoic acid using the usual approximation.
+
+      **(b)** Calculate the percentage dissociation and comment on the validity of the approximation.
+
+      **(c)** Solve the equilibrium exactly (using a quadratic) and find the pH.
+
+      **(d)** Explain why the percentage dissociation of a weak acid increases on dilution.
+    answer: |
+      **(a)** pH 2.88
+
+      **(b)** 13%; the approximation is not reliable (x is more than 5% of the initial concentration).
+
+      **(c)** pH 2.90 ($[\ce{H+}] = 1.25 \times 10^{-3}$)
+
+      **(d)** Dilution lowers all concentrations; $Q = \dfrac{[\ce{H+}][\ce{A-}]}{[\ce{HA}]}$ falls below $K_a$ (two terms on top, one on bottom), so the equilibrium shifts right (towards more ions).
+    explanation: |
+      **(a)** $K_a = 10^{-3.75} = 1.78 \times 10^{-4}$. $x = \sqrt{1.78 \times 10^{-4} \times 0.0100} = 1.33 \times 10^{-3}$, pH $= 2.88$
+
+      **(b)** $\dfrac{1.33 \times 10^{-3}}{0.0100} \times 100 = 13\%$
+
+      **(c)** $x^2 + K_a x - K_a c = 0$:
+
+      $$x = \frac{-1.78 \times 10^{-4} + \sqrt{(1.78 \times 10^{-4})^2 + 4(1.78 \times 10^{-4})(0.0100)}}{2} = 1.25 \times 10^{-3}$$
+
+      pH $= 2.90$. The approximation overestimates $[\ce{H+}]$ slightly, but the pH differs by only 0.02.
+
+      **(d)** Diluting by a factor of 10 makes $Q = K_a/10$, so the system shifts to the right.

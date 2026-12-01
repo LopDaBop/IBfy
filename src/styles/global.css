@@ -150,6 +150,7 @@ input, textarea, select { font: inherit; color: inherit; }
 .page { min-height: 100%; position: relative; }
 .page-bg { position: absolute; inset: 0 0 auto; height: 332px; z-index: 0; pointer-events: none; }
 .page > * { position: relative; }
+.page > .page-bg { position: absolute; }
 .pad { padding: 0 24px; }
 .sticky-head { position: sticky; top: 0; z-index: 5; height: 64px; display: flex; align-items: center; gap: 12px; padding: 0 24px; transition: background .25s; }
 .sticky-head .title { font-size: 24px; font-weight: 700; opacity: 0; transition: opacity .2s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

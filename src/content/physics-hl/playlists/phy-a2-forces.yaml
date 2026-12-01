@@ -1,0 +1,234 @@
+id: phy-a2-forces
+title: Forces & Free-Body Diagrams
+topic: phy-a
+order: 3
+syllabus: "A.2"
+level: SL
+description: >-
+  Every mechanics problem starts with a good free-body diagram. Meet the cast: weight, normal
+  force, tension, friction, springs, buoyancy and viscous drag, and learn when they balance.
+tracks:
+  - id: phy-a2-forces-01
+    title: "Pushes, Pulls and the Free-Body Diagram"
+    description: "Forces as vectors, contact vs field forces, and drawing diagrams examiners love."
+    style: podcast
+  - id: phy-a2-forces-02
+    title: "Friction: The Force That Grips and the Force That Slides"
+    description: "Static friction up to a maximum, dynamic friction, and the two coefficients."
+    style: podcast
+  - id: phy-a2-forces-03
+    title: "Springs and Hooke's Law"
+    description: "F equals minus k x, spring constants, and the limit of proportionality."
+    style: podcast
+  - id: phy-a2-forces-04
+    title: "Why Ships Float: Buoyancy"
+    description: "Archimedes' principle, F equals rho V g, and floating vs sinking."
+    style: podcast
+  - id: phy-a2-forces-05
+    title: "Honey, Marbles and Stokes' Law"
+    description: "Viscous drag on a small sphere and terminal velocity in a fluid."
+    style: podcast
+  - id: phy-a2-forces-06
+    title: "Equilibrium and Resolving: Exam Strategy"
+    description: "Slopes, hanging masses and how to split forces along smart axes."
+    style: podcast
+questions:
+  - id: phy-a2-forces-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A spring has a spring constant of $250\ \text{N m}^{-1}$ and obeys Hooke's law. What force is needed to extend it by $4.0\ \text{cm}$?
+
+      **A.** $0.16\ \text{N}$
+
+      **B.** $6.3\ \text{N}$
+
+      **C.** $10\ \text{N}$
+
+      **D.** $1000\ \text{N}$
+    answer: |
+      **C**
+    explanation: |
+      $F = kx = 250 \times 0.040 = 10\ \text{N}$.
+
+      **Common mistake:** using $x = 4.0$ (cm) gives D. Convert to metres first, because $k$ is in $\text{N m}^{-1}$.
+  - id: phy-a2-forces-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A block of mass $m$ rests without moving on a rough slope inclined at angle $\theta$ to the horizontal. The coefficient of static friction is $\mu_s$. What is the magnitude of the friction force on the block?
+
+      **A.** $mg\sin\theta$
+
+      **B.** $mg\cos\theta$
+
+      **C.** $\mu_s mg\cos\theta$
+
+      **D.** $\mu_s mg\sin\theta$
+    answer: |
+      **A**
+    explanation: |
+      The block is in equilibrium, so along the slope the friction must exactly balance the component of weight down the slope, $mg\sin\theta$.
+
+      $\mu_s mg\cos\theta$ is the **maximum** possible static friction. The actual static friction is only as large as needed, $F_f \le \mu_s N$.
+
+      **Common mistake:** choosing C by always plugging into $\mu N$. That formula gives the limit, not the actual value, unless the block is on the point of slipping.
+  - id: phy-a2-forces-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A $12\ \text{kg}$ crate rests on a horizontal floor. The coefficient of static friction is $0.45$ and the coefficient of dynamic friction is $0.30$.
+
+      **(a)** A horizontal force of $30\ \text{N}$ is applied to the crate. State the magnitude of the friction force and explain your answer. [2]
+
+      **(b)** Calculate the minimum horizontal force needed to start the crate moving. [1]
+
+      **(c)** Once the crate is moving, the horizontal force is reduced to $45\ \text{N}$. Determine the acceleration of the crate. [2]
+    answer: |
+      **(a)** $30\ \text{N}$; the crate does not move, since $30\ \text{N}$ is less than the maximum static friction ($53\ \text{N}$).
+
+      **(b)** $53\ \text{N}$
+
+      **(c)** $0.81\ \text{m s}^{-2}$
+    explanation: |
+      Normal force $N = mg = 12 \times 9.81 = 117.7\ \text{N}$.
+
+      **(a)** Maximum static friction $= \mu_s N = 0.45 \times 117.7 = 53.0\ \text{N}$. Since $30\ \text{N} < 53\ \text{N}$, the crate stays at rest and static friction matches the applied force: $30\ \text{N}$.
+
+      **(b)** $F_{\min} = \mu_s N = 53\ \text{N}$.
+
+      **(c)** Dynamic friction $= 0.30 \times 117.7 = 35.3\ \text{N}$.
+      $$a = \frac{45 - 35.3}{12} = 0.81\ \text{m s}^{-2}.$$
+
+      **Common mistake:** using $\mu_s$ once the crate is sliding. Moving surfaces use the (smaller) dynamic coefficient.
+  - id: phy-a2-forces-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A block of wood of volume $2.0 \times 10^{-3}\ \text{m}^3$ and density $650\ \text{kg m}^{-3}$ floats in water of density $1000\ \text{kg m}^{-3}$.
+
+      **(a)** Calculate the weight of the block. [1]
+
+      **(b)** Determine the volume of the block below the water surface. [2]
+
+      **(c)** Calculate the additional downward force needed to hold the block completely under water. [2]
+    answer: |
+      **(a)** $12.8\ \text{N}$
+
+      **(b)** $1.3 \times 10^{-3}\ \text{m}^3$
+
+      **(c)** $6.9\ \text{N}$
+    explanation: |
+      **(a)** $W = \rho V g = 650 \times 2.0 \times 10^{-3} \times 9.81 = 12.75\ \text{N}$.
+
+      **(b)** Floating: buoyancy $=$ weight, and buoyancy $= \rho_w V_{\text{sub}} g$:
+      $$1000 \times V_{\text{sub}} \times 9.81 = 12.75 \Rightarrow V_{\text{sub}} = 1.3 \times 10^{-3}\ \text{m}^3$$
+      (that is, $65\%$ of the block, the ratio of the densities).
+
+      **(c)** Fully submerged buoyancy $= 1000 \times 2.0 \times 10^{-3} \times 9.81 = 19.62\ \text{N}$. Extra force $= 19.62 - 12.75 = 6.9\ \text{N}$.
+
+      **Common mistake:** using the density of the **object** in the buoyancy formula. Buoyancy depends on the density of the displaced **fluid**.
+  - id: phy-a2-forces-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A steel ball of radius $1.5\ \text{mm}$ falls through glycerol. Density of steel $= 7800\ \text{kg m}^{-3}$, density of glycerol $= 1260\ \text{kg m}^{-3}$, viscosity of glycerol $= 1.4\ \text{Pa s}$.
+
+      **(a)** Draw and label a free-body diagram for the ball when it is falling at terminal velocity. [2]
+
+      **(b)** Show that the terminal velocity of the ball is about $2.3\ \text{cm s}^{-1}$. [3]
+
+      **(c)** State one condition required for Stokes' law to apply. [1]
+    answer: |
+      **(a)** Weight downwards; buoyancy (upthrust) upwards; viscous drag upwards; the upward arrows together equal the weight.
+
+      **(b)** $v_t = 2.3 \times 10^{-2}\ \text{m s}^{-1}$
+
+      **(c)** For example: laminar (non-turbulent) flow / small, smooth sphere / low speed.
+    explanation: |
+      **(a)** Three forces: $W = mg$ down, $F_b = \rho_f V g$ up, $F_d = 6\pi\eta r v$ up. At terminal velocity the resultant force is zero.
+
+      **(b)** Balance: $\rho_s V g = \rho_f V g + 6\pi\eta r v_t$ with $V = \tfrac{4}{3}\pi r^3$:
+      $$v_t = \frac{\tfrac{4}{3}\pi r^3(\rho_s - \rho_f)g}{6\pi\eta r} = \frac{2r^2(\rho_s - \rho_f)g}{9\eta}$$
+      $$v_t = \frac{2(1.5 \times 10^{-3})^2(7800 - 1260)(9.81)}{9(1.4)} = 0.0229\ \text{m s}^{-1} \approx 2.3\ \text{cm s}^{-1}.$$
+
+      **(c)** Stokes' law assumes a small spherical object moving slowly through a fluid with laminar (streamline) flow, far from the container walls.
+
+      **Common mistake:** leaving out buoyancy. In a liquid as dense as glycerol it is about $16\%$ of the weight, which changes the answer noticeably.
+  - id: phy-a2-forces-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A $5.0\ \text{kg}$ block is placed on a rough plane inclined at $25^\circ$ to the horizontal. The coefficient of static friction is $0.40$ and the coefficient of dynamic friction is $0.30$.
+
+      **(a)** Show that the block will not remain at rest when released. [2]
+
+      **(b)** Determine the acceleration of the block down the slope. [2]
+
+      **(c)** Calculate the minimum force, parallel to the slope, needed to hold the block at rest. [2]
+
+      **(d)** Calculate the force, parallel to the slope, needed to push the block **up** the slope at constant speed. [2]
+    answer: |
+      **(a)** $\tan 25^\circ = 0.47 > 0.40$, so the required friction exceeds the maximum static friction.
+
+      **(b)** $1.5\ \text{m s}^{-2}$
+
+      **(c)** $2.9\ \text{N}$ up the slope
+
+      **(d)** $34\ \text{N}$
+    explanation: |
+      $mg = 49.05\ \text{N}$; along slope $mg\sin 25^\circ = 20.73\ \text{N}$; perpendicular $N = mg\cos 25^\circ = 44.45\ \text{N}$.
+
+      **(a)** Maximum static friction $= 0.40 \times 44.45 = 17.78\ \text{N} < 20.73\ \text{N}$, so friction cannot hold the block. (Equivalently, slipping occurs when $\tan\theta > \mu_s$, and $\tan 25^\circ = 0.466$.)
+
+      **(b)** Sliding down, dynamic friction acts up the slope:
+      $$a = g(\sin 25^\circ - 0.30\cos 25^\circ) = 9.81(0.4226 - 0.2719) = 1.48\ \text{m s}^{-2}.$$
+
+      **(c)** The smallest holding force uses the full static friction (also up the slope): $F = 20.73 - 17.78 = 2.9\ \text{N}$.
+
+      **(d)** Moving up, friction now acts **down** the slope: $F = 20.73 + 0.30 \times 44.45 = 34\ \text{N}$.
+
+      **Common mistake:** keeping friction in the same direction in every part. Friction always opposes the (actual or attempted) relative motion, so its direction flips between (c) and (d).
+  - id: phy-a2-forces-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A lamp of mass $6.0\ \text{kg}$ hangs at rest from two cables. Cable 1 makes an angle of $30^\circ$ with the horizontal and cable 2 makes an angle of $50^\circ$ with the horizontal, on the opposite side.
+
+      **(a)** Draw a free-body diagram for the point where the cables meet. [1]
+
+      **(b)** Determine the tension in each cable. [4]
+
+      **(c)** Cable 2 is replaced by a light spring of spring constant $2.0 \times 10^{3}\ \text{N m}^{-1}$, adjusted so that the angles are unchanged. Calculate the extension of the spring. [2]
+    answer: |
+      **(a)** Weight ($58.9\ \text{N}$) down; $T_1$ along cable 1; $T_2$ along cable 2.
+
+      **(b)** $T_1 = 38\ \text{N}$, $T_2 = 52\ \text{N}$
+
+      **(c)** $2.6\ \text{cm}$
+    explanation: |
+      **(b)** Horizontal equilibrium: $T_1\cos 30^\circ = T_2\cos 50^\circ \Rightarrow T_1 = 0.7422\,T_2$.
+
+      Vertical equilibrium: $T_1\sin 30^\circ + T_2\sin 50^\circ = 6.0 \times 9.81 = 58.86\ \text{N}$.
+
+      Substitute: $(0.7422 \times 0.5 + 0.7660)T_2 = 58.86 \Rightarrow 1.137\,T_2 = 58.86 \Rightarrow T_2 = 51.8\ \text{N}$, and $T_1 = 0.7422 \times 51.8 = 38.4\ \text{N}$.
+
+      The steeper cable carries more tension, which makes sense: it is "closer to vertical", so it supports more of the weight.
+
+      **(c)** $x = \dfrac{F}{k} = \dfrac{51.8}{2000} = 0.026\ \text{m} = 2.6\ \text{cm}$.
+
+      **Common mistake:** assuming each cable takes half the weight. That only happens for a symmetric arrangement, and even then each tension is more than half the weight unless the cables are vertical.

@@ -1,0 +1,216 @@
+id: phy-a2-circular-motion
+title: Circular Motion
+topic: phy-a
+order: 6
+syllabus: "A.2"
+level: SL
+description: >-
+  Constant speed, yet always accelerating. Angular speed, period, centripetal acceleration and
+  the real forces that bend paths into circles: roundabouts, banked tracks, swings and loops.
+tracks:
+  - id: phy-a2-circular-motion-01
+    title: "Why Turning Means Accelerating"
+    description: "Velocity changes direction, acceleration points inwards, and there is no outward force."
+    style: podcast
+  - id: phy-a2-circular-motion-02
+    title: "Radians, Angular Speed and Period"
+    description: "omega equals 2 pi over T, v equals omega r, and the many forms of v squared over r."
+    style: podcast
+  - id: phy-a2-circular-motion-03
+    title: "Who Provides the Centripetal Force?"
+    description: "Tension, friction, gravity and normal forces taking turns, including banked tracks."
+    style: podcast
+  - id: phy-a2-circular-motion-04
+    title: "Loops, Swings and Vertical Circles"
+    description: "Top and bottom of a vertical circle and the minimum speed to stay on track."
+    style: podcast
+  - id: phy-a2-circular-motion-05
+    title: "Exam Lab: Circular Motion Traps"
+    description: "Centrifugal myths, unit slips with rpm, and free-body diagrams that score."
+    style: podcast
+questions:
+  - id: phy-a2-circular-motion-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      An object moves in a horizontal circle at constant speed. Which statement is correct?
+
+      **A.** Its velocity is constant.
+
+      **B.** Its acceleration is zero.
+
+      **C.** Its acceleration is directed towards the centre of the circle.
+
+      **D.** The resultant force on it is along the tangent to the circle.
+    answer: |
+      **C**
+    explanation: |
+      The direction of velocity keeps changing, so the object accelerates even though its speed is constant. For uniform circular motion this acceleration, and the resultant force causing it, points towards the centre.
+
+      **Common mistake:** confusing constant **speed** with constant **velocity**.
+  - id: phy-a2-circular-motion-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A wheel of radius $0.30\ \text{m}$ turns at $5.0$ revolutions per second. What is the speed of a point on its rim?
+
+      **A.** $1.5\ \text{m s}^{-1}$
+
+      **B.** $9.4\ \text{m s}^{-1}$
+
+      **C.** $30\ \text{m s}^{-1}$
+
+      **D.** $47\ \text{m s}^{-1}$
+    answer: |
+      **B**
+    explanation: |
+      $\omega = 2\pi f = 2\pi(5.0) = 31.4\ \text{rad s}^{-1}$, so $v = \omega r = 31.4 \times 0.30 = 9.4\ \text{m s}^{-1}$.
+
+      **Common mistake:** using $v = fr$ (giving A) and forgetting that each revolution is $2\pi r$ of distance.
+  - id: phy-a2-circular-motion-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A car of mass $1200\ \text{kg}$ travels at a constant speed of $15\ \text{m s}^{-1}$ around a flat, horizontal bend of radius $50\ \text{m}$.
+
+      **(a)** Calculate the centripetal acceleration of the car. [1]
+
+      **(b)** Identify the force that provides the centripetal force and calculate its magnitude. [2]
+
+      **(c)** Determine the minimum coefficient of static friction between the tyres and the road. [2]
+
+      **(d)** Explain what happens if the car enters the bend on an icy road at the same speed. [1]
+    answer: |
+      **(a)** $4.5\ \text{m s}^{-2}$
+
+      **(b)** Static friction from the road on the tyres; $5.4 \times 10^{3}\ \text{N}$
+
+      **(c)** $0.46$
+
+      **(d)** Maximum friction is less than the required $5.4\ \text{kN}$, so the car cannot follow the curve and skids outwards along a wider path (it continues more nearly in a straight line).
+    explanation: |
+      **(a)** $a = \dfrac{v^2}{r} = \dfrac{15^2}{50} = 4.5\ \text{m s}^{-2}$.
+
+      **(b)** On a flat road the only horizontal force is friction: $F = ma = 1200 \times 4.5 = 5400\ \text{N}$. It is **static** friction because the tyres do not slide sideways.
+
+      **(c)** Need $\mu_s mg \ge \dfrac{mv^2}{r} \Rightarrow \mu_s \ge \dfrac{4.5}{9.81} = 0.46$. (Mass cancels.)
+
+      **(d)** With insufficient centripetal force the radius of the path increases; the car slides towards the outside of the bend. It is not "thrown outwards" by a force; it simply is not pushed inwards enough.
+
+      **Common mistake:** adding a "centrifugal force" to the free-body diagram. In the road's frame there is only friction pointing inwards (plus weight and normal force vertically).
+  - id: phy-a2-circular-motion-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A small ball of mass $0.20\ \text{kg}$ is attached to a string of length $0.80\ \text{m}$ and moves in a horizontal circle (a conical pendulum). The string makes an angle of $30^\circ$ with the vertical.
+
+      **(a)** Calculate the tension in the string. [2]
+
+      **(b)** Determine the speed of the ball. [3]
+
+      **(c)** Calculate the period of the motion. [1]
+    answer: |
+      **(a)** $2.3\ \text{N}$
+
+      **(b)** $1.5\ \text{m s}^{-1}$
+
+      **(c)** $1.7\ \text{s}$
+    explanation: |
+      **(a)** No vertical acceleration: $T\cos 30^\circ = mg \Rightarrow T = \dfrac{0.20 \times 9.81}{0.866} = 2.27\ \text{N}$.
+
+      **(b)** Radius $r = 0.80\sin 30^\circ = 0.40\ \text{m}$. The horizontal component of tension is the centripetal force:
+      $$T\sin 30^\circ = \frac{mv^2}{r} \Rightarrow 1.133 = \frac{0.20\,v^2}{0.40} \Rightarrow v^2 = 2.27 \Rightarrow v = 1.5\ \text{m s}^{-1}.$$
+
+      **(c)** $T_{\text{period}} = \dfrac{2\pi r}{v} = \dfrac{2\pi(0.40)}{1.505} = 1.7\ \text{s}$.
+
+      **Common mistake:** using the string length $0.80\ \text{m}$ as the radius. The radius is the horizontal distance from the axis to the ball.
+  - id: phy-a2-circular-motion-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      An object moves in a circle. Its speed is doubled and the radius of the circle is halved. By what factor does the centripetal force change?
+
+      **A.** $1$
+
+      **B.** $2$
+
+      **C.** $4$
+
+      **D.** $8$
+    answer: |
+      **D**
+    explanation: |
+      $F = \dfrac{mv^2}{r}$. Doubling $v$ multiplies by $4$; halving $r$ multiplies by $2$. Total factor $= 8$.
+
+      **Common mistake:** treating $F$ as proportional to $v$ rather than $v^2$ (giving C).
+  - id: phy-a2-circular-motion-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A roller-coaster car of mass $500\ \text{kg}$ travels around a vertical circular loop of radius $8.0\ \text{m}$. At the top of the loop its speed is $12\ \text{m s}^{-1}$. Friction and air resistance are negligible.
+
+      **(a)** Draw a free-body diagram for the car at the top of the loop. [1]
+
+      **(b)** Calculate the normal force exerted by the track on the car at the top. [2]
+
+      **(c)** Calculate the minimum speed at the top for which the car stays in contact with the track. [2]
+
+      **(d)** Show that the speed of the car at the bottom of the loop is about $21\ \text{m s}^{-1}$, and determine the normal force there as a multiple of the car's weight. [3]
+    answer: |
+      **(a)** Weight down; normal force from track down (the track is above the car at the top).
+
+      **(b)** $4.1 \times 10^{3}\ \text{N}$ downwards
+
+      **(c)** $8.9\ \text{m s}^{-1}$
+
+      **(d)** $v = 21.4\ \text{m s}^{-1}$; $N = 3.4 \times 10^{4}\ \text{N} \approx 6.8$ times the weight
+    explanation: |
+      **(b)** At the top both forces point towards the centre (down):
+      $$N + mg = \frac{mv^2}{r} \Rightarrow N = 500\left(\frac{144}{8.0} - 9.81\right) = 500(18 - 9.81) = 4.1 \times 10^{3}\ \text{N}.$$
+
+      **(c)** Contact is just lost when $N = 0$: $mg = \dfrac{mv^2}{r} \Rightarrow v = \sqrt{gr} = \sqrt{9.81 \times 8.0} = 8.9\ \text{m s}^{-1}$.
+
+      **(d)** Energy from top to bottom (drop of $2r = 16\ \text{m}$):
+      $$v_b^2 = 12^2 + 2(9.81)(16) = 457.9 \Rightarrow v_b = 21.4\ \text{m s}^{-1}.$$
+      At the bottom the normal force points up (towards the centre) and weight down:
+      $$N - mg = \frac{mv_b^2}{r} \Rightarrow N = 500\left(9.81 + \frac{457.9}{8.0}\right) = 3.35 \times 10^{4}\ \text{N}.$$
+      Ratio $N/mg = 67.05/9.81 = 6.8$: riders feel almost seven times heavier.
+
+      **Common mistake:** writing $N = mg + mv^2/r$ at the top. At the top the weight already helps provide the centripetal force, so the track needs to push less, not more.
+  - id: phy-a2-circular-motion-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A curve on a race track has a radius of $120\ \text{m}$ and is banked so that a car travelling at $25\ \text{m s}^{-1}$ needs no friction to follow the curve.
+
+      **(a)** Show that the banking angle $\theta$ satisfies $\tan\theta = \dfrac{v^2}{rg}$, and calculate $\theta$. [4]
+
+      **(b)** A car of mass $1000\ \text{kg}$ takes the same curve at $15\ \text{m s}^{-1}$. State the direction of the friction force needed on this car and determine its magnitude. [4]
+    answer: |
+      **(a)** $\theta = 28^\circ$
+
+      **(b)** Up the slope (the car would otherwise slide down the bank); $2.9 \times 10^{3}\ \text{N}$
+    explanation: |
+      **(a)** With no friction, only the normal force $N$ and weight act. Vertically: $N\cos\theta = mg$. Horizontally (towards the centre): $N\sin\theta = \dfrac{mv^2}{r}$. Dividing:
+      $$\tan\theta = \frac{v^2}{rg} = \frac{25^2}{120 \times 9.81} = 0.531 \Rightarrow \theta = 28^\circ.$$
+
+      **(b)** At $15\ \text{m s}^{-1}$ the required centripetal force ($mv^2/r = 1875\ \text{N}$) is smaller than the horizontal component of $N$ would provide, so the car tends to slide **down** the bank; friction acts **up** the slope.
+
+      Write the two equations with friction included. Horizontal (inwards):$N\sin\theta - f\cos\theta = \dfrac{mv^2}{r}$. Vertical: $N\cos\theta + f\sin\theta = mg$. Eliminating $N$:
+      $$f = mg\sin\theta - \frac{mv^2}{r}\cos\theta = 1000(9.81)(0.469) - 1875(0.883) = 4601 - 1656 = 2.9 \times 10^{3}\ \text{N}.$$
+
+      **Common mistake:** assuming friction always points towards the centre. On a banked curve, below the design speed friction points up the slope (partly outwards).

@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "node scripts/validate-content.mjs && tsc -b && vite build",
     "preview": "vite preview",
-    "validate": "node scripts/validate-content.mjs"
+    "validate": "node scripts/validate-content.mjs",
+    "preview:fresh": "vite build && vite preview --port 4173 --strictPort"
   },
   "dependencies": {
     "@fontsource-variable/figtree": "^5.3.0",

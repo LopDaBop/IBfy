@@ -9,7 +9,7 @@ import { useUI } from '../store/ui';
 import { PlaylistCover, Cover } from './Cover';
 import { EqBars } from './TrackTable';
 import { trackMenu } from './menus';
-import { darken } from '../lib/util';
+import { lyricBg } from '../lib/util';
 
 function QueueRow({ id, current, onClick, onRemove }: { id: string; current?: boolean; onClick?: () => void; onRemove?: () => void }) {
   const nav = useNavigate();
@@ -134,7 +134,7 @@ function NowPlaying() {
   const pl = playlistMap.get(t.playlistId);
   const subj = subjectMap.get(t.subjectId);
   const topic = topicMap.get(t.topicId);
-  const color = darken(pl?.color ?? '#555', 0.2);
+  const color = lyricBg(pl?.color ?? '#555');
   const nextId = manual[0] ?? order.slice(index + 1).find((id) => getTrack(id)?.available);
   return (
     <div className="rp-body scroll">

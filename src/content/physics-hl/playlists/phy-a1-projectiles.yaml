@@ -1,0 +1,280 @@
+id: phy-a1-projectiles
+title: Projectile Motion
+topic: phy-a
+order: 2
+syllabus: "A.1"
+level: SL
+description: >-
+  One ball, two independent motions. Split the velocity, let gravity work only on the vertical,
+  and cliffs, kicks and cannons all become the same problem. Plus what air resistance changes.
+tracks:
+  - id: phy-a1-projectiles-01
+    title: "Two Motions, One Ball: The Big Idea"
+    description: "Why the horizontal and vertical motions of a projectile ignore each other."
+    style: podcast
+  - id: phy-a1-projectiles-02
+    title: "Breaking Velocity into Components"
+    description: "u cos theta, u sin theta, and putting the pieces back together with Pythagoras."
+    style: podcast
+  - id: phy-a1-projectiles-03
+    title: "Off the Cliff: Horizontal Launches"
+    description: "Time from the vertical, distance from the horizontal, and the landing velocity."
+    style: podcast
+  - id: phy-a1-projectiles-04
+    title: "Angled Launches: Height, Time and Range"
+    description: "Symmetric flights, the range equation, 45 degrees and complementary angles."
+    style: podcast
+  - id: phy-a1-projectiles-05
+    title: "When Air Fights Back"
+    description: "How fluid resistance reshapes the trajectory, qualitatively and carefully."
+    style: podcast
+  - id: phy-a1-projectiles-06
+    title: "Exam Lab: Projectiles Without Panic"
+    description: "Uneven heights, quadratics, energy shortcuts and a checklist for full marks."
+    style: podcast
+questions:
+  - id: phy-a1-projectiles-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A ball is thrown at an angle above the horizontal. Air resistance is negligible. Which statement describes the ball at the highest point of its path?
+
+      **A.** Its velocity is zero and its acceleration is zero.
+
+      **B.** Its velocity is zero and its acceleration is $g$ downwards.
+
+      **C.** Its velocity is horizontal and its acceleration is zero.
+
+      **D.** Its velocity is horizontal and its acceleration is $g$ downwards.
+    answer: |
+      **D**
+    explanation: |
+      At the top only the **vertical** component of velocity is zero; the horizontal component $u\cos\theta$ is unchanged throughout the flight, so the velocity is horizontal. Gravity still acts, so the acceleration is $g$ downwards at every point, including the top.
+
+      **Common mistake:** "it stops at the top". That is only true for a ball thrown straight up.
+  - id: phy-a1-projectiles-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A marble rolls off the edge of a horizontal table that is $1.25\ \text{m}$ high, leaving the edge at $3.0\ \text{m s}^{-1}$. Air resistance is negligible. Approximately how far from the foot of the table does the marble land? (Take $g \approx 10\ \text{m s}^{-2}$.)
+
+      **A.** $0.75\ \text{m}$
+
+      **B.** $1.5\ \text{m}$
+
+      **C.** $3.0\ \text{m}$
+
+      **D.** $3.8\ \text{m}$
+    answer: |
+      **B**
+    explanation: |
+      The vertical motion starts from zero vertical velocity:
+      $$1.25 = \tfrac{1}{2}(10)t^2 \Rightarrow t^2 = 0.25 \Rightarrow t = 0.50\ \text{s}.$$
+      Horizontally the speed is constant: $x = 3.0 \times 0.50 = 1.5\ \text{m}$.
+
+      **Common mistake:** using the $3.0\ \text{m s}^{-1}$ in the vertical equation. A horizontal launch has $u_y = 0$.
+  - id: phy-a1-projectiles-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A football is kicked from level ground with a speed of $18\ \text{m s}^{-1}$ at $35^\circ$ above the horizontal. Air resistance is negligible.
+
+      **(a)** Calculate the horizontal and vertical components of the initial velocity. [2]
+
+      **(b)** Calculate the time taken to reach the maximum height. [1]
+
+      **(c)** Calculate the maximum height reached. [2]
+
+      **(d)** Determine the horizontal distance travelled before the ball lands. [2]
+    answer: |
+      **(a)** $u_x = 14.7\ \text{m s}^{-1}$, $u_y = 10.3\ \text{m s}^{-1}$
+
+      **(b)** $1.05\ \text{s}$
+
+      **(c)** $5.43\ \text{m}$
+
+      **(d)** $31.0\ \text{m}$
+    explanation: |
+      **(a)** $u_x = 18\cos 35^\circ = 14.74\ \text{m s}^{-1}$; $u_y = 18\sin 35^\circ = 10.32\ \text{m s}^{-1}$.
+
+      **(b)** At the top $v_y = 0$: $t = \dfrac{u_y}{g} = \dfrac{10.32}{9.81} = 1.05\ \text{s}$.
+
+      **(c)** $v_y^2 = u_y^2 - 2gh \Rightarrow h = \dfrac{10.32^2}{2(9.81)} = 5.43\ \text{m}$.
+
+      **(d)** Launch and landing are at the same height, so the flight is symmetric: total time $= 2 \times 1.052 = 2.105\ \text{s}$.
+      $$R = u_x t = 14.74 \times 2.105 = 31.0\ \text{m}.$$
+      (Check with $R = \dfrac{u^2 \sin 2\theta}{g} = \dfrac{324 \sin 70^\circ}{9.81} = 31.0\ \text{m}$.)
+
+      **Common mistake:** using the full speed $18\ \text{m s}^{-1}$ in the vertical equations. Only the vertical component is affected by gravity.
+  - id: phy-a1-projectiles-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A stone is thrown horizontally at $15\ \text{m s}^{-1}$ from the top of a vertical cliff $40\ \text{m}$ high. Air resistance is negligible.
+
+      **(a)** Calculate the time taken for the stone to reach the sea below. [2]
+
+      **(b)** Calculate the horizontal distance from the foot of the cliff to where the stone lands. [1]
+
+      **(c)** Determine the velocity of the stone as it hits the sea. [3]
+    answer: |
+      **(a)** $2.86\ \text{s}$
+
+      **(b)** $42.8\ \text{m}$
+
+      **(c)** $31.8\ \text{m s}^{-1}$ at $61.8^\circ$ below the horizontal
+    explanation: |
+      **(a)** Vertically, $u_y = 0$ and $s_y = 40\ \text{m}$ downward:
+      $$40 = \tfrac{1}{2}(9.81)t^2 \Rightarrow t = \sqrt{\frac{80}{9.81}} = 2.86\ \text{s}.$$
+
+      **(b)** $x = 15 \times 2.856 = 42.8\ \text{m}$.
+
+      **(c)** $v_x = 15\ \text{m s}^{-1}$ (unchanged); $v_y = 9.81 \times 2.856 = 28.0\ \text{m s}^{-1}$ downward.
+      $$v = \sqrt{15^2 + 28.0^2} = 31.8\ \text{m s}^{-1}, \qquad \theta = \tan^{-1}\frac{28.0}{15} = 61.8^\circ \text{ below the horizontal.}$$
+      Energy check: $v^2 = 15^2 + 2(9.81)(40) = 1010 \Rightarrow v = 31.8\ \text{m s}^{-1}$.
+
+      **Common mistake:** giving only the speed when the question asks for **velocity**. A velocity needs a direction as well as a magnitude.
+  - id: phy-a1-projectiles-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A projectile launched from level ground at $30^\circ$ to the horizontal lands a distance $R$ away. Air resistance is negligible. At which other launch angle, with the same launch speed, will it also land a distance $R$ away?
+
+      **A.** $45^\circ$
+
+      **B.** $60^\circ$
+
+      **C.** $120^\circ$
+
+      **D.** $150^\circ$
+    answer: |
+      **B**
+    explanation: |
+      For level ground, $R = \dfrac{u^2 \sin 2\theta}{g}$. Since $\sin 2\theta = \sin(180^\circ - 2\theta)$, the angles $\theta$ and $90^\circ - \theta$ give the same range. $\sin 60^\circ = \sin 120^\circ$, so $30^\circ$ and $60^\circ$ match. The $60^\circ$ shot goes higher and stays in the air longer, but moves more slowly horizontally.
+
+      **Common mistake:** choosing $150^\circ$: that launches the projectile backwards.
+  - id: phy-a1-projectiles-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      A ball is thrown from the edge of a flat roof $20.0\ \text{m}$ above level ground. It leaves the thrower's hand at $25.0\ \text{m s}^{-1}$ at $40^\circ$ above the horizontal. Ignore air resistance and the height of the thrower.
+
+      **(a)** Calculate the maximum height of the ball above the ground. [2]
+
+      **(b)** Show that the ball is in the air for about $4.2\ \text{s}$. [3]
+
+      **(c)** Calculate the horizontal distance from the building to the landing point. [1]
+
+      **(d)** Determine the speed of the ball and the angle its velocity makes with the horizontal just before it lands. [3]
+
+      **(e)** In reality air resistance is not negligible. State and explain one way in which the landing angle would differ. [1]
+    answer: |
+      **(a)** $33.2\ \text{m}$
+
+      **(b)** $t = 4.24\ \text{s}$
+
+      **(c)** $81.2\ \text{m}$
+
+      **(d)** $31.9\ \text{m s}^{-1}$ at $53.1^\circ$ below the horizontal
+
+      **(e)** Steeper: air resistance removes horizontal velocity throughout the flight, so near the end the velocity is closer to vertical.
+    explanation: |
+      Components: $u_x = 25.0\cos 40^\circ = 19.15\ \text{m s}^{-1}$, $u_y = 25.0\sin 40^\circ = 16.07\ \text{m s}^{-1}$. Take up as positive and the origin at the roof edge.
+
+      **(a)** Rise above roof: $h = \dfrac{u_y^2}{2g} = \dfrac{16.07^2}{19.62} = 13.16\ \text{m}$. Above ground: $20.0 + 13.16 = 33.2\ \text{m}$.
+
+      **(b)** Landing is at $s_y = -20.0\ \text{m}$:
+      $$-20.0 = 16.07t - 4.905t^2 \Rightarrow 4.905t^2 - 16.07t - 20.0 = 0$$
+      $$t = \frac{16.07 + \sqrt{16.07^2 + 4(4.905)(20.0)}}{9.81} = \frac{16.07 + 25.51}{9.81} = 4.24\ \text{s}.$$
+
+      **(c)** $x = 19.15 \times 4.238 = 81.2\ \text{m}$.
+
+      **(d)** $v_y = 16.07 - 9.81(4.238) = -25.51\ \text{m s}^{-1}$ (downwards), $v_x = 19.15\ \text{m s}^{-1}$.
+      $$v = \sqrt{19.15^2 + 25.51^2} = 31.9\ \text{m s}^{-1}, \qquad \theta = \tan^{-1}\frac{25.51}{19.15} = 53.1^\circ \text{ below horizontal}.$$
+      Energy check: $v^2 = 25.0^2 + 2(9.81)(20.0) = 1017 \Rightarrow v = 31.9\ \text{m s}^{-1}$.
+
+      **(e)** Drag continuously reduces $v_x$, and nothing ever replaces it, whereas gravity keeps building up $v_y$ on the way down. By the end of the flight the horizontal component is much smaller than without air resistance, so the descent is steeper than $53^\circ$ (and the range is shorter).
+
+      **Common mistake:** setting $s_y = +20\ \text{m}$ or $0$. With up as positive and the origin at the launch point, the ground is at $-20\ \text{m}$.
+  - id: phy-a1-projectiles-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A student uses a video camera to track a small ball launched horizontally from the edge of a bench. The table shows the horizontal distance $x$ and the vertical drop $y$ from the launch point.
+
+      | $t$ / s | 0.00 | 0.05 | 0.10 | 0.15 | 0.20 | 0.25 |
+      |---|---|---|---|---|---|---|
+      | $x$ / cm | 0.0 | 12.0 | 24.0 | 36.0 | 48.0 | 60.0 |
+      | $y$ / cm | 0.0 | 1.2 | 4.9 | 11.0 | 19.6 | 30.7 |
+
+      **(a)** Show that the horizontal velocity is constant and determine its value. [2]
+
+      **(b)** The student plots $y$ against $t^2$. Explain why this graph is expected to be a straight line through the origin, and state what its gradient represents. [2]
+
+      **(c)** Using the data for $t = 0.25\ \text{s}$, determine a value for the acceleration of free fall. [2]
+
+      **(d)** The bench top is $0.90\ \text{m}$ above the floor. Predict how far from the bench the ball lands. [2]
+    answer: |
+      **(a)** $x$ increases by $12.0\ \text{cm}$ every $0.05\ \text{s}$; $v_x = 2.40\ \text{m s}^{-1}$
+
+      **(b)** $y = \tfrac{1}{2}gt^2$, so $y \propto t^2$; gradient $= \tfrac{g}{2}$
+
+      **(c)** $g \approx 9.8\ \text{m s}^{-2}$ ($9.82\ \text{m s}^{-2}$)
+
+      **(d)** $1.03\ \text{m}$
+    explanation: |
+      **(a)** Equal increases in $x$ (12.0 cm) in equal time intervals (0.05 s) mean constant horizontal velocity: $v_x = \dfrac{0.600\ \text{m}}{0.25\ \text{s}} = 2.40\ \text{m s}^{-1}$.
+
+      **(b)** The vertical motion starts with $u_y = 0$ and constant acceleration, so $y = \tfrac{1}{2}gt^2$. This has the form $y = kt^2$ with $k = g/2$: a straight line through the origin with gradient $g/2$.
+
+      **(c)** $\dfrac{g}{2} = \dfrac{0.307}{0.25^2} = 4.91 \Rightarrow g = 9.82\ \text{m s}^{-2}$. (A best-fit line through all points is better practice than a single point.)
+
+      **(d)** Fall time: $t = \sqrt{\dfrac{2(0.90)}{9.81}} = 0.428\ \text{s}$. Range $= 2.40 \times 0.428 = 1.03\ \text{m}$.
+
+      **Common mistake:** forgetting to convert centimetres to metres before calculating $g$, which gives an answer 100 times too large.
+  - id: phy-a1-projectiles-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A ball is kicked from ground level at $50^\circ$ above the horizontal towards a vertical wall $12.0\ \text{m}$ away. It strikes the wall at a point $3.0\ \text{m}$ above the ground. Air resistance is negligible.
+
+      **(a)** Show that the path of a projectile launched from the origin at speed $u$ and angle $\theta$ satisfies the equation below. [2]
+      $$y = x\tan\theta - \frac{g x^2}{2u^2\cos^2\theta}$$
+
+      **(b)** Determine the launch speed $u$. [3]
+
+      **(c)** Deduce whether the ball is rising or falling when it hits the wall, and calculate its speed at that moment. [3]
+    answer: |
+      **(a)** Eliminate $t = \dfrac{x}{u\cos\theta}$ from $y = u\sin\theta\, t - \tfrac{1}{2}gt^2$.
+
+      **(b)** $u = 12.3\ \text{m s}^{-1}$
+
+      **(c)** Falling ($v_y = -5.5\ \text{m s}^{-1}$); speed $= 9.6\ \text{m s}^{-1}$
+    explanation: |
+      **(a)** Horizontally $x = u\cos\theta\, t$, so $t = \dfrac{x}{u\cos\theta}$. Substitute into $y = u\sin\theta\, t - \tfrac{1}{2}gt^2$:
+      $$y = u\sin\theta\frac{x}{u\cos\theta} - \frac{g}{2}\frac{x^2}{u^2\cos^2\theta} = x\tan\theta - \frac{gx^2}{2u^2\cos^2\theta}.$$
+
+      **(b)** With $x = 12.0$, $y = 3.0$, $\theta = 50^\circ$ ($\tan 50^\circ = 1.192$, $\cos^2 50^\circ = 0.4132$):
+      $$3.0 = 14.30 - \frac{9.81(144)}{2u^2(0.4132)} \Rightarrow \frac{1412.6}{0.8264\,u^2} = 11.30 \Rightarrow u^2 = 151.3 \Rightarrow u = 12.3\ \text{m s}^{-1}.$$
+
+      **(c)** $u_x = 12.30\cos 50^\circ = 7.91\ \text{m s}^{-1}$, so $t = \dfrac{12.0}{7.91} = 1.52\ \text{s}$.
+      $v_y = 12.30\sin 50^\circ - 9.81(1.518) = 9.42 - 14.89 = -5.47\ \text{m s}^{-1}$. Negative, so the ball is on its way **down**. (Equivalently, the time to the top is $9.42/9.81 = 0.96\ \text{s} < 1.52\ \text{s}$.)
+      $$v = \sqrt{7.91^2 + 5.47^2} = 9.6\ \text{m s}^{-1}.$$
+
+      **Common mistake:** assuming the ball must hit the wall at the top of its path. The maximum height here is $4.5\ \text{m}$, well above the $3.0\ \text{m}$ impact point.

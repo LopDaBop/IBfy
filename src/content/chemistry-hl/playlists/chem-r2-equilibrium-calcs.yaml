@@ -1,0 +1,231 @@
+id: chem-r2-equilibrium-calcs
+title: "Equilibrium Calculations: Q, ICE and Delta G"
+topic: chem-r2
+order: 7
+syllabus: "R2.3 (AHL)"
+level: AHL
+description: >-
+  The HL toolkit for equilibrium: the reaction quotient Q, ICE tables, the small-x approximation
+  and the bridge between Gibbs energy and K.
+tracks:
+  - id: chem-r2-equilibrium-calcs-01
+    title: "The Reaction Quotient Q: Where Am I Compared to Equilibrium?"
+    description: "Same expression as K, any moment in time, and the direction a reaction must go."
+    style: podcast
+  - id: chem-r2-equilibrium-calcs-02
+    title: "ICE Tables Without Tears"
+    description: "Initial, change, equilibrium: a reliable layout for every K calculation."
+    style: podcast
+  - id: chem-r2-equilibrium-calcs-03
+    title: "When K Is Tiny: The Small-x Approximation"
+    description: "When you can ignore x, how to check it and when you must solve a quadratic."
+    style: podcast
+  - id: chem-r2-equilibrium-calcs-04
+    title: "Delta G Standard Equals Minus RT ln K"
+    description: "Linking thermodynamics to the extent of reaction, with sign checks."
+    style: podcast
+  - id: chem-r2-equilibrium-calcs-05
+    title: "Exam Clinic: Multi-Step Equilibrium Problems"
+    description: "Combining ICE tables, Le Chatelier and Gibbs energy in one long question."
+    style: podcast
+questions:
+  - id: chem-r2-equilibrium-calcs-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      For a reaction mixture at a given temperature, the reaction quotient $Q$ is smaller than $K_c$. Which statement is correct?
+
+      **A.** The system is at equilibrium.
+
+      **B.** The net reaction proceeds in the forward direction.
+
+      **C.** The net reaction proceeds in the reverse direction.
+
+      **D.** $K_c$ will decrease until it equals $Q$.
+    answer: |
+      **B**
+    explanation: |
+      $Q < K$ means the ratio of products to reactants is too small. The forward reaction is faster than the reverse until $Q$ rises to equal $K$. $K$ itself does not change at constant temperature.
+  - id: chem-r2-equilibrium-calcs-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      For a reaction at 298 K, $\Delta G^{\ominus}$ is large and negative. What can be deduced about $K$?
+
+      **A.** $K < 0$
+
+      **B.** $0 < K < 1$
+
+      **C.** $K = 1$
+
+      **D.** $K \gg 1$
+    answer: |
+      **D**
+    explanation: |
+      $\Delta G^{\ominus} = -RT\ln K$. A negative $\Delta G^{\ominus}$ requires $\ln K > 0$, so $K > 1$; a *large* negative value means $K$ is very large and products dominate. $K$ can never be negative.
+  - id: chem-r2-equilibrium-calcs-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      For $\ce{H2(g) + I2(g) <=> 2HI(g)}$, $K_c = 50.0$ at a certain temperature. $0.100$ mol of $\ce{H2}$ and $0.100$ mol of $\ce{I2}$ are placed in a $1.00\ \text{dm}^3$ flask and allowed to reach equilibrium.
+
+      Calculate the equilibrium concentrations of all three species.
+    answer: |
+      $[\ce{H2}] = [\ce{I2}] = 0.0220\ \text{mol dm}^{-3}$; $[\ce{HI}] = 0.156\ \text{mol dm}^{-3}$
+    explanation: |
+      | | $\ce{H2}$ | $\ce{I2}$ | $\ce{2HI}$ |
+      |---|---|---|---|
+      | Initial | 0.100 | 0.100 | 0 |
+      | Change | $-x$ | $-x$ | $+2x$ |
+      | Equilibrium | $0.100 - x$ | $0.100 - x$ | $2x$ |
+
+      $$50.0 = \frac{(2x)^2}{(0.100 - x)^2}$$
+
+      Take the square root of both sides: $\dfrac{2x}{0.100 - x} = 7.071$
+
+      $$2x = 0.7071 - 7.071x \Rightarrow 9.071x = 0.7071 \Rightarrow x = 0.0780$$
+
+      $[\ce{HI}] = 2x = 0.156$; $[\ce{H2}] = [\ce{I2}] = 0.100 - 0.0780 = 0.0220\ \text{mol dm}^{-3}$
+
+      **Check:** $\dfrac{0.156^2}{0.0220^2} \approx 50$ ✓
+  - id: chem-r2-equilibrium-calcs-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      For $\ce{N2O4(g) <=> 2NO2(g)}$, $K_c = 4.6 \times 10^{-3}$ at 298 K.
+
+      A mixture contains $[\ce{N2O4}] = 0.050$ and $[\ce{NO2}] = 0.020\ \text{mol dm}^{-3}$ at 298 K. Calculate $Q$ and deduce the direction in which the net reaction proceeds, and the observed colour change ($\ce{NO2}$ is brown, $\ce{N2O4}$ is colourless).
+    answer: |
+      $Q = 8.0 \times 10^{-3}$; $Q > K_c$ so the net reaction goes in the reverse direction (towards $\ce{N2O4}$); the brown colour fades.
+    explanation: |
+      $$Q = \frac{[\ce{NO2}]^2}{[\ce{N2O4}]} = \frac{(0.020)^2}{0.050} = 8.0 \times 10^{-3}$$
+
+      $8.0 \times 10^{-3} > 4.6 \times 10^{-3}$: there is too much product relative to equilibrium, so $\ce{NO2}$ is converted to $\ce{N2O4}$ until $Q = K_c$.
+  - id: chem-r2-equilibrium-calcs-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      **(a)** The acid dissociation constant of ethanoic acid at 298 K is $1.8 \times 10^{-5}$. Calculate $\Delta G^{\ominus}$ for the dissociation at 298 K.
+
+      **(b)** A different reaction has $\Delta G^{\ominus} = -33.0\ \text{kJ mol}^{-1}$ at 298 K. Calculate $K$.
+    answer: |
+      **(a)** $+27.1\ \text{kJ mol}^{-1}$
+
+      **(b)** $6.1 \times 10^{5}$
+    explanation: |
+      **(a)** $$\Delta G^{\ominus} = -RT\ln K = -8.31 \times 298 \times \ln(1.8 \times 10^{-5})$$
+      $$= -2476 \times (-10.93) = +27\,055\ \text{J mol}^{-1} = +27.1\ \text{kJ mol}^{-1}$$
+
+      Positive, as expected for $K < 1$.
+
+      **(b)** $$\ln K = -\frac{\Delta G^{\ominus}}{RT} = \frac{33\,000}{8.31 \times 298} = 13.33 \Rightarrow K = e^{13.33} = 6.1 \times 10^5$$
+
+      **Common mistake:** using $\Delta G^{\ominus}$ in kJ with $R = 8.31$ J, giving $K = e^{0.0133} \approx 1$.
+  - id: chem-r2-equilibrium-calcs-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      At 2000 K, $\ce{N2(g) + O2(g) <=> 2NO(g)}$ has $K_c = 4.1 \times 10^{-4}$.
+
+      A mixture initially containing $[\ce{N2}] = 0.80$ and $[\ce{O2}] = 0.20\ \text{mol dm}^{-3}$ (no NO) is allowed to reach equilibrium at 2000 K.
+
+      **(a)** Use an ICE table and a suitable approximation to calculate the equilibrium concentration of NO.
+
+      **(b)** Justify the approximation you used.
+
+      **(c)** The reaction is endothermic. Explain why NO forms in car engines but its concentration in the atmosphere at 298 K is expected to be extremely small at equilibrium.
+    answer: |
+      **(a)** $[\ce{NO}] = 8.1 \times 10^{-3}\ \text{mol dm}^{-3}$
+
+      **(b)** $x = 4.0 \times 10^{-3}$ is only 2% of 0.20 (and 0.5% of 0.80), so $0.80 - x \approx 0.80$ and $0.20 - x \approx 0.20$ (an exact quadratic gives $8.0 \times 10^{-3}$).
+
+      **(c)** Endothermic forward reaction → $K$ increases with temperature; at the high temperatures in engines $K$ is large enough for significant NO, but at 298 K $K$ is tiny. (At 298 K, decomposition of NO is also very slow, so NO persists.)
+    explanation: |
+      **(a)**
+
+      | | $\ce{N2}$ | $\ce{O2}$ | $\ce{2NO}$ |
+      |---|---|---|---|
+      | I | 0.80 | 0.20 | 0 |
+      | C | $-x$ | $-x$ | $+2x$ |
+      | E | $0.80 - x$ | $0.20 - x$ | $2x$ |
+
+      $$4.1 \times 10^{-4} = \frac{(2x)^2}{(0.80 - x)(0.20 - x)} \approx \frac{4x^2}{0.80 \times 0.20}$$
+
+      $$x^2 = \frac{4.1 \times 10^{-4} \times 0.16}{4} = 1.64 \times 10^{-5} \Rightarrow x = 4.05 \times 10^{-3}$$
+
+      $[\ce{NO}] = 2x = 8.1 \times 10^{-3}\ \text{mol dm}^{-3}$
+
+      **(b)** The approximation is valid when $K$ is small and $x$ is less than about 5% of the initial concentrations.
+  - id: chem-r2-equilibrium-calcs-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      For the Contact process, $\ce{2SO2(g) + O2(g) <=> 2SO3(g)}$: $\Delta H^{\ominus} = -198\ \text{kJ mol}^{-1}$ and $\Delta S^{\ominus} = -188\ \text{J K}^{-1}\ \text{mol}^{-1}$.
+
+      **(a)** Calculate $\Delta G^{\ominus}$ at 700 K, assuming $\Delta H^{\ominus}$ and $\Delta S^{\ominus}$ are independent of temperature.
+
+      **(b)** Calculate $K$ at 700 K.
+
+      **(c)** Calculate the temperature at which $K = 1$.
+
+      **(d)** Explain, in terms of $\Delta H^{\ominus}$ and $\Delta S^{\ominus}$, why $K$ decreases as temperature increases.
+    answer: |
+      **(a)** $-66.4\ \text{kJ mol}^{-1}$
+
+      **(b)** $K \approx 9.1 \times 10^{4}$
+
+      **(c)** $1.05 \times 10^{3}\ \text{K}$ (1053 K)
+
+      **(d)** $\Delta S^{\ominus} < 0$, so the $-T\Delta S^{\ominus}$ term is positive and grows with $T$, making $\Delta G^{\ominus}$ less negative; since $\ln K = -\Delta G^{\ominus}/RT$, $K$ falls. (Equivalently: the forward reaction is exothermic.)
+    explanation: |
+      **(a)** $$\Delta G^{\ominus} = -198 - 700(-0.188) = -198 + 131.6 = -66.4\ \text{kJ mol}^{-1}$$
+
+      **(b)** $$\ln K = \frac{66\,400}{8.31 \times 700} = 11.41 \Rightarrow K = e^{11.41} = 9.1 \times 10^4$$
+
+      **(c)** $K = 1$ when $\Delta G^{\ominus} = 0$: $$T = \frac{\Delta H^{\ominus}}{\Delta S^{\ominus}} = \frac{-198}{-0.188} = 1053\ \text{K}$$
+
+      **Common mistake:** in (b) using 66.4 instead of 66 400 J.
+  - id: chem-r2-equilibrium-calcs-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Ethanoic acid reacts with ethanol to form ethyl ethanoate and water, all in the liquid phase. $K_c = 4.0$ at the temperature used.
+
+      $$\ce{CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O}$$
+
+      **(a)** 1.00 mol of ethanoic acid is mixed with 1.00 mol of ethanol. Calculate the amount of ester at equilibrium.
+
+      **(b)** The experiment is repeated with 1.00 mol of ethanoic acid and 3.00 mol of ethanol. Calculate the amount of ester at equilibrium.
+
+      **(c)** Explain why the volume of the mixture is not needed and comment on your results.
+    answer: |
+      **(a)** $0.667$ mol
+
+      **(b)** $0.903$ mol
+
+      **(c)** Equal numbers of concentration terms on top and bottom, so the volume cancels. Using excess ethanol shifts the equilibrium to the right, increasing the yield (based on the acid) from 66.7% to 90.3% — Le Chatelier confirmed quantitatively.
+    explanation: |
+      **(a)** $\dfrac{x^2}{(1-x)^2} = 4.0 \Rightarrow \dfrac{x}{1-x} = 2 \Rightarrow x = \dfrac{2}{3} = 0.667$ mol
+
+      **(b)** $$\frac{x^2}{(1-x)(3-x)} = 4.0 \Rightarrow x^2 = 4(3 - 4x + x^2)$$
+      $$3x^2 - 16x + 12 = 0 \Rightarrow x = \frac{16 - \sqrt{256 - 144}}{6} = \frac{16 - 10.58}{6} = 0.903$$
+
+      The other root ($x = 4.43$) is impossible because it exceeds the 1.00 mol of acid available.
+
+      **Common mistake:** taking the larger root of the quadratic. Always check that $x$ is physically possible.

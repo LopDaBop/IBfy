@@ -1,0 +1,185 @@
+id: aa-quadratics
+title: Quadratics
+topic: aa-t2
+order: 4
+syllabus: "SL 2.6 · SL 2.7"
+level: SL
+description: >-
+  The parabola in all its forms. Completing the square, the discriminant, quadratic
+  inequalities and the tangent-line questions examiners love.
+tracks:
+  - id: aa-quadratics-01
+    title: "Parabolas Everywhere: Three Forms of a Quadratic"
+    description: "Standard, factorised and vertex form, and what each one tells you instantly."
+    style: podcast
+  - id: aa-quadratics-02
+    title: "Completing the Square"
+    description: "Turning any quadratic into vertex form, step by step, even when a is not 1."
+    style: podcast
+  - id: aa-quadratics-03
+    title: "The Discriminant: How Many Roots?"
+    description: "b squared minus 4ac, equal roots, tangents and finding unknown constants."
+    style: podcast
+  - id: aa-quadratics-04
+    title: "Quadratic Inequalities"
+    description: "Sketch first, then read off where the parabola is above or below the axis."
+    style: podcast
+  - id: aa-quadratics-05
+    title: "Exam Strategy: Quadratics in Disguise"
+    description: "Hidden quadratics, projectile models and choosing the fastest method."
+    style: podcast
+questions:
+  - id: aa-quadratics-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $f(x) = 2(x - 3)^2 - 8$.
+
+      **(a)** Write down the coordinates of the vertex and the equation of the axis of symmetry.
+
+      **(b)** Find the $x$-intercepts of the graph of $f$.
+    answer: |
+      **(a)** Vertex $(3, -8)$; axis $x = 3$
+
+      **(b)** $x = 1$ and $x = 5$
+    explanation: |
+      **(a)** In vertex form $a(x - h)^2 + k$, the vertex is $(h, k) = (3, -8)$ and the axis is $x = 3$.
+
+      **(b)** $2(x - 3)^2 = 8 \Rightarrow (x - 3)^2 = 4 \Rightarrow x - 3 = \pm 2 \Rightarrow x = 1$ or $5$.
+
+      **Common mistake:** reading the vertex as $(-3, -8)$. The form is $(x - h)$, so $(x - 3)$ means $h = +3$.
+  - id: aa-quadratics-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 2
+    question: |
+      Solve $x^2 - 5x - 14 = 0$.
+    answer: |
+      $x = 7$ or $x = -2$
+    explanation: |
+      Find two numbers that multiply to $-14$ and add to $-5$: $-7$ and $2$.
+      $$(x - 7)(x + 2) = 0 \Rightarrow x = 7 \text{ or } x = -2.$$
+  - id: aa-quadratics-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Write $2x^2 - 12x + 5$ in the form $a(x - h)^2 + k$.
+
+      **(b)** Hence write down the minimum value of $2x^2 - 12x + 5$ and the value of $x$ at which it occurs.
+    answer: |
+      **(a)** $2(x - 3)^2 - 13$
+
+      **(b)** Minimum $-13$ at $x = 3$
+    explanation: |
+      **(a)** Factor 2 out of the $x$ terms: $2(x^2 - 6x) + 5$. Complete the square inside: $x^2 - 6x = (x - 3)^2 - 9$. So
+      $$2\left((x - 3)^2 - 9\right) + 5 = 2(x - 3)^2 - 18 + 5 = 2(x - 3)^2 - 13.$$
+
+      **(b)** $(x - 3)^2 \ge 0$, so the minimum is $-13$, when $x = 3$.
+
+      **Common mistake:** writing $2(x - 3)^2 - 9 + 5$. The $-9$ is inside the bracket that is multiplied by 2, so it becomes $-18$.
+  - id: aa-quadratics-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Consider the equation $x^2 + kx + 9 = 0$.
+
+      **(a)** Find the values of $k$ for which the equation has two equal roots.
+
+      **(b)** Find the set of values of $k$ for which the equation has two distinct real roots.
+    answer: |
+      **(a)** $k = \pm 6$
+
+      **(b)** $k < -6$ or $k > 6$
+    explanation: |
+      $\Delta = b^2 - 4ac = k^2 - 36$.
+
+      **(a)** Equal roots: $\Delta = 0 \Rightarrow k^2 = 36 \Rightarrow k = \pm 6$.
+
+      **(b)** Two distinct roots: $\Delta > 0 \Rightarrow k^2 > 36 \Rightarrow k < -6$ or $k > 6$.
+
+      **Common mistake:** writing $k > \pm 6$, which is meaningless. Solve $k^2 > 36$ as a quadratic inequality.
+  - id: aa-quadratics-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Solve the inequality $2x^2 + x \le 6$.
+    answer: |
+      $-2 \le x \le \frac{3}{2}$
+    explanation: |
+      Rearrange to compare with zero: $2x^2 + x - 6 \le 0$. Factorise: $(2x - 3)(x + 2) \le 0$.
+
+      The roots are $x = -2$ and $x = \frac{3}{2}$. The parabola opens upwards, so it is at or below the $x$-axis **between** the roots:
+      $$-2 \le x \le \frac{3}{2}.$$
+      **Common mistake:** solving $2x^2 + x = 6$ and stopping, or giving the outside region. Always sketch the parabola.
+  - id: aa-quadratics-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      The line $y = mx - 1$ and the curve $y = x^2 + 3$ are drawn on the same axes.
+
+      **(a)** Show that the $x$-coordinates of any intersection points satisfy $x^2 - mx + 4 = 0$.
+
+      **(b)** Find the values of $m$ for which the line is a tangent to the curve, and the coordinates of the points of tangency.
+
+      **(c)** Find the set of values of $m$ for which the line does not meet the curve.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $m = 4$, point $(2, 7)$; $m = -4$, point $(-2, 7)$
+
+      **(c)** $-4 < m < 4$
+    explanation: |
+      **(a)** Set the expressions equal: $mx - 1 = x^2 + 3 \Rightarrow x^2 - mx + 4 = 0$.
+
+      **(b)** Tangent means exactly one intersection: $\Delta = m^2 - 16 = 0 \Rightarrow m = \pm 4$.
+
+      The repeated root is $x = \frac{m}{2}$. For $m = 4$: $x = 2$, $y = 7$. For $m = -4$: $x = -2$, $y = 7$.
+
+      **(c)** No intersection: $\Delta < 0 \Rightarrow m^2 < 16 \Rightarrow -4 < m < 4$.
+  - id: aa-quadratics-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A ball is thrown upwards from a platform. Its height, in metres, above the ground $t$ seconds after it is thrown is modelled by
+      $$h(t) = -4.9t^2 + 19.6t + 1.5, \quad t \ge 0.$$
+
+      **(a)** Write down the height of the platform.
+
+      **(b)** Find the maximum height of the ball and the time at which it occurs.
+
+      **(c)** Find the time at which the ball hits the ground.
+
+      **(d)** Find the length of time for which the ball is more than 15 m above the ground.
+    answer: |
+      **(a)** $1.5$ m
+
+      **(b)** $21.1$ m at $t = 2$ s
+
+      **(c)** $t \approx 4.08$ s
+
+      **(d)** $2.23$ s
+    explanation: |
+      **(a)** $h(0) = 1.5$ m.
+
+      **(b)** The axis of symmetry is $t = -\frac{b}{2a} = -\frac{19.6}{2(-4.9)} = 2$. Then $h(2) = -19.6 + 39.2 + 1.5 = 21.1$ m.
+
+      **(c)** Solve $h(t) = 0$ on the GDC: $t \approx 4.075$, so $4.08$ s (rejecting the negative root).
+
+      **(d)** Solve $-4.9t^2 + 19.6t + 1.5 = 15$, i.e. $-4.9t^2 + 19.6t - 13.5 = 0$: $t \approx 0.8843$ and $t \approx 3.116$.
+
+      The ball is above 15 m between these times: $3.116 - 0.8843 \approx 2.23$ s.
+
+      **Common mistake:** in (d), giving one of the times instead of the length of the interval between them.

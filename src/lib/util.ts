@@ -109,3 +109,11 @@ export function greeting() {
 export function cx(...c: (string | false | null | undefined)[]) {
   return c.filter(Boolean).join(' ');
 }
+
+/** Spotify-style lyrics background: the playlist hue at a fixed mid-dark lightness so white text always reads. */
+export function lyricBg(color: string) {
+  const m = color.match(/hsl\(([\d.]+) ([\d.]+)% ([\d.]+)%\)/);
+  const [h, s] = m ? [+m[1], +m[2]] : hexToHsl(color);
+  const yellowish = h > 40 && h < 85;
+  return hsl(h, Math.min(s, 62), yellowish ? 26 : 34);
+}

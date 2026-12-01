@@ -1,0 +1,193 @@
+id: aa-lines
+title: Straight Lines
+topic: aa-t2
+order: 1
+syllabus: "SL 2.1"
+level: SL
+description: >-
+  Gradients, intercepts and the three ways to write a line. Parallel and perpendicular
+  lines, and linear models that turn a phone bill into an equation.
+tracks:
+  - id: aa-lines-01
+    title: "Slope Is Just Steepness"
+    description: "Gradient as rise over run, and the three forms of a straight line."
+    style: podcast
+  - id: aa-lines-02
+    title: "Parallel and Perpendicular Lines"
+    description: "Equal gradients, negative reciprocals, and why the product is minus one."
+    style: podcast
+  - id: aa-lines-03
+    title: "Lines from Clues"
+    description: "Midpoints, perpendicular bisectors, intersections and shapes on a coordinate grid."
+    style: podcast
+  - id: aa-lines-04
+    title: "Exam Strategy: Linear Models and Line Forms"
+    description: "Interpreting gradient and intercept in context, and giving the form the question asks for."
+    style: podcast
+questions:
+  - id: aa-lines-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      A line passes through the points $A(-2, 5)$ and $B(4, -7)$.
+
+      **(a)** Find the gradient of the line.
+
+      **(b)** Find the equation of the line in the form $y = mx + c$.
+    answer: |
+      **(a)** $-2$
+
+      **(b)** $y = -2x + 1$
+    explanation: |
+      **(a)** $m = \dfrac{-7 - 5}{4 - (-2)} = \dfrac{-12}{6} = -2$.
+
+      **(b)** Point-gradient form through $A$: $y - 5 = -2(x + 2) \Rightarrow y = -2x - 4 + 5 = -2x + 1$.
+
+      **Check** with $B$: $-2(4) + 1 = -7$ ✓
+  - id: aa-lines-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      The line $L$ has equation $3x - 4y + 12 = 0$. Find the gradient of $L$ and the coordinates of the points where $L$ crosses the axes.
+    answer: |
+      Gradient $\frac{3}{4}$; crosses the $x$-axis at $(-4, 0)$ and the $y$-axis at $(0, 3)$.
+    explanation: |
+      Rearrange: $4y = 3x + 12 \Rightarrow y = \frac{3}{4}x + 3$, so the gradient is $\frac{3}{4}$ and the $y$-intercept is $(0, 3)$.
+
+      Setting $y = 0$: $3x + 12 = 0 \Rightarrow x = -4$, so the $x$-intercept is $(-4, 0)$.
+
+      **Common mistake:** reading the gradient as $3$ from the general form. You must make $y$ the subject first (or use $m = -\frac{a}{b}$).
+  - id: aa-lines-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Find the equation of the line perpendicular to $2x + 5y = 7$ that passes through $(4, -1)$. Give your answer in the form $ax + by + d = 0$, where $a, b, d \in \mathbb{Z}$.
+    answer: |
+      $5x - 2y - 22 = 0$
+    explanation: |
+      Gradient of $2x + 5y = 7$: $y = -\frac{2}{5}x + \frac{7}{5}$, so $m = -\frac{2}{5}$.
+
+      Perpendicular gradient: $m_\perp = \frac{5}{2}$ (negative reciprocal).
+
+      $y + 1 = \frac{5}{2}(x - 4) \Rightarrow 2y + 2 = 5x - 20 \Rightarrow 5x - 2y - 22 = 0$.
+
+      **Common mistake:** using $-\frac{5}{2}$ (only changing the sign) or $\frac{2}{5}$ (only flipping).
+  - id: aa-lines-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Let $A(1, 3)$ and $B(7, -1)$.
+
+      **(a)** Find the coordinates of the midpoint $M$ of $AB$.
+
+      **(b)** Find the equation of the perpendicular bisector of $AB$, in the form $y = mx + c$.
+    answer: |
+      **(a)** $M(4, 1)$
+
+      **(b)** $y = \frac{3}{2}x - 5$
+    explanation: |
+      **(a)** $M = \left(\frac{1 + 7}{2}, \frac{3 + (-1)}{2}\right) = (4, 1)$.
+
+      **(b)** $m_{AB} = \frac{-1 - 3}{7 - 1} = -\frac{2}{3}$, so the perpendicular gradient is $\frac{3}{2}$. The perpendicular bisector passes through $M$:
+      $$y - 1 = \frac{3}{2}(x - 4) \Rightarrow y = \frac{3}{2}x - 5.$$
+      Every point on this line is equidistant from $A$ and $B$.
+  - id: aa-lines-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The line $L_1$ has equation $y = (k - 1)x + 3$ and the line $L_2$ has equation $2x + 6y = 5$.
+
+      Find the value of $k$ for which
+
+      **(a)** $L_1$ is parallel to $L_2$
+
+      **(b)** $L_1$ is perpendicular to $L_2$.
+    answer: |
+      **(a)** $k = \frac{2}{3}$
+
+      **(b)** $k = 4$
+    explanation: |
+      $L_2$: $y = -\frac{1}{3}x + \frac{5}{6}$, so $m_2 = -\frac{1}{3}$.
+
+      **(a)** Parallel: $k - 1 = -\frac{1}{3} \Rightarrow k = \frac{2}{3}$.
+
+      **(b)** Perpendicular: $(k - 1)\left(-\frac{1}{3}\right) = -1 \Rightarrow k - 1 = 3 \Rightarrow k = 4$.
+  - id: aa-lines-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      The points $A(-1, 2)$, $B(5, 4)$ and $C(6, 1)$ are vertices of a triangle.
+
+      **(a)** Show that the angle $ABC$ is a right angle.
+
+      **(b)** Find the area of triangle $ABC$.
+
+      **(c)** Find the equation of the line through $A$ parallel to $BC$.
+
+      **(d)** The line in (c) meets the line through $C$ parallel to $AB$ at the point $D$. Find the coordinates of $D$ and name the shape $ABCD$.
+    answer: |
+      **(a)** Shown: $m_{AB} \times m_{BC} = -1$.
+
+      **(b)** $10$
+
+      **(c)** $y = -3x - 1$
+
+      **(d)** $D(0, -1)$; $ABCD$ is a rectangle.
+    explanation: |
+      **(a)** $m_{AB} = \frac{4 - 2}{5 - (-1)} = \frac{1}{3}$ and $m_{BC} = \frac{1 - 4}{6 - 5} = -3$. Since $\frac{1}{3} \times (-3) = -1$, $AB \perp BC$, so angle $ABC = 90^\circ$.
+
+      **(b)** $AB = \sqrt{6^2 + 2^2} = \sqrt{40}$, $BC = \sqrt{1^2 + 3^2} = \sqrt{10}$. The right angle is at $B$, so
+      $$\text{Area} = \frac{1}{2}\sqrt{40}\sqrt{10} = \frac{1}{2}\sqrt{400} = 10.$$
+
+      **(c)** Gradient $-3$ through $(-1, 2)$: $y - 2 = -3(x + 1) \Rightarrow y = -3x - 1$.
+
+      **(d)** Line through $C$ with gradient $\frac{1}{3}$: $y - 1 = \frac{1}{3}(x - 6) \Rightarrow y = \frac{1}{3}x - 1$.
+
+      Solve $-3x - 1 = \frac{1}{3}x - 1 \Rightarrow x = 0$, $y = -1$. So $D(0, -1)$.
+
+      $ABCD$ has two pairs of parallel sides and a right angle, so it is a rectangle. (Check: $D = A + C - B$.)
+  - id: aa-lines-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      A plumber charges a fixed call-out fee plus a constant hourly rate. A 2-hour job costs \$150 and a 5-hour job costs \$285.
+
+      **(a)** Find the hourly rate and the call-out fee.
+
+      **(b)** Write down a formula for the cost $C$ of a job lasting $h$ hours, and interpret the gradient in context.
+
+      A second plumber's charges are modelled by $C = 60h + 30$.
+
+      **(c)** Find the length of job for which both plumbers charge the same amount.
+
+      **(d)** State, with a reason, which plumber is cheaper for a 4-hour job.
+    answer: |
+      **(a)** \$45 per hour; call-out fee \$60
+
+      **(b)** $C = 45h + 60$; the gradient 45 is the cost in dollars of each additional hour.
+
+      **(c)** $h = 2$ hours
+
+      **(d)** The first plumber (\$240 vs \$270).
+    explanation: |
+      **(a)** The points $(2, 150)$ and $(5, 285)$ lie on a line. Gradient $= \frac{285 - 150}{5 - 2} = \frac{135}{3} = 45$. Then $150 = 45(2) + c \Rightarrow c = 60$.
+
+      **(b)** $C = 45h + 60$. The gradient means each extra hour adds \$45; the intercept is the fixed call-out fee.
+
+      **(c)** $45h + 60 = 60h + 30 \Rightarrow 30 = 15h \Rightarrow h = 2$.
+
+      **(d)** For $h = 4$: first plumber $45(4) + 60 = \$240$; second $60(4) + 30 = \$270$. The first plumber is cheaper for any job longer than 2 hours because their line has a smaller gradient.

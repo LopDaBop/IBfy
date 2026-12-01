@@ -1,0 +1,176 @@
+id: phy-magnetic-fields
+title: "Magnetic Fields and the Motor Effect"
+topic: phy-d
+order: 5
+syllabus: "D.2 · D.3"
+level: SL
+description: >-
+  Field patterns around magnets, wires and solenoids, the force on a current-carrying
+  wire, F = BIL sin θ, and why two parallel currents pull on each other.
+tracks:
+  - id: phy-magnetic-fields-01
+    title: "Magnetic Field Patterns: Magnets, Wires and Solenoids"
+    description: "Drawing field lines, the right-hand grip rule and why a solenoid acts like a bar magnet."
+    style: podcast
+  - id: phy-magnetic-fields-02
+    title: "The Motor Effect: F = BIL sin θ"
+    description: "Force on a current in a field, Fleming's left-hand rule and when the force vanishes."
+    style: podcast
+  - id: phy-magnetic-fields-03
+    title: "Parallel Wires: Currents That Attract"
+    description: "F/L = μ₀I₁I₂/2πr, Newton's third law and the old definition of the ampere."
+    style: podcast
+  - id: phy-magnetic-fields-04
+    title: Magnetic Fields Exam Clinic
+    description: "Dots and crosses, 3D direction questions and the angle in F = BIL sin θ."
+    style: podcast
+questions:
+  - id: phy-magnetic-fields-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which describes the magnetic field lines around a long straight wire carrying a steady current?
+
+      **A.** Straight lines parallel to the wire
+
+      **B.** Straight lines radiating out from the wire
+
+      **C.** Concentric circles centred on the wire, getting further apart with distance
+
+      **D.** Concentric circles centred on the wire, equally spaced
+    answer: |
+      C
+    explanation: |
+      The field lines are circles in planes perpendicular to the wire, centred on it. The field weakens with distance from the wire, so the circles are drawn further apart further out. The direction is given by the right-hand grip rule.
+  - id: phy-magnetic-fields-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A straight wire carrying a current lies in a uniform magnetic field. In which orientation is the magnetic force on the wire zero?
+
+      **A.** Wire perpendicular to the field
+
+      **B.** Wire at $45^\circ$ to the field
+
+      **C.** Wire parallel to the field
+
+      **D.** The force is never zero
+    answer: |
+      C
+    explanation: |
+      $F = BIL\sin\theta$, where $\theta$ is the angle between the wire (current) and the field. When the wire is parallel to the field, $\theta = 0$ and $\sin\theta = 0$, so $F = 0$.
+  - id: phy-magnetic-fields-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A $0.25\ \text{m}$ length of wire carries a current of $3.0\ \text{A}$ in a uniform magnetic field of flux density $0.040\ \text{T}$.
+
+      **(a)** Calculate the force on the wire when it makes an angle of $30^\circ$ with the field. [2]
+
+      **(b)** State the maximum possible force on this wire in this field. [1]
+    answer: |
+      **(a)** $0.015\ \text{N}$
+
+      **(b)** $0.030\ \text{N}$
+    explanation: |
+      **(a)** $F = BIL\sin\theta = 0.040\times3.0\times0.25\times\sin30^\circ = 0.030\times0.5 = 0.015\ \text{N}$
+
+      **(b)** Maximum when $\theta = 90^\circ$: $F = BIL = 0.030\ \text{N}$
+  - id: phy-magnetic-fields-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      Two long parallel wires are $4.0\ \text{cm}$ apart in air. Each carries a current of $5.0\ \text{A}$ in the same direction.
+
+      **(a)** Calculate the force per unit length on each wire. [2]
+
+      **(b)** State whether the wires attract or repel. [1]
+    answer: |
+      **(a)** $1.3\times10^{-4}\ \text{N m}^{-1}$
+
+      **(b)** Attract
+    explanation: |
+      **(a)** $$\frac{F}{L} = \frac{\mu_0 I_1 I_2}{2\pi r} = \frac{4\pi\times10^{-7}\times5.0\times5.0}{2\pi\times0.040} = 1.25\times10^{-4}\ \text{N m}^{-1}$$
+
+      **(b)** Currents in the same direction attract; opposite directions repel.
+  - id: phy-magnetic-fields-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A horizontal wire carries a current towards the north. A uniform magnetic field points vertically downwards. In which direction is the force on the wire?
+
+      **A.** East
+
+      **B.** West
+
+      **C.** Upwards
+
+      **D.** South
+    answer: |
+      B
+    explanation: |
+      Using Fleming's left-hand rule: first finger (field) pointing down, second finger (current) pointing north; the thumb (force) then points west.
+
+      Equivalently, with $x$ east, $y$ north, $z$ up: $\vec{F} \propto \vec{I}\times\vec{B} = \hat{y}\times(-\hat{z}) = -\hat{x}$, i.e. west.
+  - id: phy-magnetic-fields-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A horizontal copper rod of length $0.050\ \text{m}$ and mass $4.0\ \text{g}$ is placed in a horizontal uniform magnetic field perpendicular to the rod. When a current of $2.0\ \text{A}$ flows in the rod, the magnetic force exactly supports its weight.
+
+      **(a)** Calculate the magnetic flux density. [2]
+
+      **(b)** Explain how the direction of the magnetic force depends on the direction of the current. [2]
+
+      **(c)** The current is suddenly increased to $4.0\ \text{A}$. Determine the initial acceleration of the rod. [2]
+    answer: |
+      **(a)** $0.39\ \text{T}$
+
+      **(b)** The force is perpendicular to both the field and current; reversing the current reverses the force.
+
+      **(c)** $9.8\ \text{m s}^{-2}$ upwards
+    explanation: |
+      **(a)** $BIL = mg \Rightarrow B = \dfrac{mg}{IL} = \dfrac{4.0\times10^{-3}\times9.81}{2.0\times0.050} = 0.39\ \text{T}$
+
+      **(b)** The force is perpendicular to both the current and the field (Fleming's left-hand rule). For the force to be upwards the current must flow in one particular direction; reversing the current reverses the force, so it would act downwards and add to the weight.
+
+      **(c)** Doubling the current doubles the magnetic force to $2mg$. Resultant force $= 2mg - mg = mg$ upwards, so $a = g = 9.8\ \text{m s}^{-2}$ upwards.
+  - id: phy-magnetic-fields-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Two long, straight, horizontal parallel wires are $0.10\ \text{m}$ apart and carry currents of $8.0\ \text{A}$ and $4.0\ \text{A}$ in the same direction.
+
+      **(a)** Calculate the force per unit length on the wire carrying $4.0\ \text{A}$. [2]
+
+      **(b)** Compare this with the force per unit length on the wire carrying $8.0\ \text{A}$. [1]
+
+      **(c)** In a separate arrangement, a thin wire with mass per unit length $1.0\times10^{-3}\ \text{kg m}^{-1}$ lies $5.0\ \text{mm}$ directly above a fixed long wire carrying $50\ \text{A}$. Determine the current, and its direction relative to the lower current, needed for the upper wire to be supported by the magnetic force alone. [4]
+    answer: |
+      **(a)** $6.4\times10^{-5}\ \text{N m}^{-1}$
+
+      **(b)** Equal in magnitude, opposite in direction
+
+      **(c)** $4.9\ \text{A}$, in the opposite direction to the lower current
+    explanation: |
+      **(a)** $$\frac{F}{L} = \frac{\mu_0I_1I_2}{2\pi r} = \frac{4\pi\times10^{-7}\times8.0\times4.0}{2\pi\times0.10} = 6.4\times10^{-5}\ \text{N m}^{-1}$$
+
+      **(b)** The expression is symmetric in $I_1$ and $I_2$, and by Newton's third law the forces are an equal and opposite pair: each wire experiences $6.4\times10^{-5}\ \text{N m}^{-1}$, towards the other.
+
+      **(c)** The upper wire needs an upward (repulsive) force, so its current must be **opposite** to the lower current. Per metre: magnetic force = weight per metre:
+
+      $$\frac{\mu_0 I_1 I_2}{2\pi r} = \lambda g \Rightarrow I_2 = \frac{2\pi r\lambda g}{\mu_0 I_1} = \frac{2\pi\times0.0050\times1.0\times10^{-3}\times9.81}{4\pi\times10^{-7}\times50} = 4.9\ \text{A}$$

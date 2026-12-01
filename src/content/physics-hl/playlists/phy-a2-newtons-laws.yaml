@@ -1,0 +1,213 @@
+id: phy-a2-newtons-laws
+title: Newton's Laws in Action
+topic: phy-a
+order: 4
+syllabus: "A.2"
+level: SL
+description: >-
+  Three laws that run the everyday world. Inertia, F equals m a and action-reaction pairs,
+  applied to lifts, tow trucks, pulleys and anything that speeds up, slows down or stays put.
+tracks:
+  - id: phy-a2-newtons-laws-01
+    title: "Three Laws That Run the World"
+    description: "Inertia, resultant force and interaction pairs, with a lift ride as the test case."
+    style: podcast
+  - id: phy-a2-newtons-laws-02
+    title: "F Equals m a: The Engine of Mechanics"
+    description: "Resultant force, mass as inertia, and solving one-body problems step by step."
+    style: podcast
+  - id: phy-a2-newtons-laws-03
+    title: "Action and Reaction: Pairs That Never Cancel"
+    description: "Spotting genuine Newton's third law pairs and the classic book-on-a-table trap."
+    style: podcast
+  - id: phy-a2-newtons-laws-04
+    title: "Connected Bodies: Trains, Pulleys and Lifts"
+    description: "Whole-system vs single-body diagrams, tensions and apparent weight."
+    style: podcast
+  - id: phy-a2-newtons-laws-05
+    title: "Exam Lab: Newton's Laws Problem Solving"
+    description: "A repeatable method, sign conventions and the questions that catch people out."
+    style: podcast
+questions:
+  - id: phy-a2-newtons-laws-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A book rests on a table. The weight of the book is the gravitational pull of the Earth on the book. What is the Newton's third law partner of this force?
+
+      **A.** The normal force of the table on the book
+
+      **B.** The normal force of the book on the table
+
+      **C.** The gravitational pull of the book on the Earth
+
+      **D.** The weight of the table
+    answer: |
+      **C**
+    explanation: |
+      A third-law pair is the **same type** of force acting on **two different bodies**: "Earth pulls book (gravitationally)" pairs with "book pulls Earth (gravitationally)".
+
+      The normal force of the table on the book is equal and opposite to the weight here, but that is because the book is in equilibrium (first law), not because of the third law. Both of those forces act on the same body.
+
+      **Common mistake:** choosing A. Forces that act on the same object can never be a third-law pair.
+  - id: phy-a2-newtons-laws-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A car of mass $1200\ \text{kg}$ accelerates uniformly from rest to $15\ \text{m s}^{-1}$ in $6.0\ \text{s}$. What is the resultant force on the car?
+
+      **A.** $480\ \text{N}$
+
+      **B.** $3000\ \text{N}$
+
+      **C.** $7200\ \text{N}$
+
+      **D.** $18\,000\ \text{N}$
+    answer: |
+      **B**
+    explanation: |
+      $a = \dfrac{15}{6.0} = 2.5\ \text{m s}^{-2}$, so $F = ma = 1200 \times 2.5 = 3000\ \text{N}$.
+
+      **Common mistake:** multiplying mass by speed (that gives momentum, $18\,000\ \text{kg m s}^{-1}$).
+  - id: phy-a2-newtons-laws-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A person of mass $70\ \text{kg}$ stands on bathroom scales inside a lift.
+
+      **(a)** Calculate the reading of the scales (in newtons) when the lift is accelerating upwards at $1.5\ \text{m s}^{-2}$. [2]
+
+      **(b)** The lift is moving **downwards** and slowing down at $1.5\ \text{m s}^{-2}$. State the reading of the scales and explain your answer. [2]
+
+      **(c)** State the reading if the lift cable broke and the lift fell freely. [1]
+    answer: |
+      **(a)** $792\ \text{N}$
+
+      **(b)** $792\ \text{N}$: slowing while moving down means the acceleration is upwards, as in (a).
+
+      **(c)** $0\ \text{N}$
+    explanation: |
+      The scales read the normal force $N$. Take up as positive: $N - mg = ma$.
+
+      **(a)** $N = m(g + a) = 70(9.81 + 1.5) = 792\ \text{N}$.
+
+      **(b)** Velocity is down but decreasing, so acceleration is **up**, $a = +1.5\ \text{m s}^{-2}$. Same equation, same answer: $792\ \text{N}$. The scales respond to acceleration, not to the direction of travel.
+
+      **(c)** Free fall: $a = -g$, so $N = m(g - g) = 0$. The person feels "weightless" although gravity still acts.
+
+      **Common mistake:** in (b), using $a = -1.5$ because the lift moves down. Work out the direction of acceleration from how the velocity is changing.
+  - id: phy-a2-newtons-laws-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Two blocks, P of mass $3.0\ \text{kg}$ and Q of mass $5.0\ \text{kg}$, are joined by a light inextensible string on a horizontal surface. A horizontal force of $24\ \text{N}$ pulls Q, so that both blocks accelerate with P trailing behind.
+
+      **(a)** For a frictionless surface, calculate the acceleration of the blocks and the tension in the string. [3]
+
+      **(b)** The surface is now rough, with coefficient of dynamic friction $0.20$ for both blocks. Determine the new acceleration and show that the tension is unchanged. [3]
+    answer: |
+      **(a)** $a = 3.0\ \text{m s}^{-2}$, $T = 9.0\ \text{N}$
+
+      **(b)** $a = 1.0\ \text{m s}^{-2}$; $T = 9.0\ \text{N}$
+    explanation: |
+      **(a)** Whole system: $a = \dfrac{24}{3.0 + 5.0} = 3.0\ \text{m s}^{-2}$. The string is the only horizontal force on P: $T = 3.0 \times 3.0 = 9.0\ \text{N}$.
+
+      **(b)** Total friction $= 0.20 \times 8.0 \times 9.81 = 15.7\ \text{N}$:
+      $$a = \frac{24 - 15.7}{8.0} = 1.04\ \text{m s}^{-2}.$$
+      For P: $T - 0.20(3.0)(9.81) = 3.0a \Rightarrow T = 5.89 + 3.11 = 9.0\ \text{N}$.
+
+      This is not a coincidence: algebraically $T = \dfrac{m_P}{m_P + m_Q}F$ in both cases, because friction is proportional to each mass in the same way as $ma$ is.
+
+      **Common mistake:** applying the full $24\ \text{N}$ to P. Only the string pulls P; draw a separate free-body diagram for each block.
+  - id: phy-a2-newtons-laws-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two masses of $2.0\ \text{kg}$ and $3.0\ \text{kg}$ hang on either side of a light, frictionless pulley, connected by a light string. What is the magnitude of their acceleration?
+
+      **A.** $2.0\ \text{m s}^{-2}$
+
+      **B.** $3.9\ \text{m s}^{-2}$
+
+      **C.** $5.9\ \text{m s}^{-2}$
+
+      **D.** $9.8\ \text{m s}^{-2}$
+    answer: |
+      **A**
+    explanation: |
+      Treat the system as one body of mass $5.0\ \text{kg}$ driven by the difference in weights:
+      $$a = \frac{(3.0 - 2.0)g}{3.0 + 2.0} = \frac{g}{5} \approx 2.0\ \text{m s}^{-2}.$$
+
+      **Common mistake:** dividing by only one of the masses. The resultant force accelerates both masses.
+  - id: phy-a2-newtons-laws-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A block of mass $4.0\ \text{kg}$ on a horizontal table is connected by a light string over a frictionless pulley at the table edge to a hanging mass of $1.5\ \text{kg}$. The coefficient of dynamic friction between block and table is $0.25$. The system is released from rest.
+
+      **(a)** Determine the acceleration of the system. [3]
+
+      **(b)** Calculate the tension in the string. [2]
+
+      **(c)** The hanging mass hits the floor after falling $0.60\ \text{m}$ and the string goes slack. Determine how much further the block slides along the table. [3]
+    answer: |
+      **(a)** $0.89\ \text{m s}^{-2}$
+
+      **(b)** $13\ \text{N}$ (13.4 N)
+
+      **(c)** $0.22\ \text{m}$
+    explanation: |
+      **(a)** Driving force: weight of hanging mass $= 1.5 \times 9.81 = 14.72\ \text{N}$. Friction on block $= 0.25 \times 4.0 \times 9.81 = 9.81\ \text{N}$.
+      $$a = \frac{14.72 - 9.81}{4.0 + 1.5} = \frac{4.905}{5.5} = 0.892\ \text{m s}^{-2}.$$
+
+      **(b)** For the hanging mass (down positive): $mg - T = ma \Rightarrow T = 1.5(9.81 - 0.892) = 13.4\ \text{N}$.
+
+      **(c)** Speed when the mass lands: $v^2 = 2(0.892)(0.60) = 1.070\ \text{m}^2\,\text{s}^{-2}$.
+      Afterwards only friction acts on the block: deceleration $= \mu g = 2.45\ \text{m s}^{-2}$.
+      $$s = \frac{v^2}{2 \times 2.45} = \frac{1.070}{4.905} = 0.22\ \text{m}.$$
+
+      **Common mistake:** taking the tension equal to the hanging weight ($14.7\ \text{N}$). If the tension were equal to the weight, the hanging mass could not accelerate downwards.
+  - id: phy-a2-newtons-laws-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A car of mass $1400\ \text{kg}$ tows a trailer of mass $600\ \text{kg}$ up a straight road inclined at $5.0^\circ$ to the horizontal. The driving force on the car is $4500\ \text{N}$. Resistive forces are $300\ \text{N}$ on the car and $200\ \text{N}$ on the trailer. The tow bar is light and parallel to the road.
+
+      **(a)** Show that the acceleration of the car and trailer is about $1.1\ \text{m s}^{-2}$. [3]
+
+      **(b)** Determine the force in the tow bar. [2]
+
+      **(c)** When the speed is $12\ \text{m s}^{-1}$ the tow bar breaks. Assuming the resistive force on the trailer stays constant, calculate how far the trailer travels up the slope before it stops. [3]
+    answer: |
+      **(a)** $a = 1.15\ \text{m s}^{-2}$
+
+      **(b)** $1.4 \times 10^{3}\ \text{N}$ (tension)
+
+      **(c)** $61\ \text{m}$
+    explanation: |
+      Component of weight along the slope for the whole system: $2000 \times 9.81 \times \sin 5.0^\circ = 1710\ \text{N}$.
+
+      **(a)** $a = \dfrac{4500 - 300 - 200 - 1710}{2000} = \dfrac{2290}{2000} = 1.15\ \text{m s}^{-2}$.
+
+      **(b)** Trailer alone: $T - 200 - 600(9.81)\sin 5.0^\circ = 600a$
+      $$T = 200 + 513 + 600(1.145) = 1400\ \text{N}.$$
+
+      **(c)** After the break the trailer decelerates due to friction and its weight component:
+      $$a = -\frac{200 + 513}{600} = -1.19\ \text{m s}^{-2}, \qquad s = \frac{12^2}{2(1.19)} = 61\ \text{m}.$$
+      (It will then roll back down, but the question asks only how far it goes up.)
+
+      **Common mistake:** forgetting the weight component on a slope, or including the car's driving force in the trailer's free-body diagram.

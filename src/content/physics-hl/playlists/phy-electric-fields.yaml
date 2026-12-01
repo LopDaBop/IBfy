@@ -1,0 +1,218 @@
+id: phy-electric-fields
+title: Electric Charge and Electric Fields
+topic: phy-d
+order: 4
+syllabus: "D.2"
+level: SL
+description: >-
+  Charge, conservation and quantisation, Coulomb's law, field lines, uniform fields between
+  plates and Millikan's oil drops. The electric twin of gravity, with a twist.
+tracks:
+  - id: phy-electric-fields-01
+    title: "Charge and Coulomb's Law"
+    description: "Positive and negative charge, conservation, the inverse-square force and how strong it really is."
+    style: podcast
+  - id: phy-electric-fields-02
+    title: "Charging Things Up: Friction, Contact and Induction"
+    description: "Moving electrons around, and charging a sphere without touching it."
+    style: podcast
+  - id: phy-electric-fields-03
+    title: Electric Field Strength and Field Lines
+    description: "E = F/q, field patterns around charges, and adding fields as vectors."
+    style: podcast
+  - id: phy-electric-fields-04
+    title: "Uniform Fields Between Parallel Plates: E = V/d"
+    description: "The one place the field is the same everywhere, and why that makes life easy."
+    style: podcast
+  - id: phy-electric-fields-05
+    title: "Millikan's Oil Drop: Charge Comes in Packets"
+    description: "Balancing tiny drops to discover the elementary charge."
+    style: podcast
+  - id: phy-electric-fields-06
+    title: Electric Fields Exam Tips
+    description: "Vector directions, microcoulombs, field-line rules and the classic slips."
+    style: podcast
+questions:
+  - id: phy-electric-fields-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two point charges exert an electrostatic force $F$ on each other. Both charges are doubled and the distance between them is also doubled. What is the new force?
+
+      **A.** $\dfrac{F}{4}$
+
+      **B.** $F$
+
+      **C.** $2F$
+
+      **D.** $4F$
+    answer: |
+      B
+    explanation: |
+      $F = k\dfrac{q_1q_2}{r^2}$. Doubling both charges multiplies the numerator by 4; doubling $r$ multiplies $r^2$ by 4. The effects cancel: the force is still $F$.
+  - id: phy-electric-fields-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two parallel metal plates are $2.0\ \text{cm}$ apart and have a potential difference of $500\ \text{V}$ between them. What is the electric field strength between the plates?
+
+      **A.** $10\ \text{V m}^{-1}$
+
+      **B.** $250\ \text{V m}^{-1}$
+
+      **C.** $1.0\times10^{4}\ \text{V m}^{-1}$
+
+      **D.** $2.5\times10^{4}\ \text{V m}^{-1}$
+    answer: |
+      D
+    explanation: |
+      $E = \dfrac{V}{d} = \dfrac{500}{0.020} = 2.5\times10^{4}\ \text{V m}^{-1}$ (equivalently $\text{N C}^{-1}$).
+
+      **Common mistake:** dividing by 2.0 (cm) instead of 0.020 (m) gives B.
+  - id: phy-electric-fields-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A point charge of $+3.0\ \mu\text{C}$ is placed $0.20\ \text{m}$ from a point charge of $-5.0\ \mu\text{C}$.
+
+      **(a)** Calculate the magnitude of the electrostatic force between them and state whether it is attractive or repulsive. [2]
+
+      **(b)** Determine the magnitude and direction of the electric field at the midpoint between the charges. [3]
+    answer: |
+      **(a)** $3.4\ \text{N}$, attractive
+
+      **(b)** $7.2\times10^{6}\ \text{N C}^{-1}$, towards the $-5.0\ \mu\text{C}$ charge
+    explanation: |
+      **(a)** $$F = k\frac{q_1q_2}{r^2} = 8.99\times10^{9}\times\frac{3.0\times10^{-6}\times5.0\times10^{-6}}{0.20^2} = 3.4\ \text{N}$$
+
+      Opposite charges attract.
+
+      **(b)** At the midpoint, $r = 0.10\ \text{m}$ from each charge.
+
+      - From $+3.0\ \mu\text{C}$: $E_1 = \dfrac{8.99\times10^{9}\times3.0\times10^{-6}}{0.10^2} = 2.70\times10^{6}\ \text{N C}^{-1}$, pointing away from it (towards the negative charge).
+      - From $-5.0\ \mu\text{C}$: $E_2 = \dfrac{8.99\times10^{9}\times5.0\times10^{-6}}{0.10^2} = 4.50\times10^{6}\ \text{N C}^{-1}$, pointing towards it.
+
+      Both point the same way, so they add: $E = 7.2\times10^{6}\ \text{N C}^{-1}$ towards the negative charge.
+
+      **Common mistake:** subtracting the fields because the charges have opposite signs.
+  - id: phy-electric-fields-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      An uncharged metal sphere on an insulating stand is to be given a positive charge by induction, using a negatively charged rod. Which sequence is correct?
+
+      **A.** Touch the sphere with the rod; remove the rod.
+
+      **B.** Bring the rod near; earth the sphere; remove the earth connection; remove the rod.
+
+      **C.** Bring the rod near; earth the sphere; remove the rod; remove the earth connection.
+
+      **D.** Earth the sphere; bring the rod near; remove the rod; remove the earth connection.
+    answer: |
+      B
+    explanation: |
+      The negative rod repels electrons to the far side of the sphere. Earthing lets these electrons flow to earth. The earth connection must be broken **while the rod is still present**, so electrons cannot flow back. Removing the rod then leaves the sphere with a net positive charge that spreads over its surface.
+
+      In C, electrons return from earth when the rod is removed, leaving the sphere neutral. A is charging by contact, which gives a negative charge.
+  - id: phy-electric-fields-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      In a Millikan-type experiment, an oil drop of mass $3.2\times10^{-15}\ \text{kg}$ is held stationary between two horizontal plates $8.0\ \text{mm}$ apart when the potential difference between them is $520\ \text{V}$.
+
+      **(a)** Calculate the charge on the drop. [3]
+
+      **(b)** Hence determine the number of excess electrons on the drop. [1]
+
+      **(c)** State which plate (upper or lower) is positive. [1]
+    answer: |
+      **(a)** $4.8\times10^{-19}\ \text{C}$
+
+      **(b)** 3
+
+      **(c)** The upper plate
+    explanation: |
+      **(a)** For a stationary drop, electric force balances weight: $qE = mg$ with $E = V/d$.
+
+      $$q = \frac{mgd}{V} = \frac{3.2\times10^{-15}\times9.81\times8.0\times10^{-3}}{520} = 4.83\times10^{-19}\ \text{C}$$
+
+      **(b)** $n = \dfrac{4.83\times10^{-19}}{1.60\times10^{-19}} = 3.0$, so 3 excess electrons.
+
+      **(c)** The drop is negative and needs an upward electric force, so the field must point downwards: the upper plate is positive.
+  - id: phy-electric-fields-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A charge of $+4.0\ \mu\text{C}$ is fixed at $x = 0$ and a charge of $+1.0\ \mu\text{C}$ is fixed at $x = 0.30\ \text{m}$.
+
+      **(a)** Determine the position on the line between them where the electric field is zero. [3]
+
+      **(b)** Calculate the magnitude and direction of the electric field at $x = 0.10\ \text{m}$. [3]
+
+      **(c)** State the force on an electron placed at the position found in (a). [1]
+    answer: |
+      **(a)** $x = 0.20\ \text{m}$
+
+      **(b)** $3.4\times10^{6}\ \text{N C}^{-1}$ in the $+x$ direction
+
+      **(c)** Zero
+    explanation: |
+      **(a)** Between two positive charges the fields point in opposite directions and can cancel. At position $x$:
+
+      $$\frac{k(4.0\times10^{-6})}{x^2} = \frac{k(1.0\times10^{-6})}{(0.30 - x)^2} \Rightarrow \frac{2}{x} = \frac{1}{0.30 - x}$$
+
+      $0.60 - 2x = x \Rightarrow x = 0.20\ \text{m}$ (closer to the smaller charge, as expected).
+
+      **(b)** At $x = 0.10\ \text{m}$: the $4.0\ \mu\text{C}$ charge is $0.10\ \text{m}$ away (field in $+x$); the $1.0\ \mu\text{C}$ charge is $0.20\ \text{m}$ away (field in $-x$).
+
+      $$E = 8.99\times10^{9}\left(\frac{4.0\times10^{-6}}{0.10^2} - \frac{1.0\times10^{-6}}{0.20^2}\right) = 8.99\times10^{9}\times3.75\times10^{-4} = 3.4\times10^{6}\ \text{N C}^{-1}$$
+
+      Direction: $+x$ (away from the larger charge).
+
+      **(c)** $F = qE = 0$, since the field there is zero.
+  - id: phy-electric-fields-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A small charged sphere of mass $2.0\ \text{g}$ hangs from an insulating thread between two vertical parallel plates $6.0\ \text{cm}$ apart. When a potential difference of $3.0\ \text{kV}$ is applied across the plates, the thread hangs at $12^\circ$ to the vertical.
+
+      **(a)** Calculate the electric field strength between the plates. [1]
+
+      **(b)** Draw a free-body diagram for the sphere and hence determine the charge on the sphere. [4]
+
+      **(c)** Calculate the tension in the thread. [2]
+    answer: |
+      **(a)** $5.0\times10^{4}\ \text{V m}^{-1}$
+
+      **(b)** $8.3\times10^{-8}\ \text{C}$
+
+      **(c)** $2.0\times10^{-2}\ \text{N}$
+    explanation: |
+      **(a)** $E = \dfrac{V}{d} = \dfrac{3000}{0.060} = 5.0\times10^{4}\ \text{V m}^{-1}$
+
+      **(b)** Three forces: weight $mg$ (down), electric force $qE$ (horizontal), tension $T$ (along the thread). In equilibrium:
+
+      - Vertical: $T\cos12^\circ = mg$
+      - Horizontal: $T\sin12^\circ = qE$
+
+      Dividing: $\tan12^\circ = \dfrac{qE}{mg}$
+
+      $$q = \frac{mg\tan12^\circ}{E} = \frac{2.0\times10^{-3}\times9.81\times0.213}{5.0\times10^{4}} = 8.3\times10^{-8}\ \text{C}$$
+
+      **(c)** $T = \dfrac{mg}{\cos12^\circ} = \dfrac{0.0196}{0.978} = 2.0\times10^{-2}\ \text{N}$
+
+      **Common mistake:** forgetting to convert $2.0\ \text{g}$ to kg or $3.0\ \text{kV}$ to V.

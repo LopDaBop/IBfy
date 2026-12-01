@@ -1,0 +1,184 @@
+id: aa-functions-basics
+title: "Functions: Domain, Range & Graphs"
+topic: aa-t2
+order: 2
+syllabus: "SL 2.2 · SL 2.3 · SL 2.4"
+level: SL
+description: >-
+  What a function really is, how to find its domain and range, and how to read every key
+  feature off a graph, with your GDC as co-pilot.
+tracks:
+  - id: aa-functions-basics-01
+    title: "Machines with One Output: What Is a Function?"
+    description: "Inputs, outputs, function notation and the vertical line test."
+    style: podcast
+  - id: aa-functions-basics-02
+    title: "Domain and Range Without Tears"
+    description: "What you can put in, what can come out, and the three things that restrict a domain."
+    style: podcast
+  - id: aa-functions-basics-03
+    title: "Reading Graphs: Intercepts, Turning Points, Asymptotes"
+    description: "The key features examiners expect on every sketch."
+    style: podcast
+  - id: aa-functions-basics-04
+    title: "Let the GDC Do the Sketching"
+    description: "Windows, zeros, maxima, minima and intersections on your calculator."
+    style: podcast
+  - id: aa-functions-basics-05
+    title: "Exam Strategy: Sketch vs Draw"
+    description: "What each command term demands, and how to label a graph for full marks."
+    style: podcast
+questions:
+  - id: aa-functions-basics-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Let $f(x) = 3x^2 - 2x$.
+
+      **(a)** Find $f(-2)$.
+
+      **(b)** Find and simplify $f(a + 1)$.
+    answer: |
+      **(a)** $16$
+
+      **(b)** $3a^2 + 4a + 1$
+    explanation: |
+      **(a)** $f(-2) = 3(4) - 2(-2) = 12 + 4 = 16$.
+
+      **(b)** Replace every $x$ with $(a + 1)$:
+      $$f(a + 1) = 3(a + 1)^2 - 2(a + 1) = 3a^2 + 6a + 3 - 2a - 2 = 3a^2 + 4a + 1.$$
+      **Common mistake:** writing $f(a + 1) = f(a) + 1$ or $3a^2 + 1 - 2a$. Substitute the whole bracket.
+  - id: aa-functions-basics-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Let $f(x) = \sqrt{4 - 2x}$. Write down the largest possible domain of $f$ and the corresponding range.
+    answer: |
+      Domain $x \le 2$; range $f(x) \ge 0$.
+    explanation: |
+      The expression under the square root must be non-negative: $4 - 2x \ge 0 \Rightarrow x \le 2$.
+
+      The square root of a non-negative number is non-negative, and $4 - 2x$ takes every value from $0$ upwards as $x$ decreases from 2, so the range is $f(x) \ge 0$.
+  - id: aa-functions-basics-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $f(x) = \dfrac{1}{x - 3} + 2$, for $x \neq 3$.
+
+      **(a)** Write down the equations of the vertical and horizontal asymptotes of the graph of $f$.
+
+      **(b)** Write down the range of $f$.
+
+      **(c)** Find the $x$-intercept of the graph of $f$.
+    answer: |
+      **(a)** $x = 3$ and $y = 2$
+
+      **(b)** $f(x) \neq 2$, i.e. $y \in \mathbb{R},\ y \neq 2$
+
+      **(c)** $\left(\frac{5}{2}, 0\right)$
+    explanation: |
+      **(a)** The denominator is zero at $x = 3$, giving a vertical asymptote $x = 3$. As $x \to \pm\infty$, $\frac{1}{x - 3} \to 0$, so $f(x) \to 2$: horizontal asymptote $y = 2$.
+
+      **(b)** $\frac{1}{x - 3}$ takes every real value except $0$, so $f(x)$ takes every value except $2$.
+
+      **(c)** $\frac{1}{x - 3} + 2 = 0 \Rightarrow \frac{1}{x - 3} = -2 \Rightarrow x - 3 = -\frac{1}{2} \Rightarrow x = \frac{5}{2}$.
+  - id: aa-functions-basics-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $f(x) = x^2 - 6x + 11$, for $0 \le x \le 5$. Find the range of $f$.
+    answer: |
+      $2 \le f(x) \le 11$
+    explanation: |
+      Complete the square: $f(x) = (x - 3)^2 + 2$. The vertex $(3, 2)$ is inside the domain, so the minimum value is $2$.
+
+      Check the endpoints: $f(0) = 11$ and $f(5) = 4 + 2 = 6$. The larger is $11$.
+
+      So the range is $2 \le f(x) \le 11$.
+
+      **Common mistake:** using only the endpoints, giving $6 \le f(x) \le 11$. Always check for a turning point inside the domain.
+  - id: aa-functions-basics-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Let $f(x) = x^3 - 4x + 1$ and $g(x) = 2 - x$. Use your graphic display calculator to find the $x$-coordinates of all the points where the graphs of $f$ and $g$ intersect. Give your answers correct to 3 significant figures.
+    answer: |
+      $x = -1.53$, $x = -0.347$, $x = 1.88$
+    explanation: |
+      Graph $y = x^3 - 4x + 1$ and $y = 2 - x$ and use the intersect function three times (or find the zeros of $x^3 - 3x - 1$).
+
+      The intersections are at $x \approx -1.532$, $x \approx -0.3473$ and $x \approx 1.879$, i.e. $-1.53$, $-0.347$, $1.88$ (3 s.f.).
+
+      **Common mistake:** using a viewing window that hides one of the intersections. A cubic and a line can meet up to three times; zoom out to check you have them all.
+  - id: aa-functions-basics-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Let $f(x) = (x^2 - 4)e^{-\frac{x}{2}}$, for $x \ge -2$.
+
+      **(a)** Find the $x$-intercepts and the $y$-intercept of the graph of $f$.
+
+      **(b)** Find the coordinates of the local minimum point and the local maximum point.
+
+      **(c)** Write down the equation of the horizontal asymptote of the graph of $f$.
+
+      **(d)** Hence write down the range of $f$.
+    answer: |
+      **(a)** $x$-intercepts $(-2, 0)$, $(2, 0)$; $y$-intercept $(0, -4)$
+
+      **(b)** Minimum $(-0.828, -5.01)$; maximum $(4.83, 1.73)$
+
+      **(c)** $y = 0$
+
+      **(d)** $-5.01 \le f(x) \le 1.73$
+    explanation: |
+      **(a)** $f(x) = 0 \Leftrightarrow x^2 - 4 = 0$ (since $e^{-x/2} > 0$), so $x = \pm 2$. Both are in the domain. $f(0) = -4 \times 1 = -4$.
+
+      **(b)** Using the GDC (min/max functions): local minimum at $(-0.828, -5.01)$, local maximum at $(4.83, 1.73)$. (Exactly, $x = 2 \mp 2\sqrt{2}$.)
+
+      **(c)** As $x \to \infty$, $e^{-x/2}$ shrinks faster than $x^2 - 4$ grows, so $f(x) \to 0$: asymptote $y = 0$.
+
+      **(d)** The graph starts at $(-2, 0)$, falls to $-5.01$, rises through $(2, 0)$ to $1.73$, then decreases towards $0$ without reaching it. So the least value is $-5.01$ and the greatest is $1.73$: $-5.01 \le f(x) \le 1.73$.
+
+      **Common mistake:** reading the range only from the turning points without checking the endpoint $x = -2$ and the behaviour near the asymptote. Here $f(-2) = 0$ and the values near $y = 0$ both lie inside $[-5.01, 1.73]$, so the turning points do give the extremes, but you must check.
+  - id: aa-functions-basics-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Find the largest possible domain of each function, and the range of the function in (c).
+
+      **(a)** $f(x) = \ln(x^2 - 5x + 6)$
+
+      **(b)** $g(x) = \sqrt{\ln(x - 1)}$
+
+      **(c)** $h(x) = \dfrac{1}{\sqrt{9 - x^2}}$
+    answer: |
+      **(a)** $x < 2$ or $x > 3$
+
+      **(b)** $x \ge 2$
+
+      **(c)** Domain $-3 < x < 3$; range $h(x) \ge \frac{1}{3}$
+    explanation: |
+      **(a)** Need $x^2 - 5x + 6 > 0$, i.e. $(x - 2)(x - 3) > 0$. This positive-leading quadratic is positive outside its roots: $x < 2$ or $x > 3$.
+
+      **(b)** Need $x - 1 > 0$ for the log, **and** $\ln(x - 1) \ge 0$ for the root. $\ln(x - 1) \ge 0 \Leftrightarrow x - 1 \ge 1 \Leftrightarrow x \ge 2$. Combined: $x \ge 2$.
+
+      **(c)** Need $9 - x^2 > 0$ (strictly, since it is in a denominator): $-3 < x < 3$.
+
+      On this interval $9 - x^2$ takes values in $(0, 9]$, with maximum $9$ at $x = 0$. So $\sqrt{9 - x^2} \in (0, 3]$ and $h(x) = \frac{1}{\sqrt{9 - x^2}} \in \left[\frac{1}{3}, \infty\right)$.
+
+      **Common mistake:** in (c), writing $-3 \le x \le 3$. At $x = \pm 3$ the denominator is zero.

@@ -1,0 +1,227 @@
+id: chem-r3-acids-bases
+title: "Acids, Bases and pH"
+topic: chem-r3
+order: 1
+syllabus: "R3.1"
+level: SL
+description: >-
+  The full flagship series on proton transfer. Brønsted–Lowry acids and bases, conjugate pairs,
+  the pH scale, Kw, strong versus weak, and neutralisation curves, all explained from scratch.
+tracks:
+  - id: chem-r3-acids-bases-01
+    title: "Proton Passing: Brønsted–Lowry Acids and Bases"
+    description: "An acid gives away H plus, a base accepts it. Everything else follows."
+    style: podcast
+  - id: chem-r3-acids-bases-02
+    title: "Conjugate Pairs and Amphiprotic Shape-Shifters"
+    description: "Every acid has a conjugate base, and some species, like water, can play both roles."
+    style: podcast
+  - id: chem-r3-acids-bases-03
+    title: "The pH Scale: Counting Powers of Ten"
+    description: "Why one pH unit means a factor of ten and how to move between pH and H plus concentration."
+    style: podcast
+  - id: chem-r3-acids-bases-04
+    title: "Kw: Water's Own Equilibrium"
+    description: "The ionic product of water, hydroxide concentrations and why neutral isn't always pH 7."
+    style: podcast
+  - id: chem-r3-acids-bases-05
+    title: "Strong vs Weak: It's About Dissociation, Not Concentration"
+    description: "Telling strong and weak acids apart with pH, conductivity and reaction rate."
+    style: podcast
+  - id: chem-r3-acids-bases-06
+    title: "Neutralisation, Titrations and the pH Curve"
+    description: "Salts, titration calculations and the shape of a strong acid–strong base pH curve."
+    style: podcast
+questions:
+  - id: chem-r3-acids-bases-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the conjugate base of $\ce{H2PO4-}$?
+
+      **A.** $\ce{H3PO4}$
+
+      **B.** $\ce{HPO4^2-}$
+
+      **C.** $\ce{PO4^3-}$
+
+      **D.** $\ce{OH-}$
+    answer: |
+      **B**
+    explanation: |
+      A conjugate base is formed when an acid **loses one proton** ($\ce{H+}$): $\ce{H2PO4- -> HPO4^2- + H+}$. The charge becomes one unit more negative. $\ce{H3PO4}$ is its conjugate *acid*.
+  - id: chem-r3-acids-bases-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the pH of $0.0010\ \text{mol dm}^{-3}$ hydrochloric acid?
+
+      **A.** 1.0
+
+      **B.** 2.0
+
+      **C.** 3.0
+
+      **D.** 11.0
+    answer: |
+      **C**
+    explanation: |
+      HCl is a strong acid, fully dissociated, so $[\ce{H+}] = 1.0 \times 10^{-3}\ \text{mol dm}^{-3}$.
+
+      $\text{pH} = -\log_{10}(1.0 \times 10^{-3}) = 3.0$
+  - id: chem-r3-acids-bases-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      The pH of a solution changes from 2 to 4. What happens to the hydrogen ion concentration?
+
+      **A.** It doubles.
+
+      **B.** It halves.
+
+      **C.** It decreases by a factor of 100.
+
+      **D.** It increases by a factor of 100.
+    answer: |
+      **C**
+    explanation: |
+      Each pH unit is a factor of 10 in $[\ce{H+}]$. An increase of 2 pH units means $[\ce{H+}]$ falls from $10^{-2}$ to $10^{-4}$: a factor of $10^2 = 100$.
+
+      **Common mistake:** treating the pH scale as linear (choosing B).
+  - id: chem-r3-acids-bases-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      **(a)** A sodium hydroxide solution has pH 11.30 at 298 K. Calculate $[\ce{OH-}]$. ($K_w = 1.00 \times 10^{-14}$ at 298 K)
+
+      **(b)** At 323 K, $K_w = 5.47 \times 10^{-14}$. Calculate the pH of pure water at 323 K and state, with a reason, whether it is acidic, neutral or alkaline.
+    answer: |
+      **(a)** $2.0 \times 10^{-3}\ \text{mol dm}^{-3}$
+
+      **(b)** pH 6.63; neutral, because $[\ce{H+}] = [\ce{OH-}]$.
+    explanation: |
+      **(a)** $[\ce{H+}] = 10^{-11.30} = 5.01 \times 10^{-12}$
+
+      $$[\ce{OH-}] = \frac{K_w}{[\ce{H+}]} = \frac{1.00 \times 10^{-14}}{5.01 \times 10^{-12}} = 2.0 \times 10^{-3}\ \text{mol dm}^{-3}$$
+
+      **(b)** In pure water $[\ce{H+}] = [\ce{OH-}] = \sqrt{K_w} = \sqrt{5.47 \times 10^{-14}} = 2.34 \times 10^{-7}$
+
+      $\text{pH} = 6.63$
+
+      **Common mistake:** saying water at 323 K is acidic because the pH is below 7. Neutral means $[\ce{H+}] = [\ce{OH-}]$, not pH 7.
+  - id: chem-r3-acids-bases-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      A student has two unlabelled bottles: $0.10\ \text{mol dm}^{-3}$ hydrochloric acid and $0.10\ \text{mol dm}^{-3}$ ethanoic acid.
+
+      **(a)** Describe **two** experiments, with expected results, that would distinguish between them.
+
+      **(b)** The student says ethanoic acid will need a smaller volume of sodium hydroxide to neutralise $25.0\ \text{cm}^3$, because it is weak. Evaluate this statement.
+    answer: |
+      **(a)** Any two: pH meter — HCl pH ≈ 1, ethanoic acid pH ≈ 3; conductivity — HCl conducts much better; adding Mg or $\ce{CaCO3}$ — HCl effervesces much faster.
+
+      **(b)** Incorrect: both are monoprotic and have the same concentration, so they contain the same amount of acid and need the same volume of NaOH. As $\ce{OH-}$ removes $\ce{H+}$, the weak acid equilibrium shifts to release more.
+    explanation: |
+      **(a)** HCl is fully dissociated; ethanoic acid is only about 1% dissociated at this concentration, so $[\ce{H+}]$ and the concentration of ions are much higher for HCl. All three tests depend on $[\ce{H+}]$ or total ion concentration.
+
+      **(b)** $\ce{CH3COOH <=> CH3COO- + H+}$: removing $\ce{H+}$ shifts the equilibrium to the right (Le Chatelier) until all the acid has reacted. Strength affects $[\ce{H+}]$, not the total amount of acid available.
+  - id: chem-r3-acids-bases-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      $25.00\ \text{cm}^3$ of sodium hydroxide solution required $18.40\ \text{cm}^3$ of $0.100\ \text{mol dm}^{-3}$ sulfuric acid for complete neutralisation.
+
+      **(a)** Write a balanced equation for the reaction.
+
+      **(b)** Calculate the concentration of the sodium hydroxide solution.
+
+      **(c)** Calculate the pH of the sodium hydroxide solution at 298 K.
+
+      **(d)** Calculate the pH of the mixture when only $10.00\ \text{cm}^3$ of the acid had been added.
+    answer: |
+      **(a)** $\ce{H2SO4 + 2NaOH -> Na2SO4 + 2H2O}$
+
+      **(b)** $0.147\ \text{mol dm}^{-3}$
+
+      **(c)** pH 13.17
+
+      **(d)** pH 12.68
+    explanation: |
+      **(b)** $n(\ce{H2SO4}) = 0.01840 \times 0.100 = 1.84 \times 10^{-3}$ mol
+
+      $n(\ce{NaOH}) = 2 \times 1.84 \times 10^{-3} = 3.68 \times 10^{-3}$ mol
+
+      $$c = \frac{3.68 \times 10^{-3}}{0.02500} = 0.147\ \text{mol dm}^{-3}$$
+
+      **(c)** $[\ce{H+}] = \dfrac{1.00 \times 10^{-14}}{0.1472} = 6.79 \times 10^{-14}$, so pH $= 13.17$
+
+      **(d)** $n(\ce{H+})$ added $= 2 \times 0.01000 \times 0.100 = 2.00 \times 10^{-3}$ mol
+
+      Excess $\ce{OH-} = 3.68 \times 10^{-3} - 2.00 \times 10^{-3} = 1.68 \times 10^{-3}$ mol in $35.00\ \text{cm}^3$
+
+      $[\ce{OH-}] = \dfrac{1.68 \times 10^{-3}}{0.03500} = 0.0480$; $[\ce{H+}] = \dfrac{10^{-14}}{0.0480} = 2.08 \times 10^{-13}$; pH $= 12.68$
+
+      **Common mistake:** forgetting the 1 : 2 ratio (sulfuric acid is diprotic) or forgetting to use the total volume.
+  - id: chem-r3-acids-bases-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      **(a)** Write **two** equations to show that the hydrogencarbonate ion, $\ce{HCO3-}$, is amphiprotic. In each, identify the conjugate acid–base pairs.
+
+      **(b)** The ionisation of water, $\ce{H2O(l) <=> H+(aq) + OH-(aq)}$, has $K_w = 1.00 \times 10^{-14}$ at 298 K and $9.6 \times 10^{-14}$ at 333 K. Deduce, with a reason, whether the ionisation is exothermic or endothermic.
+
+      **(c)** Calculate the pH of pure water at 333 K.
+    answer: |
+      **(a)** As acid: $\ce{HCO3- + OH- -> CO3^2- + H2O}$ (pairs: $\ce{HCO3-}/\ce{CO3^2-}$, $\ce{H2O}/\ce{OH-}$). As base: $\ce{HCO3- + H3O+ -> H2CO3 + H2O}$ (pairs: $\ce{H2CO3}/\ce{HCO3-}$, $\ce{H3O+}/\ce{H2O}$).
+
+      **(b)** Endothermic: $K_w$ increases with temperature, so increasing temperature shifts the equilibrium to the right, which is the endothermic direction.
+
+      **(c)** pH 6.51
+    explanation: |
+      **(a)** Amphiprotic species can both donate and accept a proton. In each pair, the acid has one more $\ce{H+}$ than its conjugate base.
+
+      **(c)** $[\ce{H+}] = \sqrt{9.6 \times 10^{-14}} = 3.10 \times 10^{-7}$, pH $= 6.51$. The water is still neutral.
+  - id: chem-r3-acids-bases-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      $20.0\ \text{cm}^3$ of $0.100\ \text{mol dm}^{-3}$ HCl is titrated with $0.100\ \text{mol dm}^{-3}$ NaOH.
+
+      **(a)** Calculate the pH after adding $0.0$, $10.0$, $19.0$, $20.0$, $21.0$ and $30.0\ \text{cm}^3$ of NaOH.
+
+      **(b)** Use your results to sketch the pH curve and describe its key features.
+
+      **(c)** Explain why the pH changes so sharply between 19.0 and 21.0 cm³.
+    answer: |
+      **(a)** 1.00; 1.48; 2.59; 7.00; 11.39; 12.30
+
+      **(b)** Starts at pH 1; rises slowly; near-vertical section from about pH 3 to 11 at the equivalence point (20.0 cm³, pH 7); levels off towards about pH 12.5–13.
+
+      **(c)** Near equivalence almost all $\ce{H+}$ has reacted, so a tiny amount of extra $\ce{OH-}$ changes $[\ce{H+}]$ by many orders of magnitude (pH is logarithmic).
+    explanation: |
+      Initial $n(\ce{H+}) = 2.00 \times 10^{-3}$ mol.
+
+      - 10.0 cm³: excess $\ce{H+} = 1.00 \times 10^{-3}$ mol in 30.0 cm³ → 0.0333 → pH 1.48
+      - 19.0 cm³: excess $\ce{H+} = 1.0 \times 10^{-4}$ mol in 39.0 cm³ → $2.56 \times 10^{-3}$ → pH 2.59
+      - 20.0 cm³: exactly neutralised, NaCl(aq) → pH 7.00
+      - 21.0 cm³: excess $\ce{OH-} = 1.0 \times 10^{-4}$ mol in 41.0 cm³ → $2.44 \times 10^{-3}$ → pOH 2.61 → pH 11.39
+      - 30.0 cm³: excess $\ce{OH-} = 1.00 \times 10^{-3}$ mol in 50.0 cm³ → 0.0200 → pH 12.30
+
+      Adding just 2 cm³ (19 → 21) changes the pH by almost 9 units.

@@ -1,0 +1,334 @@
+id: aa-normal-distribution
+title: The Normal Distribution
+topic: aa-t4
+order: 10
+syllabus: "SL 4.9 · SL 4.12"
+level: SL
+description: >-
+  The flagship stats playlist. The bell curve from first principles to full
+  Section B problems: GDC probabilities, inverse normal, z-scores, unknown
+  means and standard deviations, and normal mixed with binomial and conditional
+  probability.
+tracks:
+  - id: aa-normal-distribution-01
+    title: "The Bell Curve Is Everywhere"
+    description: "What makes data normal, what the mean and standard deviation do to the curve, and the 68–95–99.7 rule."
+    style: podcast
+  - id: aa-normal-distribution-02
+    title: "Areas Are Probabilities: Normal Calculations on the GDC"
+    description: "Sketch, shade, then calculate. Using normal cdf for 'less than', 'more than' and 'between' questions."
+    style: podcast
+  - id: aa-normal-distribution-03
+    title: "Inverse Normal: Working Backwards From a Probability"
+    description: "Finding the cut-off value for the top 5% or the bottom quarter, and getting the tail right on your calculator."
+    style: podcast
+  - id: aa-normal-distribution-04
+    title: "z-Scores: The Universal Translator"
+    description: "Standardising with z = (x − μ)/σ to compare across different scales, and what a z-score really measures."
+    style: podcast
+  - id: aa-normal-distribution-05
+    title: "Missing Pieces: Finding an Unknown Mean or Standard Deviation"
+    description: "Use z-scores to turn probability statements into equations, including the classic pair of simultaneous equations."
+    style: podcast
+  - id: aa-normal-distribution-06
+    title: "Normal Meets Binomial: Multi-Stage Problems"
+    description: "Turning a normal probability into the p of a binomial, plus conditional probability on the bell curve."
+    style: podcast
+  - id: aa-normal-distribution-07
+    title: "Exam Strategy: Normal Distribution Section B"
+    description: "Notation, sketches, accuracy, GDC wording and the slips that cost marks in long normal distribution questions."
+    style: podcast
+questions:
+  - id: aa-normal-distribution-q1
+    difficulty: easy
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      The random variable $X$ is normally distributed with mean $50$ and standard deviation $4$.
+
+      **(a)** Find $P(X < 56)$.
+
+      **(b)** Find $P(46 < X < 58)$.
+    answer: |
+      **(a)** $0.933$
+
+      **(b)** $0.819$
+    explanation: |
+      $X \sim N(50, 4^2)$. Note the second parameter is the **variance**, $16$, but the GDC asks for the **standard deviation**, $4$.
+
+      **(a)** GDC: Normal cdf with lower bound $-10^{99}$ (or a very large negative number), upper bound $56$, $\mu = 50$, $\sigma = 4$:
+      $$P(X < 56) = 0.93319\ldots \approx 0.933.$$
+      (Check: $56$ is $1.5$ standard deviations above the mean, so the answer should be a bit above $0.84$ and below $0.975$. ✓)
+
+      **(b)** Normal cdf with lower $46$, upper $58$, $\mu = 50$, $\sigma = 4$:
+      $$P(46 < X < 58) = 0.81859\ldots \approx 0.819.$$
+
+      **Common mistake:** entering the variance $16$ in the $\sigma$ box. That gives $P(X<56) = 0.645$, which is far too small.
+  - id: aa-normal-distribution-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      The time, $T$ minutes, that a student takes to walk to school is normally distributed with mean $20$ minutes. It is known that $P(T > 24) = 0.15$.
+
+      **(a)** Write down $P(T < 16)$.
+
+      **(b)** Find $P(16 < T < 24)$.
+
+      **(c)** Find $P(20 < T < 24)$.
+    answer: |
+      **(a)** $0.15$
+
+      **(b)** $0.7$
+
+      **(c)** $0.35$
+    explanation: |
+      Sketch a bell curve centred at $20$, with $16$ and $24$ marked symmetrically, each $4$ minutes from the mean.
+
+      **(a)** By symmetry about the mean, the tail below $16$ is the same size as the tail above $24$: $P(T < 16) = 0.15$.
+
+      **(b)** The middle region is what is left: $1 - 0.15 - 0.15 = 0.7$.
+
+      **(c)** The middle region is split in half by the mean: $P(20 < T < 24) = \dfrac{0.7}{2} = 0.35$.
+
+      **Common mistake:** writing $P(20 < T < 24) = 0.5 - 0.15$ and then forgetting to check it equals half of part (b). It does ($0.35$), and the check catches arithmetic slips.
+  - id: aa-normal-distribution-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The heights of a variety of tomato seedlings, $H$ cm, are normally distributed with mean $12.4$ cm and standard deviation $1.8$ cm.
+
+      **(a)** Find the probability that a randomly chosen seedling is taller than $15$ cm.
+
+      **(b)** A nursery grows $300$ of these seedlings. Find the expected number of seedlings that are shorter than $10$ cm.
+
+      **(c)** The nursery sells only the tallest $90\%$ of its seedlings. Find the minimum height of a seedling that is sold.
+    answer: |
+      **(a)** $0.0743$
+
+      **(b)** $27.4$ (accept $27$)
+
+      **(c)** $10.1$ cm
+    explanation: |
+      $H \sim N(12.4, 1.8^2)$.
+
+      **(a)** GDC: Normal cdf, lower $15$, upper $10^{99}$, $\mu = 12.4$, $\sigma = 1.8$:
+      $$P(H > 15) = 0.074307\ldots \approx 0.0743.$$
+
+      **(b)** $P(H < 10) = 0.091211\ldots$ (Normal cdf, lower $-10^{99}$, upper $10$). Expected number $= 300 \times 0.091211 = 27.36 \approx 27.4$.
+
+      **(c)** The tallest $90\%$ are sold, so the cut-off $h$ has $10\%$ of seedlings **below** it: $P(H < h) = 0.1$.
+
+      GDC: Inverse normal, area $0.1$, $\mu = 12.4$, $\sigma = 1.8$, tail: left:
+      $$h = 10.093\ldots \approx 10.1 \text{ cm}.$$
+
+      **Common mistake:** in (c), entering area $0.9$ with a left tail, which gives $14.7$ cm, the cut-off for the *shortest* $90\%$. Always sketch: the region being sold is to the right of $h$.
+  - id: aa-normal-distribution-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Priya takes two tests. Scores on each test are normally distributed.
+
+      | Test | Mean | Standard deviation | Priya's score |
+      |---|---|---|---|
+      | Physics | $64$ | $5$ | $72$ |
+      | Chemistry | $75$ | $4$ | $81$ |
+
+      **(a)** Calculate Priya's standardised score ($z$-value) for each test.
+
+      **(b)** Hence state, with a reason, in which test she performed better relative to the other candidates.
+
+      **(c)** Find the proportion of candidates who scored higher than Priya in the physics test.
+    answer: |
+      **(a)** Physics $z = 1.6$; Chemistry $z = 1.5$
+
+      **(b)** Physics, because her $z$-value is higher.
+
+      **(c)** $0.0548$ (about $5.5\%$)
+    explanation: |
+      **(a)** $z = \dfrac{x - \mu}{\sigma}$.
+
+      Physics: $z = \dfrac{72 - 64}{5} = \dfrac{8}{5} = 1.6$.
+
+      Chemistry: $z = \dfrac{81 - 75}{4} = \dfrac{6}{4} = 1.5$.
+
+      **(b)** In physics she is $1.6$ standard deviations above the mean, compared with $1.5$ in chemistry, so she did relatively better in **physics**, even though her raw chemistry score is higher.
+
+      **(c)** $P(X > 72) = P(Z > 1.6)$. GDC: Normal cdf, lower $1.6$, upper $10^{99}$, $\mu = 0$, $\sigma = 1$:
+      $$P(Z > 1.6) = 0.054799\ldots \approx 0.0548.$$
+
+      **Common mistake:** comparing raw scores ($81 > 72$) or raw differences from the mean ($8 > 6$) without dividing by the standard deviation.
+  - id: aa-normal-distribution-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      The mass of flour in a bag, $M$ grams, is normally distributed with mean $1000$ g and unknown standard deviation $\sigma$. It is known that $18\%$ of bags contain more than $1004$ g.
+
+      **(a)** Find the value of $\sigma$.
+
+      **(b)** Find the probability that a randomly chosen bag contains less than $995$ g.
+    answer: |
+      **(a)** $\sigma = 4.37$ g
+
+      **(b)** $0.126$
+    explanation: |
+      **(a)** $P(M > 1004) = 0.18$, so $P(M < 1004) = 0.82$.
+
+      Standardise: $P\left(Z < \dfrac{1004 - 1000}{\sigma}\right) = 0.82$.
+
+      GDC: Inverse normal, area $0.82$, $\mu = 0$, $\sigma = 1$, left tail gives $z = 0.915365\ldots$
+
+      $$\frac{4}{\sigma} = 0.915365 \;\Rightarrow\; \sigma = \frac{4}{0.915365} = 4.3698\ldots \approx 4.37 \text{ g}.$$
+
+      **(b)** Use the unrounded $\sigma$. Normal cdf, lower $-10^{99}$, upper $995$, $\mu = 1000$, $\sigma = 4.3698$:
+      $$P(M < 995) = 0.12627\ldots \approx 0.126.$$
+
+      **Common mistake:** you cannot use inverse normal directly on $N(1000, \sigma^2)$ because $\sigma$ is unknown. You must go through the standard normal $Z$, which is exactly what $z$-scores are for.
+  - id: aa-normal-distribution-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      The reaction times, $R$ milliseconds, of players in an online game are normally distributed with mean $\mu$ and standard deviation $\sigma$. It is known that $20\%$ of players have a reaction time less than $17$ ms and $10\%$ have a reaction time greater than $35$ ms.
+
+      **(a)** Show that $\mu - 0.8416\sigma = 17$, where the coefficient is correct to 4 significant figures, and write down a second equation in $\mu$ and $\sigma$.
+
+      **(b)** Hence find the values of $\mu$ and $\sigma$.
+
+      **(c)** Find $P(20 < R < 30)$.
+    answer: |
+      **(a)** $\mu - 0.8416\sigma = 17$ and $\mu + 1.282\sigma = 35$
+
+      **(b)** $\mu = 24.1$ ms, $\sigma = 8.48$ ms
+
+      **(c)** $0.443$
+    explanation: |
+      **(a)** $P(R < 17) = 0.2 \Rightarrow P\left(Z < \dfrac{17 - \mu}{\sigma}\right) = 0.2$.
+
+      Inverse normal (area $0.2$, $\mu=0$, $\sigma=1$): $z = -0.84162$. So
+      $$\frac{17 - \mu}{\sigma} = -0.84162 \;\Rightarrow\; \mu - 0.8416\sigma = 17.$$
+
+      $P(R > 35) = 0.1 \Rightarrow P(R < 35) = 0.9$. Inverse normal (area $0.9$): $z = 1.28155$. So
+      $$\frac{35 - \mu}{\sigma} = 1.28155 \;\Rightarrow\; \mu + 1.2816\sigma = 35.$$
+
+      **(b)** Subtract the first equation from the second:
+      $$(1.28155 + 0.84162)\sigma = 18 \;\Rightarrow\; \sigma = \frac{18}{2.12317} = 8.4779\ldots$$
+      $$\mu = 17 + 0.84162 \times 8.4779 = 24.135\ldots$$
+      So $\mu \approx 24.1$ ms and $\sigma \approx 8.48$ ms. (A GDC simultaneous equation solver gives the same.)
+
+      **(c)** Normal cdf, lower $20$, upper $30$, $\mu = 24.135$, $\sigma = 8.4779$:
+      $$P(20 < R < 30) = 0.44260\ldots \approx 0.443.$$
+
+      **Common mistake:** using $z = +0.8416$ for the lower tail. A value below the mean always has a **negative** $z$-score; a quick sketch prevents this sign error.
+  - id: aa-normal-distribution-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 11
+    question: |
+      A coffee machine dispenses volumes, $V$ ml, that are normally distributed with mean $250$ ml and standard deviation $6$ ml. A cup overflows if $V > 262$.
+
+      **(a)** Find the probability that a cup overflows.
+
+      **(b)** Given that a cup receives more than $250$ ml, find the probability that it overflows.
+
+      **(c)** On one morning the machine fills $40$ cups. Assuming the volumes are independent, find the probability that at least $2$ cups overflow.
+
+      **(d)** The manager adjusts the mean volume to $\mu$ ml, keeping the standard deviation at $6$ ml, so that only $0.5\%$ of cups overflow. Find $\mu$.
+    answer: |
+      **(a)** $0.0228$
+
+      **(b)** $0.0455$
+
+      **(c)** $0.231$
+
+      **(d)** $\mu = 247$ ml (246.5 to 4 s.f.)
+    explanation: |
+      **(a)** Normal cdf, lower $262$, upper $10^{99}$, $\mu = 250$, $\sigma = 6$:
+      $$P(V > 262) = 0.022750\ldots \approx 0.0228.$$
+      (This is $P(Z > 2)$, since $262$ is exactly two standard deviations above the mean.)
+
+      **(b)** Conditional probability:
+      $$P(V > 262 \mid V > 250) = \frac{P(V > 262 \text{ and } V > 250)}{P(V > 250)} = \frac{P(V > 262)}{0.5} = \frac{0.022750}{0.5} = 0.0455.$$
+      The intersection is just $V > 262$, because every cup over $262$ is also over $250$.
+
+      **(c)** Let $Y$ be the number of cups that overflow. $Y \sim B(40,\ 0.022750)$.
+      $$P(Y \ge 2) = 1 - P(Y \le 1).$$
+      GDC: Binomial cdf, $n = 40$, $p = 0.022750$, upper value $1$, gives $P(Y \le 1) = 0.76922$. So
+      $$P(Y \ge 2) = 1 - 0.76922 = 0.23078 \approx 0.231.$$
+
+      **(d)** We need $P(V > 262) = 0.005$, so $P(V < 262) = 0.995$. Inverse normal on $Z$ with area $0.995$: $z = 2.5758$.
+      $$\frac{262 - \mu}{6} = 2.5758 \;\Rightarrow\; \mu = 262 - 6(2.5758) = 246.545 \approx 247 \text{ ml}.$$
+
+      **Common mistake:** in (c), computing $1 - P(Y \le 2)$ or $1 - P(Y = 1)$. "At least 2" means $2, 3, 4, \ldots$, so subtract $P(Y = 0) + P(Y = 1)$. Also carry the unrounded $p$ into the binomial.
+  - id: aa-normal-distribution-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 13
+    question: |
+      The masses of apples from an orchard, $A$ grams, are normally distributed with mean $\mu$ and standard deviation $\sigma$. Apples are graded as follows.
+
+      | Grade | Mass | Proportion |
+      |---|---|---|
+      | Small | $A < 140$ | $15\%$ |
+      | Medium | $140 \le A \le 185$ | $60\%$ |
+      | Large | $A > 185$ | $25\%$ |
+
+      **(a)** Find $\mu$ and $\sigma$.
+
+      **(b)** Small, medium and large apples sell for \$0.20, \$0.35 and \$0.50 respectively. Find the expected selling price of a randomly chosen apple.
+
+      **(c)** A box contains $12$ apples chosen at random. Find the probability that exactly $3$ of them are large.
+
+      **(d)** An apple is chosen at random and is found not to be small. Find the probability that it is large.
+
+      **(e)** Find the probability that a randomly chosen apple has mass within one standard deviation of the mean **and** is graded medium.
+    answer: |
+      **(a)** $\mu = 167$ g ($167.3$), $\sigma = 26.3$ g
+
+      **(b)** \$0.365
+
+      **(c)** $0.258$
+
+      **(d)** $0.294$ ($= \tfrac{5}{17}$)
+
+      **(e)** $0.591$
+    explanation: |
+      **(a)** $P(A < 140) = 0.15 \Rightarrow \dfrac{140 - \mu}{\sigma} = -1.03643$ (inverse normal, area $0.15$ on $Z$).
+
+      $P(A > 185) = 0.25 \Rightarrow P(A < 185) = 0.75 \Rightarrow \dfrac{185 - \mu}{\sigma} = 0.67449$.
+
+      So $\mu - 1.03643\sigma = 140$ and $\mu + 0.67449\sigma = 185$. Subtracting:
+      $$1.71092\,\sigma = 45 \;\Rightarrow\; \sigma = 26.302\ldots, \qquad \mu = 140 + 1.03643(26.302) = 167.26\ldots$$
+      So $\mu \approx 167$ g and $\sigma \approx 26.3$ g.
+
+      **(b)** Let $P$ be the price in dollars:
+
+      | $p$ | $0.20$ | $0.35$ | $0.50$ |
+      |---|---|---|---|
+      | $P(P = p)$ | $0.15$ | $0.60$ | $0.25$ |
+
+      $$E(P) = 0.20(0.15) + 0.35(0.60) + 0.50(0.25) = 0.03 + 0.21 + 0.125 = 0.365.$$
+      Expected price \$0.365.
+
+      **(c)** Let $L$ be the number of large apples: $L \sim B(12, 0.25)$. GDC: Binomial pdf, $n = 12$, $p = 0.25$, $x = 3$:
+      $$P(L = 3) = \binom{12}{3}(0.25)^3(0.75)^9 = 0.25810\ldots \approx 0.258.$$
+
+      **(d)** $$P(\text{large} \mid \text{not small}) = \frac{P(\text{large})}{P(\text{not small})} = \frac{0.25}{0.85} = \frac{5}{17} \approx 0.294.$$
+
+      **(e)** "Within one standard deviation" means $\mu - \sigma < A < \mu + \sigma$, i.e. $140.96 < A < 193.56$. Medium means $140 \le A \le 185$. Both conditions hold for $140.96 < A \le 185$.
+
+      Normal cdf, lower $140.96$, upper $185$, $\mu = 167.26$, $\sigma = 26.302$:
+      $$P(140.96 < A < 185) = 0.59134\ldots \approx 0.591.$$
+
+      **Common mistake:** in (d), using $0.25 \times 0.85$ instead of dividing. "Given" restricts the sample space to the non-small apples, so you divide by $0.85$.

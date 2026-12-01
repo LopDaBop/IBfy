@@ -226,7 +226,7 @@ export function searchAll(q: string) {
     items
       .map((x) => {
         const [main, extra] = f(x);
-        return { x, s: score(main) * 2 + (extra ? score(extra) : 0) };
+        return { x, s: score(main) * 3 + (extra ? score(extra) : 0) };
       })
       .filter((r) => r.s > 0)
       .sort((a, b) => b.s - a.s)

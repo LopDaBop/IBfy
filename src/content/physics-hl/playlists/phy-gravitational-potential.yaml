@@ -1,0 +1,202 @@
+id: phy-gravitational-potential
+title: "Gravitational Potential, Escape and Orbital Energy"
+topic: phy-d
+order: 3
+syllabus: "D.1 (AHL)"
+level: AHL
+description: >-
+  The HL energy side of gravity. Why potential energy is negative, equipotentials and
+  potential gradient, escape speed, orbital energy and why drag makes satellites speed up.
+tracks:
+  - id: phy-gravitational-potential-01
+    title: "Gravitational Potential Energy: Why It's Negative"
+    description: "Zero at infinity, the gravity well, and Ep = −GMm/r."
+    style: podcast
+  - id: phy-gravitational-potential-02
+    title: "Potential, Equipotentials and Potential Gradient"
+    description: "V = −GM/r, energy per kilogram, and field strength as the slope of potential."
+    style: podcast
+  - id: phy-gravitational-potential-03
+    title: "Escape Speed: Breaking Free"
+    description: "Deriving v = √(2GM/r), and why rockets don't actually need it."
+    style: podcast
+  - id: phy-gravitational-potential-04
+    title: "Orbital Energy: Kinetic, Potential and Total"
+    description: "Ek = GMm/2r, Ep = −GMm/r, E = −GMm/2r, and the energy to change orbit."
+    style: podcast
+  - id: phy-gravitational-potential-05
+    title: "Drag and Decaying Orbits: The Speed-Up Paradox"
+    description: "Why air resistance makes a low satellite move faster as it spirals in."
+    style: podcast
+  - id: phy-gravitational-potential-06
+    title: HL Gravitation Exam Workout
+    description: "Multi-step energy problems, graph gradients and the sign conventions that cost marks."
+    style: podcast
+questions:
+  - id: phy-gravitational-potential-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which statement about the gravitational potential at a point near the Earth is correct?
+
+      **A.** It is the work done per unit mass in moving a small mass from the Earth's surface to the point.
+
+      **B.** It is the work done per unit mass in moving a small mass from infinity to the point.
+
+      **C.** It is positive and increases towards the Earth.
+
+      **D.** It is zero at the Earth's surface.
+    answer: |
+      B
+    explanation: |
+      Gravitational potential at a point is the work done per unit mass in bringing a small test mass from infinity to that point. Since gravity is attractive, the field does the work (external work is negative), so the potential is negative and becomes more negative closer to the Earth. It is zero at infinity, not at the surface.
+  - id: phy-gravitational-potential-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Planet P has the same radius as the Earth but four times its mass. What is the escape speed from P compared with the escape speed $v_e$ from the Earth?
+
+      **A.** $\dfrac{v_e}{2}$
+
+      **B.** $v_e$
+
+      **C.** $2v_e$
+
+      **D.** $4v_e$
+    answer: |
+      C
+    explanation: |
+      $v_\text{esc} = \sqrt{\dfrac{2GM}{r}}$, so $v_\text{esc} \propto \sqrt{M}$ at fixed $r$. Four times the mass gives $\sqrt{4} = 2$ times the escape speed.
+  - id: phy-gravitational-potential-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      The Earth has mass $5.97\times10^{24}\ \text{kg}$ and radius $6.37\times10^{6}\ \text{m}$.
+
+      **(a)** Calculate the gravitational potential at the Earth's surface. [2]
+
+      **(b)** Calculate the minimum energy needed to move a $1000\ \text{kg}$ probe from the Earth's surface to infinity (ignore the Earth's rotation and air resistance). [1]
+
+      **(c)** Hence calculate the escape speed from the Earth's surface. [2]
+    answer: |
+      **(a)** $-6.25\times10^{7}\ \text{J kg}^{-1}$
+
+      **(b)** $6.25\times10^{10}\ \text{J}$
+
+      **(c)** $1.12\times10^{4}\ \text{m s}^{-1}$
+    explanation: |
+      **(a)** $V = -\dfrac{GM}{R} = -\dfrac{6.67\times10^{-11}\times5.97\times10^{24}}{6.37\times10^{6}} = -6.25\times10^{7}\ \text{J kg}^{-1}$
+
+      **(b)** The probe must go from $V = -6.25\times10^{7}\ \text{J kg}^{-1}$ to $V = 0$: $W = m\Delta V = 1000 \times 6.25\times10^{7} = 6.25\times10^{10}\ \text{J}$
+
+      **(c)** At escape speed, the kinetic energy at launch equals this energy: $\tfrac{1}{2}mv^2 = m\times6.25\times10^{7}$
+
+      $$v = \sqrt{2 \times 6.25\times10^{7}} = 1.12\times10^{4}\ \text{m s}^{-1}$$
+
+      (the same as $\sqrt{2GM/R}$).
+  - id: phy-gravitational-potential-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      Calculate the change in gravitational potential energy when a $500\ \text{kg}$ satellite is moved from a distance of $7.0\times10^{6}\ \text{m}$ to a distance of $1.4\times10^{7}\ \text{m}$ from the centre of the Earth ($M_E = 5.97\times10^{24}\ \text{kg}$).
+    answer: |
+      $+1.4\times10^{10}\ \text{J}$ (an increase)
+    explanation: |
+      $E_\text{P} = -\dfrac{GMm}{r}$, so
+
+      $$\Delta E_\text{P} = GMm\left(\frac{1}{r_1} - \frac{1}{r_2}\right) = 6.67\times10^{-11}\times5.97\times10^{24}\times500\times\left(\frac{1}{7.0\times10^{6}} - \frac{1}{1.4\times10^{7}}\right)$$
+
+      $$\Delta E_\text{P} = 1.99\times10^{17} \times 7.14\times10^{-8} = 1.4\times10^{10}\ \text{J}$$
+
+      Positive: the potential energy becomes less negative as the satellite moves further out.
+
+      **Common mistake:** using $mg\Delta h$, which is only valid when $g$ is constant over the height change.
+  - id: phy-gravitational-potential-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A satellite of mass $m$ is in a circular orbit of radius $r$ around a planet of mass $M$. What is the total energy of the satellite?
+
+      **A.** $-\dfrac{GMm}{r}$
+
+      **B.** $-\dfrac{GMm}{2r}$
+
+      **C.** $+\dfrac{GMm}{2r}$
+
+      **D.** $0$
+    answer: |
+      B
+    explanation: |
+      $E_\text{K} = \tfrac{1}{2}mv^2 = \dfrac{GMm}{2r}$ (from $v^2 = GM/r$) and $E_\text{P} = -\dfrac{GMm}{r}$.
+
+      $$E_\text{T} = \frac{GMm}{2r} - \frac{GMm}{r} = -\frac{GMm}{2r}$$
+
+      The total is negative because the satellite is bound.
+  - id: phy-gravitational-potential-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A $1200\ \text{kg}$ satellite is in a circular orbit of radius $7.0\times10^{6}\ \text{m}$ around the Earth ($M_E = 5.97\times10^{24}\ \text{kg}$).
+
+      **(a)** Calculate, for the satellite, its kinetic energy, its gravitational potential energy and its total energy. [3]
+
+      **(b)** The satellite is to be moved to a circular orbit of radius $4.2\times10^{7}\ \text{m}$. Determine the minimum energy that must be supplied. [2]
+
+      **(c)** In its original low orbit the satellite experiences a small drag force from the thin upper atmosphere. Explain why its orbital radius decreases while its speed increases. [4]
+    answer: |
+      **(a)** $E_\text{K} = 3.4\times10^{10}\ \text{J}$; $E_\text{P} = -6.8\times10^{10}\ \text{J}$; $E_\text{T} = -3.4\times10^{10}\ \text{J}$
+
+      **(b)** $2.8\times10^{10}\ \text{J}$
+
+      **(c)** Drag removes energy, so the (negative) total energy decreases, so $r$ decreases. Since $E_\text{K} = -E_\text{T}$, the kinetic energy increases.
+    explanation: |
+      **(a)** $\dfrac{GMm}{r} = \dfrac{6.67\times10^{-11}\times5.97\times10^{24}\times1200}{7.0\times10^{6}} = 6.83\times10^{10}\ \text{J}$
+
+      - $E_\text{P} = -6.8\times10^{10}\ \text{J}$
+      - $E_\text{K} = \tfrac{1}{2}\times6.83\times10^{10} = 3.4\times10^{10}\ \text{J}$
+      - $E_\text{T} = E_\text{K} + E_\text{P} = -3.4\times10^{10}\ \text{J}$
+
+      **(b)** In the new orbit $E_\text{T} = -\dfrac{GMm}{2r} = -\dfrac{4.78\times10^{17}}{2\times4.2\times10^{7}} = -5.7\times10^{9}\ \text{J}$
+
+      $\Delta E = -5.7\times10^{9} - (-3.41\times10^{10}) = 2.8\times10^{10}\ \text{J}$
+
+      **(c)** The drag force does negative work, transferring energy from the satellite to the atmosphere (as thermal energy). The total energy $E_\text{T} = -\dfrac{GMm}{2r}$ therefore becomes more negative, which requires $r$ to decrease. Since $E_\text{K} = \dfrac{GMm}{2r} = -E_\text{T}$, a decrease in $E_\text{T}$ means an increase in $E_\text{K}$: the satellite speeds up. Gravitational potential energy decreases by twice the amount the kinetic energy increases; the difference is the energy lost to drag. As $r$ falls the satellite enters denser air, so the decay accelerates.
+  - id: phy-gravitational-potential-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A graph of gravitational potential $V$ against distance $r$ from the centre of the Earth shows that at $r = 2.0\times10^{7}\ \text{m}$ the potential is $-1.99\times10^{7}\ \text{J kg}^{-1}$. The tangent to the curve at this point has a gradient of $+0.995\ \text{J kg}^{-1}\ \text{m}^{-1}$.
+
+      **(a)** State the relationship between gravitational field strength and potential gradient, and hence determine the field strength at $r = 2.0\times10^{7}\ \text{m}$. [2]
+
+      **(b)** Show that the data are consistent with $V = -\dfrac{GM}{r}$ and $g = \dfrac{GM}{r^2}$. [2]
+
+      **(c)** Calculate the speed a spacecraft at rest at this distance would need in order to escape from the Earth. [2]
+    answer: |
+      **(a)** $g = -\dfrac{\Delta V}{\Delta r}$; magnitude $0.995\ \text{N kg}^{-1}$, directed towards the Earth
+
+      **(b)** $|V|/r = 1.99\times10^{7}/2.0\times10^{7} = 0.995$, matching the gradient.
+
+      **(c)** $6.3\times10^{3}\ \text{m s}^{-1}$
+    explanation: |
+      **(a)** $g = -\dfrac{\Delta V}{\Delta r}$. With gradient $+0.995\ \text{J kg}^{-1}\ \text{m}^{-1}$, $g = -0.995\ \text{N kg}^{-1}$: magnitude $0.995\ \text{N kg}^{-1}$, the minus sign showing it points towards decreasing $r$ (towards the Earth).
+
+      **(b)** If $V = -GM/r$ then $GM = -Vr = 1.99\times10^{7}\times2.0\times10^{7} = 3.98\times10^{14}\ \text{m}^3\ \text{s}^{-2}$ (matching $GM_E$). Then $g = GM/r^2 = 3.98\times10^{14}/(4.0\times10^{14}) = 0.995\ \text{N kg}^{-1}$, matching the gradient; equivalently $g = |V|/r$.
+
+      **(c)** To escape, $\tfrac{1}{2}v^2 = |V|$:
+
+      $$v = \sqrt{2\times1.99\times10^{7}} = 6.3\times10^{3}\ \text{m s}^{-1}$$

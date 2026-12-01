@@ -1,0 +1,196 @@
+id: phy-electric-potential
+title: Electric Potential and Potential Energy
+topic: phy-d
+order: 6
+syllabus: "D.2 (AHL)"
+level: AHL
+description: >-
+  Energy per coulomb around charges. V = kQ/r, electric potential energy, equipotentials,
+  potential gradient and the great gravity–electricity analogy.
+tracks:
+  - id: phy-electric-potential-01
+    title: "Electric Potential: Energy per Coulomb"
+    description: "Defining potential from infinity, and why it can be positive or negative."
+    style: podcast
+  - id: phy-electric-potential-02
+    title: "Potential Around Point Charges: V = kQ/r"
+    description: "Scalar addition of potentials and electric potential energy of charge pairs."
+    style: podcast
+  - id: phy-electric-potential-03
+    title: Equipotentials and Potential Gradient
+    description: "Contour maps for charge, E = −ΔV/Δr, and why equipotentials meet field lines at right angles."
+    style: podcast
+  - id: phy-electric-potential-04
+    title: "Electric versus Gravitational: The Great Analogy"
+    description: "Side-by-side comparison of every field equation, and the one big difference."
+    style: podcast
+  - id: phy-electric-potential-05
+    title: HL Fields Exam Workout
+    description: "Accelerating particles, energy conservation and sign conventions under exam pressure."
+    style: podcast
+questions:
+  - id: phy-electric-potential-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A charge of $+2.0\ \text{nC}$ is moved $5.0\ \text{cm}$ along an equipotential surface in an electric field of strength $300\ \text{V m}^{-1}$. What is the work done on the charge?
+
+      **A.** $0$
+
+      **B.** $3.0\times10^{-8}\ \text{J}$
+
+      **C.** $6.0\times10^{-7}\ \text{J}$
+
+      **D.** $3.0\times10^{-5}\ \text{J}$
+    answer: |
+      A
+    explanation: |
+      $W = q\Delta V$. Along an equipotential $\Delta V = 0$, so no work is done. (The field is perpendicular to the equipotential, so the electric force is perpendicular to the displacement.)
+  - id: phy-electric-potential-q2
+    difficulty: easy
+    paper: 1
+    calculator: true
+    marks: 1
+    question: |
+      What is the electric potential at a distance of $0.30\ \text{m}$ from a point charge of $+6.0\ \text{nC}$?
+
+      **A.** $18\ \text{V}$
+
+      **B.** $60\ \text{V}$
+
+      **C.** $180\ \text{V}$
+
+      **D.** $600\ \text{V}$
+    answer: |
+      C
+    explanation: |
+      $$V = \frac{kQ}{r} = \frac{8.99\times10^{9}\times6.0\times10^{-9}}{0.30} = 180\ \text{V}$$
+
+      **Common mistake:** using $r^2$ (that gives D, which is the field strength in $\text{N C}^{-1}$).
+  - id: phy-electric-potential-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A proton is accelerated from rest through a potential difference of $2.0\ \text{kV}$. Calculate its final speed.
+    answer: |
+      $6.2\times10^{5}\ \text{m s}^{-1}$
+    explanation: |
+      The work done by the field equals the gain in kinetic energy: $qV = \tfrac{1}{2}mv^2$.
+
+      $$v = \sqrt{\frac{2qV}{m}} = \sqrt{\frac{2\times1.60\times10^{-19}\times2.0\times10^{3}}{1.673\times10^{-27}}} = 6.2\times10^{5}\ \text{m s}^{-1}$$
+
+      **Common mistake:** using the electron mass.
+  - id: phy-electric-potential-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      Point charges of $+2.0\ \mu\text{C}$ and $-3.0\ \mu\text{C}$ are $0.15\ \text{m}$ apart.
+
+      **(a)** Calculate the electric potential energy of the pair. [2]
+
+      **(b)** State the minimum work needed to separate them to infinity. [1]
+    answer: |
+      **(a)** $-0.36\ \text{J}$
+
+      **(b)** $+0.36\ \text{J}$
+    explanation: |
+      **(a)** $$E_\text{P} = \frac{kq_1q_2}{r} = \frac{8.99\times10^{9}\times(2.0\times10^{-6})\times(-3.0\times10^{-6})}{0.15} = -0.36\ \text{J}$$
+
+      The negative sign shows the pair is bound (attractive).
+
+      **(b)** At infinity $E_\text{P} = 0$, so the work needed is $0 - (-0.36) = +0.36\ \text{J}$.
+  - id: phy-electric-potential-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two equipotential surfaces in a uniform electric field are $2.0\ \text{cm}$ apart and differ in potential by $10\ \text{V}$. What is the magnitude of the electric field strength?
+
+      **A.** $0.20\ \text{V m}^{-1}$
+
+      **B.** $5.0\ \text{V m}^{-1}$
+
+      **C.** $20\ \text{V m}^{-1}$
+
+      **D.** $500\ \text{V m}^{-1}$
+    answer: |
+      D
+    explanation: |
+      $E = -\dfrac{\Delta V}{\Delta r}$, magnitude $\dfrac{10}{0.020} = 500\ \text{V m}^{-1}$.
+  - id: phy-electric-potential-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A charge of $+5.0\ \text{nC}$ is fixed at $x = 0$ and a charge of $-5.0\ \text{nC}$ is fixed at $x = 0.20\ \text{m}$.
+
+      **(a)** Show that the electric potential at the midpoint M ($x = 0.10\ \text{m}$) is zero. [1]
+
+      **(b)** Calculate the electric field strength at M. [2]
+
+      **(c)** Calculate the electric potential at point P, $x = 0.050\ \text{m}$. [2]
+
+      **(d)** Determine the work done by an external agent in moving a $+2.0\ \text{nC}$ charge slowly from M to P. [2]
+    answer: |
+      **(a)** $V = k(5.0\ \text{nC})/0.10 + k(-5.0\ \text{nC})/0.10 = 0$
+
+      **(b)** $9.0\times10^{3}\ \text{N C}^{-1}$ (towards the negative charge)
+
+      **(c)** $6.0\times10^{2}\ \text{V}$
+
+      **(d)** $1.2\times10^{-6}\ \text{J}$
+    explanation: |
+      **(a)** Potential is a scalar: $V_M = \dfrac{k(+5.0\times10^{-9})}{0.10} + \dfrac{k(-5.0\times10^{-9})}{0.10} = 0$.
+
+      **(b)** Fields are vectors. Both point in $+x$ (away from $+$, towards $-$):
+
+      $$E = 2\times\frac{8.99\times10^{9}\times5.0\times10^{-9}}{0.10^2} = 9.0\times10^{3}\ \text{N C}^{-1}$$
+
+      Note that $V = 0$ does not imply $E = 0$.
+
+      **(c)** P is $0.050\ \text{m}$ from $+5.0\ \text{nC}$ and $0.150\ \text{m}$ from $-5.0\ \text{nC}$:
+
+      $$V_P = 8.99\times10^{9}\times5.0\times10^{-9}\left(\frac{1}{0.050} - \frac{1}{0.150}\right) = 44.95\times13.33 = 599\ \text{V} \approx 6.0\times10^{2}\ \text{V}$$
+
+      **(d)** $W = q\Delta V = 2.0\times10^{-9}\times(599 - 0) = 1.2\times10^{-6}\ \text{J}$ (positive: the charge is pushed towards the positive charge, against the field).
+  - id: phy-electric-potential-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      An isolated metal sphere of radius $0.10\ \text{m}$ is charged until its surface is at a potential of $+30\ \text{kV}$. Outside the sphere, it behaves like a point charge at its centre.
+
+      **(a)** Calculate the charge on the sphere. [2]
+
+      **(b)** Calculate the electric field strength at the surface of the sphere. [1]
+
+      **(c)** A proton is released from rest at the surface. Calculate its speed when it is $0.30\ \text{m}$ from the centre of the sphere. [3]
+
+      **(d)** State the speed of the proton when it is very far from the sphere. [1]
+    answer: |
+      **(a)** $3.3\times10^{-7}\ \text{C}$
+
+      **(b)** $3.0\times10^{5}\ \text{V m}^{-1}$
+
+      **(c)** $2.0\times10^{6}\ \text{m s}^{-1}$
+
+      **(d)** $2.4\times10^{6}\ \text{m s}^{-1}$
+    explanation: |
+      **(a)** $V = \dfrac{kQ}{r} \Rightarrow Q = \dfrac{Vr}{k} = \dfrac{3.0\times10^{4}\times0.10}{8.99\times10^{9}} = 3.3\times10^{-7}\ \text{C}$
+
+      **(b)** For a sphere, $E = \dfrac{kQ}{r^2} = \dfrac{V}{r} = \dfrac{3.0\times10^{4}}{0.10} = 3.0\times10^{5}\ \text{V m}^{-1}$
+
+      **(c)** $V \propto 1/r$, so at $0.30\ \text{m}$ (three times further) $V = 10\ \text{kV}$. The proton falls through $\Delta V = 20\ \text{kV}$:
+
+      $$v = \sqrt{\frac{2e\Delta V}{m_p}} = \sqrt{\frac{2\times1.60\times10^{-19}\times2.0\times10^{4}}{1.673\times10^{-27}}} = 2.0\times10^{6}\ \text{m s}^{-1}$$
+
+      **(d)** At infinity $V = 0$, so $\Delta V = 30\ \text{kV}$: $v = \sqrt{\dfrac{2\times1.60\times10^{-19}\times3.0\times10^{4}}{1.673\times10^{-27}}} = 2.4\times10^{6}\ \text{m s}^{-1}$

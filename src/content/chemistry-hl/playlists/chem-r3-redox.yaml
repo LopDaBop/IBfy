@@ -1,0 +1,210 @@
+id: chem-r3-redox
+title: "Redox: Following the Electrons"
+topic: chem-r3
+order: 4
+syllabus: "R3.2"
+level: SL
+description: >-
+  Oxidation states, half-equations, redox titrations and the activity series, plus the
+  oxidation and reduction of organic compounds.
+tracks:
+  - id: chem-r3-redox-01
+    title: "Follow the Electrons: Oxidation and Reduction"
+    description: "OIL RIG, oxidising and reducing agents, and assigning oxidation states."
+    style: podcast
+  - id: chem-r3-redox-02
+    title: "Oxidation States: The Electron Bookkeeping System"
+    description: "The rules, the exceptions and naming compounds with Roman numerals."
+    style: podcast
+  - id: chem-r3-redox-03
+    title: "Writing Half-Equations in Acid"
+    description: "Balance atoms, oxygen with water, hydrogen with H plus, then charge with electrons."
+    style: podcast
+  - id: chem-r3-redox-04
+    title: "The Activity Series: Who Pushes Whom"
+    description: "Displacement reactions, metals with acids and ranking reducing agents."
+    style: podcast
+  - id: chem-r3-redox-05
+    title: "Redox in Organic Chemistry"
+    description: "Oxidising alcohols, reducing carbonyls and acids, and hydrogenating alkenes."
+    style: podcast
+questions:
+  - id: chem-r3-redox-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the oxidation state of manganese in $\ce{KMnO4}$?
+
+      **A.** +2
+
+      **B.** +4
+
+      **C.** +6
+
+      **D.** +7
+    answer: |
+      **D**
+    explanation: |
+      K is +1 and each O is −2: $(+1) + x + 4(-2) = 0 \Rightarrow x = +7$.
+  - id: chem-r3-redox-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      In the reaction $\ce{Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)}$, which species is the oxidising agent?
+
+      **A.** $\ce{Zn}$
+
+      **B.** $\ce{Cu^2+}$
+
+      **C.** $\ce{Zn^2+}$
+
+      **D.** $\ce{Cu}$
+    answer: |
+      **B**
+    explanation: |
+      $\ce{Cu^2+}$ gains electrons (is reduced, +2 → 0), so it causes zinc to be oxidised. The oxidising agent is always the species that is itself reduced.
+
+      **Common mistake:** choosing Zn because "zinc is oxidised".
+  - id: chem-r3-redox-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Acidified potassium manganate(VII) oxidises iron(II) ions to iron(III) ions; manganate(VII) is reduced to $\ce{Mn^2+}$.
+
+      **(a)** Write the half-equation for the reduction of $\ce{MnO4-}$ in acid.
+
+      **(b)** Write the half-equation for the oxidation of $\ce{Fe^2+}$.
+
+      **(c)** Deduce the overall ionic equation.
+    answer: |
+      **(a)** $\ce{MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O}$
+
+      **(b)** $\ce{Fe^2+ -> Fe^3+ + e-}$
+
+      **(c)** $\ce{MnO4- + 8H+ + 5Fe^2+ -> Mn^2+ + 4H2O + 5Fe^3+}$
+    explanation: |
+      **(a)** Balance Mn; add $4\ \ce{H2O}$ to balance O; add $8\ \ce{H+}$ to balance H; charge on left $= -1 + 8 = +7$, on right $= +2$, so add $5\ \ce{e-}$ to the left.
+
+      **(c)** Multiply (b) by 5 so the electrons cancel, then add. Check charges: left $-1 + 8 + 10 = +17$; right $+2 + 15 = +17$ ✓.
+  - id: chem-r3-redox-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      $25.00\ \text{cm}^3$ of an iron(II) sulfate solution required $21.60\ \text{cm}^3$ of $0.0200\ \text{mol dm}^{-3}$ $\ce{KMnO4}$ for complete reaction. Use the equation from the previous question to calculate the concentration of $\ce{Fe^2+}$.
+    answer: |
+      $0.0864\ \text{mol dm}^{-3}$
+    explanation: |
+      $n(\ce{MnO4-}) = 0.02160 \times 0.0200 = 4.32 \times 10^{-4}$ mol
+
+      $n(\ce{Fe^2+}) = 5 \times 4.32 \times 10^{-4} = 2.16 \times 10^{-3}$ mol
+
+      $$c = \frac{2.16 \times 10^{-3}}{0.02500} = 0.0864\ \text{mol dm}^{-3}$$
+
+      No indicator is needed: the purple $\ce{MnO4-}$ is decolourised until the end point, when a permanent pale pink colour appears.
+  - id: chem-r3-redox-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Three metals, P, Q and R, were added to solutions of each other's nitrates.
+
+      | | $\ce{P(NO3)2}$ | $\ce{Q(NO3)2}$ | $\ce{R(NO3)2}$ |
+      |---|---|---|---|
+      | P | — | no reaction | no reaction |
+      | Q | coating forms | — | coating forms |
+      | R | coating forms | no reaction | — |
+
+      **(a)** Deduce the order of reactivity, most reactive first.
+
+      **(b)** Identify the strongest reducing agent and the strongest oxidising agent among the six species.
+
+      **(c)** Write an ionic equation for the reaction of R with $\ce{P(NO3)2}$.
+    answer: |
+      **(a)** Q > R > P
+
+      **(b)** Strongest reducing agent: Q; strongest oxidising agent: $\ce{P^2+}$
+
+      **(c)** $\ce{R + P^2+ -> R^2+ + P}$
+    explanation: |
+      Q displaces both P and R, so it is the most reactive; R displaces P only; P displaces neither.
+
+      The most reactive metal loses electrons most readily (best reducing agent). The ion of the least reactive metal gains electrons most readily (best oxidising agent).
+  - id: chem-r3-redox-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      Ethanol can be oxidised by acidified potassium dichromate(VI).
+
+      **(a)** Write the half-equation for the reduction of $\ce{Cr2O7^2-}$ to $\ce{Cr^3+}$ in acid.
+
+      **(b)** Write the half-equation for the oxidation of ethanol to ethanoic acid.
+
+      **(c)** Deduce the overall equation.
+
+      **(d)** State the colour change and the change in oxidation state of chromium.
+
+      **(e)** Describe how the conditions would differ if ethanal, rather than ethanoic acid, were the desired product, and explain why.
+    answer: |
+      **(a)** $\ce{Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O}$
+
+      **(b)** $\ce{C2H5OH + H2O -> CH3COOH + 4H+ + 4e-}$
+
+      **(c)** $\ce{2Cr2O7^2- + 16H+ + 3C2H5OH -> 4Cr^3+ + 11H2O + 3CH3COOH}$
+
+      **(d)** Orange to green; +6 to +3.
+
+      **(e)** Distil the product off as it forms (and use excess ethanol); ethanal has a low boiling point and is removed before it can be further oxidised. Heating under reflux gives ethanoic acid.
+    explanation: |
+      **(c)** Multiply (a) by 2 (12 e⁻) and (b) by 3 (12 e⁻), then add:
+
+      $\ce{2Cr2O7^2- + 28H+ + 3C2H5OH + 3H2O -> 4Cr^3+ + 14H2O + 3CH3COOH + 12H+}$
+
+      Cancel $12\ \ce{H+}$ and $3\ \ce{H2O}$. Charge check: left $-4 + 16 = +12$, right $+12$ ✓.
+
+      **(e)** Ethanal (b.p. 20 °C) boils well below ethanol (78 °C) and ethanoic acid (118 °C), so it escapes from the reaction mixture if distillation apparatus is used.
+  - id: chem-r3-redox-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The copper content of a $1.150\ \text{g}$ sample of brass was determined. The brass was dissolved in nitric acid, neutralised, and made up to $250.0\ \text{cm}^3$. $25.00\ \text{cm}^3$ portions were treated with excess potassium iodide:
+
+      $$\ce{2Cu^2+ + 4I- -> 2CuI + I2}$$
+
+      The iodine released was titrated with $0.0500\ \text{mol dm}^{-3}$ sodium thiosulfate; the mean titre was $23.50\ \text{cm}^3$.
+
+      $$\ce{I2 + 2S2O3^2- -> 2I- + S4O6^2-}$$
+
+      **(a)** Deduce the oxidation states of copper in $\ce{CuI}$ and of sulfur in $\ce{S4O6^2-}$.
+
+      **(b)** Calculate the percentage by mass of copper in the brass.
+    answer: |
+      **(a)** Cu: +1; S: +2.5 (average)
+
+      **(b)** $64.9\ \%$
+    explanation: |
+      **(a)** In CuI, I is −1 so Cu is +1. In $\ce{S4O6^2-}$: $4x + 6(-2) = -2 \Rightarrow x = +2.5$ — an average, because the S atoms are not all equivalent.
+
+      **(b)** $n(\ce{S2O3^2-}) = 0.02350 \times 0.0500 = 1.175 \times 10^{-3}$ mol
+
+      $n(\ce{I2}) = \tfrac{1}{2} \times 1.175 \times 10^{-3} = 5.875 \times 10^{-4}$ mol
+
+      $n(\ce{Cu^2+})$ in 25.00 cm³ $= 2 \times 5.875 \times 10^{-4} = 1.175 \times 10^{-3}$ mol (overall 1 : 1 Cu : thiosulfate)
+
+      In 250.0 cm³: $1.175 \times 10^{-2}$ mol; mass $= 1.175 \times 10^{-2} \times 63.55 = 0.7467\ \text{g}$
+
+      $$\%\ \ce{Cu} = \frac{0.7467}{1.150} \times 100 = 64.9\ \%$$
+
+      **Common mistake:** forgetting to scale up by 10 from the 25.00 cm³ aliquot to the whole 250.0 cm³.

@@ -1,0 +1,215 @@
+id: chem-electron-configurations
+title: Emission Spectra and Electron Configurations
+topic: chem-s1
+order: 3
+syllabus: "S1.3"
+level: SL
+description: >-
+  Atoms glow in barcodes of colour, and those barcodes reveal where the
+  electrons live. From the hydrogen spectrum to shells, sublevels, orbitals
+  and the filling rules up to krypton.
+tracks:
+  - id: chem-electron-configurations-01
+    title: "Light Fingerprints: Emission Spectra"
+    description: "Why heated atoms give line spectra instead of rainbows, and what that says about energy levels."
+    style: podcast
+  - id: chem-electron-configurations-02
+    title: The Hydrogen Spectrum Decoded
+    description: "Transitions to n equals 1 and n equals 2, and why the lines crowd together at high energy."
+    style: podcast
+  - id: chem-electron-configurations-03
+    title: Shells, Sublevels and Orbitals
+    description: "Two n squared, the s, p, d and f sublevels, and the shapes of s and p orbitals."
+    style: podcast
+  - id: chem-electron-configurations-04
+    title: "Filling Rules: Aufbau, Pauli and Hund"
+    description: "Writing full and condensed configurations and orbital diagrams for the first 36 elements."
+    style: podcast
+  - id: chem-electron-configurations-05
+    title: "Rule Breakers: Chromium, Copper and Ions"
+    description: "Half-filled and filled d sublevels, and why 4s electrons leave first."
+    style: podcast
+  - id: chem-electron-configurations-06
+    title: "Exam Strategy: Configurations Without Tears"
+    description: "Fast, reliable methods for Paper 1 and the wording examiners want in Paper 2."
+    style: podcast
+questions:
+  - id: chem-electron-configurations-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the maximum number of electrons that can occupy the third main energy level ($n = 3$)?
+
+      **A.** 8
+
+      **B.** 9
+
+      **C.** 18
+
+      **D.** 32
+    answer: |
+      **C**
+    explanation: |
+      The maximum is $2n^2 = 2(3)^2 = 18$: $3s$ (2) + $3p$ (6) + $3d$ (10).
+
+      **Common mistake:** answering 8 because period 3 only has 8 elements. The $3d$ sublevel fills later (after $4s$) but still belongs to $n = 3$.
+  - id: chem-electron-configurations-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the electron configuration of the $\ce{Fe^2+}$ ion?
+
+      **A.** $[\ce{Ar}]\,3d^6$
+
+      **B.** $[\ce{Ar}]\,3d^4 4s^2$
+
+      **C.** $[\ce{Ar}]\,3d^6 4s^2$
+
+      **D.** $[\ce{Ar}]\,3d^5 4s^1$
+    answer: |
+      **A**
+    explanation: |
+      $\ce{Fe}$ is $[\ce{Ar}]\,3d^6 4s^2$. When transition elements form ions, the $4s$ electrons are removed **before** the $3d$ electrons, so $\ce{Fe^2+}$ is $[\ce{Ar}]\,3d^6$.
+
+      **Common mistake:** option B, removing the last electrons "added" by the aufbau order. Once filled, $4s$ is higher in energy than $3d$.
+  - id: chem-electron-configurations-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which electron transition in a hydrogen atom emits a photon in the **visible** region of the spectrum?
+
+      **A.** $n = 2 \rightarrow n = 1$
+
+      **B.** $n = 3 \rightarrow n = 2$
+
+      **C.** $n = 1 \rightarrow n = 3$
+
+      **D.** $n = 4 \rightarrow n = 3$
+    answer: |
+      **B**
+    explanation: |
+      Visible lines in the hydrogen emission spectrum come from electrons falling **to** $n = 2$. Falls to $n = 1$ release more energy (ultraviolet); falls to $n = 3$ release less (infrared).
+
+      Option C is an **absorption** (the electron moves up), not an emission.
+  - id: chem-electron-configurations-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Write the full electron configuration of a sulfur atom. **[1]**
+
+      **(b)** Draw the orbital diagram (arrows in boxes) for the $3s$ and $3p$ sublevels of sulfur and state the number of unpaired electrons. **[2]**
+
+      **(c)** State the condensed electron configuration of a chromium atom. **[1]**
+    answer: |
+      **(a)** $1s^2 2s^2 2p^6 3s^2 3p^4$
+
+      **(b)** $3s$: [↑↓]; $3p$: [↑↓][↑ ][↑ ]; 2 unpaired electrons
+
+      **(c)** $[\ce{Ar}]\,3d^5 4s^1$
+    explanation: |
+      **(a)** Sulfur has 16 electrons; fill in aufbau order $1s, 2s, 2p, 3s, 3p$.
+
+      **(b)** Hund's rule: electrons occupy separate $p$ orbitals with parallel spins before pairing. The fourth $3p$ electron must pair up (Pauli: opposite spins), leaving two singly occupied orbitals.
+
+      **(c)** Chromium is an exception: one $4s$ electron moves into $3d$, giving a half-filled $3d^5$ sublevel, which is lower in energy overall than $3d^4 4s^2$.
+
+      **Common mistake:** in (b), pairing the first two $p$ electrons in the same box.
+  - id: chem-electron-configurations-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Distinguish between a continuous spectrum and a line spectrum. **[1]**
+
+      **(b)** Explain how the line emission spectrum of hydrogen provides evidence that electrons occupy discrete energy levels. **[2]**
+
+      **(c)** State why the lines in each series of the hydrogen spectrum converge at higher frequency. **[1]**
+    answer: |
+      **(a)** A continuous spectrum contains all wavelengths/frequencies in a range; a line spectrum contains only specific wavelengths/frequencies.
+
+      **(b)** Each line corresponds to a photon of one specific energy, emitted when an electron falls from a higher to a lower energy level; only specific energies are emitted, so only specific energy levels exist.
+
+      **(c)** The energy levels get closer together as $n$ increases (they converge).
+    explanation: |
+      **(a)** Sunlight through a prism gives a continuous rainbow; excited hydrogen gives separate coloured lines on a dark background.
+
+      **(b)** $\Delta E = hf$, so a fixed energy gap gives a fixed frequency. If electrons could have any energy, the spectrum would be continuous.
+
+      **(c)** Transitions from high levels to the same lower level differ by smaller and smaller amounts of energy, so the lines crowd together until they merge at the convergence limit.
+  - id: chem-electron-configurations-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      The red line in the visible emission spectrum of hydrogen has a wavelength of $656\ \text{nm}$.
+
+      $c = 3.00 \times 10^8\ \text{m s}^{-1}$; $h = 6.63 \times 10^{-34}\ \text{J s}$; $L = 6.02 \times 10^{23}\ \text{mol}^{-1}$
+
+      **(a)** Identify the electron transition responsible for this line, given that it is the lowest-energy line in the visible series. **[1]**
+
+      **(b)** Calculate the frequency of this light. **[1]**
+
+      **(c)** Calculate the energy, in $\text{kJ mol}^{-1}$, of one mole of these photons. **[2]**
+
+      **(d)** Explain why the energy of a photon emitted when an electron falls from $n = 3$ to $n = 1$ must be greater than your answer to (c). **[2]**
+    answer: |
+      **(a)** $n = 3 \rightarrow n = 2$
+
+      **(b)** $4.57 \times 10^{14}\ \text{s}^{-1}$ (Hz)
+
+      **(c)** $183\ \text{kJ mol}^{-1}$
+
+      **(d)** The gap from $n = 2$ to $n = 1$ is larger than any other; the $3 \rightarrow 1$ transition releases the $3 \rightarrow 2$ energy **plus** the $2 \rightarrow 1$ energy.
+    explanation: |
+      **(a)** Visible lines end at $n = 2$. The lowest energy one comes from the closest level above, $n = 3$.
+
+      **(b)** $f = \dfrac{c}{\lambda} = \dfrac{3.00 \times 10^8}{656 \times 10^{-9}} = 4.57 \times 10^{14}\ \text{s}^{-1}$
+
+      **(c)** $E = hf = 6.63 \times 10^{-34} \times 4.573 \times 10^{14} = 3.03 \times 10^{-19}\ \text{J}$ per photon
+
+      Per mole: $3.032 \times 10^{-19} \times 6.02 \times 10^{23} = 1.83 \times 10^5\ \text{J mol}^{-1} = 183\ \text{kJ mol}^{-1}$
+
+      **(d)** Energies of levels: $E_{3\to1} = E_{3\to2} + E_{2\to1}$. Since $E_{2\to1}$ is positive (and large), $E_{3\to1} > E_{3\to2}$; that photon lies in the ultraviolet.
+
+      **Common mistake:** forgetting to convert nm to m ($\times 10^{-9}$), or forgetting to multiply by $L$ and divide by 1000 for $\text{kJ mol}^{-1}$.
+  - id: chem-electron-configurations-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Write the condensed electron configurations of a manganese atom and of the $\ce{Mn^2+}$ ion. **[2]**
+
+      **(b)** Deduce the number of unpaired electrons in $\ce{Mn^2+}$, explaining your answer with reference to Hund's rule. **[2]**
+
+      **(c)** An ion $\ce{X^3+}$ of a period 4 element has the configuration $[\ce{Ar}]\,3d^3$. Identify X. **[1]**
+
+      **(d)** Identify the element whose atoms have the configuration $[\ce{Ar}]\,3d^{10} 4s^1$. **[1]**
+    answer: |
+      **(a)** $\ce{Mn}$: $[\ce{Ar}]\,3d^5 4s^2$; $\ce{Mn^2+}$: $[\ce{Ar}]\,3d^5$
+
+      **(b)** 5 unpaired electrons
+
+      **(c)** Chromium
+
+      **(d)** Copper
+    explanation: |
+      **(a)** Mn has 25 electrons. The two $4s$ electrons are lost first to form $\ce{Mn^2+}$.
+
+      **(b)** Five $3d$ electrons spread over five $3d$ orbitals singly, with parallel spins, because this minimizes electron–electron repulsion (Hund's rule). So all five are unpaired.
+
+      **(c)** $\ce{X^3+}$ has $18 + 3 = 21$ electrons, so X has 24 electrons: chromium ($[\ce{Ar}]\,3d^5 4s^1$ loses $4s^1$ and two $3d$ electrons).
+
+      **(d)** 29 electrons: copper. A full $3d^{10}$ sublevel is more stable than $3d^9 4s^2$.
+
+      **Common mistake:** in (c), counting from the configuration of the neutral atom in aufbau order and getting vanadium. Always add back the 3 electrons to the ion's total.

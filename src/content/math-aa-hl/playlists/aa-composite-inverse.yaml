@@ -1,0 +1,199 @@
+id: aa-composite-inverse
+title: Composite & Inverse Functions
+topic: aa-t2
+order: 3
+syllabus: "SL 2.5 · AHL 2.14"
+level: SL
+description: >-
+  Chain functions together, then build the undo button. Composites, inverses, restricted
+  domains, plus the HL extras: odd, even and self-inverse functions.
+tracks:
+  - id: aa-composite-inverse-01
+    title: "Functions in a Chain: Composites"
+    description: "f of g of x, why order matters, and the identity function."
+    style: podcast
+  - id: aa-composite-inverse-02
+    title: "Undo Buttons: Inverse Functions"
+    description: "Swapping x and y, reflecting in y equals x, and checking with composition."
+    style: podcast
+  - id: aa-composite-inverse-03
+    title: "Restricting the Domain So an Inverse Exists"
+    description: "One-to-one functions, the horizontal line test, and choosing the right half of a parabola."
+    style: podcast
+  - id: aa-composite-inverse-04
+    title: "Odd, Even and Self-Inverse Functions"
+    description: "Symmetry tests with f of minus x, and functions that are their own undo button."
+    style: podcast
+  - id: aa-composite-inverse-05
+    title: "Exam Strategy: Domains of Composites and Inverses"
+    description: "Where the domain and range of an inverse come from, and the composite domain trap."
+    style: podcast
+questions:
+  - id: aa-composite-inverse-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Let $f(x) = 2x + 3$ and $g(x) = x^2$.
+
+      **(a)** Find $(f \circ g)(x)$.
+
+      **(b)** Find $(g \circ f)(2)$.
+    answer: |
+      **(a)** $2x^2 + 3$
+
+      **(b)** $49$
+    explanation: |
+      **(a)** $(f \circ g)(x) = f(g(x)) = f(x^2) = 2x^2 + 3$.
+
+      **(b)** $(g \circ f)(2) = g(f(2)) = g(7) = 49$.
+
+      **Common mistake:** applying the functions in the wrong order. In $f \circ g$, $g$ acts **first**.
+  - id: aa-composite-inverse-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 3
+    question: |
+      Let $f(x) = \dfrac{x - 5}{3}$. Find $f^{-1}(x)$ and hence find $f^{-1}(2)$.
+    answer: |
+      $f^{-1}(x) = 3x + 5$; $f^{-1}(2) = 11$
+    explanation: |
+      Let $y = \frac{x - 5}{3}$. Swap $x$ and $y$: $x = \frac{y - 5}{3}$. Rearrange: $3x = y - 5 \Rightarrow y = 3x + 5$.
+
+      So $f^{-1}(x) = 3x + 5$ and $f^{-1}(2) = 11$.
+
+      **Check:** $f(11) = \frac{11 - 5}{3} = 2$ ✓
+  - id: aa-composite-inverse-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Let $f(x) = \dfrac{2x + 1}{x - 3}$, for $x \neq 3$.
+
+      **(a)** Find $f^{-1}(x)$.
+
+      **(b)** State the domain of $f^{-1}$.
+    answer: |
+      **(a)** $f^{-1}(x) = \dfrac{3x + 1}{x - 2}$
+
+      **(b)** $x \in \mathbb{R},\ x \neq 2$
+    explanation: |
+      **(a)** Let $x = \frac{2y + 1}{y - 3}$ (after swapping). Then
+      $$x(y - 3) = 2y + 1 \Rightarrow xy - 3x = 2y + 1 \Rightarrow xy - 2y = 3x + 1 \Rightarrow y(x - 2) = 3x + 1.$$
+      So $f^{-1}(x) = \frac{3x + 1}{x - 2}$.
+
+      **(b)** The domain of $f^{-1}$ is the range of $f$. Since $f$ has horizontal asymptote $y = 2$, its range is $y \neq 2$, so the domain of $f^{-1}$ is $x \neq 2$.
+
+      **Common mistake:** being unable to isolate $y$. Gather all $y$-terms on one side, then factorise $y$ out.
+  - id: aa-composite-inverse-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Determine whether each function is odd, even or neither. Justify your answers.
+
+      **(a)** $f(x) = x^3 - 2x$
+
+      **(b)** $g(x) = x^2\cos x$
+
+      **(c)** $h(x) = x^2 + x$
+    answer: |
+      **(a)** Odd
+
+      **(b)** Even
+
+      **(c)** Neither
+    explanation: |
+      Compare $f(-x)$ with $f(x)$ and $-f(x)$.
+
+      **(a)** $f(-x) = -x^3 + 2x = -(x^3 - 2x) = -f(x)$, so $f$ is **odd** (rotational symmetry about the origin).
+
+      **(b)** $g(-x) = (-x)^2\cos(-x) = x^2\cos x = g(x)$, so $g$ is **even** (symmetric in the $y$-axis).
+
+      **(c)** $h(-x) = x^2 - x$. This is not equal to $h(x)$ (e.g. $h(1) = 2$, $h(-1) = 0$) and not equal to $-h(x) = -x^2 - x$. So $h$ is **neither**.
+  - id: aa-composite-inverse-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 4
+    question: |
+      Let $f(x) = \dfrac{3x + 5}{x - 3}$, for $x \neq 3$. Show that $f$ is self-inverse.
+    answer: |
+      $(f \circ f)(x) = x$, so $f = f^{-1}$.
+    explanation: |
+      A function is self-inverse if $f(f(x)) = x$ for all $x$ in its domain.
+      $$f(f(x)) = \frac{3\left(\frac{3x + 5}{x - 3}\right) + 5}{\frac{3x + 5}{x - 3} - 3}.$$
+      Multiply numerator and denominator by $(x - 3)$:
+      $$= \frac{3(3x + 5) + 5(x - 3)}{(3x + 5) - 3(x - 3)} = \frac{9x + 15 + 5x - 15}{3x + 5 - 3x + 9} = \frac{14x}{14} = x.$$
+      Hence $f^{-1} = f$. (Graphically, the graph of $f$ is symmetric in the line $y = x$.)
+  - id: aa-composite-inverse-q6
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      Let $f(x) = x^2 - 4x + 6$, for $x \ge k$.
+
+      **(a)** Find the smallest value of $k$ for which $f$ has an inverse.
+
+      For the rest of this question, use this value of $k$.
+
+      **(b)** Find $f^{-1}(x)$ and state its domain.
+
+      **(c)** Find the coordinates of the points where the graphs of $f$ and $f^{-1}$ intersect.
+
+      Let $g(x) = 2x - 1$.
+
+      **(d)** Solve $(f \circ g)(x) = 6$.
+    answer: |
+      **(a)** $k = 2$
+
+      **(b)** $f^{-1}(x) = 2 + \sqrt{x - 2}$, for $x \ge 2$
+
+      **(c)** $(2, 2)$ and $(3, 3)$
+
+      **(d)** $x = \frac{5}{2}$
+    explanation: |
+      **(a)** $f(x) = (x - 2)^2 + 2$. The vertex is at $x = 2$; $f$ is one-to-one on $x \ge 2$, so $k = 2$.
+
+      **(b)** Swap: $x = (y - 2)^2 + 2 \Rightarrow y - 2 = \pm\sqrt{x - 2}$. Since the range of $f^{-1}$ is the domain of $f$ ($y \ge 2$), take the positive root: $f^{-1}(x) = 2 + \sqrt{x - 2}$. Its domain is the range of $f$: $x \ge 2$.
+
+      **(c)** Since $f$ is increasing, the graphs meet on $y = x$: $x^2 - 4x + 6 = x \Rightarrow x^2 - 5x + 6 = 0 \Rightarrow x = 2$ or $3$. Both satisfy $x \ge 2$. Points $(2, 2)$ and $(3, 3)$.
+
+      **(d)** $(f \circ g)(x) = f(2x - 1)$, which needs $2x - 1 \ge 2$, i.e. $x \ge \frac{3}{2}$.
+      $$(2x - 1)^2 - 4(2x - 1) + 6 = 4x^2 - 12x + 11 = 6 \Rightarrow 4x^2 - 12x + 5 = 0 \Rightarrow (2x - 1)(2x - 5) = 0.$$
+      So $x = \frac{1}{2}$ or $x = \frac{5}{2}$. Only $x = \frac{5}{2}$ satisfies $x \ge \frac{3}{2}$.
+
+      **Common mistake:** in (d), keeping $x = \frac{1}{2}$. Then $g(\frac12) = 0$, which is outside the domain of $f$.
+  - id: aa-composite-inverse-q7
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Let $f(x) = \sqrt{x - 1}$, for $x \ge 1$, and $g(x) = x^2 + 2x$, for $x \in \mathbb{R}$.
+
+      **(a)** Find $(g \circ f)(x)$ and state its domain.
+
+      **(b)** Find $(f \circ g)(x)$ and find its largest possible domain.
+
+      **(c)** Write down the range of $f \circ g$.
+    answer: |
+      **(a)** $(g \circ f)(x) = x - 1 + 2\sqrt{x - 1}$, $x \ge 1$
+
+      **(b)** $(f \circ g)(x) = \sqrt{x^2 + 2x - 1}$; $x \le -1 - \sqrt{2}$ or $x \ge -1 + \sqrt{2}$
+
+      **(c)** $(f \circ g)(x) \ge 0$
+    explanation: |
+      **(a)** $g(f(x)) = \left(\sqrt{x - 1}\right)^2 + 2\sqrt{x - 1} = x - 1 + 2\sqrt{x - 1}$. The input must first go into $f$, so the domain is $x \ge 1$.
+
+      **(b)** $f(g(x)) = \sqrt{x^2 + 2x - 1}$. We need $g(x) \ge 1$, i.e. $x^2 + 2x - 1 \ge 0$. The roots of $x^2 + 2x - 1 = 0$ are $x = -1 \pm \sqrt{2}$, and the quadratic is non-negative outside them:
+      $$x \le -1 - \sqrt{2} \quad \text{or} \quad x \ge -1 + \sqrt{2}.$$
+
+      **(c)** On this domain $x^2 + 2x - 1$ takes every value $\ge 0$, so the square root takes every value $\ge 0$.
+
+      **Common mistake:** in (a), simplifying to $x - 1 + 2\sqrt{x-1}$ and then claiming the domain is all real $x$. The domain of a composite is restricted by the inner function's domain.

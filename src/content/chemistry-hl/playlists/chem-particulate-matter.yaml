@@ -1,0 +1,217 @@
+id: chem-particulate-matter
+title: The Particulate Nature of Matter
+topic: chem-s1
+order: 1
+syllabus: "S1.1"
+level: SL
+description: >-
+  Zoom in until everything turns into particles. Elements, compounds and
+  mixtures, how to separate them, the kinetic molecular theory and why
+  temperature is really about motion.
+tracks:
+  - id: chem-particulate-matter-01
+    title: "Everything Is Particles: Elements, Compounds and Mixtures"
+    description: "The three kinds of stuff, told through a kitchen cupboard, and how to tell them apart at the particle level."
+    style: podcast
+  - id: chem-particulate-matter-02
+    title: Sorting the Particles
+    description: "Filtration, evaporation, crystallization, distillation, solvation and paper chromatography, and the property each one exploits."
+    style: podcast
+  - id: chem-particulate-matter-03
+    title: Solid, Liquid, Gas and the Kinetic Molecular Theory
+    description: "How arrangement, spacing and motion of particles explain the properties of the three states."
+    style: podcast
+  - id: chem-particulate-matter-04
+    title: "Kelvin: The Temperature Scale That Counts Motion"
+    description: "Why temperature in kelvin is proportional to average kinetic energy, and why absolute zero is the true zero."
+    style: podcast
+  - id: chem-particulate-matter-05
+    title: Heating Curves and Changes of State
+    description: "Why the thermometer stops rising while ice melts, plus sublimation, deposition and exam traps."
+    style: podcast
+questions:
+  - id: chem-particulate-matter-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which substance is a compound?
+
+      **A.** Air
+
+      **B.** Brass
+
+      **C.** Sodium chloride
+
+      **D.** Sulfur
+    answer: |
+      **C**
+    explanation: |
+      A compound contains two or more elements **chemically combined in a fixed ratio**. Sodium chloride is $\ce{NaCl}$, with $\ce{Na+}$ and $\ce{Cl-}$ in a fixed $1:1$ ratio.
+
+      - Air is a mixture of gases (variable composition).
+      - Brass is an alloy (a homogeneous mixture of copper and zinc).
+      - Sulfur is an element.
+
+      **Common mistake:** thinking that an alloy is a compound because it looks uniform. Uniform appearance means *homogeneous*, not *chemically bonded in a fixed ratio*.
+  - id: chem-particulate-matter-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is $-40\ ^\circ\text{C}$ on the Kelvin scale?
+
+      **A.** $-313\ \text{K}$
+
+      **B.** $40\ \text{K}$
+
+      **C.** $233\ \text{K}$
+
+      **D.** $313\ \text{K}$
+    answer: |
+      **C**
+    explanation: |
+      $T/\text{K} = T/^\circ\text{C} + 273$, so $-40 + 273 = 233\ \text{K}$.
+
+      Option D comes from subtracting the wrong way round. A negative kelvin temperature (option A) is impossible, since $0\ \text{K}$ is absolute zero.
+  - id: chem-particulate-matter-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A pure solid is heated at a constant rate. While it melts, the temperature stays constant. Which statement explains this?
+
+      **A.** The average kinetic energy of the particles increases.
+
+      **B.** The energy supplied is used to overcome attractive forces between particles.
+
+      **C.** Covalent bonds within the molecules are broken.
+
+      **D.** Energy is lost to the surroundings as fast as it is supplied.
+    answer: |
+      **B**
+    explanation: |
+      At a constant temperature the **average kinetic energy** of the particles is constant (so A is wrong). The energy absorbed increases the potential energy of the particles as the attractive forces holding them in fixed positions are overcome.
+
+      **Common mistake:** option C. Melting a molecular substance such as ice separates molecules from each other; it does **not** break the covalent bonds inside the molecules.
+  - id: chem-particulate-matter-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      A student has a mixture of sand, salt and water.
+
+      **(a)** Outline how the student could obtain a dry sample of sand. **[1]**
+
+      **(b)** Outline how the student could obtain salt crystals from the remaining solution. **[2]**
+
+      **(c)** State the technique the student could use to collect pure water from salt solution and the physical property it depends on. **[1]**
+    answer: |
+      **(a)** Filtration; wash and dry the residue.
+
+      **(b)** Heat to evaporate some water until the solution is saturated, then leave to cool so crystals form (crystallization); filter and dry the crystals.
+
+      **(c)** Distillation; it relies on the difference in boiling points of water and salt.
+    explanation: |
+      **(a)** Salt is already dissolved (solvation by polar water molecules), so filtering separates insoluble sand (residue) from the salt solution (filtrate). Rinsing removes traces of salt.
+
+      **(b)** Evaporating to dryness gives a powder and can cause spitting. Heating only until the solution is saturated and then cooling slowly gives well-formed crystals, because solubility decreases as temperature falls.
+
+      **(c)** In distillation the water boils, the vapour is condensed in a condenser and collected; the salt remains because its boiling point is far higher.
+
+      **Common mistake:** saying "filter the salt water to remove the salt". Dissolved ions pass straight through filter paper.
+  - id: chem-particulate-matter-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Distinguish between a homogeneous and a heterogeneous mixture, giving one example of each. **[2]**
+
+      **(b)** Iron filings and sulfur powder can be mixed and then heated to form iron(II) sulfide. Outline **two** differences between the mixture and the compound. **[2]**
+    answer: |
+      **(a)** Homogeneous: uniform composition and one phase throughout (e.g. salt water, air). Heterogeneous: non-uniform, with visibly different parts or phases (e.g. sand in water, oil and water).
+
+      **(b)** Any two: the mixture's components can be separated physically (e.g. a magnet removes iron) but the compound cannot; the mixture's composition can vary but the compound has a fixed ratio $\ce{FeS}$; the mixture keeps the properties of iron and sulfur but the compound has new properties (e.g. not magnetic); forming the compound involves a chemical reaction with an energy change.
+    explanation: |
+      **(a)** The key idea is whether the composition is the same throughout the sample. Particles in a homogeneous mixture are mixed at the molecular or ionic level.
+
+      **(b)** In the mixture the iron atoms and sulfur molecules are not bonded together, so each component keeps its own properties. Heating causes a chemical reaction:
+
+      $$\ce{Fe + S -> FeS}$$
+
+      The product is a single substance with a fixed composition and properties that differ from either element.
+  - id: chem-particulate-matter-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A sample of a pure substance is heated at a constant rate from $-20\ ^\circ\text{C}$ to $120\ ^\circ\text{C}$. The temperature is recorded every minute.
+
+      | Time / min | 0 | 2 | 4 | 6 | 8 | 10 | 14 | 18 | 22 | 26 | 28 |
+      |---|---|---|---|---|---|---|---|---|---|---|---|
+      | Temperature / °C | $-20$ | $-2$ | $5$ | $5$ | $5$ | $30$ | $78$ | $78$ | $78$ | $78$ | $110$ |
+
+      **(a)** Deduce the melting point and boiling point of the substance. **[1]**
+
+      **(b)** Explain, in terms of particles, why the temperature stays constant between 14 and 26 minutes. **[2]**
+
+      **(c)** Suggest why the boiling plateau lasts much longer than the melting plateau. **[2]**
+
+      **(d)** Calculate the factor by which the average kinetic energy of the particles increases between $-20\ ^\circ\text{C}$ and $110\ ^\circ\text{C}$. **[1]**
+    answer: |
+      **(a)** Melting point $5\ ^\circ\text{C}$; boiling point $78\ ^\circ\text{C}$.
+
+      **(b)** Energy supplied is used to overcome the intermolecular forces as liquid becomes gas; the average kinetic energy (and so temperature) does not change.
+
+      **(c)** Boiling requires the particles to be separated completely, overcoming essentially all the remaining attractive forces, whereas melting only loosens the fixed arrangement; so more energy is needed per mole for vaporization than for fusion.
+
+      **(d)** $1.51$
+    explanation: |
+      **(a)** The plateaus occur at the phase changes: solid to liquid at $5\ ^\circ\text{C}$, liquid to gas at $78\ ^\circ\text{C}$.
+
+      **(b)** During boiling, both liquid and gas are present. The energy increases the potential energy of the particles (separating them against attractive forces) rather than their kinetic energy.
+
+      **(c)** In a liquid the particles are still close together and attracting each other. Turning liquid into gas moves them far apart, so much more energy is needed; at a constant heating rate this takes longer.
+
+      **(d)** Average kinetic energy is proportional to the **absolute** temperature:
+
+      $$\frac{110 + 273}{-20 + 273} = \frac{383}{253} = 1.51$$
+
+      **Common mistake:** using Celsius values, which gives a meaningless (negative) ratio. Only kelvin temperatures are proportional to average kinetic energy.
+  - id: chem-particulate-matter-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Samples of helium and argon gas are kept in separate containers at the same temperature, $298\ \text{K}$.
+
+      **(a)** Compare the average kinetic energy of the helium atoms with that of the argon atoms. **[1]**
+
+      **(b)** Using $E_k = \tfrac{1}{2}mv^2$, explain why helium atoms move faster on average than argon atoms, and calculate how many times faster. **[3]**
+
+      **(c)** Explain, using the kinetic molecular theory, why a gas exerts a pressure on the walls of its container. **[1]**
+    answer: |
+      **(a)** They are equal (same temperature).
+
+      **(b)** Helium atoms have a smaller mass, so for the same $E_k$ they must have a larger speed; $\dfrac{v_{\text{He}}}{v_{\text{Ar}}} = \sqrt{\dfrac{39.95}{4.00}} = 3.16$ times faster.
+
+      **(c)** Gas particles move randomly and collide with the walls; each collision exerts a force, and the force per unit area from many collisions is the pressure.
+    explanation: |
+      **(a)** Temperature in kelvin is a measure of the average kinetic energy of the particles. Same $T$ means same average $E_k$, whatever the gas.
+
+      **(b)** Setting the kinetic energies equal:
+
+      $$\tfrac{1}{2}m_{\text{He}}v_{\text{He}}^2 = \tfrac{1}{2}m_{\text{Ar}}v_{\text{Ar}}^2 \Rightarrow \frac{v_{\text{He}}}{v_{\text{Ar}}} = \sqrt{\frac{m_{\text{Ar}}}{m_{\text{He}}}} = \sqrt{\frac{39.95}{4.00}} = 3.16$$
+
+      The ratio of atomic masses equals the ratio of relative atomic masses, so no conversion to kg is needed.
+
+      **(c)** Pressure is force per unit area. The particles change momentum when they rebound from the walls, which requires a force.
+
+      **Common mistake:** in (a), saying argon atoms have more kinetic energy "because they are heavier". At the same temperature the heavier atoms simply move more slowly.

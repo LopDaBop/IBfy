@@ -1,0 +1,249 @@
+id: phy-a2-momentum
+title: Momentum, Impulse & Collisions
+topic: phy-a
+order: 5
+syllabus: "A.2"
+level: SL
+description: >-
+  Mass in motion and the one quantity the universe never loses track of. Impulse, force–time
+  graphs, airbags, recoil, explosions and collisions, elastic or otherwise, in one and two dimensions.
+tracks:
+  - id: phy-a2-momentum-01
+    title: "Momentum: Mass in Motion"
+    description: "p equals m v, Newton's second law as rate of change of momentum, and why it is conserved."
+    style: podcast
+  - id: phy-a2-momentum-02
+    title: "Impulse and the Art of Landing Softly"
+    description: "F delta t equals delta p, force–time graphs, airbags, crumple zones and bent knees."
+    style: podcast
+  - id: phy-a2-momentum-03
+    title: "Conservation of Momentum: The Universe Keeps the Books"
+    description: "Isolated systems, before-and-after diagrams and sign conventions."
+    style: podcast
+  - id: phy-a2-momentum-04
+    title: "Elastic, Inelastic and Explosive"
+    description: "What happens to kinetic energy in collisions, recoil and the p squared over 2m trick."
+    style: podcast
+  - id: phy-a2-momentum-05
+    title: "Glancing Blows: Momentum in Two Dimensions"
+    description: "Conserving momentum separately along x and y for pucks, balls and fragments."
+    style: podcast
+  - id: phy-a2-momentum-06
+    title: "Exam Lab: Momentum Problems"
+    description: "Ballistic pendulums, rebounds, graph areas and the mistakes that cost marks."
+    style: podcast
+questions:
+  - id: phy-a2-momentum-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A ball of mass $0.15\ \text{kg}$ moving at $20\ \text{m s}^{-1}$ hits a wall at right angles and rebounds along its original path at $15\ \text{m s}^{-1}$. What is the magnitude of the change in momentum of the ball?
+
+      **A.** $0.75\ \text{N s}$
+
+      **B.** $2.3\ \text{N s}$
+
+      **C.** $3.0\ \text{N s}$
+
+      **D.** $5.3\ \text{N s}$
+    answer: |
+      **D**
+    explanation: |
+      Take the initial direction as positive: $\Delta p = m(v - u) = 0.15(-15 - 20) = -5.25\ \text{N s}$, magnitude $\approx 5.3\ \text{N s}$.
+
+      **Common mistake:** subtracting the speeds ($20 - 15$) gives A. Momentum is a vector, and the velocity reverses.
+  - id: phy-a2-momentum-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A ball of mass $0.50\ \text{kg}$, initially at rest, is struck by a bat. The force on the ball rises uniformly from zero to $400\ \text{N}$ and then falls uniformly back to zero, the whole contact lasting $0.050\ \text{s}$. What is the speed of the ball after the impact?
+
+      **A.** $10\ \text{m s}^{-1}$
+
+      **B.** $20\ \text{m s}^{-1}$
+
+      **C.** $40\ \text{m s}^{-1}$
+
+      **D.** $80\ \text{m s}^{-1}$
+    answer: |
+      **B**
+    explanation: |
+      Impulse is the area under the force–time graph, a triangle:
+      $$J = \tfrac{1}{2}(0.050)(400) = 10\ \text{N s}.$$
+      $J = \Delta p = mv \Rightarrow v = \dfrac{10}{0.50} = 20\ \text{m s}^{-1}$.
+
+      **Common mistake:** using the peak force for the whole contact time ($20\ \text{N s}$) gives C.
+  - id: phy-a2-momentum-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A trolley of mass $2.0\ \text{kg}$ moving at $3.0\ \text{m s}^{-1}$ collides with a stationary trolley of mass $1.0\ \text{kg}$. The trolleys stick together.
+
+      **(a)** Calculate the velocity of the trolleys after the collision. [2]
+
+      **(b)** Determine the kinetic energy lost in the collision. [2]
+
+      **(c)** State what happens to the kinetic energy that is lost. [1]
+    answer: |
+      **(a)** $2.0\ \text{m s}^{-1}$ in the original direction
+
+      **(b)** $3.0\ \text{J}$
+
+      **(c)** Transferred to internal (thermal) energy and sound, and work done deforming the coupling.
+    explanation: |
+      **(a)** Momentum conserved: $2.0 \times 3.0 = (2.0 + 1.0)v \Rightarrow v = 2.0\ \text{m s}^{-1}$.
+
+      **(b)** Before: $\tfrac{1}{2}(2.0)(3.0)^2 = 9.0\ \text{J}$. After: $\tfrac{1}{2}(3.0)(2.0)^2 = 6.0\ \text{J}$. Lost: $3.0\ \text{J}$.
+
+      **(c)** Total energy is conserved; the "lost" kinetic energy becomes internal energy of the trolleys, sound and plastic deformation. This is a perfectly inelastic collision.
+
+      **Common mistake:** assuming kinetic energy is conserved because momentum is. Momentum is conserved in every collision of an isolated system; kinetic energy only in elastic ones.
+  - id: phy-a2-momentum-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A rifle of mass $4.0\ \text{kg}$ fires a bullet of mass $10\ \text{g}$ horizontally at $400\ \text{m s}^{-1}$. The rifle is initially at rest and free to recoil.
+
+      **(a)** Calculate the recoil velocity of the rifle. [2]
+
+      **(b)** Compare the kinetic energies of the bullet and the rifle, and explain why they differ although the momenta have equal magnitude. [2]
+
+      **(c)** The rifle is brought to rest by the shooter's shoulder in $0.050\ \text{s}$. Calculate the average force on the shoulder. [2]
+    answer: |
+      **(a)** $1.0\ \text{m s}^{-1}$ opposite to the bullet
+
+      **(b)** Bullet $800\ \text{J}$, rifle $2.0\ \text{J}$; $E_k = \dfrac{p^2}{2m}$, so for equal $p$ the lighter body has far more kinetic energy.
+
+      **(c)** $80\ \text{N}$
+    explanation: |
+      **(a)** Total momentum is zero before and after: $0 = 0.010(400) + 4.0v \Rightarrow v = -1.0\ \text{m s}^{-1}$.
+
+      **(b)** Bullet: $\tfrac{1}{2}(0.010)(400)^2 = 800\ \text{J}$. Rifle: $\tfrac{1}{2}(4.0)(1.0)^2 = 2.0\ \text{J}$. Both have $p = 4.0\ \text{N s}$, and $E_k = \dfrac{p^2}{2m}$ is inversely proportional to mass for fixed $p$: the ratio is $\dfrac{4.0}{0.010} = 400$.
+
+      **(c)** $F = \dfrac{\Delta p}{\Delta t} = \dfrac{4.0}{0.050} = 80\ \text{N}$.
+
+      **Common mistake:** saying "energy is conserved so they share it equally". The chemical energy of the propellant goes mostly to the light object.
+  - id: phy-a2-momentum-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Object X has mass $m$ and object Y has mass $4m$. They have the same kinetic energy. What is $\dfrac{\text{momentum of Y}}{\text{momentum of X}}$?
+
+      **A.** $\tfrac{1}{2}$
+
+      **B.** $1$
+
+      **C.** $2$
+
+      **D.** $4$
+    answer: |
+      **C**
+    explanation: |
+      $E_k = \dfrac{p^2}{2m} \Rightarrow p = \sqrt{2mE_k}$. With equal $E_k$, $p \propto \sqrt{m}$, so the ratio is $\sqrt{4} = 2$.
+
+      **Common mistake:** assuming $p \propto m$ (giving D). The heavier object moves more slowly, which partly compensates.
+  - id: phy-a2-momentum-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A bullet of mass $12\ \text{g}$ is fired horizontally into a wooden block of mass $2.0\ \text{kg}$ hanging at rest from long light strings. The bullet embeds itself in the block, which then swings upwards so that its centre of mass rises by $9.0\ \text{cm}$.
+
+      **(a)** Calculate the speed of the block and bullet immediately after the impact. [2]
+
+      **(b)** Determine the speed of the bullet before the impact. [2]
+
+      **(c)** Calculate the fraction of the bullet's initial kinetic energy that is transferred to other forms during the impact. [2]
+
+      **(d)** Explain why conservation of mechanical energy cannot be used to go directly from the bullet's speed to the height of the swing. [2]
+    answer: |
+      **(a)** $1.3\ \text{m s}^{-1}$
+
+      **(b)** $2.2 \times 10^{2}\ \text{m s}^{-1}$ ($223\ \text{m s}^{-1}$)
+
+      **(c)** $0.994$ ($99.4\%$)
+
+      **(d)** The impact is highly inelastic: nearly all the kinetic energy becomes internal energy, so mechanical energy is not conserved during the collision (only momentum is).
+    explanation: |
+      **(a)** During the swing, mechanical energy is conserved: $\tfrac{1}{2}v^2 = gh$
+      $$v = \sqrt{2(9.81)(0.090)} = 1.33\ \text{m s}^{-1}.$$
+
+      **(b)** During the (very short) impact, momentum is conserved:
+      $$0.012\,u = 2.012 \times 1.329 \Rightarrow u = 223\ \text{m s}^{-1}.$$
+
+      **(c)** KE before $= \tfrac{1}{2}(0.012)(222.8)^2 = 298\ \text{J}$; KE after $= \tfrac{1}{2}(2.012)(1.329)^2 = 1.78\ \text{J}$. Fraction lost $= 1 - \dfrac{1.78}{298} = 0.994$. (Neat check: for a perfectly inelastic collision with a stationary target the fraction lost is $\dfrac{M}{m + M} = \dfrac{2.0}{2.012} = 0.994$.)
+
+      **(d)** Two separate stages, two different conservation laws: momentum (but not kinetic energy) across the collision, then mechanical energy (but not momentum, because the strings and gravity exert external forces) during the swing.
+
+      **Common mistake:** writing $\tfrac{1}{2}mu^2 = (m + M)gh$, which would give a bullet speed of only about $17\ \text{m s}^{-1}$.
+  - id: phy-a2-momentum-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Cart A of mass $0.40\ \text{kg}$ moves at $5.0\ \text{m s}^{-1}$ along a frictionless track towards cart B, of mass $0.60\ \text{kg}$, which is at rest. After the collision A moves at $1.0\ \text{m s}^{-1}$ in the opposite direction and B moves at $4.0\ \text{m s}^{-1}$ in A's original direction.
+
+      **(a)** Show that momentum is conserved in this collision. [2]
+
+      **(b)** Show that the collision is elastic. [2]
+
+      **(c)** The carts are in contact for $40\ \text{ms}$. Calculate the average force exerted by A on B, and state the average force exerted by B on A. [3]
+    answer: |
+      **(a)** Before: $2.0\ \text{N s}$; after: $-0.40 + 2.4 = 2.0\ \text{N s}$
+
+      **(b)** KE before $= 5.0\ \text{J}$, KE after $= 0.20 + 4.8 = 5.0\ \text{J}$
+
+      **(c)** $60\ \text{N}$ on B in A's original direction; $60\ \text{N}$ on A in the opposite direction
+    explanation: |
+      Take A's initial direction as positive.
+
+      **(a)** Before: $0.40 \times 5.0 = 2.0\ \text{N s}$. After: $0.40(-1.0) + 0.60(4.0) = -0.40 + 2.40 = 2.0\ \text{N s}$. Equal, so momentum is conserved.
+
+      **(b)** Before: $\tfrac{1}{2}(0.40)(5.0)^2 = 5.0\ \text{J}$. After: $\tfrac{1}{2}(0.40)(1.0)^2 + \tfrac{1}{2}(0.60)(4.0)^2 = 0.20 + 4.8 = 5.0\ \text{J}$. Kinetic energy is unchanged, so the collision is elastic. (Another check for elastic collisions: the relative speed of approach, $5.0$, equals the relative speed of separation, $4.0 - (-1.0) = 5.0$.)
+
+      **(c)** Change in momentum of B $= 0.60 \times 4.0 = 2.4\ \text{N s}$, so $F = \dfrac{2.4}{0.040} = 60\ \text{N}$ forwards. By Newton's third law, B pushes on A with $60\ \text{N}$ backwards (check: $\Delta p_A = 0.40(-1.0 - 5.0) = -2.4\ \text{N s}$).
+
+      **Common mistake:** writing the time as $40\ \text{s}$ or $0.40\ \text{s}$; $40\ \text{ms} = 0.040\ \text{s}$.
+  - id: phy-a2-momentum-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      On a frictionless air table, puck P of mass $0.20\ \text{kg}$ moves at $3.0\ \text{m s}^{-1}$ in the $+x$ direction and strikes puck Q, of mass $0.30\ \text{kg}$, which is at rest. After the collision P moves at $1.5\ \text{m s}^{-1}$ at $60^\circ$ to the $+x$ axis (deflected towards $+y$).
+
+      **(a)** Determine the $x$ and $y$ components of the velocity of Q after the collision. [3]
+
+      **(b)** Hence find the speed and direction of Q. [2]
+
+      **(c)** Determine whether the collision is elastic. [2]
+    answer: |
+      **(a)** $v_{Qx} = 1.5\ \text{m s}^{-1}$, $v_{Qy} = -0.87\ \text{m s}^{-1}$
+
+      **(b)** $1.7\ \text{m s}^{-1}$ at $30^\circ$ below the $+x$ axis
+
+      **(c)** Inelastic: kinetic energy falls from $0.90\ \text{J}$ to $0.68\ \text{J}$
+    explanation: |
+      **(a)** Conserve momentum separately in each direction.
+
+      $x$: $0.20(3.0) = 0.20(1.5\cos 60^\circ) + 0.30\,v_{Qx} \Rightarrow 0.60 = 0.15 + 0.30\,v_{Qx} \Rightarrow v_{Qx} = 1.5\ \text{m s}^{-1}$.
+
+      $y$: $0 = 0.20(1.5\sin 60^\circ) + 0.30\,v_{Qy} \Rightarrow v_{Qy} = -\dfrac{0.260}{0.30} = -0.87\ \text{m s}^{-1}$.
+
+      **(b)** $v_Q = \sqrt{1.5^2 + 0.866^2} = 1.73\ \text{m s}^{-1}$, at $\tan^{-1}\dfrac{0.866}{1.5} = 30^\circ$ below the $+x$ axis.
+
+      **(c)** Before: $\tfrac{1}{2}(0.20)(3.0)^2 = 0.90\ \text{J}$. After: $\tfrac{1}{2}(0.20)(1.5)^2 + \tfrac{1}{2}(0.30)(1.73)^2 = 0.225 + 0.45 = 0.675\ \text{J}$. Kinetic energy decreases, so the collision is inelastic.
+
+      **Common mistake:** adding speeds as if they were all along one line. Momentum is a vector; conserve each component separately.

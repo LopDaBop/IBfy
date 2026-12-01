@@ -521,3 +521,6 @@ if (typeof navigator !== 'undefined' && 'mediaSession' in navigator) {
     /* unsupported */
   }
 }
+
+// Hot-patching the engine leaves timers and speech attached to a stale store; reload instead.
+import.meta.hot?.accept(() => location.reload());

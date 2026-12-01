@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { usePlayer, seekToLine } from '../store/player';
 import { getTrack } from '../store/imports';
 import { playlistMap } from '../data/catalog';
-import { darken } from '../lib/util';
+import { lyricBg } from '../lib/util';
 import { PlaylistCover } from '../components/Cover';
 import { Mic2 } from 'lucide-react';
 
@@ -19,7 +19,7 @@ export function LyricsPage() {
   const programmatic = useRef(false);
   const t = currentId ? getTrack(currentId) : undefined;
   const pl = t ? playlistMap.get(t.playlistId) : undefined;
-  const bg = darken(pl?.color ?? '#7a3d12', 0.15);
+  const bg = lyricBg(pl?.color ?? '#b5531a');
 
   useEffect(() => {
     if (!follow || active < 0) return;

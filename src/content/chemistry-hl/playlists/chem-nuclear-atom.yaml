@@ -1,0 +1,212 @@
+id: chem-nuclear-atom
+title: The Nuclear Atom and Isotopes
+topic: chem-s1
+order: 2
+syllabus: "S1.2 · AHL mass spectra"
+level: SL
+description: >-
+  A tiny dense nucleus, a cloud of electrons and a lot of empty space.
+  Subatomic particles, nuclear symbols, isotopes, weighted averages and (HL)
+  reading a mass spectrum like a pro.
+tracks:
+  - id: chem-nuclear-atom-01
+    title: "Inside the Atom: Protons, Neutrons, Electrons"
+    description: "The nuclear model, the three subatomic particles and how to read a nuclear symbol."
+    style: podcast
+  - id: chem-nuclear-atom-02
+    title: "Isotopes: Same Element, Different Mass"
+    description: "Why isotopes react the same way but have different masses, and counting particles in ions."
+    style: podcast
+  - id: chem-nuclear-atom-03
+    title: Weighted Averages and Relative Atomic Mass
+    description: "Turning isotope abundances into a relative atomic mass, and running the algebra backwards."
+    style: podcast
+  - id: chem-nuclear-atom-04
+    title: "HL: Reading a Mass Spectrum"
+    description: "How a mass spectrometer sorts atoms by mass-to-charge ratio and how to get A r from the peaks."
+    style: podcast
+  - id: chem-nuclear-atom-05
+    title: "HL: Molecules in the Spectrometer and Exam Traps"
+    description: "Diatomic molecules like chlorine, doubly charged ions, and the mistakes that cost marks."
+    style: podcast
+questions:
+  - id: chem-nuclear-atom-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      How many protons, neutrons and electrons are in one $\ce{^{56}_{26}Fe^3+}$ ion?
+
+      | | Protons | Neutrons | Electrons |
+      |---|---|---|---|
+      | **A.** | 26 | 30 | 29 |
+      | **B.** | 26 | 30 | 23 |
+      | **C.** | 26 | 56 | 23 |
+      | **D.** | 30 | 26 | 23 |
+    answer: |
+      **B**
+    explanation: |
+      - Protons = atomic number = 26
+      - Neutrons = mass number − atomic number = $56 - 26 = 30$
+      - Electrons: a $3+$ ion has lost 3 electrons, so $26 - 3 = 23$
+
+      **Common mistake:** adding electrons for a positive ion (option A). A positive charge means electrons have been *removed*.
+  - id: chem-nuclear-atom-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which property is the same for $\ce{^{35}Cl}$ and $\ce{^{37}Cl}$ atoms?
+
+      **A.** Number of neutrons
+
+      **B.** Mass number
+
+      **C.** Chemical properties
+
+      **D.** Rate of diffusion as a gas
+    answer: |
+      **C**
+    explanation: |
+      Isotopes have the same number of protons **and electrons**, so the same electron configuration. Chemical properties depend on electrons, so they are the same.
+
+      They differ in neutrons, mass number, and mass-dependent physical properties such as density and rate of diffusion.
+  - id: chem-nuclear-atom-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 2
+    question: |
+      Naturally occurring boron consists of two isotopes.
+
+      | Isotope | Isotopic mass | Abundance / % |
+      |---|---|---|
+      | $\ce{^{10}B}$ | 10.013 | 19.9 |
+      | $\ce{^{11}B}$ | 11.009 | 80.1 |
+
+      Calculate the relative atomic mass of boron to **two** decimal places.
+    answer: |
+      $A_r(\ce{B}) = 10.81$
+    explanation: |
+      $$A_r = \frac{(10.013 \times 19.9) + (11.009 \times 80.1)}{100} = \frac{199.26 + 881.82}{100} = 10.81$$
+
+      Check: the answer lies between 10 and 11 and is much closer to 11, because boron-11 is far more abundant.
+
+      **Common mistake:** taking the simple average of 10.013 and 11.009 (= 10.51), which ignores abundance.
+  - id: chem-nuclear-atom-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      Gallium has two stable isotopes, $\ce{^{69}Ga}$ (isotopic mass 68.93) and $\ce{^{71}Ga}$ (isotopic mass 70.92). The relative atomic mass of gallium is 69.72.
+
+      Determine the percentage abundance of each isotope.
+    answer: |
+      $\ce{^{69}Ga}$: $60.3\%$; $\ce{^{71}Ga}$: $39.7\%$
+    explanation: |
+      Let the fractional abundance of $\ce{^{69}Ga}$ be $x$; then that of $\ce{^{71}Ga}$ is $(1 - x)$.
+
+      $$68.93x + 70.92(1 - x) = 69.72$$
+
+      $$70.92 - 1.99x = 69.72 \Rightarrow x = \frac{1.20}{1.99} = 0.603$$
+
+      So $60.3\%$ $\ce{^{69}Ga}$ and $39.7\%$ $\ce{^{71}Ga}$.
+
+      Check: $A_r$ is closer to 68.93 than to 70.92, so the lighter isotope should be more abundant. ✓
+  - id: chem-nuclear-atom-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      **(a)** Complete the table. **[2]**
+
+      | Species | Protons | Neutrons | Electrons |
+      |---|---|---|---|
+      | $\ce{^{34}_{16}S^2-}$ | | | |
+      | $\ce{^{40}_{20}Ca^2+}$ | | | |
+
+      **(b)** Identify, with a reason, which of these two species has the same electron configuration as an argon atom. **[1]**
+    answer: |
+      **(a)** $\ce{^{34}S^2-}$: 16 protons, 18 neutrons, 18 electrons. $\ce{^{40}Ca^2+}$: 20 protons, 20 neutrons, 18 electrons.
+
+      **(b)** Both; each has 18 electrons, the same number as argon ($1s^2 2s^2 2p^6 3s^2 3p^6$).
+    explanation: |
+      **(a)** Neutrons = $A - Z$: $34 - 16 = 18$ and $40 - 20 = 20$. The sulfide ion has gained 2 electrons ($16 + 2 = 18$); the calcium ion has lost 2 ($20 - 2 = 18$).
+
+      **(b)** Species with the same number of electrons are **isoelectronic**. The question says "which of these", and the answer is that both are isoelectronic with argon — a deliberately tricky wording.
+  - id: chem-nuclear-atom-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      **(HL)** The mass spectrum of a sample of magnesium shows three peaks.
+
+      | $m/z$ | 24 | 25 | 26 |
+      |---|---|---|---|
+      | Relative intensity | 100.0 | 12.66 | 13.94 |
+
+      **(a)** State what is represented by $m/z$. **[1]**
+
+      **(b)** Calculate the relative atomic mass of magnesium, to two decimal places. **[2]**
+
+      **(c)** A small peak is also observed at $m/z = 12.5$. Suggest the identity of the species responsible. **[1]**
+
+      **(d)** Explain why the three isotopes of magnesium cannot be separated by chemical reactions. **[1]**
+    answer: |
+      **(a)** The mass-to-charge ratio of the detected ion.
+
+      **(b)** $24.32$
+
+      **(c)** $\ce{^{25}Mg^2+}$
+
+      **(d)** They have the same electron configuration, so identical chemical properties.
+    explanation: |
+      **(a)** Ions are separated according to mass divided by charge. For a $1+$ ion, $m/z$ equals the mass of the ion.
+
+      **(b)** The intensities do not add up to 100, so divide by their total:
+
+      $$A_r = \frac{24(100.0) + 25(12.66) + 26(13.94)}{100.0 + 12.66 + 13.94} = \frac{3078.94}{126.60} = 24.32$$
+
+      **(c)** A doubly charged ion has $m/z$ equal to half its mass: $25/2 = 12.5$.
+
+      **(d)** Chemical reactions involve electrons, and all isotopes of Mg have 12 electrons in the same arrangement.
+
+      **Common mistake:** in (b), dividing by 100 because the largest peak is 100. Relative intensities must be divided by their sum.
+  - id: chem-nuclear-atom-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      **(HL)** Chlorine consists of $75.0\%$ $\ce{^{35}Cl}$ and $25.0\%$ $\ce{^{37}Cl}$. In a mass spectrometer, some chlorine molecules, $\ce{Cl2}$, reach the detector intact as $\ce{Cl2+}$ ions.
+
+      **(a)** Deduce the $m/z$ values of the three peaks due to $\ce{Cl2+}$. **[1]**
+
+      **(b)** Determine the ratio of the heights of these three peaks. **[3]**
+
+      **(c)** State the $m/z$ values of any other chlorine-containing peaks that would be expected. **[1]**
+    answer: |
+      **(a)** 70, 72, 74
+
+      **(b)** $9 : 6 : 1$
+
+      **(c)** 35 and 37 (from $\ce{^{35}Cl+}$ and $\ce{^{37}Cl+}$)
+    explanation: |
+      **(a)** Possible combinations: $\ce{^{35}Cl-^{35}Cl}$ (70), $\ce{^{35}Cl-^{37}Cl}$ (72), $\ce{^{37}Cl-^{37}Cl}$ (74).
+
+      **(b)** Probabilities (each atom chosen independently):
+
+      - $m/z = 70$: $0.750 \times 0.750 = 0.5625$
+      - $m/z = 72$: $2 \times 0.750 \times 0.250 = 0.375$ (two ways: 35–37 or 37–35)
+      - $m/z = 74$: $0.250 \times 0.250 = 0.0625$
+
+      Dividing by $0.0625$: $9 : 6 : 1$.
+
+      **(c)** Some molecules fragment into single atoms, which form $\ce{Cl+}$ ions in a $3:1$ ratio at $m/z$ 35 and 37.
+
+      **Common mistake:** forgetting the factor of 2 for the mixed molecule, which gives $9:3:1$.

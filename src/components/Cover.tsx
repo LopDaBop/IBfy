@@ -116,7 +116,11 @@ export function Cover({ size = 48, color, title, code, glyph, round, center, bac
   return (
     <div className="cover-wrap" style={{ width: size, ...style }}>
       <div className={`cover ${round ? 'round' : ''} ${tiny ? 'tiny' : ''} ${className ?? ''}`} style={{ aspectRatio: '1', background: bg }}>
-        {glyph && <div className="glyph">{glyph}</div>}
+        {glyph && (
+          <div className="glyph" style={tiny ? { fontSize: `${[70, 70, 60, 42, 32, 26][Math.min(5, [...glyph].length)] ?? 22}cqw` } : undefined}>
+            {glyph}
+          </div>
+        )}
         {center && <div className="center">{center}</div>}
         {!tiny && code && <div className="code">{code}</div>}
         {!tiny && title && <div className="ttl">{title}</div>}

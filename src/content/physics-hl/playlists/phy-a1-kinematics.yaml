@@ -1,0 +1,243 @@
+id: phy-a1-kinematics
+title: Kinematics, Motion Graphs & SUVAT
+topic: phy-a
+order: 1
+syllabus: "A.1"
+level: SL
+description: >-
+  Where things are, how fast they go and how quickly that changes. Displacement, velocity,
+  acceleration, the stories hidden in motion graphs, the SUVAT toolkit and falling through air.
+tracks:
+  - id: phy-a1-kinematics-01
+    title: "Where, How Fast, Which Way: Describing Motion"
+    description: "Distance vs displacement, speed vs velocity, and what acceleration really measures."
+    style: podcast
+  - id: phy-a1-kinematics-02
+    title: "Reading the Story in Motion Graphs"
+    description: "Gradients and areas of displacement-time, velocity-time and acceleration-time graphs."
+    style: podcast
+  - id: phy-a1-kinematics-03
+    title: "SUVAT: Five Letters, Four Equations"
+    description: "Where the equations of uniform acceleration come from and how to pick the right one."
+    style: podcast
+  - id: phy-a1-kinematics-04
+    title: "Free Fall and Falling Through Air"
+    description: "Acceleration of free fall, and how fluid resistance leads to terminal speed."
+    style: podcast
+  - id: phy-a1-kinematics-05
+    title: "Exam Strategy: Signs, Graphs and Significant Figures"
+    description: "Choosing a positive direction, two-stage journeys and the traps examiners love."
+    style: podcast
+questions:
+  - id: phy-a1-kinematics-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A runner travels $300\ \text{m}$ due east and then $400\ \text{m}$ due north. The whole journey takes $50\ \text{s}$. What are the average speed and the magnitude of the average velocity?
+
+      | | Average speed / $\text{m s}^{-1}$ | Average velocity / $\text{m s}^{-1}$ |
+      |---|---|---|
+      | **A.** | 14 | 14 |
+      | **B.** | 14 | 10 |
+      | **C.** | 10 | 14 |
+      | **D.** | 10 | 10 |
+    answer: |
+      **B**
+    explanation: |
+      Average speed uses the total **distance** travelled:
+      $$\text{speed} = \frac{300 + 400}{50} = \frac{700}{50} = 14\ \text{m s}^{-1}.$$
+      Average velocity uses the **displacement** (straight line from start to finish). By Pythagoras the displacement is $\sqrt{300^2 + 400^2} = 500\ \text{m}$, so
+      $$|\bar{v}| = \frac{500}{50} = 10\ \text{m s}^{-1}.$$
+      **Common mistake:** treating distance and displacement as the same thing. They are only equal for motion in a straight line without reversing.
+  - id: phy-a1-kinematics-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A stone is released from rest and falls freely for $3.0\ \text{s}$. Air resistance is negligible. What distance does it fall?
+
+      **A.** $15\ \text{m}$
+
+      **B.** $29\ \text{m}$
+
+      **C.** $44\ \text{m}$
+
+      **D.** $88\ \text{m}$
+    answer: |
+      **C**
+    explanation: |
+      With $u = 0$ and $a = g$:
+      $$s = ut + \tfrac{1}{2}at^2 = 0 + \tfrac{1}{2}(9.81)(3.0)^2 \approx 4.9 \times 9 \approx 44\ \text{m}.$$
+      **Common mistake:** forgetting the $\tfrac{1}{2}$ gives D; using $s = vt$ with $v = gt$ also gives D. Option B is the final speed in $\text{m s}^{-1}$, not a distance.
+  - id: phy-a1-kinematics-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A train travelling at $24\ \text{m s}^{-1}$ brakes with uniform deceleration and comes to rest in a distance of $180\ \text{m}$.
+
+      **(a)** Calculate the acceleration of the train. [2]
+
+      **(b)** Calculate the time taken to stop. [1]
+
+      **(c)** Determine the distance travelled by the train in the final $5.0\ \text{s}$ before it stops. [2]
+    answer: |
+      **(a)** $a = -1.6\ \text{m s}^{-2}$ (deceleration of $1.6\ \text{m s}^{-2}$)
+
+      **(b)** $t = 15\ \text{s}$
+
+      **(c)** $20\ \text{m}$
+    explanation: |
+      Take the direction of motion as positive: $u = 24\ \text{m s}^{-1}$, $v = 0$, $s = 180\ \text{m}$.
+
+      **(a)** Time is not known or needed, so use $v^2 = u^2 + 2as$:
+      $$0 = 24^2 + 2a(180) \Rightarrow a = -\frac{576}{360} = -1.6\ \text{m s}^{-2}.$$
+
+      **(b)** $v = u + at \Rightarrow 0 = 24 - 1.6t \Rightarrow t = 15\ \text{s}$.
+
+      **(c)** Run the last $5.0\ \text{s}$ backwards in time: it looks like the train starting from rest and accelerating at $1.6\ \text{m s}^{-2}$:
+      $$s = \tfrac{1}{2}(1.6)(5.0)^2 = 20\ \text{m}.$$
+      (Check: in the first $10\ \text{s}$ it covers $24(10) - \tfrac{1}{2}(1.6)(10)^2 = 160\ \text{m}$, and $180 - 160 = 20\ \text{m}$.)
+
+      **Common mistake:** writing $a = +1.6$ and then getting a negative time or distance. Keep the sign of acceleration consistent with your chosen positive direction.
+  - id: phy-a1-kinematics-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A cyclist starts from rest and accelerates uniformly to $8.0\ \text{m s}^{-1}$ in $4.0\ \text{s}$. She then rides at constant speed for $10\ \text{s}$ before decelerating uniformly to rest in $6.0\ \text{s}$.
+
+      **(a)** Sketch the velocity–time graph for the whole journey, labelling key values. [2]
+
+      **(b)** Determine the total distance travelled. [2]
+
+      **(c)** Calculate the average speed for the journey. [1]
+
+      **(d)** State the acceleration during the first $4.0\ \text{s}$. [1]
+    answer: |
+      **(a)** Straight line from $(0, 0)$ to $(4.0\ \text{s}, 8.0\ \text{m s}^{-1})$, horizontal to $(14\ \text{s}, 8.0)$, straight line down to $(20\ \text{s}, 0)$.
+
+      **(b)** $120\ \text{m}$
+
+      **(c)** $6.0\ \text{m s}^{-1}$
+
+      **(d)** $2.0\ \text{m s}^{-2}$
+    explanation: |
+      **(a)** Uniform acceleration means straight-line segments on a $v$–$t$ graph. The shape is a trapezium: rising line, flat top, falling line, with corners at $t = 0, 4.0, 14, 20\ \text{s}$.
+
+      **(b)** Distance is the area under the $v$–$t$ graph:
+      $$\tfrac{1}{2}(4.0)(8.0) + (10)(8.0) + \tfrac{1}{2}(6.0)(8.0) = 16 + 80 + 24 = 120\ \text{m}.$$
+
+      **(c)** Average speed $= \dfrac{120}{20} = 6.0\ \text{m s}^{-1}$.
+
+      **(d)** Gradient of the first segment: $a = \dfrac{8.0}{4.0} = 2.0\ \text{m s}^{-2}$.
+
+      **Common mistake:** averaging the three speeds or using $\frac{0 + 8}{2}$ for the whole trip. Average speed is always total distance over total time.
+  - id: phy-a1-kinematics-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A stone is thrown vertically upwards at $12\ \text{m s}^{-1}$ from a bridge that is $25\ \text{m}$ above the surface of a river. Air resistance is negligible.
+
+      **(a)** Calculate the maximum height of the stone above the river. [2]
+
+      **(b)** Determine the time between the stone being thrown and it hitting the water. [3]
+
+      **(c)** Calculate the speed of the stone as it hits the water. [1]
+    answer: |
+      **(a)** $32\ \text{m}$ (32.3 m)
+
+      **(b)** $3.8\ \text{s}$
+
+      **(c)** $25\ \text{m s}^{-1}$
+    explanation: |
+      Take **up** as positive, so $a = -9.81\ \text{m s}^{-2}$ throughout, and the origin at the bridge.
+
+      **(a)** At the top $v = 0$: $0 = 12^2 - 2(9.81)s \Rightarrow s = \dfrac{144}{19.62} = 7.34\ \text{m}$ above the bridge. Height above river $= 25 + 7.34 = 32.3\ \text{m}$.
+
+      **(b)** The water is at displacement $s = -25\ \text{m}$:
+      $$-25 = 12t - 4.905t^2 \Rightarrow 4.905t^2 - 12t - 25 = 0.$$
+      $$t = \frac{12 + \sqrt{12^2 + 4(4.905)(25)}}{2(4.905)} = \frac{12 + 25.19}{9.81} = 3.79\ \text{s}.$$
+      The negative root is rejected (it refers to a time before the throw).
+
+      **(c)** $v^2 = u^2 + 2as = 144 + 2(-9.81)(-25) = 634.5 \Rightarrow |v| = 25.2\ \text{m s}^{-1}$.
+
+      **Common mistake:** splitting the motion into "up" and "down" is fine but slower; the single equation works because the acceleration is constant for the whole flight, including the turning point.
+  - id: phy-a1-kinematics-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Car A moves along a straight road at a constant $20\ \text{m s}^{-1}$. At $t = 0$ it passes car B, which is at rest. At that instant car B starts to accelerate uniformly at $2.5\ \text{m s}^{-2}$ in the same direction until it reaches its top speed of $30\ \text{m s}^{-1}$, after which it moves at constant speed.
+
+      **(a)** Calculate the time at which car B reaches its top speed, and the distance it has travelled by then. [2]
+
+      **(b)** Determine the time at which car B draws level with car A, and how far from the starting point this happens. [3]
+
+      **(c)** Explain why the separation of the cars is greatest at $t = 8.0\ \text{s}$, and calculate this maximum separation. [2]
+    answer: |
+      **(a)** $t = 12\ \text{s}$; $180\ \text{m}$
+
+      **(b)** $t = 18\ \text{s}$; $360\ \text{m}$ from the start
+
+      **(c)** The cars have equal velocities at $t = 8.0\ \text{s}$; maximum separation $= 80\ \text{m}$
+    explanation: |
+      **(a)** $t = \dfrac{30 - 0}{2.5} = 12\ \text{s}$; $s_B = \tfrac{1}{2}(2.5)(12)^2 = 180\ \text{m}$.
+
+      **(b)** At $t = 12\ \text{s}$, car A is at $20 \times 12 = 240\ \text{m}$, so B has not yet caught up. (Naively solving $1.25t^2 = 20t$ gives $t = 16\ \text{s}$, but that assumes B keeps accelerating past its top speed, which is wrong.) After $t = 12\ \text{s}$:
+      $$180 + 30(t - 12) = 20t \Rightarrow 10t = 180 \Rightarrow t = 18\ \text{s}.$$
+      Position: $20 \times 18 = 360\ \text{m}$.
+
+      **(c)** Before $t = 8.0\ \text{s}$, A is faster so the gap grows; after it, B is faster so the gap shrinks. The gap is largest when $v_B = v_A$: $2.5t = 20 \Rightarrow t = 8.0\ \text{s}$. Then $s_A = 160\ \text{m}$, $s_B = \tfrac{1}{2}(2.5)(8.0)^2 = 80\ \text{m}$, separation $= 80\ \text{m}$.
+
+      **Common mistake:** ignoring the top-speed limit and answering $16\ \text{s}$. Always check that a SUVAT result is consistent with the conditions under which the equation applies.
+  - id: phy-a1-kinematics-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A skydiver of total mass $80\ \text{kg}$ jumps from a hovering helicopter. Before the parachute opens, the air resistance on her can be modelled as $F = kv^2$, where $v$ is her speed. Her terminal speed in this phase is $55\ \text{m s}^{-1}$.
+
+      **(a)** State the acceleration of the skydiver at the instant she leaves the helicopter. [1]
+
+      **(b)** Explain, with reference to the forces on her, why her acceleration decreases as she falls. [2]
+
+      **(c)** Determine the value of $k$, including its unit. [2]
+
+      **(d)** Calculate her acceleration when her speed is $30\ \text{m s}^{-1}$. [2]
+
+      **(e)** The parachute then opens. Outline how her velocity changes until she reaches a new terminal speed. [1]
+    answer: |
+      **(a)** $9.81\ \text{m s}^{-2}$ downwards
+
+      **(b)** Drag increases with speed, so the resultant force (weight minus drag) decreases, and so does the acceleration.
+
+      **(c)** $k = 0.26\ \text{kg m}^{-1}$
+
+      **(d)** $6.9\ \text{m s}^{-2}$ downwards
+
+      **(e)** She decelerates (drag now exceeds weight), with the deceleration decreasing until she reaches a new, much lower terminal speed.
+    explanation: |
+      **(a)** At release $v = 0$, so there is no air resistance and the only force is weight: $a = g = 9.81\ \text{m s}^{-2}$.
+
+      **(b)** As $v$ increases, $kv^2$ increases. The resultant force $mg - kv^2$ falls, so by $a = F/m$ the acceleration falls, approaching zero as drag approaches weight.
+
+      **(c)** At terminal speed drag equals weight:
+      $$k(55)^2 = 80 \times 9.81 = 784.8 \Rightarrow k = \frac{784.8}{3025} = 0.259\ \text{kg m}^{-1}.$$
+      Unit: $\text{N}/(\text{m s}^{-1})^2 = \text{kg m s}^{-2} \cdot \text{s}^2\,\text{m}^{-2} = \text{kg m}^{-1}$.
+
+      **(d)** Drag $= 0.259 \times 30^2 = 233\ \text{N}$, so
+      $$a = \frac{784.8 - 233}{80} = 6.9\ \text{m s}^{-2}.$$
+
+      **(e)** Opening the parachute greatly increases $k$. At her current speed drag is now larger than weight, so the resultant force is upwards: she slows down. As she slows, drag decreases until it again equals her weight at a new, lower terminal speed.
+
+      **Common mistake:** saying she "moves upwards" when the parachute opens. Her velocity is still downward; only her acceleration points upward.

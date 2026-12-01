@@ -1,0 +1,202 @@
+id: chem-r3-buffers-titrations
+title: "Buffers, pH Curves and Indicators"
+topic: chem-r3
+order: 3
+syllabus: "R3.1 (AHL)"
+level: AHL
+description: >-
+  Why some solutions shrug off added acid, how to read every type of titration curve, and how to
+  pick an indicator that changes colour at exactly the right moment.
+tracks:
+  - id: chem-r3-buffers-titrations-01
+    title: "Buffers: Chemical Shock Absorbers"
+    description: "What a buffer is made of and how it neutralises small additions of acid or base."
+    style: podcast
+  - id: chem-r3-buffers-titrations-02
+    title: "Inside a Buffer: Calculating Buffer pH"
+    description: "Using Ka and the acid-to-salt ratio, plus the effect of dilution."
+    style: podcast
+  - id: chem-r3-buffers-titrations-03
+    title: "Weak Meets Strong: Reading Titration Curves"
+    description: "The four curve shapes and what sets the pH at equivalence."
+    style: podcast
+  - id: chem-r3-buffers-titrations-04
+    title: "Half-Equivalence: The pKa Hiding in Plain Sight"
+    description: "Why pH equals pKa halfway to equivalence and how to read it off a graph."
+    style: podcast
+  - id: chem-r3-buffers-titrations-05
+    title: "Indicators: Choosing the Right Colour Change"
+    description: "Indicators as weak acids, pKin and matching the range to the steep part of the curve."
+    style: podcast
+questions:
+  - id: chem-r3-buffers-titrations-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which mixture forms a buffer solution?
+
+      **A.** $\ce{HCl(aq)}$ and $\ce{NaCl(aq)}$
+
+      **B.** $\ce{CH3COOH(aq)}$ and $\ce{CH3COONa(aq)}$
+
+      **C.** $\ce{NaOH(aq)}$ and $\ce{NaCl(aq)}$
+
+      **D.** $\ce{HNO3(aq)}$ and $\ce{NaOH(aq)}$ in equal amounts
+    answer: |
+      **B**
+    explanation: |
+      A buffer contains a **weak** acid and its conjugate base (or a weak base and its conjugate acid) in comparable amounts. HCl is strong, so $\ce{Cl-}$ has no tendency to accept protons.
+  - id: chem-r3-buffers-titrations-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A weak acid is titrated with sodium hydroxide. At the half-equivalence point, which is correct?
+
+      **A.** $\text{pH} = 7$
+
+      **B.** $\text{pH} = \text{p}K_a$
+
+      **C.** $\text{pH} = \text{p}K_b$
+
+      **D.** $[\ce{HA}] = 0$
+    answer: |
+      **B**
+    explanation: |
+      Halfway to equivalence, half the HA has been converted into $\ce{A-}$, so $[\ce{HA}] = [\ce{A-}]$. Then $K_a = [\ce{H+}]$, i.e. $\text{pH} = \text{p}K_a$.
+  - id: chem-r3-buffers-titrations-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      A weak acid is titrated with sodium hydroxide; the pH at the equivalence point is 8.7.
+
+      | Indicator | pH range |
+      |---|---|
+      | Methyl orange | 3.1–4.4 |
+      | Bromothymol blue | 6.0–7.6 |
+      | Phenolphthalein | 8.3–10.0 |
+
+      Identify the most suitable indicator and explain your choice. Explain why methyl orange would be unsuitable.
+    answer: |
+      Phenolphthalein: its range lies within the steep part of the curve and includes the equivalence pH (8.7). Methyl orange would change colour well before equivalence, in the gradually rising buffer region.
+    explanation: |
+      For a weak acid–strong base titration, the steep section runs roughly from pH 7 to 11, so the indicator's range must fall inside it. Methyl orange's range (3.1–4.4) is in the buffer region, where the pH changes slowly with volume, so the colour change would be gradual and occur too early.
+  - id: chem-r3-buffers-titrations-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      A buffer is made from aqueous ammonia and ammonium chloride.
+
+      **(a)** Write an equation to show how the buffer responds to a small amount of added acid.
+
+      **(b)** Write an equation to show how it responds to a small amount of added alkali.
+
+      **(c)** Explain why the pH changes only slightly in each case.
+    answer: |
+      **(a)** $\ce{NH3 + H+ -> NH4+}$
+
+      **(b)** $\ce{NH4+ + OH- -> NH3 + H2O}$
+
+      **(c)** Added $\ce{H+}$ or $\ce{OH-}$ is removed by a large reservoir of base or acid; the ratio $[\ce{NH3}]/[\ce{NH4+}]$ changes only slightly, so the pH barely changes.
+    explanation: |
+      Each component of the buffer neutralises one type of addition. Because both components are present in relatively large amounts, a small addition changes their ratio very little.
+
+      **Common mistake:** writing $\ce{H+ + OH- -> H2O}$ for (b) — the buffer components must appear in the equation.
+  - id: chem-r3-buffers-titrations-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      Calculate the pH of a buffer containing $0.200\ \text{mol dm}^{-3}$ ethanoic acid and $0.100\ \text{mol dm}^{-3}$ sodium ethanoate. ($\text{p}K_a = 4.76$)
+    answer: |
+      pH 4.46
+    explanation: |
+      $$K_a = \frac{[\ce{H+}][\ce{A-}]}{[\ce{HA}]} \Rightarrow \text{pH} = \text{p}K_a + \log\frac{[\ce{A-}]}{[\ce{HA}]}$$
+
+      $$\text{pH} = 4.76 + \log\frac{0.100}{0.200} = 4.76 - 0.30 = 4.46$$
+
+      More acid than conjugate base, so the pH is below the $\text{p}K_a$.
+  - id: chem-r3-buffers-titrations-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      $50.0\ \text{cm}^3$ of $0.200\ \text{mol dm}^{-3}$ ethanoic acid is mixed with $20.0\ \text{cm}^3$ of $0.200\ \text{mol dm}^{-3}$ sodium hydroxide. ($\text{p}K_a = 4.76$)
+
+      **(a)** Explain why the resulting solution is a buffer.
+
+      **(b)** Calculate its pH.
+
+      **(c)** Calculate the pH after $1.00\ \text{cm}^3$ of $1.00\ \text{mol dm}^{-3}$ HCl is added.
+
+      **(d)** Explain why the volume of the mixture is not needed in (b) and (c), and state the effect of diluting the buffer with water.
+    answer: |
+      **(a)** NaOH (limiting) converts part of the weak acid into its conjugate base, leaving a mixture of $\ce{CH3COOH}$ and $\ce{CH3COO-}$.
+
+      **(b)** pH 4.58
+
+      **(c)** pH 4.39
+
+      **(d)** Both species are in the same volume, so it cancels in the ratio; dilution barely changes the pH (the ratio is unchanged), but reduces the buffer capacity.
+    explanation: |
+      **(b)** $n(\ce{CH3COOH}) = 0.0500 \times 0.200 = 0.0100$ mol; $n(\ce{OH-}) = 0.0200 \times 0.200 = 0.00400$ mol
+
+      After reaction: $\ce{CH3COOH}$ $0.00600$ mol, $\ce{CH3COO-}$ $0.00400$ mol
+
+      $$\text{pH} = 4.76 + \log\frac{0.00400}{0.00600} = 4.76 - 0.176 = 4.58$$
+
+      **(c)** Added $\ce{H+} = 0.00100$ mol reacts with ethanoate: $\ce{CH3COO-}$ $0.00300$ mol, $\ce{CH3COOH}$ $0.00700$ mol
+
+      $$\text{pH} = 4.76 + \log\frac{0.00300}{0.00700} = 4.76 - 0.368 = 4.39$$
+
+      For comparison, the same HCl added to 71 cm³ of pure water would give a pH of about 1.85.
+  - id: chem-r3-buffers-titrations-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      $25.0\ \text{cm}^3$ of a monoprotic weak acid, HA, is titrated with $0.100\ \text{mol dm}^{-3}$ NaOH. The equivalence point is reached at $20.0\ \text{cm}^3$ and the pH after $10.0\ \text{cm}^3$ of NaOH is 4.20.
+
+      **(a)** Calculate the initial concentration of HA.
+
+      **(b)** Determine $\text{p}K_a$ and $K_a$ of HA.
+
+      **(c)** Calculate the initial pH of the acid.
+
+      **(d)** Calculate the pH at the equivalence point.
+
+      **(e)** Sketch the curve and identify a suitable indicator from: methyl red (4.4–6.2), phenol red (6.8–8.4), thymol blue (8.0–9.6).
+    answer: |
+      **(a)** $0.0800\ \text{mol dm}^{-3}$
+
+      **(b)** $\text{p}K_a = 4.20$; $K_a = 6.3 \times 10^{-5}$
+
+      **(c)** pH 2.65
+
+      **(d)** pH 8.42
+
+      **(e)** Curve starts at 2.65, buffer region around 4.2, steep rise from ~7 to ~11 at 20.0 cm³, levels near 12. Thymol blue (8.0–9.6) contains the equivalence pH.
+    explanation: |
+      **(a)** $n(\ce{NaOH}) = 0.0200 \times 0.100 = 2.00 \times 10^{-3}$ mol $= n(\ce{HA})$; $c = \dfrac{2.00 \times 10^{-3}}{0.0250} = 0.0800$
+
+      **(b)** 10.0 cm³ is the half-equivalence point, so $\text{pH} = \text{p}K_a = 4.20$; $K_a = 10^{-4.20} = 6.31 \times 10^{-5}$
+
+      **(c)** $[\ce{H+}] = \sqrt{6.31 \times 10^{-5} \times 0.0800} = 2.25 \times 10^{-3}$, pH $= 2.65$
+
+      **(d)** At equivalence: $2.00 \times 10^{-3}$ mol $\ce{A-}$ in 45.0 cm³, $[\ce{A-}] = 0.0444$
+
+      $K_b = \dfrac{1.00 \times 10^{-14}}{6.31 \times 10^{-5}} = 1.58 \times 10^{-10}$; $[\ce{OH-}] = \sqrt{1.58 \times 10^{-10} \times 0.0444} = 2.65 \times 10^{-6}$
+
+      pOH $= 5.58$, pH $= 8.42$
+
+      **Common mistake:** using 25.0 cm³ instead of the total volume (45.0 cm³) at equivalence.
