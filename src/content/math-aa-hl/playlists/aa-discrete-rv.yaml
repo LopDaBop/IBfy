@@ -89,7 +89,7 @@ questions:
     calculator: false
     marks: 5
     question: |
-      In a game, a player pays \$$k$ to roll a fair six-sided die once.
+      In a game, a player pays $k$ dollars to roll a fair six-sided die once.
 
       - If the die shows a 6, the player receives \$10.
       - If the die shows a 4 or a 5, the player receives \$3.
@@ -239,7 +239,7 @@ questions:
     calculator: true
     marks: 9
     question: |
-      At a school fair, a player pays \$$c$ to roll two fair six-sided dice.
+      At a school fair, a player pays $c$ dollars to roll two fair six-sided dice.
 
       - If the two dice show the same number (a "double"), the player receives \$20.
       - If the two scores add up to 7, the player receives \$8.

@@ -186,6 +186,6 @@ questions:
 
       **(c)** Swap: $x = e^{2y - 6} + 1 \Rightarrow 2y - 6 = \ln(x - 1) \Rightarrow y = \frac{1}{2}\ln(x - 1) + 3$, for $x > 1$.
 
-      From $\ln x$: translate 1 right, vertical stretch factor $\frac{1}{2}$, translate 3 up. (These are the reflections in $y = x$ of the transformations in (a).)
+      From $\ln x$: translate 1 right ($\ln(x - 1)$), vertical stretch factor $\frac{1}{2}$ ($\frac{1}{2}\ln(x - 1)$), translate 3 up. Each step mirrors a step in (a) with the roles of $x$ and $y$ swapped, as you would expect for an inverse function.
 
       **Common mistake:** in (a), saying "translate 3 right" when the horizontal stretch has not yet been applied. Horizontal translations depend on whether the stretch happens before or after.

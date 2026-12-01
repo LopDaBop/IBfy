@@ -34,9 +34,7 @@ MAYA: And you can factorise: e to the x times x minus one, plus c.
 
 JONAH: Let's check by differentiating, because that's always a great habit. Product rule on x e to the x: e to the x plus x e to the x. Then subtract the derivative of e to the x, which is e to the x. The e to the x terms cancel, and we're left with x e to the x. Correct.
 
-MAYA: Now look at why the trade worked. We started with x times e to the x. After the trade, the x had been differentiated away into a one. The new integral was just e to the x on its own. Much easier.
-
-JONAH: What happens if you choose the other way round? Let u equal e to the x and d v by d x equal x.
+MAYA: Now look at why the trade worked. We started with x times e to the x. After the trade, the x had been differentiated away into a one. The new integral was just e to the x on its own. Much easier. What happens if you choose the other way round? Let u equal e to the x and d v by d x equal x.
 
 JONAH: Then d u by d x is e to the x, and v is x squared over two. The formula gives x squared over two e to the x, minus the integral of x squared over two times e to the x.
 
@@ -56,7 +54,7 @@ MAYA: So x sine x plus cos x plus c. And that double negative is mistake number 
 
 JONAH: Mistake number three: forgetting to integrate d v by d x to get v. Some people write v equals cos x, just copying the d v by d x. You must integrate it.
 
-JONAH: Exam tip. Always write your u, d u by d x, d v by d x and v as a little four-line table before you use the formula. It makes the method crystal clear to the examiner, and it's usually worth a method mark by itself.
+MAYA: Exam tip. Always write your u, d u by d x, d v by d x and v as a little four-line table before you use the formula. It makes the method crystal clear to the examiner, and it's usually worth a method mark by itself.
 
 JONAH: Quick recap. Integration by parts is the product rule in reverse. The integral of u d v is u v minus the integral of v d u. It's a trade: pick u to be the part that simplifies when you differentiate it, so the new integral is easier. Use a table, watch the signs, and add plus c.
 

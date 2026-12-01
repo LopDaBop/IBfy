@@ -1,0 +1,195 @@
+id: phy-matter-waves
+title: "Matter Waves and Compton Scattering"
+topic: phy-e
+order: 4
+syllabus: "E.2 (AHL)"
+level: AHL
+description: >-
+  Particles that diffract and light that bounces like billiard balls. De Broglie
+  wavelengths, electron diffraction and Compton scattering: wave–particle duality from
+  both directions.
+tracks:
+  - id: phy-matter-waves-01
+    title: "Matter Waves: When Electrons Behave Like Waves"
+    description: "De Broglie's hypothesis λ = h/p, and why you never see a cricket ball diffract."
+    style: podcast
+  - id: phy-matter-waves-02
+    title: "Electron Diffraction: The Experimental Proof"
+    description: "Electrons scattered by crystals, diffraction rings and what accelerating voltage does."
+    style: podcast
+  - id: phy-matter-waves-03
+    title: "Compton Scattering: Photons Have Momentum"
+    description: "X-rays bouncing off electrons and Δλ = h(1 − cos θ)/mₑc."
+    style: podcast
+  - id: phy-matter-waves-04
+    title: Wave–Particle Duality Exam Workout
+    description: "Momentum from voltage, choosing the right mass and comparing wavelengths."
+    style: podcast
+questions:
+  - id: phy-matter-waves-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      An electron's speed is doubled (non-relativistic). What happens to its de Broglie wavelength?
+
+      **A.** It is quartered.
+
+      **B.** It is halved.
+
+      **C.** It is doubled.
+
+      **D.** It is unchanged.
+    answer: |
+      B
+    explanation: |
+      $\lambda = \dfrac{h}{p} = \dfrac{h}{mv}$. Doubling $v$ doubles the momentum, so the wavelength halves.
+  - id: phy-matter-waves-q2
+    difficulty: easy
+    paper: 1
+    calculator: true
+    marks: 1
+    question: |
+      X-ray photons are Compton-scattered by free electrons. What is the largest possible increase in wavelength?
+
+      **A.** $0$
+
+      **B.** $2.4\times10^{-12}\ \text{m}$
+
+      **C.** $4.9\times10^{-12}\ \text{m}$
+
+      **D.** $4.9\times10^{-10}\ \text{m}$
+    answer: |
+      C
+    explanation: |
+      $\Delta\lambda = \dfrac{h}{m_ec}(1 - \cos\theta)$ is largest for $\theta = 180^\circ$ (back-scattering), when $1 - \cos\theta = 2$:
+
+      $$\Delta\lambda_\text{max} = \frac{2h}{m_ec} = \frac{2\times6.63\times10^{-34}}{9.11\times10^{-31}\times3.00\times10^{8}} = 4.9\times10^{-12}\ \text{m}$$
+
+      B is the shift at $90^\circ$.
+  - id: phy-matter-waves-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      An electron is accelerated from rest through a potential difference of $100\ \text{V}$.
+
+      **(a)** Calculate the momentum of the electron. [2]
+
+      **(b)** Calculate its de Broglie wavelength and suggest why such electrons can be diffracted by crystals. [2]
+    answer: |
+      **(a)** $5.4\times10^{-24}\ \text{kg m s}^{-1}$
+
+      **(b)** $1.2\times10^{-10}\ \text{m}$; this is similar to the spacing between atoms in a crystal.
+    explanation: |
+      **(a)** $E_\text{K} = eV = \dfrac{p^2}{2m_e}$, so
+
+      $$p = \sqrt{2m_eeV} = \sqrt{2\times9.11\times10^{-31}\times1.60\times10^{-19}\times100} = 5.4\times10^{-24}\ \text{kg m s}^{-1}$$
+
+      **(b)** $\lambda = \dfrac{h}{p} = \dfrac{6.63\times10^{-34}}{5.4\times10^{-24}} = 1.2\times10^{-10}\ \text{m}$
+
+      Diffraction is significant when the wavelength is comparable to the spacing of the obstacles. Atomic spacings in crystals are about $10^{-10}\ \text{m}$, so the crystal acts like a diffraction grating for these electrons.
+  - id: phy-matter-waves-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A cricket ball of mass $0.15\ \text{kg}$ moves at $40\ \text{m s}^{-1}$.
+
+      **(a)** Calculate its de Broglie wavelength. [2]
+
+      **(b)** Explain why the wave nature of the ball is never observed. [1]
+    answer: |
+      **(a)** $1.1\times10^{-34}\ \text{m}$
+
+      **(b)** The wavelength is far smaller than any gap or obstacle (even a nucleus, $\sim10^{-15}\ \text{m}$), so no diffraction can be seen.
+    explanation: |
+      **(a)** $\lambda = \dfrac{h}{mv} = \dfrac{6.63\times10^{-34}}{0.15\times40} = 1.1\times10^{-34}\ \text{m}$
+
+      **(b)** Observable diffraction needs a gap of size comparable to $\lambda$. Nothing in nature is anywhere near $10^{-34}\ \text{m}$ across, so macroscopic objects behave entirely as particles.
+  - id: phy-matter-waves-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which observation provides evidence for the wave nature of electrons?
+
+      **A.** The photoelectric effect
+
+      **B.** The deflection of electrons in a magnetic field
+
+      **C.** Diffraction rings produced when electrons pass through a thin graphite film
+
+      **D.** Line emission spectra of gases
+    answer: |
+      C
+    explanation: |
+      Diffraction is a wave phenomenon. Electrons passing through a polycrystalline graphite film produce concentric rings, exactly like X-ray diffraction patterns, confirming de Broglie's hypothesis. The photoelectric effect is evidence for the particle nature of light; magnetic deflection shows electrons are charged particles.
+  - id: phy-matter-waves-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      X-rays of wavelength $7.10\times10^{-11}\ \text{m}$ are scattered by free electrons. The scattered X-rays are detected at $90^\circ$ to the incident beam.
+
+      **(a)** Calculate the wavelength of the scattered X-rays. [2]
+
+      **(b)** Determine the kinetic energy of the recoiling electron, in eV. [3]
+
+      **(c)** Explain why Compton scattering is evidence that photons carry momentum. [2]
+    answer: |
+      **(a)** $7.34\times10^{-11}\ \text{m}$
+
+      **(b)** About $580\ \text{eV}$ ($9.3\times10^{-17}\ \text{J}$)
+
+      **(c)** The wavelength shift matches a model in which a photon of momentum $h/\lambda$ collides elastically with an electron, conserving both energy and momentum.
+    explanation: |
+      **(a)** $\Delta\lambda = \dfrac{h}{m_ec}(1 - \cos90^\circ) = \dfrac{6.63\times10^{-34}}{9.11\times10^{-31}\times3.00\times10^{8}} = 2.43\times10^{-12}\ \text{m}$
+
+      $\lambda' = 7.10\times10^{-11} + 0.243\times10^{-11} = 7.34\times10^{-11}\ \text{m}$
+
+      **(b)** By energy conservation, the electron gains the energy lost by the photon:
+
+      $$E_\text{K} = hc\left(\frac{1}{\lambda} - \frac{1}{\lambda'}\right) = 1.99\times10^{-25}\left(\frac{1}{7.10\times10^{-11}} - \frac{1}{7.34\times10^{-11}}\right) = 9.3\times10^{-17}\ \text{J}$$
+
+      $E_\text{K} = 9.3\times10^{-17}/1.60\times10^{-19} \approx 580\ \text{eV}$
+
+      **(c)** A classical wave would scatter with no change of wavelength. The observed angle-dependent increase in wavelength is exactly predicted by treating the X-ray as a particle with energy $hc/\lambda$ and momentum $h/\lambda$ undergoing a billiard-ball collision with an electron. Momentum conservation is essential to the derivation, so photons must carry momentum.
+  - id: phy-matter-waves-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      In an electron diffraction tube, electrons accelerated through $3.0\ \text{kV}$ pass through a thin graphite film and form rings on a screen. One set of planes in graphite has spacing $2.13\times10^{-10}\ \text{m}$. Assume the first-order ring satisfies $\lambda = d\sin\theta$, where $\theta$ is the angle of deviation.
+
+      **(a)** Calculate the de Broglie wavelength of the electrons. [2]
+
+      **(b)** Calculate $\theta$ for the first-order ring from these planes. [2]
+
+      **(c)** Describe and explain the change in the rings when the accelerating voltage is increased. [2]
+
+      **(d)** Protons with the same kinetic energy as these electrons are used instead. Calculate the ratio $\dfrac{\lambda_\text{electron}}{\lambda_\text{proton}}$. [1]
+    answer: |
+      **(a)** $2.2\times10^{-11}\ \text{m}$
+
+      **(b)** $6.0^\circ$
+
+      **(c)** Rings get smaller (smaller radius): higher voltage → greater momentum → shorter wavelength → smaller diffraction angle.
+
+      **(d)** About 43
+    explanation: |
+      **(a)** $\lambda = \dfrac{h}{\sqrt{2m_eeV}} = \dfrac{6.63\times10^{-34}}{\sqrt{2\times9.11\times10^{-31}\times1.60\times10^{-19}\times3000}} = 2.2\times10^{-11}\ \text{m}$
+
+      **(b)** $\sin\theta = \dfrac{\lambda}{d} = \dfrac{2.24\times10^{-11}}{2.13\times10^{-10}} = 0.105 \Rightarrow \theta = 6.0^\circ$
+
+      **(c)** Increasing $V$ increases the electrons' kinetic energy and momentum, so $\lambda = h/p$ decreases. Since $\sin\theta \propto \lambda$, the diffraction angles decrease and the rings shrink towards the centre.
+
+      **(d)** $p = \sqrt{2mE_\text{K}}$, so at equal $E_\text{K}$, $\lambda \propto 1/\sqrt{m}$:
+
+      $$\frac{\lambda_e}{\lambda_p} = \sqrt{\frac{m_p}{m_e}} = \sqrt{\frac{1.673\times10^{-27}}{9.11\times10^{-31}}} = 43$$

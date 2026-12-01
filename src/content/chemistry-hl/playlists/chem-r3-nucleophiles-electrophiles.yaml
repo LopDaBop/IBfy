@@ -1,0 +1,184 @@
+id: chem-r3-nucleophiles-electrophiles
+title: "Nucleophiles, Electrophiles and Curly Arrows"
+topic: chem-r3
+order: 8
+syllabus: "R3.4"
+level: SL
+description: >-
+  Electron-rich meets electron-poor. Heterolytic fission, nucleophilic substitution of
+  halogenoalkanes and electrophilic addition to alkenes, with curly arrows explained.
+tracks:
+  - id: chem-r3-nucleophiles-electrophiles-01
+    title: "Electron-Rich Meets Electron-Poor"
+    description: "What nucleophiles and electrophiles are, and how to spot them in a reaction."
+    style: podcast
+  - id: chem-r3-nucleophiles-electrophiles-02
+    title: "Heterolytic Fission and Curly Arrows"
+    description: "Full arrows for electron pairs: where they start, where they end."
+    style: podcast
+  - id: chem-r3-nucleophiles-electrophiles-03
+    title: "Nucleophilic Substitution of Halogenoalkanes"
+    description: "The polar carbon–halogen bond and its reactions with hydroxide, ammonia and water."
+    style: podcast
+  - id: chem-r3-nucleophiles-electrophiles-04
+    title: "Electrophilic Addition to Alkenes"
+    description: "Bromine, hydrogen halides and water adding across the C=C double bond."
+    style: podcast
+  - id: chem-r3-nucleophiles-electrophiles-05
+    title: "Exam Clinic: Naming Reaction Types and Products"
+    description: "Classifying reactions by reagent type and predicting products quickly."
+    style: podcast
+questions:
+  - id: chem-r3-nucleophiles-electrophiles-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which species can act as a nucleophile?
+
+      **A.** $\ce{CH4}$
+
+      **B.** $\ce{NH3}$
+
+      **C.** $\ce{NO2+}$
+
+      **D.** $\ce{H+}$
+    answer: |
+      **B**
+    explanation: |
+      A nucleophile is an electron-rich species that donates a pair of electrons to form a covalent bond. $\ce{NH3}$ has a lone pair on nitrogen. $\ce{NO2+}$ and $\ce{H+}$ are electrophiles; methane has no lone pairs.
+  - id: chem-r3-nucleophiles-electrophiles-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What are the products of heterolytic fission of the H–Br bond, given that bromine is more electronegative than hydrogen?
+
+      **A.** $\ce{H^.}$ and $\ce{Br^.}$
+
+      **B.** $\ce{H+}$ and $\ce{Br-}$
+
+      **C.** $\ce{H-}$ and $\ce{Br+}$
+
+      **D.** $\ce{H2}$ and $\ce{Br2}$
+    answer: |
+      **B**
+    explanation: |
+      In heterolytic fission one atom takes both bonding electrons. The more electronegative atom (Br) takes the pair, forming $\ce{Br-}$ and leaving $\ce{H+}$.
+  - id: chem-r3-nucleophiles-electrophiles-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Bromoethane is warmed with aqueous sodium hydroxide.
+
+      **(a)** Name the organic product and state the type of reaction.
+
+      **(b)** Explain why the carbon atom bonded to bromine is attacked by the hydroxide ion.
+
+      **(c)** Write an equation for the reaction.
+    answer: |
+      **(a)** Ethanol; nucleophilic substitution.
+
+      **(b)** Br is more electronegative than C, so the C–Br bond is polar; the carbon is partially positive ($\delta+$) and attracts the electron-rich $\ce{OH-}$ nucleophile.
+
+      **(c)** $\ce{CH3CH2Br + OH- -> CH3CH2OH + Br-}$
+    explanation: |
+      The nucleophile donates a lone pair to the $\delta+$ carbon, forming a C–O bond, while the C–Br bond breaks heterolytically and bromide leaves with both electrons (the leaving group).
+  - id: chem-r3-nucleophiles-electrophiles-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Describe what is observed when ethene is bubbled through bromine water, and name the product formed with pure bromine.
+
+      **(b)** Explain why bromine, a non-polar molecule, can act as an electrophile.
+    answer: |
+      **(a)** The orange/brown solution is decolourised; with pure bromine the product is 1,2-dibromoethane.
+
+      **(b)** The high electron density of the C=C double bond repels the electrons in Br–Br, inducing a dipole; the $\delta+$ bromine atom is then attracted to the electron-rich double bond.
+    explanation: |
+      This is the standard test for unsaturation. (With bromine **water**, the main product is actually 2-bromoethanol, because water also attacks; either way, the colour disappears.)
+  - id: chem-r3-nucleophiles-electrophiles-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      State the name and structure of the organic product formed in each reaction:
+
+      **(a)** ethene + hydrogen bromide
+
+      **(b)** but-2-ene + steam (phosphoric acid catalyst)
+
+      **(c)** 1-chloropropane + excess ammonia (in ethanol, heated in a sealed tube)
+
+      **(d)** propene + hydrogen (nickel catalyst)
+    answer: |
+      **(a)** Bromoethane, $\ce{CH3CH2Br}$
+
+      **(b)** Butan-2-ol, $\ce{CH3CH(OH)CH2CH3}$
+
+      **(c)** Propylamine (propan-1-amine), $\ce{CH3CH2CH2NH2}$
+
+      **(d)** Propane, $\ce{CH3CH2CH3}$
+    explanation: |
+      (a) and (b) are electrophilic additions; but-2-ene is symmetrical, so only one alcohol forms. (c) is nucleophilic substitution with ammonia as the nucleophile (excess ammonia reduces further substitution). (d) is reduction (hydrogenation).
+  - id: chem-r3-nucleophiles-electrophiles-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Classify each reagent as a nucleophile or an electrophile, and for each reaction state the type of reaction and name the organic product.
+
+      **(a)** $\ce{CN-}$ with 1-iodobutane
+
+      **(b)** $\ce{HCl}$ with cyclohexene
+
+      **(c)** $\ce{H2O}$ with 2-bromo-2-methylpropane
+
+      **(d)** Explain why halogenoalkanes undergo substitution but alkenes undergo addition.
+    answer: |
+      **(a)** Nucleophile; nucleophilic substitution; pentanenitrile.
+
+      **(b)** Electrophile ($\ce{H+}$/$\ce{H^{\delta+}}$); electrophilic addition; chlorocyclohexane.
+
+      **(c)** Nucleophile; nucleophilic substitution (hydrolysis); 2-methylpropan-2-ol.
+
+      **(d)** Halogenoalkanes are saturated: a new bond to carbon can only form if another (C–X) breaks. Alkenes have a C=C with a weak π bond, so two new groups can add without anything leaving.
+    explanation: |
+      **(a)** Cyanide adds one carbon: butyl + CN = $\ce{CH3CH2CH2CH2CN}$, pentanenitrile.
+
+      **(c)** Water is a weaker nucleophile than $\ce{OH-}$, but tertiary halogenoalkanes react readily with it.
+  - id: chem-r3-nucleophiles-electrophiles-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Ethanol can be manufactured from ethene in two ways:
+
+      **Route 1:** ethene + steam, phosphoric acid catalyst, 300 °C, 6 MPa
+
+      **Route 2:** ethene → bromoethane (with HBr), then bromoethane → ethanol (with aqueous NaOH)
+
+      **(a)** Classify each step by reaction type (addition/substitution; electrophilic/nucleophilic).
+
+      **(b)** Calculate the atom economy of Route 1 and of the second step of Route 2 ($\ce{CH3CH2Br + NaOH -> CH3CH2OH + NaBr}$).
+
+      **(c)** Evaluate which route is preferable industrially.
+    answer: |
+      **(a)** Route 1: electrophilic addition. Route 2: step 1 electrophilic addition; step 2 nucleophilic substitution.
+
+      **(b)** Route 1: 100%; Route 2 step 2: 30.9%
+
+      **(c)** Route 1: one step, 100% atom economy, no waste salt, continuous process; Route 2 has two steps, lower atom economy and uses more reagents. Route 1 is preferred despite the high temperature/pressure.
+    explanation: |
+      **(b)** $M(\ce{CH3CH2Br}) = 108.97$; $M(\ce{NaOH}) = 40.00$; $M(\ce{C2H5OH}) = 46.08$
+
+      $$\text{atom economy} = \frac{46.08}{108.97 + 40.00} \times 100 = 30.9\ \%$$

@@ -1,0 +1,190 @@
+id: phy-binding-energy
+title: "Mass Defect, Binding Energy and the Strong Force"
+topic: phy-e
+order: 5
+syllabus: "E.3"
+level: SL
+description: >-
+  Why a nucleus weighs less than its parts, E = mc², the binding-energy-per-nucleon curve
+  and the strong nuclear force that holds it all together.
+tracks:
+  - id: phy-binding-energy-01
+    title: "Mass Defect: Where Does the Missing Mass Go?"
+    description: "A nucleus is lighter than its protons and neutrons, and E = mc² explains why."
+    style: podcast
+  - id: phy-binding-energy-02
+    title: "Binding Energy per Nucleon: The Most Important Curve"
+    description: "Why iron sits at the top, and how the curve predicts both fission and fusion."
+    style: podcast
+  - id: phy-binding-energy-03
+    title: The Strong Nuclear Force
+    description: "Short range, very strong, attractive then repulsive, and blind to charge."
+    style: podcast
+  - id: phy-binding-energy-04
+    title: "E = mc² in Reactions: Calculating Energy Released"
+    description: "Atomic mass units, MeV/c², and two routes to the energy of a reaction."
+    style: podcast
+  - id: phy-binding-energy-05
+    title: Binding Energy Exam Tips
+    description: "Atomic versus nuclear masses, unit conversions and curve-reading questions."
+    style: podcast
+questions:
+  - id: phy-binding-energy-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the binding energy of a nucleus?
+
+      **A.** The energy released when the nucleus undergoes radioactive decay
+
+      **B.** The minimum energy needed to separate the nucleus into its individual protons and neutrons
+
+      **C.** The energy needed to remove all the electrons from the atom
+
+      **D.** The kinetic energy of the nucleons inside the nucleus
+    answer: |
+      B
+    explanation: |
+      Binding energy is the energy required to completely separate a nucleus into its constituent nucleons (equivalently, the energy released when the nucleus is formed from them). It equals the mass defect multiplied by $c^2$.
+  - id: phy-binding-energy-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which nuclide has approximately the greatest binding energy per nucleon?
+
+      **A.** $^{2}_{1}\text{H}$
+
+      **B.** $^{4}_{2}\text{He}$
+
+      **C.** $^{56}_{26}\text{Fe}$
+
+      **D.** $^{238}_{92}\text{U}$
+    answer: |
+      C
+    explanation: |
+      The binding-energy-per-nucleon curve peaks at about $8.8\ \text{MeV}$ near iron-56 (and nickel-62), making these the most stable nuclei. Uranium-238 is around $7.6\ \text{MeV}$, helium-4 about $7.1\ \text{MeV}$ and deuterium only about $1.1\ \text{MeV}$.
+  - id: phy-binding-energy-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      The mass of a helium-4 nucleus is $4.001506\ \text{u}$. The mass of a proton is $1.007276\ \text{u}$ and of a neutron $1.008665\ \text{u}$. $1\ \text{u} = 931.5\ \text{MeV}\,c^{-2}$.
+
+      **(a)** Calculate the mass defect of the helium-4 nucleus. [2]
+
+      **(b)** Calculate the binding energy per nucleon in MeV. [2]
+    answer: |
+      **(a)** $0.030376\ \text{u}$
+
+      **(b)** $7.07\ \text{MeV}$
+    explanation: |
+      **(a)** Mass of constituents: $2(1.007276) + 2(1.008665) = 4.031882\ \text{u}$
+
+      $\Delta m = 4.031882 - 4.001506 = 0.030376\ \text{u}$
+
+      **(b)** $E_\text{B} = 0.030376\times931.5 = 28.30\ \text{MeV}$; per nucleon: $28.30/4 = 7.07\ \text{MeV}$
+  - id: phy-binding-energy-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Why is energy released when two light nuclei fuse to form a heavier nucleus (lighter than iron)?
+
+      **A.** The total number of nucleons increases.
+
+      **B.** The product has a greater binding energy per nucleon than the reactants.
+
+      **C.** The product has a smaller mass defect than the reactants.
+
+      **D.** The electric repulsion between protons is converted into kinetic energy.
+    answer: |
+      B
+    explanation: |
+      For light nuclei, binding energy per nucleon increases with $A$. The product is more tightly bound, so its total binding energy exceeds that of the reactants; the difference is released, with a corresponding decrease in total mass. The number of nucleons is conserved (A is wrong) and the product's mass defect is **larger** (C is wrong).
+  - id: phy-binding-energy-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      The nuclear mass of oxygen-16 ($^{16}_{8}\text{O}$) is $15.990526\ \text{u}$. Using $m_p = 1.007276\ \text{u}$, $m_n = 1.008665\ \text{u}$ and $1\ \text{u} = 931.5\ \text{MeV}\,c^{-2}$, determine the binding energy per nucleon of oxygen-16.
+    answer: |
+      $7.98\ \text{MeV}$
+    explanation: |
+      Constituents: $8(1.007276) + 8(1.008665) = 8.058208 + 8.069320 = 16.127528\ \text{u}$
+
+      $\Delta m = 16.127528 - 15.990526 = 0.137002\ \text{u}$
+
+      $E_\text{B} = 0.137002\times931.5 = 127.6\ \text{MeV}$; per nucleon $= 127.6/16 = 7.98\ \text{MeV}$
+
+      **Common mistake:** using the *atomic* mass of oxygen with the proton mass; if atomic masses are used, the hydrogen-atom mass must replace the proton mass so the electrons cancel.
+  - id: phy-binding-energy-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The fusion reaction used in experimental reactors is
+
+      $$^{2}_{1}\text{H} + {}^{3}_{1}\text{H} \rightarrow {}^{4}_{2}\text{He} + {}^{1}_{0}\text{n}$$
+
+      Binding energies per nucleon: $^{2}\text{H}$: $1.11\ \text{MeV}$; $^{3}\text{H}$: $2.83\ \text{MeV}$; $^{4}\text{He}$: $7.07\ \text{MeV}$.
+
+      **(a)** Show that about $17.6\ \text{MeV}$ is released per reaction. [3]
+
+      **(b)** The reactants are initially almost at rest. Using conservation of momentum, show that the neutron carries about 80% of the released energy, and calculate this energy. [3]
+
+      **(c)** Suggest why the neutron's energy is useful in a fusion power plant. [1]
+    answer: |
+      **(a)** $Q = 28.28 - (2.22 + 8.49) = 17.57\ \text{MeV}$
+
+      **(b)** $14.1\ \text{MeV}$
+
+      **(c)** Neutrons are uncharged, escape the magnetic confinement and deposit their energy in the surrounding blanket, heating it to generate electricity (and breeding tritium).
+    explanation: |
+      **(a)** Total binding energies:
+
+      - $^{2}\text{H}$: $2\times1.11 = 2.22\ \text{MeV}$
+      - $^{3}\text{H}$: $3\times2.83 = 8.49\ \text{MeV}$
+      - $^{4}\text{He}$: $4\times7.07 = 28.28\ \text{MeV}$ (the free neutron has zero binding energy)
+
+      Energy released $= 28.28 - (2.22 + 8.49) = 17.57 \approx 17.6\ \text{MeV}$
+
+      **(b)** Initial momentum is zero, so the helium nucleus and neutron have equal and opposite momenta $p$. With $E_\text{K} = \dfrac{p^2}{2m}$, kinetic energy is inversely proportional to mass:
+
+      $$\frac{E_n}{E_\text{He}} = \frac{m_\text{He}}{m_n} \approx \frac{4}{1} \Rightarrow E_n = \frac{4}{5}\times17.57 = 14.1\ \text{MeV}$$
+
+      **(c)** Being neutral, the neutron is not confined by the magnetic field; it carries most of the energy out of the plasma to the reactor walls/blanket, where it is absorbed and its energy is converted to thermal energy for a turbine.
+  - id: phy-binding-energy-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A uranium-235 nucleus captures a neutron and splits into barium-141 and krypton-92 plus three neutrons. Binding energies per nucleon: $^{235}\text{U}$: $7.59\ \text{MeV}$; $^{141}\text{Ba}$: $8.33\ \text{MeV}$; $^{92}\text{Kr}$: $8.51\ \text{MeV}$.
+
+      **(a)** Estimate the energy released per fission. [3]
+
+      **(b)** Estimate the energy released by the complete fission of $1.0\ \text{kg}$ of uranium-235 in this way. ($N_A = 6.02\times10^{23}\ \text{mol}^{-1}$, molar mass $0.235\ \text{kg mol}^{-1}$) [3]
+    answer: |
+      **(a)** $174\ \text{MeV}$
+
+      **(b)** $7.1\times10^{13}\ \text{J}$
+    explanation: |
+      **(a)** Total binding energy of products: $141\times8.33 + 92\times8.51 = 1174.5 + 782.9 = 1957.4\ \text{MeV}$
+
+      Reactants: $235\times7.59 = 1783.7\ \text{MeV}$ (free neutrons have no binding energy)
+
+      Energy released $= 1957.4 - 1783.7 = 174\ \text{MeV}$
+
+      **(b)** Number of nuclei: $N = \dfrac{1.0}{0.235}\times6.02\times10^{23} = 2.56\times10^{24}$
+
+      $E = 2.56\times10^{24}\times174\times1.60\times10^{-13} = 7.1\times10^{13}\ \text{J}$
+
+      That is millions of times more than burning $1\ \text{kg}$ of coal (about $3\times10^{7}\ \text{J}$).

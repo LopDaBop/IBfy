@@ -30,6 +30,7 @@ for (const [p, fn] of Object.entries(transcriptFiles)) transcriptLoaders.set(bas
 const audioUrls = new Map<string, string>();
 for (const [p, url] of Object.entries(audioFiles)) audioUrls.set(baseName(p), url);
 
+export const groupNames: string[] = (catalogFile?.groups ?? []).map((g: Raw) => g.name);
 export const subjects: Subject[] = [];
 export const subjectMap = new Map<string, Subject>();
 export const topicMap = new Map<string, Topic>();

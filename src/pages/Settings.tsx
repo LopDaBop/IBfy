@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Check } from 'lucide-react';
-import { subjects, subjectTracks, allTracks, playlistMap, topicMap } from '../data/catalog';
+import { groupNames, subjects, subjectTracks, allTracks, playlistMap, topicMap } from '../data/catalog';
 import { useLibrary } from '../store/library';
 import { englishVoices, usePlayer, setRate } from '../store/player';
 import { toast } from '../store/ui';
@@ -11,7 +11,7 @@ import { Logo } from '../components/Logo';
 import { fmtLong, plural } from '../lib/util';
 
 function SubjectPicker({ selected, onToggle }: { selected: string[]; onToggle: (id: string) => void }) {
-  const groups = [...new Set(subjects.map((s) => s.groupName))];
+  const groups = groupNames;
   return (
     <div className="bubbles">
       {groups.map((g) => (

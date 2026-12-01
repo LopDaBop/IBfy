@@ -22,29 +22,29 @@ MAYA: Next exam pattern: the "hence" chain. Part a: find the integral of x sine 
 
 JONAH: The "hence" means use part a. Don't start again. x sine x integrates to minus x cos x plus sine x. Evaluate from zero to pi. At pi: minus pi times minus one, plus zero, which is pi. At zero: zero. So the area is pi.
 
-JONAH: Next pattern: volumes of revolution that need parts. For example, rotate y equals ln x from one to e around the x axis. The volume is pi times the integral of ln x squared.
+MAYA: Next pattern: volumes of revolution that need parts. For example, rotate y equals ln x from one to e around the x axis. The volume is pi times the integral of ln x squared.
 
-MAYA: And the integral of ln x squared needs parts twice. Or, often, the exam gives you a derivative to check first, like "show that the derivative of x ln x squared minus two x ln x plus two x is ln x squared". Then the integral is immediate.
+JONAH: And the integral of ln x squared needs parts twice. Or, often, the exam gives you a derivative to check first, like "show that the derivative of x ln x squared minus two x ln x plus two x is ln x squared". Then the integral is immediate.
 
-JONAH: That's a really important skill: recognising when a "show that the derivative is" part is secretly giving you an antiderivative for the next part.
+MAYA: That's a really important skill: recognising when a "show that the derivative is" part is secretly giving you an antiderivative for the next part.
 
-MAYA: Next pattern: reduction formulas. Something like: I n equals the integral from zero to one of x to the n e to the x. Show that I n equals e minus n I n minus one.
+JONAH: Next pattern: reduction formulas. Something like: I n equals the integral from zero to one of x to the n e to the x. Show that I n equals e minus n I n minus one.
 
-JONAH: The method: parts with u equals x to the n. The boundary term is x to the n e to the x from zero to one, which is e minus zero. The remaining integral is n times the integral of x to the n minus one e to the x, which is n I n minus one.
+MAYA: The method: parts with u equals x to the n. The boundary term is x to the n e to the x from zero to one, which is e minus zero. The remaining integral is n times the integral of x to the n minus one e to the x, which is n I n minus one.
 
-MAYA: Then they'll ask you to find I zero directly, and climb up. I zero is e minus one. I one is e minus one times I zero, which is one. I two is e minus two. I three is six minus two e.
+JONAH: Then they'll ask you to find I zero directly, and climb up. I zero is e minus one. I one is e minus one times I zero, which is one. I two is e minus two. I three is six minus two e.
 
-JONAH: And a nice check: the values should be positive and decreasing, because x to the n gets smaller on the interval from zero to one as n grows.
+MAYA: And a nice check: the values should be positive and decreasing, because x to the n gets smaller on the interval from zero to one as n grows.
 
-MAYA: Now presentation. Here's what examiners want to see. One: the choice of u and d v by d x, clearly stated. Two: d u by d x and v. Three: the formula applied, with the boundary term and the new integral written out before simplifying. Four: the evaluation.
+JONAH: Now presentation. Here's what examiners want to see. One: the choice of u and d v by d x, clearly stated. Two: d u by d x and v. Three: the formula applied, with the boundary term and the new integral written out before simplifying. Four: the evaluation.
 
-JONAH: In "show that" questions, every one of those lines matters, because the answer is on the paper already. Skip a line and you might skip a mark.
+MAYA: In "show that" questions, every one of those lines matters, because the answer is on the paper already. Skip a line and you might skip a mark.
 
-MAYA: Common mistakes in exams. Number one: evaluating limits incorrectly, especially with ln one and e to the zero. ln one is zero. e to the zero is one. cos pi is minus one.
+JONAH: Common mistakes in exams. Number one: evaluating limits incorrectly, especially with ln one and e to the zero. ln one is zero. e to the zero is one. cos pi is minus one.
 
-JONAH: Number two: forgetting the boundary term's lower limit. If the lower limit isn't zero, it often contributes something.
+MAYA: Number two: forgetting the boundary term's lower limit. If the lower limit isn't zero, it often contributes something.
 
-MAYA: Number three: losing the negative sign before the second integral in definite problems. Treat it exactly like the indefinite version.
+JONAH: Number three: losing the negative sign before the second integral in definite problems. Treat it exactly like the indefinite version.
 
 MAYA: Some final strategy. If you're stuck, ask three questions. Is it a product where one part simplifies when differentiated? Use parts with LIATE. Is it a single log or inverse trig? Multiply by one. Do both parts cycle, like e to the x and sine? Use the loop.
 
