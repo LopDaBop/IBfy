@@ -1,0 +1,256 @@
+id: chem-formulas-solutions
+title: Formulas, Concentration and Avogadro's Law
+topic: chem-s1
+order: 6
+syllabus: "S1.4.4–S1.4.6"
+level: SL
+description: >-
+  The mole put to work. Work out formulas from lab data, make up and dilute
+  solutions with confidence, and use Avogadro's law to turn gas volumes into
+  mole ratios.
+tracks:
+  - id: chem-formulas-solutions-01
+    title: "Empirical vs Molecular: The Simplest Ratio"
+    description: "What an empirical formula really tells you, and the four-step method to find one from percentages."
+    style: podcast
+  - id: chem-formulas-solutions-02
+    title: Combustion Analysis Detective Work
+    description: "Burning an unknown compound and working back from masses of C O two and water to its formula."
+    style: podcast
+  - id: chem-formulas-solutions-03
+    title: "Molar Concentration: Moles per Cubic Decimetre"
+    description: "c equals n over V, volume units, and mass concentration in grams per cubic decimetre."
+    style: podcast
+  - id: chem-formulas-solutions-04
+    title: Standard Solutions and Dilution
+    description: "Making a solution of exact concentration and diluting it without losing a single mole."
+    style: podcast
+  - id: chem-formulas-solutions-05
+    title: "Avogadro's Law: Equal Volumes, Equal Moles"
+    description: "Why gas volumes react in simple whole-number ratios, and how to use them in calculations."
+    style: podcast
+questions:
+  - id: chem-formulas-solutions-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the empirical formula of glucose, $\ce{C6H12O6}$?
+
+      **A.** $\ce{CHO}$
+
+      **B.** $\ce{CH2O}$
+
+      **C.** $\ce{C2H4O2}$
+
+      **D.** $\ce{C6H12O6}$
+    answer: |
+      **B**
+    explanation: |
+      Divide all subscripts by their highest common factor, 6: $\ce{C6H12O6} \rightarrow \ce{CH2O}$.
+
+      $\ce{C2H4O2}$ is still divisible by 2, so it is not the simplest ratio.
+  - id: chem-formulas-solutions-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      $0.0500\ \text{mol}$ of potassium nitrate is dissolved in water to make $250\ \text{cm}^3$ of solution. What is the concentration of the solution?
+
+      **A.** $0.0125\ \text{mol dm}^{-3}$
+
+      **B.** $0.200\ \text{mol dm}^{-3}$
+
+      **C.** $5.00\ \text{mol dm}^{-3}$
+
+      **D.** $12.5\ \text{mol dm}^{-3}$
+    answer: |
+      **B**
+    explanation: |
+      $V = 250\ \text{cm}^3 = 0.250\ \text{dm}^3$
+
+      $c = \dfrac{n}{V} = \dfrac{0.0500}{0.250} = 0.200\ \text{mol dm}^{-3}$
+
+      **Common mistake:** multiplying $n \times V$ (option A), dividing $V$ by $n$ (option C), or multiplying by the volume left in cm³ (option D).
+  - id: chem-formulas-solutions-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A compound contains, by mass, $40.0\%$ carbon, $6.7\%$ hydrogen and $53.3\%$ oxygen. Its molar mass is approximately $60\ \text{g mol}^{-1}$.
+
+      **(a)** Determine the empirical formula of the compound. **[3]**
+
+      **(b)** Deduce its molecular formula. **[1]**
+    answer: |
+      **(a)** $\ce{CH2O}$
+
+      **(b)** $\ce{C2H4O2}$
+    explanation: |
+      **(a)** Assume $100\ \text{g}$ of compound:
+
+      | | C | H | O |
+      |---|---|---|---|
+      | mass / g | 40.0 | 6.7 | 53.3 |
+      | amount / mol | $\frac{40.0}{12.01} = 3.33$ | $\frac{6.7}{1.01} = 6.63$ | $\frac{53.3}{16.00} = 3.33$ |
+      | ratio (÷ 3.33) | 1.00 | 1.99 | 1.00 |
+
+      Empirical formula $\ce{CH2O}$.
+
+      **(b)** $M(\ce{CH2O}) = 30.03\ \text{g mol}^{-1}$; $\dfrac{60}{30.03} \approx 2$, so the molecular formula is $\ce{C2H4O2}$ (for example ethanoic acid).
+
+      **Common mistake:** dividing the percentages by the atomic *numbers* (6, 1, 8) instead of the relative atomic masses.
+  - id: chem-formulas-solutions-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A student prepares $250.0\ \text{cm}^3$ of $0.150\ \text{mol dm}^{-3}$ sodium hydroxide solution.
+
+      **(a)** Calculate the mass of sodium hydroxide required. **[2]**
+
+      **(b)** State the concentration of this solution in $\text{g dm}^{-3}$. **[1]**
+
+      **(c)** $25.0\ \text{cm}^3$ of the solution is diluted with water to a total volume of $100.0\ \text{cm}^3$. Calculate the concentration of the diluted solution. **[1]**
+    answer: |
+      **(a)** $1.50\ \text{g}$
+
+      **(b)** $6.00\ \text{g dm}^{-3}$
+
+      **(c)** $0.0375\ \text{mol dm}^{-3}$
+    explanation: |
+      **(a)** $n = cV = 0.150 \times 0.2500 = 0.0375\ \text{mol}$
+
+      $M(\ce{NaOH}) = 22.99 + 16.00 + 1.01 = 40.00\ \text{g mol}^{-1}$
+
+      $m = 0.0375 \times 40.00 = 1.50\ \text{g}$
+
+      **(b)** $0.150\ \text{mol dm}^{-3} \times 40.00\ \text{g mol}^{-1} = 6.00\ \text{g dm}^{-3}$
+
+      **(c)** The amount of solute does not change on dilution: $c_1V_1 = c_2V_2$
+
+      $c_2 = \dfrac{0.150 \times 25.0}{100.0} = 0.0375\ \text{mol dm}^{-3}$
+
+      **Common mistake:** in (c), using $75.0\ \text{cm}^3$ (the volume of water added) as $V_2$. $V_2$ is the **total** final volume.
+  - id: chem-formulas-solutions-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      $10\ \text{cm}^3$ of propane is burned completely in excess oxygen:
+
+      $$\ce{C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(l)}$$
+
+      All volumes are measured at the same temperature and pressure. What volumes of oxygen are used and of carbon dioxide are produced?
+
+      | | $V(\ce{O2})$ used / cm³ | $V(\ce{CO2})$ produced / cm³ |
+      |---|---|---|
+      | **A.** | 5 | 3 |
+      | **B.** | 50 | 30 |
+      | **C.** | 50 | 70 |
+      | **D.** | 10 | 30 |
+    answer: |
+      **B**
+    explanation: |
+      By Avogadro's law, equal volumes of gases at the same $T$ and $p$ contain equal numbers of molecules, so volume ratios equal mole ratios.
+
+      $\ce{C3H8 : O2 : CO2} = 1 : 5 : 3 = 10 : 50 : 30\ \text{cm}^3$
+
+      Option C adds the volume of water, but here water is a liquid, so its volume is negligible.
+  - id: chem-formulas-solutions-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A $0.2500\ \text{g}$ sample of an organic compound containing only carbon, hydrogen and oxygen undergoes complete combustion. The products are $0.4994\ \text{g}$ of carbon dioxide and $0.2045\ \text{g}$ of water.
+
+      **(a)** Calculate the mass of carbon and the mass of hydrogen in the sample. **[2]**
+
+      **(b)** Determine the empirical formula of the compound. **[3]**
+
+      **(c)** The molecular ion in the mass spectrum of the compound has $m/z = 88$. Deduce the molecular formula. **[1]**
+    answer: |
+      **(a)** $m(\ce{C}) = 0.1363\ \text{g}$; $m(\ce{H}) = 0.02292\ \text{g}$
+
+      **(b)** $\ce{C2H4O}$
+
+      **(c)** $\ce{C4H8O2}$
+    explanation: |
+      **(a)** All carbon ends up in $\ce{CO2}$ and all hydrogen in $\ce{H2O}$:
+
+      $n(\ce{C}) = n(\ce{CO2}) = \dfrac{0.4994}{44.01} = 0.011347\ \text{mol}$; $m(\ce{C}) = 0.011347 \times 12.01 = 0.1363\ \text{g}$
+
+      $n(\ce{H}) = 2 \times \dfrac{0.2045}{18.02} = 0.022697\ \text{mol}$; $m(\ce{H}) = 0.022697 \times 1.01 = 0.02292\ \text{g}$
+
+      **(b)** Oxygen is found by difference: $m(\ce{O}) = 0.2500 - 0.1363 - 0.02292 = 0.09080\ \text{g}$
+
+      $n(\ce{O}) = \dfrac{0.09080}{16.00} = 0.005675\ \text{mol}$
+
+      Ratio $\ce{C : H : O} = \dfrac{0.011347}{0.005675} : \dfrac{0.022697}{0.005675} : 1 = 2.00 : 4.00 : 1$, so $\ce{C2H4O}$.
+
+      **(c)** $M(\ce{C2H4O}) = 44.06$; $\dfrac{88}{44.06} = 2$, so $\ce{C4H8O2}$.
+
+      **Common mistake:** forgetting the factor of 2 for hydrogen (each $\ce{H2O}$ contains **two** H atoms), or assuming the oxygen in the products all came from the compound — most of it came from the $\ce{O2}$ used for combustion, which is why O must be found by difference.
+  - id: chem-formulas-solutions-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      $20\ \text{cm}^3$ of a gaseous hydrocarbon, $\ce{C_xH_y}$, is mixed with $150\ \text{cm}^3$ of oxygen (an excess) and ignited. After cooling to the original room temperature and pressure, the gas volume is $110\ \text{cm}^3$. When this gas is passed through sodium hydroxide solution, which absorbs carbon dioxide, the volume falls to $50\ \text{cm}^3$.
+
+      **(a)** State the volume of carbon dioxide produced and the volume of oxygen that reacted. **[2]**
+
+      **(b)** Deduce the molecular formula of the hydrocarbon, using the equation $\ce{C_xH_y + (x + \frac{y}{4})O2 -> xCO2 + \frac{y}{2}H2O}$. **[3]**
+    answer: |
+      **(a)** $V(\ce{CO2}) = 60\ \text{cm}^3$; $V(\ce{O2})$ reacted $= 100\ \text{cm}^3$
+
+      **(b)** $\ce{C3H8}$
+    explanation: |
+      **(a)** Water condenses to a liquid on cooling. The $110\ \text{cm}^3$ is $\ce{CO2}$ + unreacted $\ce{O2}$. NaOH removes $\ce{CO2}$: $110 - 50 = 60\ \text{cm}^3$ of $\ce{CO2}$. Unreacted $\ce{O2} = 50\ \text{cm}^3$, so $150 - 50 = 100\ \text{cm}^3$ reacted.
+
+      **(b)** By Avogadro's law, volume ratio = mole ratio:
+
+      - $\ce{C_xH_y : CO2} = 20 : 60 = 1 : 3 \Rightarrow x = 3$
+      - $\ce{C_xH_y : O2} = 20 : 100 = 1 : 5 \Rightarrow x + \frac{y}{4} = 5 \Rightarrow y = 8$
+
+      The hydrocarbon is $\ce{C3H8}$ (propane).
+
+      **Common mistake:** treating the $110\ \text{cm}^3$ as including water vapour. At room temperature the water is liquid.
+  - id: chem-formulas-solutions-q8
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      $2.50\ \text{g}$ of aluminium sulfate, $\ce{Al2(SO4)3}$, is dissolved in water and made up to $500.0\ \text{cm}^3$ in a volumetric flask (solution P).
+
+      **(a)** Calculate the concentration of sulfate ions in solution P. **[3]**
+
+      **(b)** $10.00\ \text{cm}^3$ of P is diluted to $250.0\ \text{cm}^3$. Determine the concentration of aluminium ions in the diluted solution in $\text{mol dm}^{-3}$ and in $\text{g dm}^{-3}$. **[2]**
+    answer: |
+      **(a)** $0.0438\ \text{mol dm}^{-3}$
+
+      **(b)** $1.17 \times 10^{-3}\ \text{mol dm}^{-3}$; $0.0315\ \text{g dm}^{-3}$
+    explanation: |
+      **(a)** $M(\ce{Al2(SO4)3}) = 342.17\ \text{g mol}^{-1}$
+
+      $n = \dfrac{2.50}{342.17} = 7.306 \times 10^{-3}\ \text{mol}$
+
+      $c(\ce{Al2(SO4)3}) = \dfrac{7.306 \times 10^{-3}}{0.5000} = 0.01461\ \text{mol dm}^{-3}$
+
+      Each formula unit releases 3 sulfate ions: $[\ce{SO4^2-}] = 3 \times 0.01461 = 0.0438\ \text{mol dm}^{-3}$
+
+      **(b)** Dilution factor $= \dfrac{250.0}{10.00} = 25$. Each formula unit releases 2 aluminium ions:
+
+      $[\ce{Al^3+}] = \dfrac{2 \times 0.01461}{25} = 1.17 \times 10^{-3}\ \text{mol dm}^{-3}$
+
+      Mass concentration $= 1.169 \times 10^{-3} \times 26.98 = 0.0315\ \text{g dm}^{-3}$
+
+      **Common mistake:** giving the concentration of the *compound* when the question asks for a specific *ion*.

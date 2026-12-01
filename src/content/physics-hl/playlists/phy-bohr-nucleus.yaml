@@ -1,0 +1,205 @@
+id: phy-bohr-nucleus
+title: "The Bohr Model and the Size of the Nucleus"
+topic: phy-e
+order: 2
+syllabus: "E.1 (AHL)"
+level: AHL
+description: >-
+  HL atomic physics. Bohr's quantised orbits and the −13.6/n² eV energy levels,
+  distance of closest approach, nuclear radius R = R₀A^(1/3), nuclear density and where
+  Rutherford scattering breaks down.
+tracks:
+  - id: phy-bohr-nucleus-01
+    title: "Bohr's Model: Quantised Orbits"
+    description: "Why classical atoms should collapse, and Bohr's bold fix: mvr = nh/2π."
+    style: podcast
+  - id: phy-bohr-nucleus-02
+    title: "Energy Levels of Hydrogen: E = −13.6/n² eV"
+    description: "Using the Bohr formula to predict hydrogen's spectral lines, and the model's limits."
+    style: podcast
+  - id: phy-bohr-nucleus-03
+    title: "Closest Approach: How Close Can an Alpha Get?"
+    description: "Kinetic energy into electric potential energy, and an upper limit on nuclear size."
+    style: podcast
+  - id: phy-bohr-nucleus-04
+    title: "Nuclear Radius and Density: R = R₀A^(1/3)"
+    description: "Nuclei as packed balls of nucleons, and the astonishing density of nuclear matter."
+    style: podcast
+  - id: phy-bohr-nucleus-05
+    title: When Rutherford Scattering Breaks Down
+    description: "High-energy alphas, the strong force and electron diffraction to measure nuclei."
+    style: podcast
+questions:
+  - id: phy-bohr-nucleus-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      In the Bohr model of hydrogen, which quantity is assumed to be quantised in units of $\dfrac{h}{2\pi}$?
+
+      **A.** The speed of the electron
+
+      **B.** The angular momentum of the electron
+
+      **C.** The radius of the orbit
+
+      **D.** The charge of the electron
+    answer: |
+      B
+    explanation: |
+      Bohr's postulate is $mvr = \dfrac{nh}{2\pi}$: the angular momentum of the electron is a whole-number multiple of $h/2\pi$. Quantised radii and energies follow from this condition.
+  - id: phy-bohr-nucleus-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      According to the Bohr model, what is the energy of the electron in the $n = 3$ level of hydrogen?
+
+      **A.** $-13.6\ \text{eV}$
+
+      **B.** $-4.53\ \text{eV}$
+
+      **C.** $-1.51\ \text{eV}$
+
+      **D.** $+1.51\ \text{eV}$
+    answer: |
+      C
+    explanation: |
+      $E = -\dfrac{13.6}{n^2}\ \text{eV} = -\dfrac{13.6}{9} = -1.51\ \text{eV}$. B incorrectly divides by $n$ rather than $n^2$.
+  - id: phy-bohr-nucleus-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Take $R_0 = 1.20\times10^{-15}\ \text{m}$ and the mass of a nucleon as $1.66\times10^{-27}\ \text{kg}$.
+
+      **(a)** Calculate the radius of a gold-197 nucleus. [2]
+
+      **(b)** Estimate the density of the gold nucleus. [2]
+    answer: |
+      **(a)** $7.0\times10^{-15}\ \text{m}$
+
+      **(b)** $2.3\times10^{17}\ \text{kg m}^{-3}$
+    explanation: |
+      **(a)** $R = R_0A^{1/3} = 1.20\times10^{-15}\times197^{1/3} = 1.20\times10^{-15}\times5.82 = 6.98\times10^{-15}\ \text{m}$
+
+      **(b)** $m \approx 197\times1.66\times10^{-27} = 3.27\times10^{-25}\ \text{kg}$; $V = \tfrac{4}{3}\pi R^3 = 1.42\times10^{-42}\ \text{m}^3$
+
+      $$\rho = \frac{m}{V} = \frac{3.27\times10^{-25}}{1.42\times10^{-42}} = 2.3\times10^{17}\ \text{kg m}^{-3}$$
+
+      This is about $10^{14}$ times the density of solid gold.
+  - id: phy-bohr-nucleus-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      An alpha particle with kinetic energy $5.0\ \text{MeV}$ is fired head-on at a gold nucleus ($Z = 79$). The gold nucleus may be assumed to remain stationary.
+
+      **(a)** Calculate the distance of closest approach. [3]
+
+      **(b)** Compare your answer with the radius of a gold nucleus (about $7\times10^{-15}\ \text{m}$) and comment. [1]
+    answer: |
+      **(a)** $4.5\times10^{-14}\ \text{m}$
+
+      **(b)** About 6.5 times the nuclear radius, so the alpha does not reach the nucleus; only the electric force acts.
+    explanation: |
+      **(a)** At closest approach all the kinetic energy has become electric potential energy:
+
+      $$E_\text{K} = \frac{k(2e)(79e)}{d} \Rightarrow d = \frac{8.99\times10^{9}\times2\times79\times(1.60\times10^{-19})^2}{5.0\times10^{6}\times1.60\times10^{-19}} = 4.5\times10^{-14}\ \text{m}$$
+
+      **(b)** $d$ is several times larger than the nuclear radius, so it is only an upper limit on the nuclear size. The alpha never gets close enough for the strong force to matter, so Rutherford's (purely Coulomb) scattering formula holds.
+  - id: phy-bohr-nucleus-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      The radius of a nucleus is given by $R = R_0A^{1/3}$. What can be concluded about the density of nuclear matter?
+
+      **A.** It is proportional to $A$.
+
+      **B.** It is proportional to $A^{1/3}$.
+
+      **C.** It is approximately the same for all nuclei.
+
+      **D.** It is inversely proportional to $A$.
+    answer: |
+      C
+    explanation: |
+      Mass $\propto A$ and volume $\propto R^3 \propto (A^{1/3})^3 = A$. So density $\propto A/A$, constant. Nucleons pack together like marbles in a bag, each occupying about the same volume.
+  - id: phy-bohr-nucleus-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      In the Bohr model of hydrogen the electron moves in a circular orbit around the proton, with angular momentum $mvr = \dfrac{nh}{2\pi}$.
+
+      **(a)** By equating the electric force to the centripetal force, show that the radius of the orbit is proportional to $n^2$. [3]
+
+      **(b)** The radius of the $n = 1$ orbit is $5.29\times10^{-11}\ \text{m}$. Calculate the radius of the $n = 2$ orbit. [1]
+
+      **(c)** Calculate the wavelength of the photon emitted in the transition from $n = 3$ to $n = 2$, and identify the colour. [3]
+
+      **(d)** State one limitation of the Bohr model. [1]
+    answer: |
+      **(a)** $r = \dfrac{n^2h^2}{4\pi^2 m k e^2}$, so $r \propto n^2$.
+
+      **(b)** $2.12\times10^{-10}\ \text{m}$
+
+      **(c)** $658\ \text{nm}$, red
+
+      **(d)** Only works for hydrogen (one-electron systems); cannot explain line intensities or fine structure; uses classical orbits that contradict the uncertainty principle.
+    explanation: |
+      **(a)** $\dfrac{ke^2}{r^2} = \dfrac{mv^2}{r} \Rightarrow mv^2r = ke^2$ … (1)
+
+      From $mvr = \dfrac{nh}{2\pi}$: $v = \dfrac{nh}{2\pi mr}$. Substitute into (1):
+
+      $$m\left(\frac{nh}{2\pi mr}\right)^2 r = ke^2 \Rightarrow \frac{n^2h^2}{4\pi^2 mr} = ke^2 \Rightarrow r = \frac{h^2}{4\pi^2mke^2}\,n^2$$
+
+      Everything except $n^2$ is constant, so $r \propto n^2$.
+
+      **(b)** $r_2 = 2^2 \times 5.29\times10^{-11} = 2.12\times10^{-10}\ \text{m}$
+
+      **(c)** $\Delta E = 13.6\left(\dfrac{1}{2^2} - \dfrac{1}{3^2}\right) = 13.6\times0.1389 = 1.89\ \text{eV} = 3.02\times10^{-19}\ \text{J}$
+
+      $$\lambda = \frac{hc}{\Delta E} = \frac{6.63\times10^{-34}\times3.00\times10^{8}}{3.02\times10^{-19}} = 6.58\times10^{-7}\ \text{m}$$
+
+      This is red light (the H-alpha line, measured value $656\ \text{nm}$).
+
+      **(d)** See answer; any one valid limitation.
+  - id: phy-bohr-nucleus-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Alpha particles are scattered by aluminium-27 nuclei ($Z = 13$). Take $R_0 = 1.20\times10^{-15}\ \text{m}$.
+
+      **(a)** Calculate the radius of an aluminium-27 nucleus and of an alpha particle (helium-4 nucleus). [2]
+
+      **(b)** Hence estimate the minimum kinetic energy, in MeV, that an alpha particle needs to just touch an aluminium nucleus in a head-on collision. Assume the aluminium nucleus does not recoil. [3]
+
+      **(c)** Experiments show that alpha particles above roughly this energy are scattered differently from the predictions of Rutherford's model. Explain why. [2]
+    answer: |
+      **(a)** $R_\text{Al} = 3.6\times10^{-15}\ \text{m}$; $R_\alpha = 1.9\times10^{-15}\ \text{m}$
+
+      **(b)** $6.8\ \text{MeV}$
+
+      **(c)** The alpha reaches the nucleus, where the strong nuclear force acts in addition to the electric force; Rutherford's model assumes only Coulomb repulsion.
+    explanation: |
+      **(a)** $R_\text{Al} = 1.20\times10^{-15}\times27^{1/3} = 1.20\times10^{-15}\times3 = 3.6\times10^{-15}\ \text{m}$
+
+      $R_\alpha = 1.20\times10^{-15}\times4^{1/3} = 1.20\times10^{-15}\times1.587 = 1.9\times10^{-15}\ \text{m}$
+
+      **(b)** The surfaces touch when the centres are $d = 3.6 + 1.9 = 5.5\times10^{-15}\ \text{m}$ apart.
+
+      $$E_\text{K} = \frac{k(2e)(13e)}{d} = \frac{8.99\times10^{9}\times26\times(1.60\times10^{-19})^2}{5.5\times10^{-15}} = 1.09\times10^{-12}\ \text{J}$$
+
+      $$E_\text{K} = \frac{1.09\times10^{-12}}{1.60\times10^{-13}} = 6.8\ \text{MeV}$$
+
+      **(c)** Rutherford's scattering model assumes only the inverse-square electric repulsion between point charges. When the alpha comes within range of the strong nuclear force (about $10^{-15}\ \text{m}$ from the nuclear surface), this short-range attractive force also acts, and nuclear reactions may occur, so the observed scattering deviates from the prediction. The energy at which deviations begin gives an estimate of the nuclear radius.

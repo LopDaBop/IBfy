@@ -175,7 +175,8 @@ input, textarea, select { font: inherit; color: inherit; }
 .big-icon:hover { color: #fff; transform: scale(1.04); }
 .big-icon.on { color: var(--accent); }
 
-.tabs { display: flex; gap: 8px; padding: 0 24px 16px; }
+.tabs { display: flex; gap: 8px; padding: 0 24px 16px; overflow-x: auto; scrollbar-width: none; }
+.tabs > * { flex: none; }
 
 /* track table */
 .tt { padding: 0 24px 24px; }
@@ -433,10 +434,15 @@ kbd { background: #333; border-radius: 4px; padding: 1px 6px; font-size: 12px; b
   .app { grid-template-columns: 1fr; grid-template-rows: 0 minmax(0, 1fr) var(--player-h) 64px; grid-template-areas: 'top' 'main' 'player' 'nav'; padding: 0; column-gap: 0; }
   .topbar, .left, .right { display: none; }
   .main { border-radius: 0; }
-  .player { grid-template-columns: 1fr auto; margin: 0 8px; background: #3b2716; border-radius: 6px; padding: 0 4px 0 0; position: relative; overflow: hidden; }
+  .player { grid-template-columns: minmax(0, 1fr) auto auto; margin: 0 8px; background: #3b2716; border-radius: 6px; padding: 0 8px 0 0; position: relative; overflow: hidden; gap: 4px; }
   .player .controls .bar-row, .player .controls .ctrl-row .hide-sm, .player .extras .hide-sm { display: none; }
-  .player .controls { position: absolute; left: 0; right: 0; bottom: 0; }
-  .player .extras { padding: 0; }
+  .player .controls { order: 3; }
+  .player .ctrl-play { background: none; color: #fff; width: 40px; height: 40px; }
+  .player .ctrl-play svg { width: 24px; height: 24px; }
+  .player .extras { padding: 0; order: 2; }
+  .np { padding-left: 4px; gap: 8px; }
+  .np .cover-wrap { width: 48px !important; }
+  .np > .icon-btn { display: none; }
   .mobile-progress { position: absolute; left: 8px; right: 8px; bottom: 0; height: 2px; background: rgba(255,255,255,.25); }
   .mobile-progress > div { height: 100%; background: #fff; }
   .bottom-nav { grid-area: nav; display: flex; justify-content: space-around; align-items: center; background: linear-gradient(transparent, #000 50%); font-size: 11px; color: var(--sub); }

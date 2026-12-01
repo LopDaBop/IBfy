@@ -192,9 +192,9 @@ questions:
 
       **(c)** Swap: $x = 4 - e^{y/2} \Rightarrow e^{y/2} = 4 - x \Rightarrow y = 2\ln(4 - x)$. The range of $f$ is $f(x) < 4$, so the domain of $f^{-1}$ is $x < 4$.
 
-      **(d)** Solve $4 - e^{x/2} = x$ on the GDC: $x pprox 1.68$, so the point is $(1.68, 1.68)$. Since it lies on $y = x$, it is on both $f$ and its reflection $f^{-1}$.
+      **(d)** Solve $4 - e^{x/2} = x$ on the GDC: $x \approx 1.68$, so the point is $(1.68, 1.68)$. Since it lies on $y = x$, it is on both $f$ and its reflection $f^{-1}$.
 
-      **(e)** Graph $y = 4 - e^{x/2}$ and $y = 2n(4 - x)$ and find all intersections: $x pprox -2.31$ (where $y pprox 3.69$) and $x pprox 3.69$ (where $y pprox -2.31$), as well as the point in (d).
+      **(e)** Graph $y = 4 - e^{x/2}$ and $y = 2\ln(4 - x)$ and find all intersections: $x \approx -2.31$ (where $y \approx 3.69$) and $x \approx 3.69$ (where $y \approx -2.31$), as well as the point in (d).
 
       If $(a, b)$ is on both graphs, then reflecting in $y = x$ shows $(b, a)$ is also on both graphs. So intersections off the line $y = x$ always come in mirror-image pairs.
 

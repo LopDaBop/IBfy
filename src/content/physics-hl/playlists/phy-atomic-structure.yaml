@@ -1,0 +1,187 @@
+id: phy-atomic-structure
+title: "Structure of the Atom: Nucleus and Spectra"
+topic: phy-e
+order: 1
+syllabus: "E.1"
+level: SL
+description: >-
+  The gold-foil surprise, nuclear notation, emission and absorption spectra, and how
+  quantised energy levels give every element its own barcode of light.
+tracks:
+  - id: phy-atomic-structure-01
+    title: "Inside the Atom: The Gold Foil Surprise"
+    description: "The Geiger–Marsden–Rutherford experiment and the birth of the nuclear model."
+    style: podcast
+  - id: phy-atomic-structure-02
+    title: "Nuclear Notation: Reading A, Z and N"
+    description: "Nucleon number, proton number, isotopes and nuclides."
+    style: podcast
+  - id: phy-atomic-structure-03
+    title: "Spectra: Fingerprints of the Elements"
+    description: "Continuous, emission and absorption spectra, and how we know what stars are made of."
+    style: podcast
+  - id: phy-atomic-structure-04
+    title: "Energy Levels and Photons: E = hf"
+    description: "Electrons jumping between levels and the photons that carry the difference."
+    style: podcast
+  - id: phy-atomic-structure-05
+    title: Atomic Structure Exam Tips
+    description: "Electronvolt conversions, counting spectral lines and describing the gold-foil results."
+    style: podcast
+questions:
+  - id: phy-atomic-structure-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      In the Geiger–Marsden experiment, most alpha particles passed straight through a thin gold foil. What did this suggest?
+
+      **A.** The atom is mostly empty space.
+
+      **B.** The nucleus is positively charged.
+
+      **C.** Electrons orbit in fixed energy levels.
+
+      **D.** Gold atoms are smaller than alpha particles.
+    answer: |
+      A
+    explanation: |
+      If most alpha particles pass through undeflected, most of the volume of the atom must contain nothing that can deflect them: the atom is mostly empty space. The positive charge and concentration of mass in the nucleus were deduced from the **few** particles deflected through large angles.
+  - id: phy-atomic-structure-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      How many neutrons are in a nucleus of $^{56}_{26}\text{Fe}$?
+
+      **A.** 26
+
+      **B.** 30
+
+      **C.** 56
+
+      **D.** 82
+    answer: |
+      B
+    explanation: |
+      $A = 56$ is the nucleon number and $Z = 26$ the proton number, so $N = A - Z = 56 - 26 = 30$.
+  - id: phy-atomic-structure-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      An electron in a hydrogen atom moves from the energy level at $-3.40\ \text{eV}$ to the level at $-13.6\ \text{eV}$.
+
+      **(a)** Calculate the energy of the emitted photon in joules. [2]
+
+      **(b)** Calculate the wavelength of the photon and state the region of the electromagnetic spectrum. [2]
+    answer: |
+      **(a)** $1.63\times10^{-18}\ \text{J}$
+
+      **(b)** $1.22\times10^{-7}\ \text{m}$ ($122\ \text{nm}$), ultraviolet
+    explanation: |
+      **(a)** $\Delta E = -3.40 - (-13.6) = 10.2\ \text{eV} = 10.2\times1.60\times10^{-19} = 1.63\times10^{-18}\ \text{J}$
+
+      **(b)** $$\lambda = \frac{hc}{E} = \frac{6.63\times10^{-34}\times3.00\times10^{8}}{1.63\times10^{-18}} = 1.22\times10^{-7}\ \text{m}$$
+
+      This is shorter than visible light (about $400$–$700\ \text{nm}$), so it is ultraviolet.
+  - id: phy-atomic-structure-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      White light passes through a cool sample of hydrogen gas and is then dispersed by a prism. What is observed?
+
+      **A.** A continuous spectrum only
+
+      **B.** Bright coloured lines on a dark background
+
+      **C.** Dark lines on a continuous spectrum
+
+      **D.** A single bright line
+    answer: |
+      C
+    explanation: |
+      Hydrogen atoms absorb photons whose energies exactly match the differences between their energy levels. These wavelengths are removed from the transmitted beam (re-emission occurs in all directions), producing an absorption spectrum: dark lines on a continuous background. B would be the emission spectrum of hot hydrogen.
+  - id: phy-atomic-structure-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Four energy levels of an atom are at $-0.85\ \text{eV}$, $-1.51\ \text{eV}$, $-3.40\ \text{eV}$ and $-13.6\ \text{eV}$.
+
+      **(a)** Determine the number of different photon energies that can be emitted by transitions between these levels. [1]
+
+      **(b)** Calculate the longest wavelength that can be emitted. [3]
+    answer: |
+      **(a)** 6
+
+      **(b)** $1.9\times10^{-6}\ \text{m}$
+    explanation: |
+      **(a)** Each pair of levels gives one transition: $\binom{4}{2} = 6$ photon energies.
+
+      **(b)** The longest wavelength comes from the smallest energy gap, between $-0.85$ and $-1.51\ \text{eV}$: $\Delta E = 0.66\ \text{eV} = 1.06\times10^{-19}\ \text{J}$.
+
+      $$\lambda = \frac{hc}{\Delta E} = \frac{6.63\times10^{-34}\times3.00\times10^{8}}{0.66\times1.60\times10^{-19}} = 1.9\times10^{-6}\ \text{m}$$
+
+      (infrared)
+  - id: phy-atomic-structure-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      In the Geiger–Marsden–Rutherford experiment, a beam of alpha particles was directed at a very thin gold foil in an evacuated chamber.
+
+      **(a)** Outline why the apparatus was evacuated and why the foil was very thin. [2]
+
+      **(b)** Describe the observations of the experiment. [2]
+
+      **(c)** Explain how these observations led to the nuclear model of the atom. [2]
+    answer: |
+      **(a)** Vacuum: so alpha particles are not stopped or scattered by air. Thin foil: so each alpha particle interacts with at most one nucleus.
+
+      **(b)** Most went straight through; a few were deflected through small angles; a very small number (about 1 in 8000) were deflected by more than $90^\circ$.
+
+      **(c)** Mostly empty space; large deflections need a very strong repulsive force from a tiny, dense, positively charged nucleus containing most of the mass.
+    explanation: |
+      **(a)** Alpha particles have a range of only a few cm in air, so air would absorb and scatter them. A thin foil (a few hundred atoms thick) means each alpha is scattered by at most one nucleus, so the deflection reflects single interactions.
+
+      **(b)** The great majority passed through undeflected or with very small deflections. A small fraction were deflected through large angles, and very occasionally an alpha particle bounced back (deflection greater than $90^\circ$).
+
+      **(c)**
+      - Undeflected majority → the atom is mostly empty space.
+      - Large deflections of the massive, fast alpha particles → a very strong repulsive electric force, only possible if the positive charge is concentrated in a very small region.
+      - Bouncing back from gold rather than pushing gold aside → that region also contains most of the atom's mass.
+
+      This tiny, dense, positive core is the nucleus, with electrons occupying the space around it.
+  - id: phy-atomic-structure-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A sodium street lamp emits most of its light at a wavelength of $589\ \text{nm}$.
+
+      **(a)** Calculate the energy of a photon of this wavelength in eV. [2]
+
+      **(b)** The lamp emits $2.0\ \text{W}$ of light at this wavelength. Calculate the number of photons emitted per second. [2]
+
+      **(c)** The spectrum of sunlight contains a dark line at $589\ \text{nm}$. Explain the origin of this line. [3]
+    answer: |
+      **(a)** $2.1\ \text{eV}$
+
+      **(b)** $5.9\times10^{18}\ \text{s}^{-1}$
+
+      **(c)** Sodium atoms in the Sun's cooler outer layers absorb $589\ \text{nm}$ photons (matching an energy-level gap) and re-emit them in random directions, so fewer reach us at that wavelength.
+    explanation: |
+      **(a)** $E = \dfrac{hc}{\lambda} = \dfrac{6.63\times10^{-34}\times3.00\times10^{8}}{589\times10^{-9}} = 3.38\times10^{-19}\ \text{J} = \dfrac{3.38\times10^{-19}}{1.60\times10^{-19}} = 2.1\ \text{eV}$
+
+      **(b)** $n = \dfrac{P}{E} = \dfrac{2.0}{3.38\times10^{-19}} = 5.9\times10^{18}$ photons per second
+
+      **(c)** Light with a continuous spectrum from the hot interior passes through the cooler gas of the Sun's outer layers. Sodium atoms there absorb photons of exactly $2.1\ \text{eV}$, exciting electrons to a higher level. The excited atoms de-excite, re-emitting photons in **all** directions, so the intensity at $589\ \text{nm}$ travelling towards Earth is greatly reduced, giving a dark line. This is how we know sodium is present in the Sun.

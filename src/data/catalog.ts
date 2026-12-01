@@ -200,9 +200,12 @@ function generatePapers(sid: string): PastPaper[] {
   const isSci = ['physics-hl', 'chemistry-hl', 'biology'].includes(sid);
   const first = isMath ? 2021 : 2016;
   const papersFor = (year: number) => (isSci && year >= 2025 ? ['Paper 1', 'Paper 2'] : ['Paper 1', 'Paper 2', 'Paper 3']);
-  for (let y = 2025; y >= first; y--) {
+  const now = new Date();
+  for (let y = now.getFullYear(); y >= first; y--) {
     for (const session of ['November', 'May']) {
       if (y === 2020 && session === 'May') continue; // May 2020 exams were cancelled
+      // only sessions that have already been sat
+      if (y === now.getFullYear() && now.getMonth() < (session === 'May' ? 4 : 10)) continue;
       const tzs = session === 'May' ? ['TZ1', 'TZ2'] : [undefined];
       for (const tz of tzs)
         for (const paper of papersFor(y)) out.push({ key: paperKey(y, session, tz, paper), year: y, session, timezone: tz, paper });

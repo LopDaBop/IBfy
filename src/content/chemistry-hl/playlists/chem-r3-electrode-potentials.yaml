@@ -1,0 +1,203 @@
+id: chem-r3-electrode-potentials
+title: "Electrode Potentials and Aqueous Electrolysis"
+topic: chem-r3
+order: 6
+syllabus: "R3.2 (AHL)"
+level: AHL
+description: >-
+  Standard electrode potentials rank every half-cell. Calculate cell EMFs, link them to Gibbs
+  energy, predict the products of aqueous electrolysis and explain electroplating.
+tracks:
+  - id: chem-r3-electrode-potentials-01
+    title: "Standard Electrode Potentials: A League Table for Electrons"
+    description: "What E standard measures, the hydrogen electrode and how to read the data booklet table."
+    style: podcast
+  - id: chem-r3-electrode-potentials-02
+    title: "Cell EMF and Spontaneity"
+    description: "E cathode minus E anode, and predicting whether a redox reaction will happen."
+    style: podcast
+  - id: chem-r3-electrode-potentials-03
+    title: "Delta G Equals Minus n F E"
+    description: "Turning volts into kilojoules and connecting electrochemistry to thermodynamics."
+    style: podcast
+  - id: chem-r3-electrode-potentials-04
+    title: "Electrolysis of Aqueous Solutions: Who Gets Discharged?"
+    description: "Water competes with the ions: using E values and concentration to predict products."
+    style: podcast
+  - id: chem-r3-electrode-potentials-05
+    title: "Electroplating and Copper Purification"
+    description: "Active electrodes, plating cells and why the electrolyte colour stays the same."
+    style: podcast
+  - id: chem-r3-electrode-potentials-06
+    title: "Exam Clinic: Predicting Products Like an Examiner"
+    description: "Worked aqueous electrolysis questions and the classic sign errors."
+    style: podcast
+questions:
+  - id: chem-r3-electrode-potentials-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      $E^{\ominus}(\ce{Zn^2+}/\ce{Zn}) = -0.76\ \text{V}$ and $E^{\ominus}(\ce{Cu^2+}/\ce{Cu}) = +0.34\ \text{V}$. What is the standard cell potential of a zinc–copper cell?
+
+      **A.** $-1.10\ \text{V}$
+
+      **B.** $+0.42\ \text{V}$
+
+      **C.** $+1.10\ \text{V}$
+
+      **D.** $+0.42\ \text{V}$ or $-0.42\ \text{V}$ depending on the direction
+    answer: |
+      **C**
+    explanation: |
+      $E^{\ominus}_{\text{cell}} = E^{\ominus}_{\text{cathode}} - E^{\ominus}_{\text{anode}} = +0.34 - (-0.76) = +1.10\ \text{V}$
+
+      Copper has the more positive $E^{\ominus}$, so $\ce{Cu^2+}$ is reduced at the cathode.
+  - id: chem-r3-electrode-potentials-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Concentrated aqueous sodium chloride is electrolysed with inert electrodes. What are the main products?
+
+      | | Cathode | Anode |
+      |---|---|---|
+      | **A.** | sodium | chlorine |
+      | **B.** | hydrogen | chlorine |
+      | **C.** | hydrogen | oxygen |
+      | **D.** | sodium | oxygen |
+    answer: |
+      **B**
+    explanation: |
+      At the cathode, water ($E^{\ominus} = -0.83\ \text{V}$) is far easier to reduce than $\ce{Na+}$ ($-2.71\ \text{V}$), so hydrogen forms. At the anode, the high concentration of $\ce{Cl-}$ means chloride is oxidised in preference to water, giving chlorine.
+  - id: chem-r3-electrode-potentials-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 2
+    question: |
+      Calculate $\Delta G^{\ominus}$ for the reaction $\ce{Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)}$, given $E^{\ominus}_{\text{cell}} = +1.10\ \text{V}$. ($F = 96\,500\ \text{C mol}^{-1}$)
+    answer: |
+      $-212\ \text{kJ mol}^{-1}$
+    explanation: |
+      $n = 2$ electrons transferred.
+
+      $$\Delta G^{\ominus} = -nFE^{\ominus} = -2 \times 96\,500 \times 1.10 = -212\,300\ \text{J mol}^{-1} = -212\ \text{kJ mol}^{-1}$$
+
+      Negative $\Delta G^{\ominus}$ ↔ positive $E^{\ominus}_{\text{cell}}$ ↔ spontaneous.
+  - id: chem-r3-electrode-potentials-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      | Half-equation | $E^{\ominus}$ / V |
+      |---|---|
+      | $\ce{I2 + 2e- <=> 2I-}$ | $+0.54$ |
+      | $\ce{Fe^3+ + e- <=> Fe^2+}$ | $+0.77$ |
+      | $\ce{Br2 + 2e- <=> 2Br-}$ | $+1.09$ |
+
+      **(a)** Deduce whether $\ce{Fe^3+}$ ions will oxidise **(i)** iodide ions and **(ii)** bromide ions under standard conditions.
+
+      **(b)** Write the equation for any reaction that occurs.
+    answer: |
+      **(a)(i)** Yes, $E^{\ominus}_{\text{cell}} = +0.23\ \text{V}$; **(ii)** No, $E^{\ominus}_{\text{cell}} = -0.32\ \text{V}$
+
+      **(b)** $\ce{2Fe^3+ + 2I- -> 2Fe^2+ + I2}$
+    explanation: |
+      **(i)** $\ce{Fe^3+}$ reduced (cathode), $\ce{I-}$ oxidised (anode): $0.77 - 0.54 = +0.23\ \text{V} > 0$ → spontaneous.
+
+      **(ii)** $\ce{Fe^3+}$ reduced, $\ce{Br-}$ oxidised: $0.77 - 1.09 = -0.32\ \text{V} < 0$ → not spontaneous. In fact the reverse happens: bromine oxidises $\ce{Fe^2+}$.
+
+      **Common mistake:** doubling $E^{\ominus}$ when the half-equation is doubled. Electrode potentials do not depend on the coefficients.
+  - id: chem-r3-electrode-potentials-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      A steel spoon is to be electroplated with silver.
+
+      **(a)** State what should be used as the anode, the cathode and the electrolyte.
+
+      **(b)** Write the half-equations at each electrode.
+
+      **(c)** Explain why the concentration of silver ions in the electrolyte stays constant.
+    answer: |
+      **(a)** Anode: pure silver; cathode: the spoon; electrolyte: a solution of a silver salt, e.g. $\ce{AgNO3(aq)}$.
+
+      **(b)** Anode: $\ce{Ag -> Ag+ + e-}$; cathode: $\ce{Ag+ + e- -> Ag}$
+
+      **(c)** For every $\ce{Ag+}$ ion deposited on the spoon, one $\ce{Ag+}$ ion enters the solution from the silver anode.
+    explanation: |
+      The object to be plated is always the cathode, because metal ions are reduced there. Using an active (silver) anode means the anode itself is oxidised in preference to water.
+  - id: chem-r3-electrode-potentials-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A cell is made from a $\ce{Ni^2+}/\ce{Ni}$ half-cell ($E^{\ominus} = -0.26\ \text{V}$) and a $\ce{Ag+}/\ce{Ag}$ half-cell ($E^{\ominus} = +0.80\ \text{V}$).
+
+      **(a)** Identify the positive electrode and write the overall cell equation.
+
+      **(b)** Calculate $E^{\ominus}_{\text{cell}}$.
+
+      **(c)** Calculate $\Delta G^{\ominus}$ for the reaction.
+
+      **(d)** Use $\Delta G^{\ominus} = -RT\ln K$ to estimate $K$ at 298 K and comment on the value.
+
+      **(e)** Describe the standard hydrogen electrode and explain why it is needed.
+    answer: |
+      **(a)** Silver; $\ce{Ni(s) + 2Ag+(aq) -> Ni^2+(aq) + 2Ag(s)}$
+
+      **(b)** $+1.06\ \text{V}$
+
+      **(c)** $-205\ \text{kJ mol}^{-1}$
+
+      **(d)** $K \approx 8 \times 10^{35}$; the reaction goes essentially to completion.
+
+      **(e)** Platinum electrode in $1.00\ \text{mol dm}^{-3}\ \ce{H+}$ with $\ce{H2}$ gas at 100 kPa, 298 K, assigned $E^{\ominus} = 0.00\ \text{V}$; a single electrode potential cannot be measured on its own, so all values are measured relative to this reference.
+    explanation: |
+      **(b)** $E^{\ominus}_{\text{cell}} = 0.80 - (-0.26) = +1.06\ \text{V}$
+
+      **(c)** $n = 2$: $\Delta G^{\ominus} = -2 \times 96\,500 \times 1.06 = -204\,580\ \text{J mol}^{-1} \approx -205\ \text{kJ mol}^{-1}$
+
+      **(d)** $$\ln K = \frac{204\,580}{8.31 \times 298} = 82.6 \Rightarrow K = e^{82.6} \approx 8 \times 10^{35}$$
+
+      Note that $n$ is 2 even though each $\ce{Ag+}$ accepts only one electron — two silver ions are reduced per nickel atom.
+  - id: chem-r3-electrode-potentials-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Aqueous copper(II) sulfate is electrolysed in two experiments.
+
+      **Experiment 1:** inert (graphite) electrodes. **Experiment 2:** copper electrodes.
+
+      **(a)** For Experiment 1, write the half-equations at each electrode and describe what is observed in the electrolyte.
+
+      **(b)** In Experiment 1, $0.635\ \text{g}$ of copper is deposited. Calculate the volume of gas produced at the anode at STP, in $\text{cm}^3$. (Molar volume at STP $= 22.7\ \text{dm}^3\ \text{mol}^{-1}$)
+
+      **(c)** For Experiment 2, write the anode half-equation and explain why the electrolyte colour does not change.
+
+      **(d)** Explain how Experiment 2 can be used to purify copper.
+    answer: |
+      **(a)** Cathode: $\ce{Cu^2+ + 2e- -> Cu}$; anode: $\ce{2H2O -> O2 + 4H+ + 4e-}$. Blue colour fades; bubbles at the anode; solution becomes acidic.
+
+      **(b)** $113\ \text{cm}^3$ of oxygen
+
+      **(c)** $\ce{Cu -> Cu^2+ + 2e-}$; copper ions enter the solution at the anode as fast as they are removed at the cathode.
+
+      **(d)** Impure copper as the anode, pure copper as the cathode: copper dissolves from the anode and deposits as pure copper on the cathode; less reactive impurities fall as anode sludge, more reactive metal ions stay in solution.
+    explanation: |
+      **(a)** Sulfate is very difficult to oxidise, so water is oxidised instead, producing $\ce{O2}$ and $\ce{H+}$. $\ce{Cu^2+}$ ($E^{\ominus} = +0.34\ \text{V}$) is reduced in preference to water.
+
+      **(b)** $n(\ce{Cu}) = \dfrac{0.635}{63.55} = 9.99 \times 10^{-3}$ mol; electrons $= 2 \times 9.99 \times 10^{-3} = 0.0200$ mol
+
+      $n(\ce{O2}) = \dfrac{0.0200}{4} = 5.00 \times 10^{-3}$ mol; $V = 5.00 \times 10^{-3} \times 22.7 = 0.113\ \text{dm}^3 = 113\ \text{cm}^3$
+
+      **Common mistake:** assuming a 1 : 1 ratio between Cu and $\ce{O2}$. Balance the electrons: 2 Cu per $\ce{O2}$.

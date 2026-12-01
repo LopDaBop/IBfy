@@ -1,0 +1,181 @@
+id: chem-r3-cells
+title: "Electrochemical Cells: Batteries and Electrolysis"
+topic: chem-r3
+order: 5
+syllabus: "R3.2"
+level: SL
+description: >-
+  Galvanic cells turn chemical energy into electricity; electrolytic cells do the reverse.
+  Electrodes, salt bridges, rechargeable batteries, fuel cells and molten-salt electrolysis.
+tracks:
+  - id: chem-r3-cells-01
+    title: "Batteries Decoded: How a Galvanic Cell Makes Electricity"
+    description: "Splitting a redox reaction in two so the electrons have to travel through a wire."
+    style: podcast
+  - id: chem-r3-cells-02
+    title: "Salt Bridges, Anodes and Cathodes: The Naming Rules"
+    description: "Which electrode is which, and why ions must flow as well as electrons."
+    style: podcast
+  - id: chem-r3-cells-03
+    title: "Primary Cells, Rechargeables and Fuel Cells"
+    description: "Single-use, secondary and fuel cells compared: advantages and limitations."
+    style: podcast
+  - id: chem-r3-cells-04
+    title: "Electrolysis of Molten Salts: Forcing Reactions Backward"
+    description: "Using electrical energy to drive non-spontaneous redox reactions."
+    style: podcast
+  - id: chem-r3-cells-05
+    title: "Exam Clinic: Diagrams, Electron Flow and Ion Flow"
+    description: "Labelling cell diagrams and comparing galvanic and electrolytic cells."
+    style: podcast
+questions:
+  - id: chem-r3-cells-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which statement is correct for a galvanic (voltaic) cell?
+
+      **A.** Oxidation occurs at the cathode, which is positive.
+
+      **B.** Oxidation occurs at the anode, which is negative.
+
+      **C.** Reduction occurs at the anode, which is negative.
+
+      **D.** Electrons flow through the salt bridge.
+    answer: |
+      **B**
+    explanation: |
+      In every cell, oxidation happens at the **anode** and reduction at the **cathode**. In a galvanic cell, the anode releases electrons into the external circuit, so it is the negative electrode. Electrons flow through the wire; ions (not electrons) move through the salt bridge.
+  - id: chem-r3-cells-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What are the products at the electrodes when molten lead(II) bromide is electrolysed with inert electrodes?
+
+      | | Cathode (−) | Anode (+) |
+      |---|---|---|
+      | **A.** | lead | bromine |
+      | **B.** | bromine | lead |
+      | **C.** | hydrogen | bromine |
+      | **D.** | lead | oxygen |
+    answer: |
+      **A**
+    explanation: |
+      Positive $\ce{Pb^2+}$ ions are attracted to the negative cathode and reduced: $\ce{Pb^2+ + 2e- -> Pb}$. Negative $\ce{Br-}$ ions are oxidised at the positive anode: $\ce{2Br- -> Br2 + 2e-}$. There is no water, so hydrogen and oxygen cannot form.
+  - id: chem-r3-cells-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      A galvanic cell is made from a zinc electrode in $\ce{ZnSO4(aq)}$ and a copper electrode in $\ce{CuSO4(aq)}$, connected by a salt bridge of $\ce{KNO3(aq)}$.
+
+      **(a)** Write the half-equations at each electrode, identifying the anode and the cathode.
+
+      **(b)** State the direction of electron flow in the external circuit.
+
+      **(c)** Explain the function of the salt bridge.
+    answer: |
+      **(a)** Anode (−): $\ce{Zn -> Zn^2+ + 2e-}$; cathode (+): $\ce{Cu^2+ + 2e- -> Cu}$
+
+      **(b)** From zinc to copper.
+
+      **(c)** It allows ions to move between the half-cells, completing the circuit and keeping each solution electrically neutral.
+    explanation: |
+      Zinc is more reactive (a better reducing agent), so it is oxidised. As $\ce{Zn^2+}$ builds up in one beaker and $\ce{Cu^2+}$ is removed from the other, $\ce{NO3-}$ ions move towards the zinc half-cell and $\ce{K+}$ ions towards the copper half-cell, balancing charge.
+
+      **Common mistake:** saying "electrons flow through the salt bridge".
+  - id: chem-r3-cells-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Explain why solid sodium chloride does not conduct electricity but molten sodium chloride does.
+
+      **(b)** Write the half-equations for the electrolysis of molten sodium chloride and identify the products at each electrode.
+    answer: |
+      **(a)** In the solid, ions are fixed in the lattice and cannot move; when molten, the ions are free to move and carry charge.
+
+      **(b)** Cathode: $\ce{Na+ + e- -> Na}$ (sodium); anode: $\ce{2Cl- -> Cl2 + 2e-}$ (chlorine).
+    explanation: |
+      Ionic compounds conduct only when the ions are mobile — when molten or dissolved. In electrolysis, conduction in the electrolyte is by ions; in the external wires it is by electrons.
+  - id: chem-r3-cells-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Compare a galvanic cell and an electrolytic cell in terms of energy conversion and spontaneity.
+
+      **(b)** Distinguish between a primary cell and a secondary cell, giving one example of each.
+    answer: |
+      **(a)** Galvanic: chemical → electrical energy; spontaneous redox reaction. Electrolytic: electrical → chemical energy; drives a non-spontaneous reaction.
+
+      **(b)** Primary cells cannot be recharged (e.g. alkaline zinc–manganese dioxide battery); secondary cells can be recharged because the reaction is reversed by an external current (e.g. lithium-ion, lead–acid).
+    explanation: |
+      In a secondary cell, recharging is electrolysis: an external power supply forces the discharge reaction to run backwards. In a primary cell the products cannot easily be converted back.
+  - id: chem-r3-cells-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      A student builds a cell from a magnesium electrode in $\ce{Mg(NO3)2(aq)}$ and a silver electrode in $\ce{AgNO3(aq)}$.
+
+      **(a)** Predict which electrode is the anode, using the reactivity of the metals.
+
+      **(b)** Write the overall equation for the cell reaction.
+
+      **(c)** Describe the changes in mass of each electrode as the cell operates.
+
+      **(d)** Explain why a salt bridge of potassium chloride would be unsuitable for this cell.
+    answer: |
+      **(a)** Magnesium (more reactive, oxidised).
+
+      **(b)** $\ce{Mg(s) + 2Ag+(aq) -> Mg^2+(aq) + 2Ag(s)}$
+
+      **(c)** The Mg electrode loses mass; the Ag electrode gains mass.
+
+      **(d)** Chloride ions would form a precipitate of silver chloride with $\ce{Ag+}$, removing silver ions and blocking the salt bridge.
+    explanation: |
+      **(b)** Half-equations: $\ce{Mg -> Mg^2+ + 2e-}$ and $\ce{Ag+ + e- -> Ag}$ (×2). Adding gives the overall equation.
+
+      **(c)** Mg atoms leave as ions; silver ions deposit as metal on the silver electrode. For every 1 mol Mg (24.31 g) lost, 2 mol Ag (215.7 g) are deposited.
+
+      **(d)** $\ce{Ag+(aq) + Cl-(aq) -> AgCl(s)}$
+  - id: chem-r3-cells-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Aluminium is extracted by electrolysis of aluminium oxide dissolved in molten cryolite, using carbon electrodes.
+
+      **(a)** Write the half-equations at the cathode and the anode.
+
+      **(b)** In one cell, $1.20$ mol of oxygen gas is produced. Calculate the mass of aluminium formed.
+
+      **(c)** Explain why the carbon anodes must be replaced regularly.
+
+      **(d)** Suggest why aluminium is not extracted by heating its oxide with carbon, as iron is.
+    answer: |
+      **(a)** Cathode: $\ce{Al^3+ + 3e- -> Al}$; anode: $\ce{2O^2- -> O2 + 4e-}$
+
+      **(b)** $43.2\ \text{g}$
+
+      **(c)** The hot oxygen reacts with the carbon anodes to form carbon dioxide, so they burn away.
+
+      **(d)** Aluminium is more reactive than carbon (a stronger reducing agent), so carbon cannot reduce aluminium oxide.
+    explanation: |
+      **(b)** Each $\ce{O2}$ releases 4 electrons: $n(\ce{e-}) = 4 \times 1.20 = 4.80$ mol.
+
+      Each Al needs 3 electrons: $n(\ce{Al}) = 4.80 / 3 = 1.60$ mol.
+
+      Mass $= 1.60 \times 26.98 = 43.2\ \text{g}$
+
+      Overall: $\ce{2Al2O3 -> 4Al + 3O2}$ — 4 Al : 3 $\ce{O2}$, consistent with $1.60 : 1.20$.
