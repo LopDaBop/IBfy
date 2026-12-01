@@ -1,0 +1,13 @@
+id: ibfy-guide
+name: IBfy Guide
+short: IBfy Guide
+group: 0
+color: "#ff8a1f"
+symbol: "▶"
+description: How IBfy works, and how to get the most out of it.
+topics:
+  - id: guide-start
+    code: Start here
+    name: Getting Started
+    color: "#e8590c"
+    description: A short tour of the app.

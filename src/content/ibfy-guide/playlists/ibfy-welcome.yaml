@@ -1,0 +1,19 @@
+id: ibfy-welcome
+title: Welcome to IBfy
+topic: guide-start
+order: 1
+level: SL
+description: >-
+  Start here. A three-episode tour of how IBfy is organised, how to study with it,
+  and how to add your own transcripts, audio and past papers.
+tracks:
+  - id: ibfy-welcome-01
+    title: "Welcome to IBfy: The Tour"
+    description: "Where everything lives: your library, subjects, topics, playlists, lyrics and the player."
+  - id: ibfy-welcome-02
+    title: "How to Study With IBfy"
+    description: "The listen, read, practise, review loop, and how to use question banks and practice sessions."
+  - id: ibfy-welcome-03
+    title: "Make It Yours: Imports, Papers and Playlists"
+    description: "Adding NotebookLM transcripts and audio, past paper links, your own playlists and hiding subjects."
+questions: []

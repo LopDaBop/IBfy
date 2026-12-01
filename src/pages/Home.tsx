@@ -7,6 +7,7 @@ import { getTrack } from '../store/imports';
 import { Page } from '../components/Page';
 import { Card, QuickItem, Shelf } from '../components/Cards';
 import { Cover, LikedCover, PlaylistCover, SubjectCover, TopicCover, UserCover } from '../components/Cover';
+import { TourBanner } from '../components/TourBanner';
 import { dayNumber, greeting, seededShuffle, plural, darken } from '../lib/util';
 
 function recentItemView(r: RecentItem, lib: ReturnType<typeof useLibrary.getState>) {
@@ -146,6 +147,7 @@ export function Home() {
           </button>
         ))}
       </div>
+      {!lib.tourDismissed && <TourBanner />}
       <div className="pad">
         <h1 style={{ fontSize: 32, margin: '0 0 16px', letterSpacing: '-.02em' }}>{greeting()}</h1>
         <div className="quick">

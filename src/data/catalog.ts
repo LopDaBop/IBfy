@@ -30,7 +30,7 @@ for (const [p, fn] of Object.entries(transcriptFiles)) transcriptLoaders.set(bas
 const audioUrls = new Map<string, string>();
 for (const [p, url] of Object.entries(audioFiles)) audioUrls.set(baseName(p), url);
 
-export const groupNames: string[] = (catalogFile?.groups ?? []).map((g: Raw) => g.name);
+export const groupNames: string[] = (catalogFile?.groups ?? []).filter((g: Raw) => !g.hidden).map((g: Raw) => g.name);
 export const subjects: Subject[] = [];
 export const subjectMap = new Map<string, Subject>();
 export const topicMap = new Map<string, Topic>();
@@ -67,7 +67,8 @@ for (const g of catalogFile?.groups ?? []) {
       subj.topics.push(topic);
       topicMap.set(topic.id, topic);
     }
-    subjects.push(subj);
+    // hidden groups (the IBfy guide) are reachable by link but not listed as subjects
+    if (!g.hidden) subjects.push(subj);
     subjectMap.set(subj.id, subj);
   }
 }

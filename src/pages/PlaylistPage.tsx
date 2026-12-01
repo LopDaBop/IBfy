@@ -1,6 +1,6 @@
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { MoreHorizontal, Shuffle, PlusCircle, CheckCircle2, ListMusic, FileQuestion } from 'lucide-react';
-import { playlistMap, subjectMap, topicMap } from '../data/catalog';
+import { playlistMap, subjectMap, subjects, topicMap } from '../data/catalog';
 import { useLibrary } from '../store/library';
 import { usePlayer, playContext, toggleShuffle } from '../store/player';
 import { useUI } from '../store/ui';
@@ -26,6 +26,7 @@ export function PlaylistPage() {
   const subj = subjectMap.get(p.subjectId)!;
   const topic = topicMap.get(p.topic)!;
   const tab = params.get('tab') === 'questions' ? 'questions' : 'episodes';
+  const listed = subjects.includes(subj);
   const ids = p.tracks.map((t) => t.id);
   const available = p.tracks.filter((t) => t.available);
   const total = available.reduce((a, t) => a + wordsToSeconds(t.words), 0);
@@ -59,8 +60,12 @@ export function PlaylistPage() {
             <span className="dot" />
             {plural(p.tracks.length, 'episode')}
             {total > 0 && `, about ${fmtLong(total)}`}
-            <span className="dot" />
-            {plural(p.questions.length, 'question')}
+            {p.questions.length > 0 && (
+              <>
+                <span className="dot" />
+                {plural(p.questions.length, 'question')}
+              </>
+            )}
           </div>
         </div>
       </div>
@@ -82,15 +87,21 @@ export function PlaylistPage() {
         <button className={`chip ${tab === 'episodes' ? 'on' : ''}`} onClick={() => setParams({}, { replace: true })}>
           <ListMusic size={14} /> Episodes · {p.tracks.length}
         </button>
-        <button className={`chip ${tab === 'questions' ? 'on' : ''}`} onClick={() => setParams({ tab: 'questions' }, { replace: true })}>
-          <FileQuestion size={14} /> Question bank · {p.questions.length}
-        </button>
-        <Link className="chip" to={`/subject/${subj.id}/more`}>
-          More questions
-        </Link>
-        <Link className="chip" to={`/subject/${subj.id}/papers`}>
-          Past papers
-        </Link>
+        {p.questions.length > 0 && (
+          <button className={`chip ${tab === 'questions' ? 'on' : ''}`} onClick={() => setParams({ tab: 'questions' }, { replace: true })}>
+            <FileQuestion size={14} /> Question bank · {p.questions.length}
+          </button>
+        )}
+        {listed && (
+          <>
+            <Link className="chip" to={`/subject/${subj.id}/more`}>
+              More questions
+            </Link>
+            <Link className="chip" to={`/subject/${subj.id}/papers`}>
+              Past papers
+            </Link>
+          </>
+        )}
       </div>
       {tab === 'episodes' ? (
         <>

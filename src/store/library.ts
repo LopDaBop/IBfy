@@ -30,6 +30,7 @@ interface LibraryState {
   libraryView: 'list' | 'compact' | 'grid';
   sidebarCollapsed: boolean;
   rightPanel: 'none' | 'nowplaying' | 'queue';
+  tourDismissed: boolean;
 
   setOnboarded: (ids: string[]) => void;
   toggleSubject: (id: string, show?: boolean) => void;
@@ -70,6 +71,7 @@ export const useLibrary = create<LibraryState>()(
       libraryView: 'list',
       sidebarCollapsed: false,
       rightPanel: 'nowplaying',
+      tourDismissed: false,
 
       setOnboarded: (ids) => set({ onboarded: true, visibleSubjects: ids }),
       toggleSubject: (id, show) =>

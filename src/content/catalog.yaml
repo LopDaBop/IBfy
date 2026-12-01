@@ -54,3 +54,8 @@ groups:
     subjects:
       - { id: tok, name: Theory of Knowledge, short: TOK, color: "#495057", symbol: "?!" }
       - { id: ee, name: Extended Essay, short: Extended Essay, color: "#5c7cfa", symbol: "EE" }
+  - id: guide
+    name: IBfy
+    hidden: true
+    subjects:
+      - { id: ibfy-guide, name: IBfy Guide, short: IBfy Guide, color: "#ff8a1f", symbol: "▶" }

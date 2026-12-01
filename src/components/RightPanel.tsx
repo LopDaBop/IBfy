@@ -153,7 +153,7 @@ function NowPlaying() {
         </button>
       </div>
       <LyricsPreview color={color} />
-      {pl && (
+      {pl && pl.questions.length > 0 && (
         <div className="rp-card">
           <div className="rp-card-h">
             Practice this

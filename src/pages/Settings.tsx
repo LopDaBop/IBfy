@@ -183,6 +183,9 @@ export function Settings() {
             <button className="pill-btn outline" onClick={() => lib.set({ onboarded: false })}>
               Show welcome screen again
             </button>
+            <button className="pill-btn outline" onClick={() => lib.set({ tourDismissed: false })}>
+              Show the IBfy tour on Home
+            </button>
           </div>
         </div>
         <p className="muted small" style={{ paddingBottom: 48 }}>
