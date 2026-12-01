@@ -4,11 +4,7 @@ MAYA: Easy. A little Greek letter gamma. It shows up in time dilation, in length
 
 JONAH: So let's meet it. What is gamma?
 
-MAYA: Gamma is called the Lorentz factor. It's defined as one divided by the square root of one minus v squared over c squared. Here v is the relative speed between two inertial frames, and c is the speed of light, three point zero zero times ten to the eight metres per second.
-
-JONAH: Let me hear that once more, slowly.
-
-MAYA: Gamma equals one over the square root of, one minus v squared over c squared. You take your speed as a fraction of light speed, square it, subtract from one, square root, then flip.
+MAYA: Gamma is called the Lorentz factor. It's defined as one divided by the square root of one minus v squared over c squared. Here v is the relative speed between two inertial frames, and c is the speed of light, three point zero zero times ten to the eight metres per second. In words: take your speed as a fraction of light speed, square it, subtract from one, square root, then flip.
 
 JONAH: Okay. And what does it actually measure?
 
@@ -29,11 +25,6 @@ MAYA: Talk me through it.
 JONAH: v over c is zero point six. Square it: zero point three six. One minus zero point three six is zero point six four. Square root of zero point six four is zero point eight. One over zero point eight is one point two five.
 
 MAYA: Perfect. Gamma equals one point two five. Notice how clean that is. Zero point six c and zero point eight c are the exam favourites, because they give exact numbers. At zero point eight c, you get one minus zero point six four, which is zero point three six, root is zero point six, and gamma is one over zero point six, which is five thirds, about one point six seven.
-
-JONAH: So the three, four, five triangle is hiding in there.
-
-MAYA: It is! Zero point six, zero point eight, one. That's a scaled three, four, five triangle, and it's why those speeds are so popular.
-
 JONAH: What about really fast? Like particle accelerator fast?
 
 MAYA: At zero point nine c, gamma is about two point three. At zero point nine nine c, it's about seven point one. At zero point nine nine nine c, about twenty-two. So the curve stays flat near one for a long time, then shoots up dramatically as you get close to c.
@@ -48,7 +39,7 @@ MAYA: Number one: forgetting to square v over c. They do one minus zero point si
 
 JONAH: That's a great sanity check. Gamma is always greater than or equal to one.
 
-MAYA: Number three: unit mix-ups. If the question gives v in metres per second, you must divide by three times ten to the eight before squaring. Or if it's given as a fraction of c, like zero point seven five c, you can use zero point seven five directly.
+MAYA: Number three: if v is given in metres per second, divide by three times ten to the eight before squaring.
 
 JONAH: Any shortcuts going backwards? Like, if I'm told gamma and need v?
 

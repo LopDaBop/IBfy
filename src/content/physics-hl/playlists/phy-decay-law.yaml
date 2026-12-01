@@ -1,0 +1,189 @@
+id: phy-decay-law
+title: "The Decay Law: Decay Constant and Activity"
+topic: phy-e
+order: 7
+syllabus: "E.3 (AHL)"
+level: AHL
+description: >-
+  HL radioactivity with real maths. The decay constant, N = N₀e^(−λt), activity A = λN,
+  dating rocks and bones, measuring extreme half-lives and what alpha and gamma spectra
+  reveal about nuclear energy levels.
+tracks:
+  - id: phy-decay-law-01
+    title: "The Decay Constant: Probability per Second"
+    description: "From random single decays to a smooth exponential law."
+    style: podcast
+  - id: phy-decay-law-02
+    title: "Exponential Decay: N = N₀e^(−λt)"
+    description: "Using logs, linking λ to half-life and straight-line ln graphs."
+    style: podcast
+  - id: phy-decay-law-03
+    title: "Activity: A = λN"
+    description: "Becquerels, counting atoms from a mass, and why activity also decays exponentially."
+    style: podcast
+  - id: phy-decay-law-04
+    title: Measuring Very Short and Very Long Half-Lives
+    description: "Activity-time graphs for fast decays, and λ = A/N for the slow ones."
+    style: podcast
+  - id: phy-decay-law-05
+    title: "Alpha and Gamma Spectra: Evidence for Nuclear Energy Levels"
+    description: "Discrete alpha and gamma energies, and why beta spectra are continuous."
+    style: podcast
+  - id: phy-decay-law-06
+    title: HL Decay Exam Workout
+    description: "Carbon dating, rock dating and multi-step activity calculations."
+    style: podcast
+questions:
+  - id: phy-decay-law-q1
+    difficulty: easy
+    paper: 1
+    calculator: true
+    marks: 1
+    question: |
+      A radioactive isotope has a half-life of $10\ \text{s}$. What is its decay constant?
+
+      **A.** $0.035\ \text{s}^{-1}$
+
+      **B.** $0.069\ \text{s}^{-1}$
+
+      **C.** $0.10\ \text{s}^{-1}$
+
+      **D.** $6.9\ \text{s}^{-1}$
+    answer: |
+      B
+    explanation: |
+      $\lambda = \dfrac{\ln 2}{T_{1/2}} = \dfrac{0.693}{10} = 0.069\ \text{s}^{-1}$
+  - id: phy-decay-law-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Sample X contains twice as many radioactive nuclei as sample Y. The half-life of X is four times the half-life of Y. What is $\dfrac{\text{activity of X}}{\text{activity of Y}}$?
+
+      **A.** $\dfrac{1}{4}$
+
+      **B.** $\dfrac{1}{2}$
+
+      **C.** $2$
+
+      **D.** $8$
+    answer: |
+      B
+    explanation: |
+      $A = \lambda N$ and $\lambda = \ln2/T_{1/2}$. X has $\lambda_X = \lambda_Y/4$ and $N_X = 2N_Y$, so $A_X = \tfrac{1}{4}\times2\,A_Y = \tfrac{1}{2}A_Y$.
+  - id: phy-decay-law-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Living wood has a carbon-14 activity of $0.25\ \text{Bq}$ per gram of carbon. A wooden tool from an archaeological site has an activity of $0.18\ \text{Bq}$ per gram of carbon. The half-life of carbon-14 is $5730$ years.
+
+      **(a)** Calculate the decay constant of carbon-14 in $\text{yr}^{-1}$. [1]
+
+      **(b)** Determine the age of the tool. [3]
+    answer: |
+      **(a)** $1.21\times10^{-4}\ \text{yr}^{-1}$
+
+      **(b)** $2.7\times10^{3}$ years
+    explanation: |
+      **(a)** $\lambda = \dfrac{\ln2}{5730} = 1.21\times10^{-4}\ \text{yr}^{-1}$
+
+      **(b)** $A = A_0e^{-\lambda t}$, so
+
+      $$t = \frac{1}{\lambda}\ln\left(\frac{A_0}{A}\right) = \frac{\ln(0.25/0.18)}{1.21\times10^{-4}} = \frac{0.3285}{1.21\times10^{-4}} = 2.7\times10^{3}\ \text{years}$$
+
+      **Common mistake:** writing $\ln(A/A_0)$ and getting a negative time.
+  - id: phy-decay-law-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Cobalt-60 has a half-life of $5.27$ years and a molar mass of $60\ \text{g mol}^{-1}$. Calculate the activity of a $1.0\ \mu\text{g}$ sample of cobalt-60. ($1\ \text{yr} = 3.16\times10^{7}\ \text{s}$, $N_A = 6.02\times10^{23}\ \text{mol}^{-1}$)
+    answer: |
+      $4.2\times10^{7}\ \text{Bq}$
+    explanation: |
+      Number of nuclei: $N = \dfrac{1.0\times10^{-6}}{60}\times6.02\times10^{23} = 1.0\times10^{16}$
+
+      Decay constant (in $\text{s}^{-1}$, so that activity is in Bq):
+
+      $$\lambda = \frac{\ln 2}{5.27\times3.16\times10^{7}} = 4.17\times10^{-9}\ \text{s}^{-1}$$
+
+      $A = \lambda N = 4.17\times10^{-9}\times1.0\times10^{16} = 4.2\times10^{7}\ \text{Bq}$
+
+      **Common mistake:** leaving $\lambda$ in $\text{yr}^{-1}$, which gives decays per year rather than becquerels.
+  - id: phy-decay-law-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      The half-life of an isotope is believed to be about $10^{9}$ years. Which method is most suitable to measure it?
+
+      **A.** Measure the activity at regular intervals and plot a decay curve.
+
+      **B.** Measure the activity of a sample of known mass and use $\lambda = A/N$.
+
+      **C.** Measure the time for the activity to halve.
+
+      **D.** Measure the range of the emitted particles in air.
+    answer: |
+      B
+    explanation: |
+      For a very long half-life, the activity does not change measurably during an experiment, so A and C are impossible. Instead, count the number of nuclei $N$ (from the mass, molar mass and $N_A$) and measure the activity $A$; then $\lambda = A/N$ and $T_{1/2} = \ln2/\lambda$.
+  - id: phy-decay-law-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Uranium-238 decays (through a chain of short-lived intermediates) to lead-206 with an effective half-life of $4.47\times10^{9}$ years. A rock sample contains $0.25$ atoms of lead-206 for every atom of uranium-238. Assume that the rock contained no lead-206 when it formed and that no atoms have escaped.
+
+      **(a)** Show that the fraction of the original uranium-238 remaining is $0.80$. [2]
+
+      **(b)** Determine the age of the rock. [3]
+
+      **(c)** Suggest why the intermediate nuclides in the chain can be ignored. [1]
+    answer: |
+      **(a)** $N_U/N_0 = 1/(1 + 0.25) = 0.80$
+
+      **(b)** $1.4\times10^{9}$ years
+
+      **(c)** Their half-lives are very short compared with the age of the rock, so very few atoms are "in transit" in the chain at any time.
+    explanation: |
+      **(a)** Each lead-206 atom came from one uranium-238 atom, so $N_0 = N_U + N_{Pb} = N_U(1 + 0.25)$, giving $\dfrac{N_U}{N_0} = \dfrac{1}{1.25} = 0.80$.
+
+      **(b)** $\lambda = \dfrac{\ln 2}{4.47\times10^{9}} = 1.55\times10^{-10}\ \text{yr}^{-1}$
+
+      $$0.80 = e^{-\lambda t} \Rightarrow t = \frac{\ln(1.25)}{\lambda} = \frac{0.223}{1.55\times10^{-10}} = 1.4\times10^{9}\ \text{years}$$
+
+      **(c)** The intermediate members have half-lives far shorter than $10^{9}$ years, so their numbers are negligible compared with those of uranium and lead.
+  - id: phy-decay-law-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A nucleus X decays by alpha emission. Two groups of alpha particles are detected, with kinetic energies $4.78\ \text{MeV}$ and $4.60\ \text{MeV}$. Gamma photons of energy $0.18\ \text{MeV}$ are also detected.
+
+      **(a)** Explain how these observations provide evidence for discrete nuclear energy levels. [3]
+
+      **(b)** Calculate the wavelength of the gamma photons. [2]
+
+      **(c)** Contrast the alpha energy spectrum with the energy spectrum of electrons emitted in beta decay. [1]
+    answer: |
+      **(a)** Alphas have only two discrete energies, so the daughter is left either in its ground state or in an excited state $0.18\ \text{MeV}$ above it; the excited state then emits a $0.18\ \text{MeV}$ gamma photon, matching the difference.
+
+      **(b)** $6.9\times10^{-12}\ \text{m}$
+
+      **(c)** Alpha energies are discrete (line spectrum); beta energies are continuous because the energy is shared with an (anti)neutrino.
+    explanation: |
+      **(a)** If the daughter nucleus could have any energy, the alpha energies would form a continuous spread. Instead they take only two values. In the $4.78\ \text{MeV}$ decays the daughter is formed in its ground state; in the $4.60\ \text{MeV}$ decays it is formed in an excited state. The difference, $4.78 - 4.60 = 0.18\ \text{MeV}$, exactly equals the gamma photon energy emitted when the excited daughter drops to its ground state. So the nucleus has discrete energy levels, like the electron levels in an atom.
+
+      **(b)** $E = 0.18\times1.60\times10^{-13} = 2.88\times10^{-14}\ \text{J}$
+
+      $$\lambda = \frac{hc}{E} = \frac{6.63\times10^{-34}\times3.00\times10^{8}}{2.88\times10^{-14}} = 6.9\times10^{-12}\ \text{m}$$
+
+      **(c)** Beta decay is a three-body decay: the available energy is shared between the electron, the antineutrino and the nucleus in varying proportions, giving a continuous spectrum up to a maximum, unlike the discrete alpha lines.

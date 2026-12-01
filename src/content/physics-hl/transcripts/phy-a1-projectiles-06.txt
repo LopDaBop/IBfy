@@ -14,7 +14,7 @@ JONAH: Step three: find the time from the vertical. We know s, u and a, and we w
 
 MAYA: So minus two equals seven point five t minus four point nine zero five t squared. Rearranged: four point nine zero five t squared minus seven point five t minus two equals zero.
 
-JONAH: A quadratic. Lots of students freeze here, but it's just the quadratic formula, or your calculator's equation solver.
+JONAH: A quadratic. Use the formula or your calculator's solver.
 
 MAYA: t equals seven point five plus or minus the square root of seven point five squared plus four times four point nine zero five times two, all over two times four point nine zero five.
 
@@ -34,7 +34,7 @@ JONAH: The energy shortcut. Kinetic energy gained equals gravitational potential
 
 MAYA: v squared equals fifteen squared plus two times nine point eight one times two, so two hundred and twenty five plus thirty nine point two four, which is two hundred and sixty four point two four. Square root, about sixteen point three metres per second.
 
-JONAH: And notice the energy method didn't care about the angle at all. Any ball thrown at fifteen metres per second from two metres up lands at sixteen point three, whatever the direction. That surprises people.
+JONAH: And the energy method didn't care about the angle at all. Any direction gives the same landing speed.
 
 MAYA: If the question also wanted the direction, then you'd need the components. Vertical velocity at landing is minus the square root of seven point five squared plus two times nine point eight one times two, which is minus nine point seven seven. The angle below horizontal is inverse tan of nine point seven seven over thirteen point zero, about thirty seven degrees.
 
@@ -56,17 +56,9 @@ MAYA: Six: if only speed is needed, consider energy. It's fast and avoids roundi
 
 JONAH: Seven: present answers with sensible significant figures. The data had two or three significant figures, so give two or three. Don't write sixteen point two five five four six.
 
-MAYA: Eight: check units and sanity. Is the time positive? Is the speed on landing bigger than the launch speed if it landed lower? Is the horizontal velocity the same at the start and end?
+MAYA: Eight: sanity checks. Positive time? Landing speed bigger than launch speed if it landed lower?
 
-JONAH: Let's do some classic traps in the IB style.
-
-MAYA: Trap one: "the maximum height above the ground" when launched from a platform. Add the platform height.
-
-JONAH: Trap two: "the velocity at the highest point". It's not zero, it's u cos theta, horizontal.
-
-MAYA: Trap three: "show that" questions. You must reach a value with more precision than the one given, and show the working, not just state it.
-
-JONAH: Trap four: multiple choice questions on proportionality. If the launch speed is doubled at the same angle on level ground, the range is multiplied by four and the time of flight by two.
+JONAH: And two classic traps. "The velocity at the highest point" is not zero, it's u cos theta, horizontal. And in "show that" questions, reach a value with more precision than the one given, and show the working.
 
 MAYA: And about the data booklet. The SUVAT equations are in it. The projectile range and height formulas are not. So practise deriving them, or better, practise solving directly from components.
 

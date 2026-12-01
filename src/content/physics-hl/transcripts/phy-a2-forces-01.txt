@@ -2,11 +2,7 @@ JONAH: Welcome to IBfy. I'm Jonah.
 
 MAYA: And I'm Maya. Today we're opening the forces playlist, and we're starting with the single most useful drawing in mechanics: the free-body diagram.
 
-JONAH: I'll be honest, when I first learned this I thought it was a bit of busywork. Draw a box, draw some arrows.
-
-MAYA: And then you realised it's half the marks?
-
-JONAH: Pretty much. Most wrong answers in mechanics come from a missing force, or an extra force that doesn't exist.
+JONAH: Most wrong answers in mechanics come from a missing force, or an extra force that doesn't exist.
 
 MAYA: So let's start at the beginning. What is a force?
 
@@ -53,8 +49,6 @@ MAYA: One: drawing a "force of motion" in the direction the object moves. If a h
 JONAH: Two: including both forces of a Newton's third law pair on the same diagram. If the floor pushes up on the box, the box pushes down on the floor, but that second force acts on the floor, so it doesn't belong on the box's diagram.
 
 MAYA: Three: drawing a centripetal force or a resultant force as an extra arrow. The resultant is the sum of the real forces, not another force.
-
-JONAH: Four: putting the weight arrow anywhere other than the centre of mass. For particles it doesn't matter much, but for extended objects, weight acts at the centre of mass.
 
 MAYA: Exam tip. IB mark schemes usually want arrows with correct directions, labels, and sensible relative lengths. If the object is in equilibrium, opposite arrows should look equal. And use proper names: "normal reaction force" or "normal force", not just "N" with no explanation, and "weight", not "gravity".
 

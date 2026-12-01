@@ -42,8 +42,11 @@ questions:
       Two small spheres, each of mass $0.50\ \text{kg}$, are fixed to the ends of a light rod. The rod rotates about an axis through its midpoint, perpendicular to the rod. Each sphere is $0.20\ \text{m}$ from the axis. What is the moment of inertia of the system about this axis?
 
       **A.** $0.020\ \text{kg m}^2$
+
       **B.** $0.040\ \text{kg m}^2$
+
       **C.** $0.080\ \text{kg m}^2$
+
       **D.** $0.20\ \text{kg m}^2$
     answer: |
       **B**
@@ -60,8 +63,11 @@ questions:
       A flywheel has moment of inertia $0.80\ \text{kg m}^2$ and rotates at $50\ \text{rad s}^{-1}$. What is its rotational kinetic energy?
 
       **A.** $20\ \text{J}$
+
       **B.** $40\ \text{J}$
+
       **C.** $1000\ \text{J}$
+
       **D.** $2000\ \text{J}$
     answer: |
       **C**

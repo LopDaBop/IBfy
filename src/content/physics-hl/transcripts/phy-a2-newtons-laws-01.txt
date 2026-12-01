@@ -16,13 +16,11 @@ JONAH: The key word is resultant. There can be lots of forces acting, as long as
 
 MAYA: Right. A car cruising at a steady one hundred kilometres per hour on a straight motorway has a big driving force forward, and a big resistive force backward. They're equal, the resultant is zero, so the velocity stays constant.
 
-JONAH: This tendency to keep doing what you're doing is called inertia. And mass is the measure of inertia. A loaded shopping trolley is harder to start and harder to stop than an empty one.
+JONAH: That tendency is called inertia, and mass is its measure.
 
 MAYA: Which leads to the second law. When there is a resultant force, the object accelerates. The acceleration is proportional to the resultant force and inversely proportional to the mass. In symbols, F equals m a.
 
-JONAH: And the full IB version is a bit more general. The resultant force equals the rate of change of momentum. F equals delta p over delta t. For a constant mass that becomes m a, but the momentum version also works when mass changes, like a rocket burning fuel.
-
-MAYA: We'll come back to that in the momentum playlist. For now, F equals m a is the workhorse.
+JONAH: And the more general IB version: resultant force equals rate of change of momentum, which for a constant mass becomes m a.
 
 JONAH: And then the third law, the one with the most misunderstandings.
 
@@ -46,13 +44,11 @@ MAYA: The scales read more. You feel heavier. Your actual weight hasn't changed,
 
 JONAH: Stage three: the lift moves up at constant velocity. Zero acceleration, so back to five hundred and eighty nine newtons. Even though you're moving!
 
-MAYA: That's the first law again. Constant velocity means zero resultant force, regardless of how fast.
+MAYA: First law again: constant velocity, zero resultant force.
 
 JONAH: Stage four: the lift slows down as it approaches the top floor, decelerating at two metres per second squared. It's still moving up, but the acceleration is now downward, minus two.
 
 MAYA: Normal force equals sixty times nine point eight one minus two, so sixty times seven point eight one, about four hundred and sixty nine newtons. You feel lighter, that slightly floaty feeling at the top of a lift ride.
-
-JONAH: And the third law in all this? While the floor pushes up on the person, the person pushes down on the floor with an equal force. That's what the scales actually detect.
 
 MAYA: Now let's go after the misconceptions.
 

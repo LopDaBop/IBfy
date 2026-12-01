@@ -28,12 +28,6 @@ JONAH: I like to picture it with a strobe photo. Flashes every tenth of a second
 
 MAYA: And that even spacing is the giveaway. Equal horizontal distances in equal times. Meanwhile the vertical gaps grow, one, three, five, seven, because the vertical speed keeps increasing.
 
-JONAH: Here's another everyday version. You're on a train moving smoothly at constant velocity and you drop your keys. Where do they land?
-
-MAYA: Right at your feet. Because before you let go, the keys were already moving forward with the train. Once released, nothing horizontal acts on them, so they keep that forward velocity and stay with you, while they fall straight down relative to you.
-
-JONAH: Someone standing on the platform would see the keys trace out a curve, a parabola, but you see a straight drop. Same physics, different viewpoint.
-
 MAYA: So that's our recipe. Whenever you see a projectile, you split it into two separate problems. Horizontal: constant velocity, so distance equals speed times time. Vertical: constant acceleration g, so you use the equations of uniformly accelerated motion, the SUVAT equations.
 
 JONAH: And what links the two problems?
@@ -57,8 +51,6 @@ JONAH: Let's do a few more misconceptions, because this topic is full of them.
 MAYA: Misconception one: at the top of its path, a thrown ball stops. No. At the top, only the vertical velocity is zero. The horizontal velocity is still there, so the ball is moving horizontally at the top.
 
 JONAH: Misconception two: at the top, the acceleration is zero. Also no. Gravity never switches off. The acceleration is g downward at every single point, including the top.
-
-MAYA: Misconception three: a faster horizontal throw stays in the air longer. Not if launched horizontally from the same height. Faster throws go further, not longer.
 
 JONAH: Okay, exam tip time.
 

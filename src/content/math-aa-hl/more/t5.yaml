@@ -1,0 +1,438 @@
+questions:
+  - id: aa-t5-more-001
+    topic: aa-t5
+    syllabus: "5.1 · 5.4 · 5.12"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Let $f(x) = 2x^2 - x + 3$.
+
+      **(a)** Use differentiation from first principles to show that $f'(x) = 4x - 1$.
+
+      **(b)** Find the equation of the tangent to the graph of $f$ at the point where $x = 1$.
+
+      **(c)** Find the coordinates of the point on the graph of $f$ where the tangent is parallel to the line $y = -5x$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $y = 3x + 1$
+
+      **(c)** $(-1, 6)$
+    explanation: |
+      **(a)**
+      $$f(x+h) - f(x) = 2(x+h)^2 - (x+h) + 3 - (2x^2 - x + 3) = 4xh + 2h^2 - h.$$
+      Dividing by $h$: $4x + 2h - 1$. As $h\to0$, $f'(x) = \lim_{h\to0}(4x + 2h - 1) = 4x - 1$.
+
+      **(b)** $f(1) = 4$ and $f'(1) = 3$, so $y - 4 = 3(x - 1)$, i.e. $y = 3x + 1$.
+
+      **(c)** $4x - 1 = -5 \Rightarrow x = -1$, and $f(-1) = 2 + 1 + 3 = 6$.
+  - id: aa-t5-more-002
+    topic: aa-t5
+    syllabus: "5.6 · 5.7 · 5.8"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $f(x) = x^2\ln x$, $x > 0$.
+
+      **(a)** Show that $f'(x) = x(2\ln x + 1)$.
+
+      **(b)** Find the exact coordinates of the stationary point and show that it is a minimum.
+
+      **(c)** Find the exact coordinates of the point of inflection.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\left(e^{-1/2}, -\dfrac{1}{2e}\right)$, minimum.
+
+      **(c)** $\left(e^{-3/2}, -\dfrac{3}{2e^3}\right)$
+    explanation: |
+      **(a)** Product rule: $f'(x) = 2x\ln x + x^2\cdot\frac1x = 2x\ln x + x = x(2\ln x + 1)$.
+
+      **(b)** $x > 0$, so $f'(x) = 0 \iff \ln x = -\frac12 \iff x = e^{-1/2}$.
+      Then $f(e^{-1/2}) = e^{-1}\cdot\left(-\frac12\right) = -\frac{1}{2e}$.
+
+      $f''(x) = 2\ln x + 2 + 1 = 2\ln x + 3$. At $x = e^{-1/2}$: $f'' = -1 + 3 = 2 > 0$, so it is a minimum.
+
+      **(c)** $f''(x) = 0 \iff \ln x = -\frac32 \iff x = e^{-3/2}$. $f''$ is increasing (since $\ln x$ is), so it changes sign from negative to positive there: a point of inflection.
+      $$f(e^{-3/2}) = e^{-3}\cdot\left(-\tfrac32\right) = -\frac{3}{2e^3}.$$
+  - id: aa-t5-more-003
+    topic: aa-t5
+    syllabus: "5.4 · 5.6 · 5.11"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Let $f(x) = e^{2x}$.
+
+      **(a)** Find the equation of the tangent $L$ to the graph of $f$ at the point where $x = 0$.
+
+      **(b)** Explain why the graph of $f$ lies above $L$ for all $x \ne 0$.
+
+      **(c)** Find the exact area of the region enclosed by the graph of $f$, the line $L$ and the line $x = 1$.
+    answer: |
+      **(a)** $y = 2x + 1$
+
+      **(b)** $f''(x) = 4e^{2x} > 0$: the curve is concave up everywhere, so it lies above every tangent.
+
+      **(c)** $\dfrac{e^2 - 5}{2}$
+    explanation: |
+      **(a)** $f(0) = 1$, $f'(x) = 2e^{2x}$ so $f'(0) = 2$. $L$: $y = 2x + 1$.
+
+      **(b)** $f''(x) = 4e^{2x} > 0$ for all $x$, so $f$ is concave up everywhere, and a concave-up curve lies above each of its tangent lines (touching only at the point of contact).
+
+      **(c)** Using (b), the curve is the upper boundary:
+      $$\int_0^1\left(e^{2x} - 2x - 1\right)dx = \left[\tfrac12e^{2x} - x^2 - x\right]_0^1 = \left(\tfrac12e^2 - 2\right) - \tfrac12 = \frac{e^2 - 5}{2}.$$
+  - id: aa-t5-more-004
+    topic: aa-t5
+    syllabus: "5.8 · 5.11"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      A rectangle is drawn under the curve $y = 12 - x^2$ with its base on the $x$-axis and its two upper vertices on the curve, symmetric about the $y$-axis. The upper right vertex is $(x, 12 - x^2)$, where $0 < x < 2\sqrt3$.
+
+      **(a)** Show that the area of the rectangle is $A = 24x - 2x^3$.
+
+      **(b)** Find the maximum area of the rectangle.
+
+      **(c)** Find the area of the region enclosed by the curve and the $x$-axis.
+
+      **(d)** Show that the largest rectangle fills exactly $\dfrac{1}{\sqrt3}$ of this region.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $32$
+
+      **(c)** $32\sqrt3$
+
+      **(d)** Shown.
+    explanation: |
+      **(a)** Width $2x$, height $12 - x^2$: $A = 2x(12 - x^2) = 24x - 2x^3$.
+
+      **(b)** $A'(x) = 24 - 6x^2 = 0 \Rightarrow x = 2$ (positive root). $A''(x) = -12x < 0$ at $x = 2$, so it is a maximum: $A = 48 - 16 = 32$.
+
+      **(c)** The curve meets the axis at $x = \pm2\sqrt3$. By symmetry,
+      $$2\int_0^{2\sqrt3}(12 - x^2)\,dx = 2\left[12x - \frac{x^3}{3}\right]_0^{2\sqrt3} = 2\left(24\sqrt3 - \frac{24\sqrt3}{3}\right) = 32\sqrt3.$$
+      (Using $(2\sqrt3)^3 = 24\sqrt3$.)
+
+      **(d)** $\frac{32}{32\sqrt3} = \frac{1}{\sqrt3}$.
+  - id: aa-t5-more-005
+    topic: aa-t5
+    syllabus: "5.9"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A particle moves in a straight line with velocity $v(t) = e^{0.5t} - 3$ m s$^{-1}$ for $0 \le t \le 4$. It starts at the origin.
+
+      **(a)** Find the time at which the particle is at rest.
+
+      **(b)** Find the acceleration at that time.
+
+      **(c)** Find the displacement of the particle from the origin when $t = 4$.
+
+      **(d)** Find the total distance travelled in the four seconds.
+    answer: |
+      **(a)** $t = 2\ln3 \approx 2.20$ s
+
+      **(b)** $1.5$ m s$^{-2}$
+
+      **(c)** $2e^2 - 14 \approx 0.778$ m
+
+      **(d)** $5.96$ m
+    explanation: |
+      **(a)** $e^{0.5t} = 3 \Rightarrow t = 2\ln3 \approx 2.20$ s.
+
+      **(b)** $a(t) = 0.5e^{0.5t}$, so at rest $a = 0.5\times3 = 1.5$ m s$^{-2}$.
+
+      **(c)** $s(4) = \int_0^4(e^{0.5t} - 3)\,dt = \left[2e^{0.5t} - 3t\right]_0^4 = 2e^2 - 12 - 2 = 2e^2 - 14 \approx 0.778$ m.
+
+      **(d)** Distance $= \int_0^4|v(t)|\,dt \approx 5.96$ m (GDC). Exactly, splitting at $T = 2\ln 3$:
+      $\int_0^T(3 - e^{0.5t})\,dt = 6\ln3 - 4$ and $\int_T^4(e^{0.5t} - 3)\,dt = 2e^2 - 18 + 6\ln3$, total $12\ln3 + 2e^2 - 22 \approx 5.96$ m.
+
+      **Common mistake:** answering (d) with the displacement $0.778$ m. The particle moves backwards first, then forwards.
+  - id: aa-t5-more-006
+    topic: aa-t5
+    syllabus: "5.13 · 5.19"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Consider $\displaystyle L = \lim_{x\to0}\frac{\sin x - x\cos x}{x^3}$.
+
+      **(a)** Find $L$ using L'Hôpital's rule.
+
+      **(b)** Verify your answer using Maclaurin series.
+    answer: |
+      **(a)** $L = \dfrac13$
+
+      **(b)** Verified: the numerator is $\frac{x^3}{3} + \ldots$
+    explanation: |
+      **(a)** The form is $\frac00$. Differentiate top and bottom:
+      $$\frac{\cos x - (\cos x - x\sin x)}{3x^2} = \frac{x\sin x}{3x^2} = \frac{\sin x}{3x}.$$
+      Still $\frac00$; apply again: $\frac{\cos x}{3} \to \frac13$.
+
+      (Cancelling $x$ before the second application is also fine.)
+
+      **(b)**
+      $$\sin x - x\cos x = \left(x - \frac{x^3}{6} + \ldots\right) - x\left(1 - \frac{x^2}{2} + \ldots\right) = -\frac{x^3}{6} + \frac{x^3}{2} + \ldots = \frac{x^3}{3} + \ldots$$
+      Dividing by $x^3$ and letting $x\to0$ gives $\frac13$.
+  - id: aa-t5-more-007
+    topic: aa-t5
+    syllabus: "5.14"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      The curve $C$ has equation $x^2y + y^3 = 10$.
+
+      **(a)** Verify that the point $P(1, 2)$ lies on $C$.
+
+      **(b)** Find $\dfrac{dy}{dx}$ in terms of $x$ and $y$.
+
+      **(c)** The normal to $C$ at $P$ meets the $x$-axis at $Q$. Find the $x$-coordinate of $Q$.
+    answer: |
+      **(a)** $2 + 8 = 10$
+
+      **(b)** $\dfrac{dy}{dx} = -\dfrac{2xy}{x^2 + 3y^2}$
+
+      **(c)** $\dfrac{5}{13}$
+    explanation: |
+      **(a)** $1^2\cdot2 + 2^3 = 2 + 8 = 10$. ✓
+
+      **(b)** Product rule on $x^2y$:
+      $$2xy + x^2\frac{dy}{dx} + 3y^2\frac{dy}{dx} = 0 \Rightarrow \frac{dy}{dx} = -\frac{2xy}{x^2 + 3y^2}.$$
+
+      **(c)** At $P$: $\frac{dy}{dx} = -\frac{4}{1 + 12} = -\frac{4}{13}$, so the normal gradient is $\frac{13}{4}$.
+      Normal: $y - 2 = \frac{13}{4}(x - 1)$. At $y = 0$: $x - 1 = -\frac{8}{13}$, so $x = \frac{5}{13}$.
+  - id: aa-t5-more-008
+    topic: aa-t5
+    syllabus: "5.14"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Sand is poured onto horizontal ground at a constant rate of $10$ m$^3$ per minute. It forms a cone whose height $h$ m is always equal to the radius of its base.
+
+      **(a)** Find the rate at which the height is increasing when $h = 2$.
+
+      **(b)** Find the rate at which the area of the base is increasing at the same instant.
+    answer: |
+      **(a)** $\dfrac{5}{2\pi} \approx 0.796$ m min$^{-1}$
+
+      **(b)** $10$ m$^2$ min$^{-1}$
+    explanation: |
+      **(a)** With $r = h$: $V = \frac13\pi h^3$, so $\frac{dV}{dh} = \pi h^2 = 4\pi$ when $h = 2$.
+      $$\frac{dh}{dt} = \frac{10}{4\pi} = \frac{5}{2\pi}\text{ m min}^{-1}.$$
+
+      **(b)** $A = \pi r^2 = \pi h^2$, so $\frac{dA}{dt} = 2\pi h\frac{dh}{dt} = 2\pi(2)\cdot\frac{5}{2\pi} = 10$ m$^2$ min$^{-1}$.
+  - id: aa-t5-more-009
+    topic: aa-t5
+    syllabus: "5.15"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Let $g(x) = \arctan x + \arctan\dfrac1x$, $x > 0$.
+
+      **(a)** Show that $g'(x) = 0$.
+
+      **(b)** Hence find the value of $g(x)$ for all $x > 0$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\dfrac\pi2$
+    explanation: |
+      **(a)** By the chain rule, $\frac{d}{dx}\arctan\frac1x = \frac{1}{1 + \frac{1}{x^2}}\cdot\left(-\frac{1}{x^2}\right) = -\frac{1}{x^2 + 1}$. So
+      $$g'(x) = \frac{1}{1 + x^2} - \frac{1}{1 + x^2} = 0.$$
+
+      **(b)** $g$ is constant on $x > 0$. Take $x = 1$: $g(1) = \frac\pi4 + \frac\pi4 = \frac\pi2$.
+  - id: aa-t5-more-010
+    topic: aa-t5
+    syllabus: "5.15 · 5.16"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Find the exact value of $\displaystyle\int_3^5\frac{1}{x^2 - 6x + 13}\,dx$.
+    answer: |
+      $\dfrac{\pi}{8}$
+    explanation: |
+      Complete the square: $x^2 - 6x + 13 = (x - 3)^2 + 4$. With $u = x - 3$ (so $du = dx$, and the limits become $0$ and $2$):
+      $$\int_0^2\frac{1}{u^2 + 4}\,du = \left[\frac12\arctan\frac u2\right]_0^2 = \frac12\cdot\frac\pi4 = \frac\pi8.$$
+  - id: aa-t5-more-011
+    topic: aa-t5
+    syllabus: "5.16"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Use the substitution $u = x^2$ to show that $\displaystyle\int x^3e^{x^2}\,dx = \frac12\int ue^u\,du$.
+
+      **(b)** Hence find $\displaystyle\int x^3e^{x^2}\,dx$.
+
+      **(c)** Find the exact value of $\displaystyle\int_0^1x^3e^{x^2}\,dx$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\dfrac12\left(x^2 - 1\right)e^{x^2} + C$
+
+      **(c)** $\dfrac12$
+    explanation: |
+      **(a)** $du = 2x\,dx$, so $x^3\,dx = x^2\cdot x\,dx = u\cdot\frac12du$. Hence $\int x^3e^{x^2}dx = \frac12\int ue^u\,du$.
+
+      **(b)** By parts ($u$-part $= u$, $dv = e^u\,du$): $\int ue^u\,du = ue^u - e^u$. So
+      $$\int x^3e^{x^2}\,dx = \frac12(u - 1)e^u + C = \frac12(x^2 - 1)e^{x^2} + C.$$
+
+      **(c)** $\frac12(0)e - \frac12(-1)(1) = \frac12$.
+
+      **Common mistake:** trying integration by parts directly with $u = x^3$; $e^{x^2}$ has no elementary antiderivative, so the substitution must come first.
+  - id: aa-t5-more-012
+    topic: aa-t5
+    syllabus: "5.16"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $I = \displaystyle\int e^{2x}\cos x\,dx$.
+
+      **(a)** Use integration by parts twice to show that $I = \dfrac{e^{2x}}{5}(2\cos x + \sin x) + C$.
+
+      **(b)** Hence find the exact value of $\displaystyle\int_0^{\pi/2}e^{2x}\cos x\,dx$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\dfrac{e^\pi - 2}{5}$
+    explanation: |
+      **(a)** Take $u = \cos x$, $\frac{dv}{dx} = e^{2x}$, $v = \frac12e^{2x}$:
+      $$I = \tfrac12e^{2x}\cos x + \tfrac12\int e^{2x}\sin x\,dx.$$
+      Again with $u = \sin x$, $v = \frac12e^{2x}$:
+      $$\int e^{2x}\sin x\,dx = \tfrac12e^{2x}\sin x - \tfrac12 I.$$
+      Substitute:
+      $$I = \tfrac12e^{2x}\cos x + \tfrac14e^{2x}\sin x - \tfrac14I \Rightarrow \tfrac54I = \tfrac14e^{2x}(2\cos x + \sin x).$$
+      So $I = \frac{e^{2x}}{5}(2\cos x + \sin x) + C$.
+
+      **(b)** At $\frac\pi2$: $\frac{e^\pi}{5}(0 + 1)$. At $0$: $\frac15(2 + 0)$. Answer $\frac{e^\pi - 2}{5}$.
+  - id: aa-t5-more-013
+    topic: aa-t5
+    syllabus: "5.16"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $I = \displaystyle\int\sin(\ln x)\,dx$, $x > 0$.
+
+      **(a)** By writing $\sin(\ln x) = 1\cdot\sin(\ln x)$, show that $I = x\sin(\ln x) - \displaystyle\int\cos(\ln x)\,dx$.
+
+      **(b)** Hence show that $I = \dfrac{x}{2}\bigl(\sin(\ln x) - \cos(\ln x)\bigr) + C$.
+
+      **(c)** Find the exact value of $\displaystyle\int_1^{e^\pi}\sin(\ln x)\,dx$.
+    answer: |
+      **(a)**, **(b)** Shown.
+
+      **(c)** $\dfrac{e^\pi + 1}{2}$
+    explanation: |
+      **(a)** $u = \sin(\ln x)$, $\frac{du}{dx} = \frac{\cos(\ln x)}{x}$; $\frac{dv}{dx} = 1$, $v = x$:
+      $$I = x\sin(\ln x) - \int x\cdot\frac{\cos(\ln x)}{x}\,dx = x\sin(\ln x) - \int\cos(\ln x)\,dx.$$
+
+      **(b)** Same method on $\int\cos(\ln x)\,dx$: $= x\cos(\ln x) + \int\sin(\ln x)\,dx = x\cos(\ln x) + I$. So
+      $$I = x\sin(\ln x) - x\cos(\ln x) - I \Rightarrow I = \frac x2\bigl(\sin(\ln x) - \cos(\ln x)\bigr) + C.$$
+
+      **(c)** At $x = e^\pi$: $\ln x = \pi$, giving $\frac{e^\pi}{2}(0 + 1)$. At $x = 1$: $\frac12(0 - 1) = -\frac12$. Answer $\frac{e^\pi + 1}{2}$.
+  - id: aa-t5-more-014
+    topic: aa-t5
+    syllabus: "5.17"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** The region bounded by $y = e^{-x}$, the axes and the line $x = \ln2$ is rotated through $2\pi$ about the $x$-axis. Find the exact volume of the solid formed.
+
+      **(b)** The region $R$ is bounded by the curve $y = \ln x$, the $y$-axis, the $x$-axis and the line $y = 2$. Find the exact area of $R$.
+
+      **(c)** Find the exact volume of the solid formed when $R$ is rotated through $2\pi$ about the $y$-axis.
+    answer: |
+      **(a)** $\dfrac{3\pi}{8}$
+
+      **(b)** $e^2 - 1$
+
+      **(c)** $\dfrac{\pi(e^4 - 1)}{2}$
+    explanation: |
+      **(a)** $V = \pi\int_0^{\ln2}e^{-2x}\,dx = \pi\left[-\tfrac12e^{-2x}\right]_0^{\ln2} = \frac\pi2\left(1 - \tfrac14\right) = \frac{3\pi}{8}$.
+
+      **(b)** Write $x = e^y$. The region lies between the $y$-axis and the curve for $0 \le y \le 2$:
+      $$\int_0^2e^y\,dy = e^2 - 1.$$
+
+      **(c)** $V = \pi\int_0^2x^2\,dy = \pi\int_0^2e^{2y}\,dy = \frac\pi2\left(e^4 - 1\right)$.
+
+      **Common mistake:** in (b), integrating $\ln x$ with respect to $x$. That gives the area between the curve and the $x$-axis, a different region.
+  - id: aa-t5-more-015
+    topic: aa-t5
+    syllabus: "5.18"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      Consider the differential equation $\dfrac{dy}{dx} = y - x^2$, with $y(0) = 1$.
+
+      **(a)** Use Euler's method with step length $0.2$ to estimate $y(0.6)$.
+
+      **(b)** Show that $\displaystyle\int x^2e^{-x}\,dx = -e^{-x}\left(x^2 + 2x + 2\right) + C$.
+
+      **(c)** Use an integrating factor to solve the differential equation.
+
+      **(d)** Find the percentage error in the estimate from part (a).
+    answer: |
+      **(a)** $1.6864$
+
+      **(b)** Shown.
+
+      **(c)** $y = x^2 + 2x + 2 - e^x$
+
+      **(d)** $2.96\%$
+    explanation: |
+      **(a)** $y_{n+1} = y_n + 0.2(y_n - x_n^2)$:
+      - $y_1 = 1 + 0.2(1 - 0) = 1.2$
+      - $y_2 = 1.2 + 0.2(1.2 - 0.04) = 1.432$
+      - $y_3 = 1.432 + 0.2(1.432 - 0.16) = 1.6864$
+
+      **(b)** Parts twice (or differentiate the answer): $\frac{d}{dx}\left[-e^{-x}(x^2 + 2x + 2)\right] = e^{-x}(x^2 + 2x + 2) - e^{-x}(2x + 2) = x^2e^{-x}$. ✓
+
+      **(c)** Standard form $\frac{dy}{dx} - y = -x^2$; integrating factor $e^{-x}$:
+      $$\frac{d}{dx}\left(ye^{-x}\right) = -x^2e^{-x} \Rightarrow ye^{-x} = e^{-x}(x^2 + 2x + 2) + C.$$
+      So $y = x^2 + 2x + 2 + Ce^x$; $y(0) = 1 \Rightarrow C = -1$:
+      $$y = x^2 + 2x + 2 - e^x.$$
+
+      **(d)** Exact $y(0.6) = 3.56 - e^{0.6} = 1.73788$. Error $= \frac{1.73788 - 1.6864}{1.73788}\times100\% \approx 2.96\%$.
+  - id: aa-t5-more-016
+    topic: aa-t5
+    syllabus: "5.18"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      Solve $\dfrac{dy}{dx} = \dfrac{y\cos x}{1 + \sin x}$, $-\dfrac\pi2 < x < \dfrac{3\pi}{2}$, given that $y = 2$ when $x = 0$.
+    answer: |
+      $y = 2(1 + \sin x)$
+    explanation: |
+      Separate: $\frac1y\,dy = \frac{\cos x}{1 + \sin x}\,dx$. The right side is (derivative of denominator) over denominator:
+      $$\ln|y| = \ln(1 + \sin x) + c \Rightarrow y = A(1 + \sin x).$$
+      $y(0) = 2 \Rightarrow A = 2$, so $y = 2(1 + \sin x)$.

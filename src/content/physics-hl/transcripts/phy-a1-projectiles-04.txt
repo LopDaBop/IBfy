@@ -18,7 +18,7 @@ JONAH: Maximum height. Using v squared equals u squared plus two a s vertically:
 
 MAYA: And the range is horizontal speed times total time. u cos theta times two u sin theta over g. Using the identity two sin theta cos theta equals sin two theta, that becomes u squared sin two theta over g.
 
-JONAH: Now, these three formulas are not in the data booklet. So you either derive them quickly, like we just did, or, honestly, just work from the SUVAT equations each time. Derivations take three lines.
+JONAH: These three formulas are not in the data booklet, so either derive them quickly or work from the SUVAT equations each time.
 
 MAYA: Let's do a full worked example. A golfer hits a ball at thirty metres per second at forty degrees above the horizontal, on a flat course.
 
@@ -28,7 +28,7 @@ MAYA: Time to the top: nineteen point three divided by nine point eight one, abo
 
 JONAH: Maximum height: nineteen point three squared over two times nine point eight one. Nineteen point three squared is about three hundred and seventy two, divided by nineteen point six two gives about nineteen point zero metres.
 
-MAYA: Nineteen metres up, that's about a six storey building. And the range: twenty three point zero times three point nine three, about ninety point three metres.
+MAYA: And the range: twenty three point zero times three point nine three, about ninety point three metres.
 
 JONAH: Let's check it with the formula. Thirty squared is nine hundred, times sin eighty degrees, which is about zero point nine eight five, divided by nine point eight one. That's about ninety point three. Matches.
 
@@ -39,8 +39,6 @@ JONAH: For our golfer at thirty metres per second, the maximum possible range wo
 MAYA: And here's the pretty bit. Angles that add up to ninety degrees give the same range. Forty and fifty degrees. Thirty and sixty. Because sin of eighty degrees equals sin of a hundred degrees.
 
 JONAH: But they're very different flights. The fifty degree shot goes higher and stays up longer, but moves more slowly horizontally. The forty degree shot is lower and quicker.
-
-MAYA: Which matters in sport. A goalkeeper's long kick to a teammate might choose the flatter trajectory so the ball arrives sooner, before defenders can react.
 
 JONAH: Now why did I say forty five is less special than people think?
 
@@ -54,7 +52,7 @@ JONAH: Three: using the range formula when the landing height differs from the l
 
 MAYA: Exam tip. When a question asks for the maximum height, check whether it means above the launch point or above the ground. If the launch was from a platform, you need to add the platform height. That's an easy mark to lose.
 
-JONAH: Also, for multiple choice, know the proportionalities. Range goes as u squared. Double the launch speed, four times the range. Maximum height also goes as u squared. Time of flight goes as u.
+JONAH: Also, know the proportionalities. Range and maximum height go as u squared, time of flight goes as u.
 
 MAYA: Recap. On level ground the flight is symmetric. Time to top is u sin theta over g, total time is double. Maximum height is u squared sin squared theta over two g. Range is u squared sin two theta over g, biggest at forty five degrees, with complementary angles giving equal ranges.
 

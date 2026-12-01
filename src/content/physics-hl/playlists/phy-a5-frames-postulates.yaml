@@ -38,8 +38,11 @@ questions:
       A train moves east at $25\ \text{m s}^{-1}$ relative to the ground. A passenger walks towards the back of the train at $1.5\ \text{m s}^{-1}$ relative to the train. According to Galilean relativity, what is the velocity of the passenger relative to the ground?
 
       **A.** $26.5\ \text{m s}^{-1}$ east
+
       **B.** $23.5\ \text{m s}^{-1}$ east
+
       **C.** $23.5\ \text{m s}^{-1}$ west
+
       **D.** $1.5\ \text{m s}^{-1}$ west
     answer: |
       **B**
@@ -58,8 +61,11 @@ questions:
       Which of the following is one of the two postulates of special relativity?
 
       **A.** Time passes at the same rate for all observers.
+
       **B.** The speed of light in a vacuum is the same for all inertial observers.
+
       **C.** Nothing can travel faster than sound in air.
+
       **D.** Moving objects contract along their direction of motion.
     answer: |
       **B**
@@ -78,8 +84,11 @@ questions:
       Which of the following is **not** an inertial reference frame (to a good approximation)?
 
       **A.** A car moving at constant velocity along a straight road
+
       **B.** A spacecraft drifting far from all masses with its engines off
+
       **C.** A playground roundabout rotating at a constant rate
+
       **D.** A train moving at constant speed along a straight track
     answer: |
       **C**

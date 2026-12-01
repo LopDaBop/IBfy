@@ -42,8 +42,11 @@ questions:
       What is the Lorentz factor $\gamma$ for an object moving at $0.80c$?
 
       **A.** $0.60$
+
       **B.** $1.25$
+
       **C.** $1.67$
+
       **D.** $2.78$
     answer: |
       **C**
@@ -59,8 +62,11 @@ questions:
       Two spacecraft approach each other. Each moves at $0.50c$ relative to a space station. What is the speed of one spacecraft relative to the other?
 
       **A.** $0.50c$
+
       **B.** $0.80c$
+
       **C.** $0.90c$
+
       **D.** $1.0c$
     answer: |
       **B**
@@ -79,8 +85,11 @@ questions:
       Two events are observed from two different inertial frames. Which quantity is the same in both frames?
 
       **A.** The time interval between the events
+
       **B.** The distance between the events
+
       **C.** The spacetime interval between the events
+
       **D.** The order of the events, in all cases
     answer: |
       **C**

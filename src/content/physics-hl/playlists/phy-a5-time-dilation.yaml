@@ -42,8 +42,11 @@ questions:
       An astronaut in a spacecraft moving at $0.60c$ relative to Earth measures a time of $8.0\ \text{s}$ between two flashes of a lamp fixed inside the spacecraft. What time interval between the flashes is measured by an observer on Earth?
 
       **A.** $4.8\ \text{s}$
+
       **B.** $6.4\ \text{s}$
+
       **C.** $10\ \text{s}$
+
       **D.** $13\ \text{s}$
     answer: |
       **C**
@@ -60,8 +63,11 @@ questions:
       Which observer measures the proper time between two events?
 
       **A.** The observer who is at rest relative to the Earth
+
       **B.** The observer for whom the two events occur at the same location
+
       **C.** The observer who measures the longest time between the events
+
       **D.** Any observer who is in an inertial frame
     answer: |
       **B**
@@ -78,8 +84,11 @@ questions:
       At what speed must a clock move relative to an observer so that the observer measures it to tick at half its proper rate?
 
       **A.** $0.50c$
+
       **B.** $0.71c$
+
       **C.** $0.87c$
+
       **D.** $0.97c$
     answer: |
       **C**
@@ -130,8 +139,11 @@ questions:
       Observer X is on Earth. Observer Y is in a spacecraft moving at constant velocity relative to Earth. Each carries an identical clock. Which statement is correct?
 
       **A.** X measures Y's clock running slow, and Y measures X's clock running fast.
+
       **B.** X measures Y's clock running slow, and Y measures X's clock running slow.
+
       **C.** Both observers agree that Y's clock runs slow.
+
       **D.** Neither observer measures any difference, because both are in inertial frames.
     answer: |
       **B**

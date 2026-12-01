@@ -30,15 +30,13 @@ MAYA: Now the ball moves downward, so the vertical component of drag points up, 
 
 JONAH: So the flight is no longer symmetric.
 
-MAYA: Not symmetric at all. The highest point is no longer in the middle of the path. It's shifted towards the landing end. The ball rises along a long gentle curve and then drops along a shorter, steeper one.
+MAYA: Not at all. The highest point is shifted towards the landing end: a long gentle rise, then a shorter, steeper drop.
 
 JONAH: Why steeper?
 
 MAYA: Because by the end of the flight, the horizontal velocity has been eaten away by drag the whole time, while gravity has been rebuilding the vertical velocity on the way down. Small horizontal velocity, decent vertical velocity, so the velocity points more steeply downward. If the flight is long enough, the ball can end up falling almost vertically.
 
 JONAH: Think of a badminton shuttlecock. It's the extreme case. It flies out fast, slows dramatically, and then drops almost straight down.
-
-MAYA: Perfect example. The shuttle has a very large drag compared with its weight, so its path is wildly lopsided.
 
 JONAH: Let's list the effects, because exam questions love "state two differences".
 
@@ -48,13 +46,9 @@ JONAH: And six, the angle for maximum range is generally less than forty five de
 
 MAYA: Yes, because a lower trajectory spends less time in the air, so drag has less time to steal horizontal velocity.
 
-JONAH: What about energy? I think that's a neat way to see it.
+JONAH: And in energy terms?
 
-MAYA: Without air, the total mechanical energy, kinetic plus gravitational potential, is constant. With air resistance, the drag does negative work on the ball throughout the flight. So the mechanical energy decreases continuously. That's why the ball lands slower than it was launched, even at the same height.
-
-JONAH: And a mini terminal velocity idea sneaks in here.
-
-MAYA: It does. If something falls far enough, like a raindrop or a skydiver, drag increases until it equals the weight. Then the resultant force is zero and the object falls at constant terminal velocity. For a projectile with a long flight, the vertical velocity on the way down approaches that terminal value.
+MAYA: Drag does negative work on the ball throughout the flight, so the total mechanical energy decreases continuously. That's why the ball lands slower than it was launched, even at the same height.
 
 JONAH: Let's do the sketching skill, because that's where marks are.
 

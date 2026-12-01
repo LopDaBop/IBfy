@@ -1,0 +1,166 @@
+id: chem-r3-electrophilic-mechanisms
+title: "Electrophilic Addition and Substitution Mechanisms"
+topic: chem-r3
+order: 11
+syllabus: "R3.4 (AHL)"
+level: AHL
+description: >-
+  Curly arrows for alkenes and benzene. Carbocation stability, Markovnikov's rule, and why
+  benzene prefers substitution, with the nitration mechanism step by step.
+tracks:
+  - id: chem-r3-electrophilic-mechanisms-01
+    title: "Carbocation Stability and Markovnikov's Rule"
+    description: "Why HBr adds to propene to give mainly 2-bromopropane."
+    style: podcast
+  - id: chem-r3-electrophilic-mechanisms-02
+    title: "Electrophilic Addition Mechanisms: HBr, Br2 and Water"
+    description: "Curly arrows from the double bond, carbocation intermediates and the second attack."
+    style: podcast
+  - id: chem-r3-electrophilic-mechanisms-03
+    title: "Benzene: Why It Refuses to Add"
+    description: "Delocalisation, extra stability and the case for substitution."
+    style: podcast
+  - id: chem-r3-electrophilic-mechanisms-04
+    title: "Nitration of Benzene: Making the Nitronium Ion"
+    description: "Generating NO2 plus with sulfuric acid and the full substitution mechanism."
+    style: podcast
+  - id: chem-r3-electrophilic-mechanisms-05
+    title: "Exam Clinic: Curly Arrows for Addition and Substitution"
+    description: "Where each arrow starts and ends, and the details that earn every mechanism mark."
+    style: podcast
+questions:
+  - id: chem-r3-electrophilic-mechanisms-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the major product when propene reacts with hydrogen bromide?
+
+      **A.** 1-bromopropane
+
+      **B.** 2-bromopropane
+
+      **C.** 1,2-dibromopropane
+
+      **D.** propan-2-ol
+    answer: |
+      **B**
+    explanation: |
+      $\ce{H+}$ adds to the terminal carbon to give the more stable secondary carbocation, $\ce{CH3CH+CH3}$, which is then attacked by $\ce{Br-}$. This is Markovnikov's rule: H adds to the carbon that already has more H atoms.
+  - id: chem-r3-electrophilic-mechanisms-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the electrophile in the nitration of benzene?
+
+      **A.** $\ce{NO3-}$
+
+      **B.** $\ce{HNO3}$
+
+      **C.** $\ce{NO2+}$
+
+      **D.** $\ce{H2SO4}$
+    answer: |
+      **C**
+    explanation: |
+      The nitronium ion, $\ce{NO2+}$, is generated from nitric acid by concentrated sulfuric acid. It is a powerful electrophile, able to attack the stable delocalised ring.
+  - id: chem-r3-electrophilic-mechanisms-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      **(a)** Write an equation for the formation of the electrophile in the nitration of benzene.
+
+      **(b)** State the role of sulfuric acid in this reaction.
+
+      **(c)** Write the overall equation for the nitration of benzene.
+    answer: |
+      **(a)** $\ce{HNO3 + 2H2SO4 -> NO2+ + H3O+ + 2HSO4-}$ (or $\ce{HNO3 + H2SO4 -> NO2+ + HSO4- + H2O}$)
+
+      **(b)** It acts as an acid (protonates nitric acid, which then loses water) and as a catalyst — it is regenerated.
+
+      **(c)** $\ce{C6H6 + HNO3 -> C6H5NO2 + H2O}$
+    explanation: |
+      Sulfuric acid is the stronger acid, so nitric acid acts as a base and accepts a proton; the protonated nitric acid loses water to give $\ce{NO2+}$. In the final step, $\ce{HSO4-}$ removes $\ce{H+}$ from the ring, regenerating $\ce{H2SO4}$.
+  - id: chem-r3-electrophilic-mechanisms-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Explain, with reference to carbocation stability, why the reaction of 2-methylpropene with HBr gives mainly 2-bromo-2-methylpropane rather than 1-bromo-2-methylpropane.
+    answer: |
+      Addition of $\ce{H+}$ to $\ce{CH2}$ gives a tertiary carbocation, $\ce{(CH3)3C+}$; addition to the other carbon gives a primary carbocation. The tertiary carbocation is more stable (three alkyl groups have a positive inductive effect, spreading the charge), so it forms faster and leads to the major product, 2-bromo-2-methylpropane.
+    explanation: |
+      Carbocation stability: tertiary > secondary > primary. The more stable intermediate is formed via the lower-energy transition state, so its pathway is faster — the major product is formed **kinetically**.
+
+      **Common mistake:** saying "the product is more stable" rather than "the carbocation intermediate is more stable".
+  - id: chem-r3-electrophilic-mechanisms-q5
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Describe the mechanism for the reaction of but-1-ene with hydrogen bromide to form the major product. Your answer should describe the position of every curly arrow, all partial charges, the intermediate and the name of the major product.
+    answer: |
+      - H–Br is polar: $\ce{H^{\delta+}}$–$\ce{Br^{\delta-}}$.
+      - Curly arrow from the C=C double bond to the $\ce{H^{\delta+}}$; curly arrow from the H–Br bond to Br.
+      - $\ce{H}$ adds to C1, giving the secondary carbocation $\ce{CH3CH2CH+CH3}$ and $\ce{Br-}$.
+      - Curly arrow from a lone pair on $\ce{Br-}$ to the positive carbon (C2).
+      - Major product: 2-bromobutane.
+    explanation: |
+      Marks are typically awarded for: arrow from the π bond to H; arrow showing H–Br heterolysis; the correct secondary carbocation; arrow from a lone pair on $\ce{Br-}$ (not from the negative charge alone) to $\ce{C+}$; product named.
+
+      2-bromobutane is chiral, and because the carbocation is planar, $\ce{Br-}$ attacks from either face, giving a racemic mixture.
+  - id: chem-r3-electrophilic-mechanisms-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      The enthalpy change of hydrogenation of cyclohexene, $\ce{C6H10 + H2 -> C6H12}$, is $-120\ \text{kJ mol}^{-1}$. For benzene, $\ce{C6H6 + 3H2 -> C6H12}$, it is $-208\ \text{kJ mol}^{-1}$.
+
+      **(a)** Predict the enthalpy of hydrogenation of the hypothetical molecule cyclohexa-1,3,5-triene (three separate C=C bonds).
+
+      **(b)** Calculate the stabilisation energy of benzene and explain its origin.
+
+      **(c)** Use your answer to explain why benzene undergoes electrophilic substitution rather than electrophilic addition.
+    answer: |
+      **(a)** $-360\ \text{kJ mol}^{-1}$
+
+      **(b)** $152\ \text{kJ mol}^{-1}$; the six π electrons are delocalised around the ring, lowering the energy.
+
+      **(c)** Addition would destroy the delocalised system and lose the 152 kJ mol⁻¹ stabilisation; substitution restores the delocalised ring in the product, so it is energetically favoured.
+    explanation: |
+      **(a)** $3 \times (-120) = -360\ \text{kJ mol}^{-1}$
+
+      **(b)** Benzene releases $360 - 208 = 152\ \text{kJ mol}^{-1}$ less energy than predicted, so it is 152 kJ mol⁻¹ more stable than the hypothetical triene.
+
+      **(c)** In the mechanism, the ring is temporarily disrupted in the intermediate, but losing $\ce{H+}$ restores the aromatic ring. That is why the overall reaction is substitution.
+  - id: chem-r3-electrophilic-mechanisms-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      When ethene is bubbled through bromine water containing dissolved sodium chloride, the products include 1,2-dibromoethane, 2-bromoethanol and 1-bromo-2-chloroethane — but no 1,2-dichloroethane.
+
+      **(a)** Outline the mechanism by which 1,2-dibromoethane forms.
+
+      **(b)** Explain how the formation of 1-bromo-2-chloroethane supports a two-step mechanism.
+
+      **(c)** Explain why 1,2-dichloroethane is not formed.
+    answer: |
+      **(a)** Bromine is polarised as it approaches the C=C; curly arrow from the π bond to $\ce{Br^{\delta+}}$, Br–Br bond breaks heterolytically; a carbocation (bromocarbocation) and $\ce{Br-}$ form; $\ce{Br-}$ attacks the positive carbon.
+
+      **(b)** After the first Br adds, any nucleophile in solution can attack the carbocation. $\ce{Cl-}$ (from NaCl) competes with $\ce{Br-}$ and $\ce{H2O}$, giving the mixed products. A single-step addition of $\ce{Br2}$ could not incorporate chlorine.
+
+      **(c)** The first step requires an electrophile; $\ce{Cl-}$ is a nucleophile and there is no $\ce{Cl2}$, so chlorine can only add in the second step. Every product therefore contains at least one Br.
+    explanation: |
+      This is classic evidence for an ionic, stepwise mechanism. Water is present in large excess, so 2-bromoethanol is a major product with bromine water.
+
+      (A higher-level refinement: the intermediate is often described as a cyclic bromonium ion, but a carbocation description is accepted in the IB.)

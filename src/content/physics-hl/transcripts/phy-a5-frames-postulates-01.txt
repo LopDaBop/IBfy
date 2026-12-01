@@ -2,7 +2,7 @@ MAYA: Jonah, quick question. Right now, as you sit in that chair, how fast are y
 
 JONAH: Zero. I'm sitting still. I'm very committed to sitting still.
 
-MAYA: Relative to the chair, sure. But the Earth spins, so relative to the Earth's axis you're doing a few hundred metres per second. The Earth orbits the Sun at about thirty kilometres per second. And the Sun is whipping round the galaxy even faster.
+MAYA: Relative to the chair, sure. But the Earth spins, and it orbits the Sun at about thirty kilometres per second.
 
 JONAH: Okay, so "how fast am I moving" doesn't have one answer.
 
@@ -10,23 +10,23 @@ MAYA: Exactly. And that's the doorway into relativity. Every measurement of posi
 
 JONAH: So what exactly is a reference frame? It sounds abstract.
 
-MAYA: Think of it as a set of rulers and synchronised clocks, all at rest relative to one observer. The rulers tell you where an event happens, the clocks tell you when. An event is something that happens at one place at one instant, like a camera flash or a ball hitting the floor. Every event gets four numbers: x, y, z and t.
+MAYA: Think of it as a set of rulers and synchronised clocks, all at rest relative to one observer. The rulers tell you where an event happens, the clocks tell you when. An event happens at one place at one instant, like a camera flash, and gets four numbers: x, y, z and t.
 
-JONAH: And different observers can carry different sets of rulers and clocks.
+JONAH: And different observers carry different rulers and clocks.
 
-MAYA: Right. Classic picture: you're standing on a station platform. I'm on a train gliding past at a steady thirty metres per second. You have your frame, the platform frame. I have mine, the train frame.
+MAYA: Right. Picture this: you're standing on a station platform. I'm on a train gliding past at a steady thirty metres per second. You have your frame, the platform frame. I have mine, the train frame.
 
 JONAH: And in my frame, you're moving. In yours, I'm moving backwards.
 
 MAYA: Yes. And here's the beautiful bit. If the train is perfectly smooth, moving in a straight line at constant speed, with the blinds down, is there any experiment I can do inside the carriage to tell that I'm moving?
 
-JONAH: Hmm. If I drop my keys, they fall straight down onto my feet. If I pour coffee, it lands in the cup. If I play table tennis, the ball behaves normally.
+JONAH: Hmm. Dropped keys fall straight down. Poured coffee lands in the cup.
 
-MAYA: Everything works exactly as if you were parked. That's Galileo's insight, centuries old. The laws of mechanics are the same in every frame moving at constant velocity. There's no experiment that reveals absolute motion.
+MAYA: Everything works as if you were parked. That's Galileo's insight: the laws of mechanics are the same in every frame moving at constant velocity. There's no experiment that reveals absolute motion.
 
 JONAH: But what if the train brakes?
 
-MAYA: Then everything changes. Your coffee sloshes forward, you lurch in your seat. Objects seem to accelerate without any force pushing them. A frame like that, one that's accelerating, is called non-inertial. A frame where Newton's first law holds, where an object with no resultant force stays at rest or keeps moving in a straight line at constant speed, is called an inertial frame.
+MAYA: Then your coffee sloshes forward and objects seem to accelerate with no force pushing them. An accelerating frame like that is called non-inertial. A frame where Newton's first law holds, where an object with no resultant force stays at rest or keeps moving in a straight line at constant speed, is called an inertial frame.
 
 JONAH: So the smooth train and the platform are both inertial frames. The braking train isn't.
 
@@ -34,7 +34,7 @@ MAYA: Correct. And a rotating merry-go-round isn't either, even at constant spin
 
 JONAH: Let's do a worked example. How do we translate between frames?
 
-MAYA: In everyday physics, which we call Galilean relativity, it's common sense. Let's set it up. Your platform frame is S. My train frame is S prime. The train moves in the positive x direction at speed v. At the instant our origins line up, we both start our clocks at zero.
+MAYA: In Galilean relativity, it's common sense. Your platform frame is S. My train frame is S prime. The train moves in the positive x direction at speed v. At the instant our origins line up, we both start our clocks at zero.
 
 JONAH: So for an event at position x and time t in my frame, where is it in yours?
 
@@ -46,7 +46,7 @@ MAYA: The train moves at thirty metres per second. Twenty seconds after the orig
 
 JONAH: x prime equals x minus v t. Three hundred minus thirty times twenty, which is three hundred minus six hundred. Minus three hundred metres.
 
-MAYA: Perfect. Minus three hundred metres: the flash happens three hundred metres behind the train's origin, because the train has already moved past it. And the time is still twenty seconds for both of us.
+MAYA: Perfect. The flash is three hundred metres behind the train's origin, and the time is still twenty seconds for both of us.
 
 JONAH: And velocities follow the same logic?
 
@@ -54,11 +54,11 @@ MAYA: Yes. If a ball moves at u in your frame, I measure u prime equals u minus 
 
 JONAH: That all seems totally reasonable. Where's the catch?
 
-MAYA: Light. In the eighteen-sixties, Maxwell showed that light is an electromagnetic wave, and his equations predict its speed in a vacuum, about three times ten to the eight metres per second, directly from two constants of nature. No mention of who's measuring or how the source is moving.
+MAYA: Light. Maxwell's equations of electromagnetism predict the speed of light in a vacuum, about three times ten to the eight metres per second, from two constants of nature, with no mention of who's measuring or how the source moves.
 
 JONAH: So if I'm on a train and switch on a torch, Galileo says someone on the platform should see the light go at c plus thirty?
 
-MAYA: That's what u equals u prime plus v predicts. But experiments kept finding the same value of c for everyone. Either Maxwell's equations are wrong, or the Galilean rules are wrong.
+MAYA: That's what Galilean addition predicts. But experiments kept finding the same value of c for everyone. Either Maxwell or Galileo has to give way.
 
 JONAH: And Einstein chose to keep Maxwell.
 

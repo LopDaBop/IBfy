@@ -38,8 +38,11 @@ questions:
       On a spacetime diagram with $ct$ on the vertical axis and $x$ on the horizontal axis, what is the worldline of an object at rest in that frame?
 
       **A.** A horizontal line
+
       **B.** A vertical line
+
       **C.** A line at $45^\circ$ to the axes
+
       **D.** A curve
     answer: |
       **B**
@@ -58,8 +61,11 @@ questions:
       Frame S′ moves at $0.50c$ relative to frame S. On a spacetime diagram for S, what is the angle between the $ct$ axis and the $ct'$ axis?
 
       **A.** $26.6^\circ$
+
       **B.** $30.0^\circ$
+
       **C.** $45.0^\circ$
+
       **D.** $60.0^\circ$
     answer: |
       **A**
@@ -144,8 +150,11 @@ questions:
       Two events are separated by a spacelike interval. Which statement is correct?
 
       **A.** Different inertial observers may disagree about the order in which the events occur.
+
       **B.** One event could have caused the other.
+
       **C.** There is an inertial frame in which both events occur at the same place.
+
       **D.** A light signal could travel from one event to the other.
     answer: |
       **A**

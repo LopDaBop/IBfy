@@ -34,11 +34,7 @@ MAYA: Let's do a worked example. A car goes from rest to one hundred kilometres 
 
 JONAH: First, units. We need metres per second. To convert kilometres per hour to metres per second, divide by three point six. One hundred divided by three point six is about twenty seven point eight metres per second.
 
-MAYA: Where does three point six come from?
-
-JONAH: One kilometre per hour is a thousand metres per three thousand six hundred seconds. A thousand over three thousand six hundred is one over three point six.
-
-MAYA: Nice. So acceleration is change in velocity, twenty seven point eight minus zero, divided by eight seconds. About three point five metres per second squared.
+MAYA: Because one kilometre per hour is a thousand metres every three thousand six hundred seconds. So acceleration is change in velocity, twenty seven point eight minus zero, divided by eight seconds. About three point five metres per second squared.
 
 JONAH: Meaning every second, the car's velocity goes up by three and a half metres per second.
 
@@ -48,7 +44,7 @@ JONAH: Now the subtle part. Because velocity is a vector, you can accelerate wit
 
 MAYA: Two ways. One: slowing down. If you choose forward as positive and the car brakes, the change in velocity is negative, so the acceleration is negative. People call that deceleration, but in equations it's just a negative acceleration.
 
-JONAH: And two: changing direction. A car going around a roundabout at a steady thirty kilometres per hour is accelerating, because the direction of its velocity keeps changing. We'll come back to that in the circular motion playlist.
+JONAH: And two: changing direction. A car going around a roundabout at a steady speed is accelerating, because the direction of its velocity keeps changing.
 
 MAYA: Let's talk about signs, because they cause more lost marks than anything else in this topic. In one-dimensional motion, you pick a positive direction. Say up is positive. Then a ball thrown upward has a positive velocity, and gravity gives it a negative acceleration, minus nine point eight one metres per second squared.
 

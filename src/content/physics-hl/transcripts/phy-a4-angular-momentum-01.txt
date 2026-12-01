@@ -32,11 +32,7 @@ MAYA: Distance doubles, so each r squared becomes four times bigger. Zero point 
 
 JONAH: Four times harder to spin up, without adding a single gram. If you apply the same torque, you'll get a quarter of the angular acceleration.
 
-MAYA: That's wild. So a tightrope walker carrying a long pole...
-
-JONAH: Is deliberately making their moment of inertia huge. Any wobble rotates them slowly, which gives them time to correct. Same reason a figure skater who wants to stop spinning flings their arms out.
-
-MAYA: What about real objects that aren't just point masses, like a solid disc or a hoop?
+MAYA: That's wild. What about real objects that aren't just point masses, like a solid disc or a hoop?
 
 JONAH: In principle you add up every tiny piece, but in IB you won't have to derive those. You'll be given the formulas. For example, a thin hoop has I equals M R squared, because all its mass is at the rim. A uniform solid disc has I equals one half M R squared, because a lot of its mass is close to the centre. A solid sphere has two fifths M R squared.
 

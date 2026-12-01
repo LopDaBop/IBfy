@@ -1,0 +1,183 @@
+id: chem-r3-sn1-sn2
+title: "SN1 and SN2 Mechanisms"
+topic: chem-r3
+order: 10
+syllabus: "R3.4 (AHL)"
+level: AHL
+description: >-
+  Two ways for a nucleophile to replace a halogen. Backside attack versus carbocations, rate
+  equations, stereochemistry, and how structure, leaving group and solvent decide the route.
+tracks:
+  - id: chem-r3-sn1-sn2-01
+    title: "Two Ways to Swap: SN1 vs SN2"
+    description: "What the labels mean and how the rate equation reveals the mechanism."
+    style: podcast
+  - id: chem-r3-sn1-sn2-02
+    title: "SN2: The Backside Attack and Inversion"
+    description: "One concerted step, a five-coordinate transition state and an umbrella flip."
+    style: podcast
+  - id: chem-r3-sn1-sn2-03
+    title: "SN1: Carbocations and Racemic Mixtures"
+    description: "Two steps, a planar intermediate and attack from both faces."
+    style: podcast
+  - id: chem-r3-sn1-sn2-04
+    title: "Why Tertiary Goes SN1: Sterics and Stability"
+    description: "Positive inductive effects, crowded carbons and the primary–secondary–tertiary trend."
+    style: podcast
+  - id: chem-r3-sn1-sn2-05
+    title: "Leaving Groups, Nucleophiles and Solvents"
+    description: "Why iodoalkanes react fastest and how protic and aprotic solvents tip the balance."
+    style: podcast
+questions:
+  - id: chem-r3-sn1-sn2-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the rate equation for an $\text{S}_\text{N}2$ reaction between a halogenoalkane, RX, and hydroxide ions?
+
+      **A.** $\text{rate} = k[\ce{RX}]$
+
+      **B.** $\text{rate} = k[\ce{OH-}]$
+
+      **C.** $\text{rate} = k[\ce{RX}][\ce{OH-}]$
+
+      **D.** $\text{rate} = k[\ce{RX}]^2$
+    answer: |
+      **C**
+    explanation: |
+      The "2" in $\text{S}_\text{N}2$ means bimolecular: both the halogenoalkane and the nucleophile take part in the single, rate-determining step, so the reaction is first order in each.
+  - id: chem-r3-sn1-sn2-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which halogenoalkane is most likely to react with water by an $\text{S}_\text{N}1$ mechanism?
+
+      **A.** 1-bromobutane
+
+      **B.** 2-bromobutane
+
+      **C.** 1-bromo-2-methylpropane
+
+      **D.** 2-bromo-2-methylpropane
+    answer: |
+      **D**
+    explanation: |
+      2-bromo-2-methylpropane is a **tertiary** halogenoalkane. It forms a relatively stable tertiary carbocation (three alkyl groups push electron density towards the positive carbon), and its crowded carbon hinders backside attack, so $\text{S}_\text{N}1$ is favoured. A and C are primary; B is secondary.
+  - id: chem-r3-sn1-sn2-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      1-chlorobutane and 1-iodobutane are each warmed with aqueous sodium hydroxide under identical conditions.
+
+      Predict which reacts faster and explain your answer, using the bond enthalpies C–Cl $324$ and C–I $228\ \text{kJ mol}^{-1}$.
+    answer: |
+      1-iodobutane reacts faster: the C–I bond is much weaker (228 vs 324 kJ mol⁻¹), so it breaks more easily; iodide is the better leaving group.
+    explanation: |
+      Although the C–Cl bond is more polar (larger $\delta+$ on carbon), bond strength dominates the rate of substitution. The rate order is R–I > R–Br > R–Cl > R–F.
+
+      **Common mistake:** arguing that the more polar C–Cl bond makes the chloride react faster.
+  - id: chem-r3-sn1-sn2-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      **(a)** Outline why $\text{S}_\text{N}2$ reactions are favoured by polar aprotic solvents, such as propanone.
+
+      **(b)** Outline why $\text{S}_\text{N}1$ reactions are favoured by polar protic solvents, such as water.
+    answer: |
+      **(a)** Aprotic solvents cannot hydrogen bond to the nucleophile, so it is not surrounded by a solvent shell and remains highly reactive for the bimolecular attack.
+
+      **(b)** Protic solvents stabilise the carbocation intermediate and the leaving halide ion (by ion–dipole attractions/hydrogen bonding), lowering the activation energy of the ionisation step.
+    explanation: |
+      Protic solvents contain H atoms bonded to O or N (e.g. water, ethanol) and can hydrogen bond. They "cage" anionic nucleophiles, which slows $\text{S}_\text{N}2$, but they assist $\text{S}_\text{N}1$, whose rate-determining step creates ions.
+  - id: chem-r3-sn1-sn2-q5
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      An optically active sample of 2-bromobutane reacts with hydroxide ions.
+
+      **(a)** Identify the chiral carbon in 2-bromobutane.
+
+      **(b)** Describe, with reference to the transition state, the stereochemistry of the product if the reaction proceeds by $\text{S}_\text{N}2$.
+
+      **(c)** Explain why a reaction proceeding entirely by $\text{S}_\text{N}1$ would produce an optically inactive product.
+
+      **(d)** The product shows partial loss of optical activity. Suggest what this indicates.
+    answer: |
+      **(a)** C2 (bonded to H, Br, $\ce{CH3}$ and $\ce{C2H5}$).
+
+      **(b)** $\ce{OH-}$ attacks from the side opposite Br; the five-coordinate transition state has partial C–O and C–Br bonds; the configuration is inverted, so a single enantiomer of butan-2-ol forms (optically active).
+
+      **(c)** The carbocation intermediate is planar, so the nucleophile can attack from either face with equal probability, forming a racemic mixture (equal amounts of both enantiomers).
+
+      **(d)** Both mechanisms are occurring (2-bromobutane is secondary).
+    explanation: |
+      **(b)** In the transition state, the three other groups lie in a plane; as Br leaves, they flip over "like an umbrella in the wind" (Walden inversion).
+
+      **(c)** A racemic mixture rotates plane-polarised light equally in both directions, so the effects cancel.
+  - id: chem-r3-sn1-sn2-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      2-chloro-2-methylpropane, $\ce{(CH3)3CCl}$, is hydrolysed by aqueous sodium hydroxide.
+
+      **(a)** Write the two steps of the mechanism, describing the curly arrows.
+
+      **(b)** Deduce the rate equation and the effect on the initial rate of doubling $[\ce{OH-}]$.
+
+      **(c)** Sketch the energy profile, labelling the intermediate and the rate-determining step.
+
+      **(d)** Explain why the tertiary carbocation is more stable than a primary carbocation.
+    answer: |
+      **(a)** Step 1 (slow): curly arrow from the C–Cl bond to Cl; heterolytic fission gives $\ce{(CH3)3C+}$ and $\ce{Cl-}$. Step 2 (fast): curly arrow from a lone pair on $\ce{OH-}$ to the positive carbon, forming $\ce{(CH3)3COH}$.
+
+      **(b)** $\text{rate} = k[\ce{(CH3)3CCl}]$; no effect.
+
+      **(c)** Two humps; first hump higher (rate-determining); carbocation in the valley between; products below reactants.
+
+      **(d)** Three alkyl groups exert a positive inductive effect, pushing electron density towards and spreading the positive charge.
+    explanation: |
+      **(b)** Only the halogenoalkane is involved in the slow step, so the reaction is zero order in $\ce{OH-}$; the hydroxide only reacts in the fast second step.
+
+      **Common mistake:** in (a), starting the first curly arrow from the Cl atom instead of from the C–Cl bond.
+  - id: chem-r3-sn1-sn2-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      The initial rates of hydrolysis of two bromoalkanes, P and Q, were measured.
+
+      | Exp | Compound | [RBr] / $\text{mol dm}^{-3}$ | $[\ce{OH-}]$ / $\text{mol dm}^{-3}$ | Initial rate / $\text{mol dm}^{-3}\ \text{s}^{-1}$ |
+      |---|---|---|---|---|
+      | 1 | P | 0.010 | 0.10 | $3.0 \times 10^{-6}$ |
+      | 2 | P | 0.010 | 0.20 | $6.0 \times 10^{-6}$ |
+      | 3 | Q | 0.010 | 0.10 | $4.0 \times 10^{-4}$ |
+      | 4 | Q | 0.010 | 0.20 | $4.0 \times 10^{-4}$ |
+
+      **(a)** Deduce the order with respect to $\ce{OH-}$ for each compound.
+
+      **(b)** One compound is 1-bromobutane and the other is 2-bromo-2-methylpropane. Identify P and Q, explaining your reasoning.
+
+      **(c)** Explain why Q reacts much faster than P.
+    answer: |
+      **(a)** P: first order; Q: zero order.
+
+      **(b)** P = 1-bromobutane ($\text{S}_\text{N}2$, rate depends on $[\ce{OH-}]$); Q = 2-bromo-2-methylpropane ($\text{S}_\text{N}1$, rate independent of $[\ce{OH-}]$).
+
+      **(c)** Q forms a relatively stable tertiary carbocation, so the activation energy of the rate-determining ionisation is low; P is a primary halogenoalkane, whose $\text{S}_\text{N}2$ transition state is reached less readily under these conditions.
+    explanation: |
+      **(a)** Doubling $[\ce{OH-}]$ doubles the rate for P ($2^1$), but has no effect for Q ($2^0$).
+
+      **(b)** Primary halogenoalkanes react mainly by $\text{S}_\text{N}2$ (bimolecular RDS); tertiary ones by $\text{S}_\text{N}1$ (unimolecular RDS).

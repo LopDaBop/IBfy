@@ -14,8 +14,6 @@ JONAH: Let's get a feel for the numbers. A ten gram bullet at four hundred metre
 
 MAYA: A two thousand kilogram truck rolling at walking pace, say one point five metres per second: three thousand kilogram metres per second. So the gently rolling truck has seven hundred and fifty times the bullet's momentum.
 
-JONAH: Which is why you should never stand in front of a slowly rolling truck.
-
 MAYA: Now, why do we care about momentum? Two reasons. First, it gives us the most general form of Newton's second law. Second, it is conserved.
 
 JONAH: Let's take the second law first.
@@ -38,9 +36,7 @@ JONAH: And with an airbag, the stopping time might stretch to around zero point 
 
 MAYA: One thousand and fifty divided by zero point one five, which is seven thousand newtons. Fifteen times smaller. Same change in momentum, much gentler force, because it's spread over a longer time.
 
-JONAH: Crumple zones, bending your knees when you land from a jump, catching an egg with a soft hand that moves backward. All the same physics.
-
-MAYA: The product of force and time is called the impulse, and it equals the change in momentum. We'll have a whole episode on impulse next.
+JONAH: Crumple zones and bending your knees when you land work the same way. Force times time is called the impulse, and we'll cover it next episode.
 
 JONAH: Okay, the second big reason: conservation.
 
@@ -58,9 +54,7 @@ JONAH: The forty kilogram skater has momentum forty times three, a hundred and t
 
 MAYA: Velocity equals momentum over mass, a hundred and twenty over sixty, which is two metres per second, the opposite way.
 
-JONAH: The lighter skater moves faster, the heavier one slower. Equal and opposite momentum, not equal and opposite velocity.
-
-MAYA: That's also exactly how a gun recoils, and how a rocket works. Rockets push exhaust gas backward at high speed, and gain an equal momentum forward. No ground or air needed.
+JONAH: Equal and opposite momentum, not equal and opposite velocity.
 
 JONAH: Misconception time.
 

@@ -1,0 +1,1104 @@
+questions:
+  - id: chem-s-more-01
+    topic: chem-s1
+    syllabus: "S1.2 · S1.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Copper consists of two stable isotopes: $\ce{^{63}Cu}$ (isotopic mass 62.93, abundance $69.15\%$) and $\ce{^{65}Cu}$ (isotopic mass 64.93).
+
+      **(a)** Calculate the relative atomic mass of copper to two decimal places. **[2]**
+
+      **(b)** State the number of neutrons in an atom of $\ce{^{65}Cu}$. **[1]**
+
+      **(c)** Write the condensed electron configurations of a copper atom and of the $\ce{Cu+}$ ion. **[2]**
+
+      **(d)** Explain why both isotopes form $\ce{Cu+}$ and $\ce{Cu^2+}$ ions equally readily. **[1]**
+    answer: |
+      **(a)** $63.55$
+
+      **(b)** 36
+
+      **(c)** $\ce{Cu}$: $[\ce{Ar}]\,3d^{10}4s^1$; $\ce{Cu+}$: $[\ce{Ar}]\,3d^{10}$
+
+      **(d)** Both isotopes have 29 electrons in the same configuration; chemical properties depend on electrons, not neutrons.
+    explanation: |
+      **(a)** Abundance of $\ce{^{65}Cu} = 100 - 69.15 = 30.85\%$
+
+      $$A_r = \frac{62.93(69.15) + 64.93(30.85)}{100} = 63.55$$
+
+      **(b)** $65 - 29 = 36$
+
+      **(c)** Copper is an exception to the aufbau order: a full $3d^{10}$ sublevel with $4s^1$ is lower in energy than $3d^9 4s^2$. The $4s$ electron is lost first.
+
+      **(d)** Isotopes differ only in the nucleus (number of neutrons).
+
+      **Common mistake:** in (c), writing $\ce{Cu+}$ as $[\ce{Ar}]\,3d^9 4s^1$ by removing a $3d$ electron.
+  - id: chem-s-more-02
+    topic: chem-s1
+    syllabus: "S1.4 · S1.5"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Potassium chlorate decomposes on heating:
+
+      $$\ce{2KClO3(s) -> 2KCl(s) + 3O2(g)}$$
+
+      A $1.226\ \text{g}$ sample of potassium chlorate is heated until decomposition is complete.
+
+      **(a)** Calculate the amount, in mol, of potassium chlorate. **[1]**
+
+      **(b)** Calculate the volume of oxygen, in $\text{cm}^3$, produced at STP. **[2]**
+
+      **(c)** Calculate the volume of the same amount of oxygen at $25\ ^\circ\text{C}$ and $101\ \text{kPa}$. **[2]**
+    answer: |
+      **(a)** $0.01000\ \text{mol}$
+
+      **(b)** $341\ \text{cm}^3$
+
+      **(c)** $368\ \text{cm}^3$
+    explanation: |
+      **(a)** $M(\ce{KClO3}) = 39.10 + 35.45 + 3(16.00) = 122.55\ \text{g mol}^{-1}$; $n = \dfrac{1.226}{122.55} = 0.01000\ \text{mol}$
+
+      **(b)** $n(\ce{O2}) = \tfrac{3}{2} \times 0.01000 = 0.01501\ \text{mol}$
+
+      $V = 0.01501 \times 22.7 = 0.341\ \text{dm}^3 = 341\ \text{cm}^3$
+
+      **(c)** $$V = \frac{nRT}{p} = \frac{0.01501 \times 8.31 \times 298}{1.01 \times 10^5} = 3.68 \times 10^{-4}\ \text{m}^3 = 368\ \text{cm}^3$$
+
+      The larger volume makes sense: the temperature is higher than at STP.
+
+      **Common mistake:** using the molar volume $22.7\ \text{dm}^3\ \text{mol}^{-1}$ at conditions other than STP.
+  - id: chem-s-more-03
+    topic: chem-s1
+    syllabus: "S1.3 AHL · S3.1"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      The first ionization energies of the period 2 elements are shown.
+
+      | Element | Li | Be | B | C | N | O | F | Ne |
+      |---|---|---|---|---|---|---|---|---|
+      | IE$_1$ / kJ mol$^{-1}$ | 520 | 900 | 801 | 1086 | 1402 | 1314 | 1681 | 2081 |
+
+      **(a)** Explain the general increase in first ionization energy across period 2. **[2]**
+
+      **(b)** Explain why boron has a lower first ionization energy than beryllium. **[2]**
+
+      **(c)** Explain why oxygen has a lower first ionization energy than nitrogen. **[2]**
+
+      **(d)** Predict, with a reason, whether the first ionization energy of sodium is higher or lower than that of lithium. **[1]**
+    answer: |
+      **(a)** Nuclear charge increases while electrons are added to the same main energy level with similar shielding, so the attraction for the outer electrons increases (atomic radius decreases).
+
+      **(b)** B's outer electron is in $2p$, which is higher in energy than $2s$ (and slightly shielded by the $2s$ electrons), so it is easier to remove.
+
+      **(c)** O's electron is removed from a doubly occupied $2p$ orbital; repulsion between the paired electrons makes it easier to remove.
+
+      **(d)** Lower: sodium's outer electron is in $n = 3$, further from the nucleus and more shielded.
+    explanation: |
+      **(a)** Effective nuclear charge experienced by the outer electrons increases across the period.
+
+      **(b)** Be: $1s^2 2s^2$; B: $1s^2 2s^2 2p^1$.
+
+      **(c)** N: $2p$ ↑ ↑ ↑; O: $2p$ ↑↓ ↑ ↑.
+
+      **(d)** The extra shielding and distance outweigh the increase in nuclear charge (Na IE$_1$ = $496\ \text{kJ mol}^{-1}$).
+
+      **Common mistake:** explaining (b) using "half-filled stability". The B–Be dip is about the **sublevel** ($2p$ vs $2s$); only the O–N dip is about **electron pairing**.
+  - id: chem-s-more-04
+    topic: chem-s1
+    syllabus: "S1.4"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      An anhydrous salt contains $32.4\%$ sodium, $22.6\%$ sulfur and $45.0\%$ oxygen by mass.
+
+      **(a)** Determine the empirical formula of the salt. **[3]**
+
+      **(b)** A $3.22\ \text{g}$ sample of a hydrated form of this salt is heated to constant mass. The anhydrous residue has a mass of $1.42\ \text{g}$. Determine the formula of the hydrated salt. **[3]**
+    answer: |
+      **(a)** $\ce{Na2SO4}$
+
+      **(b)** $\ce{Na2SO4.10H2O}$
+    explanation: |
+      **(a)**
+
+      | | Na | S | O |
+      |---|---|---|---|
+      | amount / mol | $\frac{32.4}{22.99} = 1.409$ | $\frac{22.6}{32.07} = 0.7047$ | $\frac{45.0}{16.00} = 2.813$ |
+      | ratio | 2.00 | 1.00 | 3.99 |
+
+      **(b)** Mass of water $= 3.22 - 1.42 = 1.80\ \text{g}$; $n(\ce{H2O}) = \dfrac{1.80}{18.02} = 0.0999\ \text{mol}$
+
+      $n(\ce{Na2SO4}) = \dfrac{1.42}{142.05} = 0.00999\ \text{mol}$
+
+      Ratio $= \dfrac{0.0999}{0.00999} = 10.0$, so $x = 10$.
+
+      **Common mistake:** heating only once. "Heat to constant mass" ensures all the water of crystallization has been removed; otherwise $x$ comes out too low.
+  - id: chem-s-more-05
+    topic: chem-s1
+    syllabus: "S1.5 · S2.2"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Ammonia, $\ce{NH3}$, and helium are both gases at room temperature.
+
+      **(a)** Calculate the density, in $\text{g dm}^{-3}$, of ammonia at STP, assuming ideal behaviour. **[2]**
+
+      **(b)** Identify the strongest type of intermolecular force between ammonia molecules. **[1]**
+
+      **(c)** Explain which gas, ammonia or helium, deviates more from ideal behaviour at high pressure and low temperature. **[2]**
+
+      **(d)** Suggest how the actual density of ammonia at STP compares with your answer in (a). **[1]**
+    answer: |
+      **(a)** $0.751\ \text{g dm}^{-3}$
+
+      **(b)** Hydrogen bonding
+
+      **(c)** Ammonia: it has much stronger intermolecular forces (hydrogen bonding) and larger molecules than helium atoms (weak London dispersion forces only), so the assumptions of no attractions and negligible particle volume fail more for ammonia.
+
+      **(d)** Slightly higher, because attractions make the real molar volume slightly smaller than $22.7\ \text{dm}^3$.
+    explanation: |
+      **(a)** $M(\ce{NH3}) = 14.01 + 3(1.01) = 17.04\ \text{g mol}^{-1}$
+
+      One mole occupies $22.7\ \text{dm}^3$ at STP: $\rho = \dfrac{17.04}{22.7} = 0.751\ \text{g dm}^{-3}$
+
+      **(b)** H is bonded to N, which has a lone pair and high electronegativity.
+
+      **(c)** Helium is the gas closest to ideal behaviour known.
+
+      **(d)** Same mass in a smaller volume means greater density.
+  - id: chem-s-more-06
+    topic: chem-s1
+    syllabus: "S1.1 · S1.5"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A cotton wool plug soaked in concentrated ammonia solution is placed at one end of a $100\ \text{cm}$ glass tube, and a plug soaked in concentrated hydrochloric acid at the other end. A white ring of ammonium chloride forms where the gases meet:
+
+      $$\ce{NH3(g) + HCl(g) -> NH4Cl(s)}$$
+
+      **(a)** State why both gases have the same average kinetic energy. **[1]**
+
+      **(b)** Using $E_k = \tfrac{1}{2}mv^2$, calculate the ratio of the average speeds of $\ce{NH3}$ and $\ce{HCl}$ molecules. **[2]**
+
+      **(c)** Predict the distance from the ammonia end at which the white ring forms, assuming distance travelled is proportional to average speed. **[2]**
+
+      **(d)** Suggest why the ring is observed much later than predicted from molecular speeds of hundreds of metres per second. **[1]**
+    answer: |
+      **(a)** They are at the same temperature.
+
+      **(b)** $v_{\ce{NH3}} : v_{\ce{HCl}} = 1.46 : 1$
+
+      **(c)** $59.4\ \text{cm}$ from the ammonia end
+
+      **(d)** Molecules constantly collide with air molecules, so they follow random zig-zag paths and their net progress along the tube is slow.
+    explanation: |
+      **(b)** Equal $E_k$: $\dfrac{v_{\ce{NH3}}}{v_{\ce{HCl}}} = \sqrt{\dfrac{M(\ce{HCl})}{M(\ce{NH3})}} = \sqrt{\dfrac{36.46}{17.04}} = 1.46$
+
+      **(c)** In the same time, the distances are in the ratio $1.463 : 1$:
+
+      $$d = 100 \times \frac{1.463}{1.463 + 1} = 59.4\ \text{cm}$$
+
+      The ring forms nearer the HCl end, because the lighter ammonia molecules travel further.
+
+      **(d)** This is diffusion: random motion with frequent collisions.
+
+      **Common mistake:** assuming lighter molecules have more kinetic energy. At the same temperature they have the **same** average kinetic energy and so higher speed.
+  - id: chem-s-more-07
+    topic: chem-s1
+    syllabus: "S1.4"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      Ammonium phosphate, $\ce{(NH4)3PO4}$, is used as a fertilizer.
+
+      **(a)** Calculate its molar mass. **[1]**
+
+      **(b)** Calculate the number of hydrogen atoms in a $5.00\ \text{g}$ sample. **[2]**
+
+      **(c)** Calculate the percentage by mass of nitrogen in ammonium phosphate. **[1]**
+    answer: |
+      **(a)** $149.12\ \text{g mol}^{-1}$
+
+      **(b)** $2.42 \times 10^{23}$
+
+      **(c)** $28.19\%$
+    explanation: |
+      **(a)** $3(14.01) + 12(1.01) + 30.97 + 4(16.00) = 42.03 + 12.12 + 30.97 + 64.00 = 149.12$
+
+      **(b)** $n = \dfrac{5.00}{149.12} = 0.03353\ \text{mol}$. Each formula unit contains $3 \times 4 = 12$ H atoms:
+
+      $N(\ce{H}) = 12 \times 0.03353 \times 6.02 \times 10^{23} = 2.42 \times 10^{23}$
+
+      **(c)** $\dfrac{42.03}{149.12} \times 100 = 28.19\%$
+
+      **Common mistake:** counting only 4 hydrogens by ignoring the bracket subscript.
+  - id: chem-s-more-08
+    topic: chem-s1
+    syllabus: "S1.3 AHL"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      The first ionization energy of lithium is $520\ \text{kJ mol}^{-1}$.
+
+      $c = 3.00 \times 10^8\ \text{m s}^{-1}$; $h = 6.63 \times 10^{-34}\ \text{J s}$; $L = 6.02 \times 10^{23}\ \text{mol}^{-1}$
+
+      **(a)** Calculate the minimum energy, in J, needed to ionize a single lithium atom. **[1]**
+
+      **(b)** Calculate the maximum wavelength, in nm, of light that could ionize a lithium atom. **[2]**
+
+      **(c)** Deduce whether visible light ($400$–$700\ \text{nm}$) can ionize gaseous lithium atoms in their ground state. **[1]**
+
+      **(d)** State the electron configuration of the species formed. **[1]**
+    answer: |
+      **(a)** $8.64 \times 10^{-19}\ \text{J}$
+
+      **(b)** $230\ \text{nm}$
+
+      **(c)** No; visible photons have wavelengths longer than $230\ \text{nm}$ and so too little energy.
+
+      **(d)** $\ce{Li+}$: $1s^2$
+    explanation: |
+      **(a)** $\dfrac{520 \times 10^3}{6.02 \times 10^{23}} = 8.64 \times 10^{-19}\ \text{J}$
+
+      **(b)** $\lambda = \dfrac{hc}{E} = \dfrac{6.63 \times 10^{-34} \times 3.00 \times 10^8}{8.638 \times 10^{-19}} = 2.30 \times 10^{-7}\ \text{m} = 230\ \text{nm}$
+
+      **(c)** Photon energy is inversely proportional to wavelength; longer wavelength means lower energy. One photon must supply the whole ionization energy.
+
+      **Common mistake:** forgetting to convert kJ to J before dividing by $L$.
+  - id: chem-s-more-09
+    topic: chem-s1
+    syllabus: "S1.5 · S1.4"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Older car airbags inflated using the decomposition of sodium azide:
+
+      $$\ce{2NaN3(s) -> 2Na(s) + 3N2(g)}$$
+
+      An airbag must be filled with $60.0\ \text{dm}^3$ of nitrogen at $30\ ^\circ\text{C}$ and $120\ \text{kPa}$.
+
+      **(a)** Calculate the amount, in mol, of nitrogen needed. **[2]**
+
+      **(b)** Determine the minimum mass of sodium azide required. **[3]**
+    answer: |
+      **(a)** $2.86\ \text{mol}$
+
+      **(b)** $124\ \text{g}$
+    explanation: |
+      **(a)** $p = 1.20 \times 10^5\ \text{Pa}$; $V = 6.00 \times 10^{-2}\ \text{m}^3$; $T = 303\ \text{K}$
+
+      $$n = \frac{pV}{RT} = \frac{1.20 \times 10^5 \times 6.00 \times 10^{-2}}{8.31 \times 303} = 2.86\ \text{mol}$$
+
+      **(b)** $n(\ce{NaN3}) = \tfrac{2}{3} \times 2.859 = 1.906\ \text{mol}$
+
+      $M(\ce{NaN3}) = 22.99 + 3(14.01) = 65.02\ \text{g mol}^{-1}$
+
+      $m = 1.906 \times 65.02 = 124\ \text{g}$
+
+      **Common mistake:** inverting the mole ratio ($\tfrac{3}{2}$ instead of $\tfrac{2}{3}$).
+  - id: chem-s-more-10
+    topic: chem-s1
+    syllabus: "S1.4"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      $50.0\ \text{cm}^3$ of $0.200\ \text{mol dm}^{-3}$ calcium chloride solution is mixed with $150.0\ \text{cm}^3$ of $0.100\ \text{mol dm}^{-3}$ sodium chloride solution. No reaction occurs.
+
+      **(a)** Calculate the total amount of chloride ions in the mixture. **[2]**
+
+      **(b)** Calculate the concentration of chloride ions in the mixture. **[1]**
+
+      **(c)** Calculate the concentration of calcium ions in the mixture. **[1]**
+    answer: |
+      **(a)** $0.0350\ \text{mol}$
+
+      **(b)** $0.175\ \text{mol dm}^{-3}$
+
+      **(c)** $0.0500\ \text{mol dm}^{-3}$
+    explanation: |
+      **(a)** From $\ce{CaCl2}$: $2 \times 0.200 \times 0.0500 = 0.0200\ \text{mol}$. From $\ce{NaCl}$: $0.100 \times 0.1500 = 0.0150\ \text{mol}$. Total $0.0350\ \text{mol}$.
+
+      **(b)** Total volume $= 200.0\ \text{cm}^3 = 0.2000\ \text{dm}^3$; $c = \dfrac{0.0350}{0.2000} = 0.175\ \text{mol dm}^{-3}$
+
+      **(c)** $n(\ce{Ca^2+}) = 0.200 \times 0.0500 = 0.0100\ \text{mol}$; $c = \dfrac{0.0100}{0.2000} = 0.0500\ \text{mol dm}^{-3}$
+
+      **Common mistake:** averaging the two concentrations. Always add **amounts**, then divide by the **total** volume.
+  - id: chem-s-more-11
+    topic: chem-s1
+    syllabus: "S1.2 AHL"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Bromine consists of $50.7\%$ $\ce{^{79}Br}$ and $49.3\%$ $\ce{^{81}Br}$.
+
+      **(a)** Deduce the $m/z$ values of the peaks due to $\ce{Br2+}$ ions. **[1]**
+
+      **(b)** Calculate the relative heights of these peaks, taking the lowest-mass peak as $1.00$. **[3]**
+
+      **(c)** Explain why the peaks due to $\ce{Br+}$ ions are of almost equal height. **[1]**
+    answer: |
+      **(a)** 158, 160, 162
+
+      **(b)** $1.00 : 1.94 : 0.946$ (approximately $1 : 2 : 1$)
+
+      **(c)** The two isotopes have almost equal abundances.
+    explanation: |
+      **(b)** Probabilities:
+
+      - 158 ($\ce{^{79}Br^{79}Br}$): $0.507^2 = 0.2570$
+      - 160 ($\ce{^{79}Br^{81}Br}$ or $\ce{^{81}Br^{79}Br}$): $2 \times 0.507 \times 0.493 = 0.4999$
+      - 162 ($\ce{^{81}Br^{81}Br}$): $0.493^2 = 0.2430$
+
+      Divide by $0.2570$: $1.00 : 1.94 : 0.946$.
+
+      **(c)** $\ce{Br+}$ peaks at 79 and 81 are in the ratio $50.7 : 49.3$.
+
+      **Common mistake:** omitting the factor of 2 for the mixed-isotope molecule.
+  - id: chem-s-more-12
+    topic: chem-s2
+    syllabus: "S2.1"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Explain why the lattice enthalpy of magnesium oxide is much greater than that of sodium chloride. **[2]**
+
+      **(b)** Predict, with a reason, whether potassium chloride or sodium chloride has the greater lattice enthalpy. **[2]**
+
+      **(c)** Explain why solid sodium chloride does not conduct electricity but molten sodium chloride does. **[2]**
+    answer: |
+      **(a)** $\ce{Mg^2+}$ and $\ce{O^2-}$ have double the charges of $\ce{Na+}$ and $\ce{Cl-}$, and are smaller, so the electrostatic attraction between the ions is much stronger.
+
+      **(b)** Sodium chloride: $\ce{Na+}$ is smaller than $\ce{K+}$ (same charge), so the ions are closer and attract more strongly.
+
+      **(c)** In the solid the ions are held in fixed positions in the lattice; when molten, the ions are free to move and carry charge.
+    explanation: |
+      **(a)** Lattice enthalpy depends on ionic charge (larger charge → stronger attraction) and ionic radius (smaller ions → shorter distance → stronger attraction). Both factors favour $\ce{MgO}$.
+
+      **(b)** $\ce{K+}$ has one more occupied main energy level than $\ce{Na+}$.
+
+      **(c)** Electrical conduction requires mobile charged particles.
+
+      **Common mistake:** in (c), writing "electrons are free to move in molten sodium chloride". Ionic compounds conduct by movement of **ions**, not electrons.
+  - id: chem-s-more-13
+    topic: chem-s2
+    syllabus: "S2.2"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 8
+    question: |
+      For each species, draw the Lewis formula (in words, describe the bonding and lone pairs on the central atom), deduce the molecular geometry and bond angle, and state whether the species is polar.
+
+      **(a)** $\ce{CO2}$ **[2]**
+
+      **(b)** $\ce{SO2}$ **[2]**
+
+      **(c)** $\ce{BF3}$ **[2]**
+
+      **(d)** $\ce{NH4+}$ **[2]**
+    answer: |
+      **(a)** Two C=O double bonds, no lone pairs on C; linear, $180^\circ$; non-polar.
+
+      **(b)** Two S=O double bonds and one lone pair on S (3 electron domains); bent (V-shaped), approximately $117^\circ$ (less than $120^\circ$); polar.
+
+      **(c)** Three B–F single bonds, no lone pair on B (incomplete octet); trigonal planar, $120^\circ$; non-polar.
+
+      **(d)** Four N–H bonds (one a coordination bond), no lone pair on N; tetrahedral, $109.5^\circ$; non-polar (ion; bond dipoles cancel).
+    explanation: |
+      Count electron domains around the central atom (a double bond counts as one domain), then remove lone pairs to get the molecular geometry.
+
+      - $\ce{CO2}$: 2 domains → linear; the two C=O dipoles cancel.
+      - $\ce{SO2}$: 3 domains (2 bonding + 1 lone pair). The lone pair repels more strongly than bonding pairs, squeezing the O–S–O angle below $120^\circ$. Dipoles do not cancel.
+      - $\ce{BF3}$: 3 domains, symmetrical, so dipoles cancel despite polar B–F bonds.
+      - $\ce{NH4+}$: formed when $\ce{NH3}$'s lone pair forms a coordination bond to $\ce{H+}$; once formed all four N–H bonds are identical.
+
+      **Common mistake:** describing $\ce{SO2}$ as linear by analogy with $\ce{CO2}$, ignoring the lone pair on sulfur.
+  - id: chem-s-more-14
+    topic: chem-s2
+    syllabus: "S2.2 AHL"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 8
+    question: |
+      **(HL)** Complete the table for the four species below.
+
+      | Species | Electron domain geometry | Molecular geometry | Bond angle(s) | Polar? |
+      |---|---|---|---|---|
+      | $\ce{PCl5}$ | | | | |
+      | $\ce{SF4}$ | | | | |
+      | $\ce{ClF3}$ | | | | |
+      | $\ce{XeF4}$ | | | | |
+    answer: |
+      | Species | Electron domain geometry | Molecular geometry | Bond angle(s) | Polar? |
+      |---|---|---|---|---|
+      | $\ce{PCl5}$ | trigonal bipyramidal | trigonal bipyramidal | $90^\circ$, $120^\circ$ | no |
+      | $\ce{SF4}$ | trigonal bipyramidal | see-saw | $<90^\circ$, $<120^\circ$ | yes |
+      | $\ce{ClF3}$ | trigonal bipyramidal | T-shaped | $<90^\circ$ | yes |
+      | $\ce{XeF4}$ | octahedral | square planar | $90^\circ$ | no |
+    explanation: |
+      Count valence electrons around the central atom:
+
+      - $\ce{PCl5}$: 5 bonding pairs, 0 lone pairs → 5 domains.
+      - $\ce{SF4}$: S has 6 valence electrons; 4 used in bonds, 1 lone pair → 5 domains. The lone pair sits in an **equatorial** position (more room: only two $90^\circ$ neighbours), giving a see-saw.
+      - $\ce{ClF3}$: Cl has 7; 3 bonds + 2 lone pairs (both equatorial) → T-shaped.
+      - $\ce{XeF4}$: Xe has 8; 4 bonds + 2 lone pairs on opposite sides ($180^\circ$ apart) → square planar; bond dipoles cancel.
+
+      **Common mistake:** placing lone pairs in axial positions in trigonal bipyramidal molecules. Lone pairs go equatorial to minimize $90^\circ$ repulsions.
+  - id: chem-s-more-15
+    topic: chem-s2
+    syllabus: "S2.2 AHL"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      **(HL)** Three possible Lewis formulas for dinitrogen monoxide, $\ce{N2O}$ (atom order N–N–O), are:
+
+      - I: $\ce{N=N=O}$ (two lone pairs on terminal N, none on central N, two lone pairs on O)
+      - II: $\ce{N#N-O}$ (one lone pair on terminal N, none on central N, three lone pairs on O)
+      - III: $\ce{N-N#O}$ (three lone pairs on terminal N, none on central N, one lone pair on O)
+
+      **(a)** Calculate the formal charge on each atom in each structure. **[3]**
+
+      **(b)** Deduce, with reasons, which structure is preferred. **[2]**
+
+      **(c)** The nitrate ion is described by three resonance structures. Deduce the N–O bond order in $\ce{NO3-}$ and compare its N–O bond length with typical N–O and N=O bonds. **[2]**
+    answer: |
+      **(a)** I: $-1, +1, 0$; II: $0, +1, -1$; III: $-2, +1, +1$ (terminal N, central N, O)
+
+      **(b)** II: it has the smallest formal charges (as does I), and its negative formal charge is on oxygen, the most electronegative atom.
+
+      **(c)** Bond order $1\tfrac{1}{3}$ ($1.33$); all three N–O bonds are equal, with a length between a single and a double bond.
+    explanation: |
+      **(a)** $FC = V - \tfrac{1}{2}B - N$ (valence electrons − half the bonding electrons − non-bonding electrons).
+
+      | | terminal N | central N | O |
+      |---|---|---|---|
+      | I | $5 - 2 - 4 = -1$ | $5 - 4 - 0 = +1$ | $6 - 2 - 4 = 0$ |
+      | II | $5 - 3 - 2 = 0$ | $5 - 4 - 0 = +1$ | $6 - 1 - 6 = -1$ |
+      | III | $5 - 1 - 6 = -2$ | $5 - 4 - 0 = +1$ | $6 - 3 - 2 = +1$ |
+
+      In each structure the formal charges add up to 0 (a neutral molecule).
+
+      **(b)** Prefer formal charges closest to zero, then negative charge on the more electronegative atom. III is worst (a $-2$ and a positive charge on O).
+
+      **(c)** Each N–O bond is double in one of the three structures: $\dfrac{2 + 1 + 1}{3} = 1.33$. Delocalized π electrons are spread over all four atoms.
+
+      **Common mistake:** thinking the nitrate ion flips between three structures. The real ion is a single hybrid with three identical bonds.
+  - id: chem-s-more-16
+    topic: chem-s2
+    syllabus: "S2.2 AHL"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      **(HL)**
+
+      **(a)** State the number of sigma ($\sigma$) and pi ($\pi$) bonds in ethanenitrile, $\ce{CH3CN}$. **[1]**
+
+      **(b)** Deduce the hybridization of each carbon atom in ethanenitrile. **[2]**
+
+      **(c)** State the number of $\sigma$ and $\pi$ bonds in buta-1,3-diene, $\ce{CH2=CH-CH=CH2}$, and the hybridization of its carbon atoms. **[2]**
+    answer: |
+      **(a)** 5 $\sigma$, 2 $\pi$
+
+      **(b)** $\ce{CH3}$ carbon: $sp^3$; nitrile carbon: $sp$
+
+      **(c)** 9 $\sigma$, 2 $\pi$; all four carbons $sp^2$
+    explanation: |
+      **(a)** Three C–H ($\sigma$), one C–C ($\sigma$), and the C≡N triple bond = 1 $\sigma$ + 2 $\pi$.
+
+      **(b)** 4 electron domains → $sp^3$; 2 electron domains (C–C and C≡N) → $sp$ (linear).
+
+      **(c)** Six C–H and three C–C single-bond components = 9 $\sigma$; two C=C each contain one $\pi$. Each carbon has 3 electron domains → $sp^2$.
+
+      **Common mistake:** counting a triple bond as three $\sigma$ bonds. Every multiple bond contains exactly **one** $\sigma$ bond.
+  - id: chem-s-more-17
+    topic: chem-s2
+    syllabus: "S2.2"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      The boiling points of some hydrides are shown.
+
+      | Hydride | $\ce{CH4}$ | $\ce{SiH4}$ | $\ce{NH3}$ | $\ce{HF}$ | $\ce{H2O}$ |
+      |---|---|---|---|---|---|
+      | Boiling point / °C | $-162$ | $-112$ | $-33$ | $20$ | $100$ |
+
+      **(a)** Explain why $\ce{SiH4}$ has a higher boiling point than $\ce{CH4}$. **[2]**
+
+      **(b)** Explain why $\ce{NH3}$ has a much higher boiling point than $\ce{CH4}$, even though the molecules have similar numbers of electrons. **[2]**
+
+      **(c)** Water has a higher boiling point than hydrogen fluoride, although the H–F bond is more polar than the O–H bond. Suggest a reason. **[2]**
+
+      **(d)** Explain why $\ce{CH4}$ is non-polar although the C–H bond is slightly polar. **[1]**
+    answer: |
+      **(a)** $\ce{SiH4}$ has more electrons (larger, more polarizable electron cloud), so stronger London dispersion forces between molecules.
+
+      **(b)** $\ce{NH3}$ forms hydrogen bonds (H bonded to N, which has a lone pair), which are much stronger than the London dispersion forces in $\ce{CH4}$.
+
+      **(c)** Each water molecule has two H atoms and two lone pairs, so it can form on average two hydrogen bonds per molecule, compared with about one per HF molecule.
+
+      **(d)** It is tetrahedral and symmetrical, so the bond dipoles cancel.
+    explanation: |
+      Both $\ce{CH4}$ and $\ce{SiH4}$ are non-polar and only have London dispersion forces; these increase with the number of electrons.
+
+      Hydrogen bonding occurs when H is bonded directly to N, O or F and is attracted to a lone pair on N, O or F of another molecule.
+
+      HF has three lone pairs but only one H, so it cannot use all its lone pairs; water's 2 H : 2 lone pairs ratio is perfectly balanced for an extended hydrogen-bonded network.
+
+      **Common mistake:** saying boiling breaks the covalent bonds (C–H, O–H). Boiling overcomes **intermolecular** forces only.
+  - id: chem-s-more-18
+    topic: chem-s2
+    syllabus: "S2.2"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A mixture of plant pigments is separated by paper chromatography using a non-polar solvent. After development, the solvent front has moved $8.0\ \text{cm}$ from the baseline. One pigment spot has moved $3.6\ \text{cm}$ and another $6.8\ \text{cm}$.
+
+      **(a)** Calculate the $R_F$ value of the first pigment. **[1]**
+
+      **(b)** Identify the stationary phase and the mobile phase. **[1]**
+
+      **(c)** Deduce which pigment is more polar, explaining your answer. **[2]**
+
+      **(d)** State why the baseline must be drawn in pencil, not ink. **[1]**
+    answer: |
+      **(a)** $0.45$
+
+      **(b)** Stationary phase: water held in the paper (cellulose fibres); mobile phase: the solvent.
+
+      **(c)** The first pigment ($R_F = 0.45$): it travels less far, so it is attracted more strongly to the polar stationary phase and less soluble in the non-polar solvent.
+
+      **(d)** Ink would itself dissolve and separate in the solvent.
+    explanation: |
+      **(a)** $R_F = \dfrac{\text{distance moved by spot}}{\text{distance moved by solvent front}} = \dfrac{3.6}{8.0} = 0.45$
+
+      The second pigment has $R_F = \dfrac{6.8}{8.0} = 0.85$.
+
+      **(c)** Separation depends on the relative affinity of each component for the two phases.
+
+      **Common mistake:** measuring to the top edge of a spot instead of its centre, or from the bottom of the paper instead of from the baseline.
+  - id: chem-s-more-19
+    topic: chem-s2
+    syllabus: "S2.3 · S2.1"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      The melting points of sodium, magnesium and aluminium are $98\ ^\circ\text{C}$, $650\ ^\circ\text{C}$ and $660\ ^\circ\text{C}$ respectively.
+
+      **(a)** Describe metallic bonding. **[2]**
+
+      **(b)** Explain why magnesium has a much higher melting point than sodium. **[2]**
+
+      **(c)** Sodium and sodium chloride both contain sodium. Explain why solid sodium conducts electricity but solid sodium chloride does not. **[2]**
+    answer: |
+      **(a)** Electrostatic attraction between a lattice of positive metal ions (cations) and a "sea" of delocalized electrons.
+
+      **(b)** $\ce{Mg^2+}$ has a greater charge and smaller radius than $\ce{Na+}$, and each Mg atom contributes two delocalized electrons, so the metallic bonding is stronger.
+
+      **(c)** Sodium has delocalized electrons that can move through the structure; in solid sodium chloride the ions are fixed in the lattice and there are no free electrons.
+    explanation: |
+      **(b)** Greater charge density of the cation and more delocalized electrons → stronger attraction → more energy needed to disrupt the lattice.
+
+      The increase from Mg to Al is small, showing that melting point also depends on structure, not only on charge.
+
+      **Common mistake:** in (a), saying metallic bonding is "attraction between atoms". The attraction is between **cations** and **delocalized electrons**.
+  - id: chem-s-more-20
+    topic: chem-s2
+    syllabus: "S2.4"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Use the electronegativity values: Na 0.9, Al 1.6, Si 1.9, Cl 3.2, O 3.4.
+
+      **(a)** Calculate the average electronegativity and the electronegativity difference for silicon dioxide, $\ce{SiO2}$, and for sodium chloride, $\ce{NaCl}$. **[2]**
+
+      **(b)** Using the bonding triangle, deduce the predominant bonding type in each compound. **[2]**
+
+      **(c)** Aluminium oxide has an average electronegativity of 2.5 and a difference of 1.8. Comment on its bonding. **[1]**
+
+      **(d)** Explain why an alloy such as steel is harder than pure iron. **[1]**
+    answer: |
+      **(a)** $\ce{SiO2}$: average 2.65, difference 1.5. $\ce{NaCl}$: average 2.05, difference 2.3.
+
+      **(b)** $\ce{SiO2}$: polar covalent; $\ce{NaCl}$: ionic.
+
+      **(c)** It lies in the intermediate region between ionic and polar covalent: largely ionic with significant covalent character.
+
+      **(d)** Atoms of a different size disrupt the regular layers of metal ions, making it harder for layers to slide over each other.
+    explanation: |
+      **(a)** $\ce{SiO2}$: $\frac{1.9 + 3.4}{2} = 2.65$; $3.4 - 1.9 = 1.5$. $\ce{NaCl}$: $\frac{0.9 + 3.2}{2} = 2.05$; $3.2 - 0.9 = 2.3$.
+
+      **(b)** Large difference with low average → ionic region; moderate difference with high average → polar covalent region.
+
+      **(c)** This "intermediate" character helps explain why $\ce{Al2O3}$ is amphoteric.
+
+      **(d)** In pure metals, identical cations form regular layers that slide easily (malleable); different-sized atoms pin the layers.
+
+      **Common mistake:** classifying compounds using only the electronegativity difference. The triangle uses **both** the average and the difference.
+  - id: chem-s-more-21
+    topic: chem-s2
+    syllabus: "S2.4 AHL"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      **(HL)** Nylon-6,6 is formed from hexanedioic acid, $\ce{HOOC(CH2)4COOH}$, and hexane-1,6-diamine, $\ce{H2N(CH2)6NH2}$.
+
+      **(a)** State the type of polymerization and the small molecule eliminated. **[2]**
+
+      **(b)** Deduce the structure of the repeat unit and name the functional group linking the units. **[2]**
+
+      **(c)** The repeat unit has the formula $\ce{C12H22N2O2}$. A sample of nylon-6,6 has an average relative molecular mass of $45\,000$. Calculate the average number of repeat units per chain. **[2]**
+    answer: |
+      **(a)** Condensation polymerization; water is eliminated.
+
+      **(b)** Repeat unit $\ce{[NH(CH2)6NHCO(CH2)4CO]}$, written with continuation bonds at each end; linked by amide (amido) groups, $\ce{-CONH-}$.
+
+      **(c)** About 199 repeat units.
+    explanation: |
+      **(a)** Each $\ce{-COOH}$ reacts with an $\ce{-NH2}$, forming an amide link and releasing one $\ce{H2O}$.
+
+      **(b)** The repeat unit contains one diamine residue and one diacid residue.
+
+      **(c)** $M_r(\ce{C12H22N2O2}) = 12(12.01) + 22(1.01) + 2(14.01) + 2(16.00) = 226.36$
+
+      $$n = \frac{45\,000}{226.36} \approx 199$$
+
+      **Common mistake:** drawing the repeat unit with both $\ce{-OH}$ and $\ce{-H}$ still attached. These are lost as water.
+  - id: chem-s-more-22
+    topic: chem-s3
+    syllabus: "S3.1"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      **(a)** Explain why the atomic radius decreases across period 3 from sodium to chlorine. **[2]**
+
+      **(b)** The ions $\ce{Na+}$, $\ce{Mg^2+}$ and $\ce{Cl-}$ are listed. Arrange them in order of increasing ionic radius and explain your order. **[3]**
+    answer: |
+      **(a)** Nuclear charge increases while the outer electrons are in the same main energy level with similar shielding, so they are pulled closer to the nucleus.
+
+      **(b)** $\ce{Mg^2+} < \ce{Na+} < \ce{Cl-}$. $\ce{Na+}$ and $\ce{Mg^2+}$ are isoelectronic (10 electrons, 2 levels), and Mg has more protons, so $\ce{Mg^2+}$ is smaller. $\ce{Cl-}$ has 18 electrons in 3 main levels, so it is much larger.
+    explanation: |
+      **(a)** Increasing effective nuclear charge across a period.
+
+      **(b)** Positive ions are smaller than their atoms (an entire outer level is lost); negative ions are larger than their atoms (extra repulsion between electrons, same nuclear charge).
+
+      **Common mistake:** comparing $\ce{Na+}$ and $\ce{Cl-}$ on nuclear charge alone (Cl has more protons) and concluding $\ce{Cl-}$ is smaller. The number of occupied energy levels matters more.
+  - id: chem-s-more-23
+    topic: chem-s3
+    syllabus: "S3.1"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Write equations for the reactions of sodium oxide and of sulfur trioxide with water, and state the effect of each solution on universal indicator. **[3]**
+
+      **(b)** Nitrogen dioxide from car engines contributes to acid deposition. Write an equation for the reaction of nitrogen dioxide with water. **[1]**
+
+      **(c)** Outline how increasing atmospheric carbon dioxide leads to ocean acidification, including an equation. **[2]**
+    answer: |
+      **(a)** $\ce{Na2O(s) + H2O(l) -> 2NaOH(aq)}$ — alkaline, indicator turns blue/purple. $\ce{SO3(g) + H2O(l) -> H2SO4(aq)}$ — acidic, indicator turns red.
+
+      **(b)** $\ce{2NO2(g) + H2O(l) -> HNO3(aq) + HNO2(aq)}$
+
+      **(c)** More $\ce{CO2}$ dissolves in seawater, forming carbonic acid, which releases $\ce{H+}$ ions and lowers the pH: $\ce{CO2(g) + H2O(l) <=> H2CO3(aq)}$ (and $\ce{H2CO3 <=> H+ + HCO3-}$).
+    explanation: |
+      Metal oxides (ionic) are basic; non-metal oxides (covalent) are acidic. Across period 3 the oxides change from basic ($\ce{Na2O}$, $\ce{MgO}$) through amphoteric ($\ce{Al2O3}$) to acidic ($\ce{P4O10}$, $\ce{SO3}$).
+
+      **Common mistake:** writing $\ce{SO3 + H2O -> H2SO3}$. Sulfur trioxide gives sulfuric acid; sulfur **di**oxide gives sulfurous acid.
+  - id: chem-s-more-24
+    topic: chem-s3
+    syllabus: "S3.1"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What are the oxidation states of the underlined elements?
+
+      $\ce{K2\underline{Cr}2O7}$ $\qquad$ $\ce{K\underline{Mn}O4}$ $\qquad$ $\ce{Na2\underline{S}2O3}$
+
+      | | Cr | Mn | S |
+      |---|---|---|---|
+      | **A.** | +6 | +7 | +2 |
+      | **B.** | +12 | +7 | +4 |
+      | **C.** | +6 | +6 | +2 |
+      | **D.** | +7 | +7 | +3 |
+    answer: |
+      **A**
+    explanation: |
+      Using O = −2, K = Na = +1, and the sum = 0 for a neutral compound:
+
+      - $\ce{K2Cr2O7}$: $2(+1) + 2x + 7(-2) = 0 \Rightarrow x = +6$
+      - $\ce{KMnO4}$: $+1 + x + 4(-2) = 0 \Rightarrow x = +7$
+      - $\ce{Na2S2O3}$: $2(+1) + 2x + 3(-2) = 0 \Rightarrow x = +2$
+
+      **Common mistake:** option B forgets to divide by the number of Cr atoms.
+  - id: chem-s-more-25
+    topic: chem-s3
+    syllabus: "S3.1 AHL"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      **(HL)** The complex ion $\ce{[Ti(H2O)6]^3+}$ absorbs visible light most strongly at about $510\ \text{nm}$ (green).
+
+      **(a)** State the oxidation state of titanium and its coordination number. **[1]**
+
+      **(b)** Write the electron configuration of $\ce{Ti^3+}$. **[1]**
+
+      **(c)** Explain why the complex is coloured. **[3]**
+
+      **(d)** Predict how the wavelength of maximum absorption would change if the water ligands were replaced by a ligand higher in the spectrochemical series. **[1]**
+
+      **(e)** Explain why compounds of $\ce{Zn^2+}$ are colourless. **[1]**
+    answer: |
+      **(a)** +3; coordination number 6
+
+      **(b)** $[\ce{Ar}]\,3d^1$
+
+      **(c)** The ligands split the $3d$ orbitals into two sets of different energy. The $3d$ electron absorbs a photon of visible light (green) and is promoted to the higher set; the transmitted light is the complementary colour (red-violet/purple).
+
+      **(d)** The wavelength would decrease (higher-energy light absorbed), because the d-orbital splitting increases.
+
+      **(e)** $\ce{Zn^2+}$ is $3d^{10}$; with a full d sublevel no d–d transition is possible.
+    explanation: |
+      **(a)** Water ligands are neutral, so the charge on the complex equals the oxidation state of Ti. Six ligands each form one coordination bond.
+
+      **(b)** Ti: $[\ce{Ar}]\,3d^2 4s^2$; lose two $4s$ and one $3d$ electron.
+
+      **(c)** The energy gap $\Delta E = hf$ corresponds to visible light. The colour seen is complementary to the colour absorbed (data booklet colour wheel).
+
+      **(d)** Stronger-field ligands cause a larger splitting; larger $\Delta E$ means higher frequency, shorter wavelength.
+
+      **Common mistake:** saying the colour comes from light **emitted** as electrons fall back. Transition metal colour is due to **absorption** of part of the visible spectrum.
+  - id: chem-s-more-26
+    topic: chem-s3
+    syllabus: "S3.1 AHL · S2.2"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      **(HL)**
+
+      **(a)** Deduce the oxidation state of the metal in $\ce{[CoCl4]^2-}$ and in $\ce{[Cu(NH3)4(H2O)2]^2+}$. **[2]**
+
+      **(b)** Describe the bonding between ammonia and the copper ion, referring to Lewis acids and bases. **[2]**
+
+      **(c)** State the coordination number of copper in $\ce{[Cu(NH3)4(H2O)2]^2+}$. **[1]**
+    answer: |
+      **(a)** Co: +2; Cu: +2
+
+      **(b)** Coordination (dative covalent) bonds: each $\ce{NH3}$ (Lewis base) donates its lone pair into an empty orbital of $\ce{Cu^2+}$ (Lewis acid).
+
+      **(c)** 6
+    explanation: |
+      **(a)** $\ce{[CoCl4]^2-}$: $x + 4(-1) = -2 \Rightarrow x = +2$. Ammonia and water are neutral ligands, so Cu is $+2$.
+
+      **(b)** A ligand is a species with a lone pair that it can donate to a central metal ion.
+
+      **(c)** Count the number of coordination bonds: $4 + 2 = 6$.
+
+      **Common mistake:** counting atoms in the ligands rather than the number of donor atoms bonded to the metal.
+  - id: chem-s-more-27
+    topic: chem-s3
+    syllabus: "S3.2"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Paracetamol has the condensed structure $\ce{HO-C6H4-NH-CO-CH3}$, where $\ce{C6H4}$ is a benzene ring with substituents at opposite positions.
+
+      **(a)** Identify **three** functional groups present in paracetamol. **[3]**
+
+      **(b)** Deduce the molecular formula and empirical formula of paracetamol. **[2]**
+    answer: |
+      **(a)** Hydroxyl ($\ce{-OH}$, attached to the ring); amido ($\ce{-NH-CO-}$); phenyl/benzene ring.
+
+      **(b)** Molecular formula $\ce{C8H9NO2}$; empirical formula $\ce{C8H9NO2}$ (the same, as the subscripts have no common factor).
+    explanation: |
+      **(a)** An $\ce{-OH}$ directly on a benzene ring is still a hydroxyl group (in a phenol). The $\ce{-NH-CO-}$ link is the amido group found in amides.
+
+      **(b)** Count: C: 6 (ring) + 2 = 8; H: 1 (OH) + 4 (ring) + 1 (NH) + 3 ($\ce{CH3}$) = 9; N: 1; O: 2.
+
+      **Common mistake:** identifying the $\ce{-NH-CO-}$ group as "amine + ketone". The carbonyl bonded directly to N makes it an amide.
+  - id: chem-s-more-28
+    topic: chem-s3
+    syllabus: "S3.2"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      There are four structural isomers with the formula $\ce{C4H9Br}$.
+
+      **(a)** Draw (or give the condensed structural formula of) each isomer and state its IUPAC name. **[4]**
+
+      **(b)** Classify each isomer as primary, secondary or tertiary. **[2]**
+    answer: |
+      | Condensed formula | Name | Class |
+      |---|---|---|
+      | $\ce{CH3CH2CH2CH2Br}$ | 1-bromobutane | primary |
+      | $\ce{CH3CHBrCH2CH3}$ | 2-bromobutane | secondary |
+      | $\ce{(CH3)2CHCH2Br}$ | 1-bromo-2-methylpropane | primary |
+      | $\ce{(CH3)3CBr}$ | 2-bromo-2-methylpropane | tertiary |
+    explanation: |
+      Start with the straight chain (butane), place Br at C1 or C2 (C3 would be the same as C2). Then the branched chain (methylpropane): Br on an end carbon or on the central carbon.
+
+      Classification depends on the number of carbon atoms bonded to the carbon carrying Br: one (primary), two (secondary), three (tertiary).
+
+      **Common mistake:** numbering $\ce{CH3CH2CHBrCH3}$ from the wrong end and calling it "3-bromobutane". Number the chain to give the substituent the lowest locant: it is 2-bromobutane.
+  - id: chem-s-more-29
+    topic: chem-s3
+    syllabus: "S3.2 AHL"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      **(HL)**
+
+      **(a)** Explain why but-2-ene exists as two stereoisomers but but-1-ene does not. **[2]**
+
+      **(b)** Identify the chiral carbon in 2-bromobutane and describe the relationship between its two stereoisomers. **[2]**
+
+      **(c)** Describe how a polarimeter could distinguish a pure enantiomer of 2-bromobutane from a racemic mixture. **[2]**
+    answer: |
+      **(a)** Rotation about the C=C double bond is restricted (π bond), and in but-2-ene each carbon of the double bond carries two **different** groups (H and $\ce{CH3}$), giving cis and trans forms. In but-1-ene one carbon of the double bond carries two identical H atoms.
+
+      **(b)** C2 (bonded to H, Br, $\ce{CH3}$ and $\ce{C2H5}$). The two stereoisomers are enantiomers: non-superimposable mirror images.
+
+      **(c)** Plane-polarized light passed through a solution of a pure enantiomer is rotated (by a characteristic angle); a racemic mixture (equal amounts of both enantiomers) produces no net rotation.
+    explanation: |
+      **(a)** Breaking the π bond would be needed to rotate, which requires a lot of energy.
+
+      **(b)** A chiral centre is a carbon atom bonded to four **different** atoms or groups.
+
+      **(c)** The two enantiomers rotate the plane of polarized light by equal angles in opposite directions, so their effects cancel in a racemic mixture.
+
+      **Common mistake:** saying a racemic mixture "rotates light both ways". It shows **zero** net rotation.
+  - id: chem-s-more-30
+    topic: chem-s3
+    syllabus: "S3.2 AHL"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 7
+    question: |
+      **(HL)** An unknown compound Z has the molecular formula $\ce{C3H6O}$.
+
+      - IR spectrum: strong absorption at $1715\ \text{cm}^{-1}$; no broad absorption between $3200$ and $3600\ \text{cm}^{-1}$.
+      - $^1$H NMR spectrum: a single peak (singlet) at $\delta = 2.2\ \text{ppm}$.
+      - Mass spectrum: peaks at $m/z = 58$ and $43$.
+
+      **(a)** Calculate the index of hydrogen deficiency (IHD) of Z. **[1]**
+
+      **(b)** Deduce what the IR data show about the functional groups present and absent. **[2]**
+
+      **(c)** Deduce the structure of Z, using the NMR data to rule out an isomer. **[2]**
+
+      **(d)** Identify the species responsible for the peaks at $m/z = 58$ and $43$. **[2]**
+    answer: |
+      **(a)** IHD $= 1$
+
+      **(b)** $1715\ \text{cm}^{-1}$: C=O present; no O–H (so not an alcohol).
+
+      **(c)** Propanone, $\ce{CH3COCH3}$. Propanal ($\ce{CH3CH2CHO}$) would give three signals (including one near $9.4$–$10\ \text{ppm}$), not one.
+
+      **(d)** 58: molecular ion $\ce{[CH3COCH3]+}$; 43: $\ce{[CH3CO]+}$ (loss of $\ce{CH3}$, mass 15).
+    explanation: |
+      **(a)** $\text{IHD} = \dfrac{2C + 2 - H}{2} = \dfrac{2(3) + 2 - 6}{2} = 1$ (one double bond or ring; here C=O).
+
+      **(c)** One NMR signal means all six H atoms are in the same chemical environment: two equivalent $\ce{CH3}$ groups either side of C=O.
+
+      **(d)** $58 - 43 = 15$, the mass of a methyl group.
+
+      **Common mistake:** assuming one NMR peak means one hydrogen. It means one **environment**; the integration (here 6) gives the number of H atoms.
+  - id: chem-s-more-31
+    topic: chem-s3
+    syllabus: "S3.2 AHL · S1.4"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      **(HL)** A liquid ester W contains, by mass, $54.5\%$ carbon, $9.2\%$ hydrogen and $36.3\%$ oxygen. Its mass spectrum has a molecular ion peak at $m/z = 88$.
+
+      Its high-resolution $^1$H NMR spectrum shows:
+
+      | $\delta$ / ppm | Splitting | Integration |
+      |---|---|---|
+      | 1.3 | triplet | 3 |
+      | 2.0 | singlet | 3 |
+      | 4.1 | quartet | 2 |
+
+      **(a)** Determine the empirical and molecular formulas of W. **[3]**
+
+      **(b)** Identify the absorption in the IR spectrum that confirms W is an ester. **[1]**
+
+      **(c)** Deduce the structure of W, explaining the splitting of each signal. **[3]**
+
+      **(d)** Explain why the isomer methyl propanoate, $\ce{CH3CH2COOCH3}$, is ruled out. **[1]**
+    answer: |
+      **(a)** Empirical formula $\ce{C2H4O}$; molecular formula $\ce{C4H8O2}$
+
+      **(b)** Strong C=O absorption at about $1700$–$1750\ \text{cm}^{-1}$ (plus C–O near $1050$–$1410\ \text{cm}^{-1}$), with no broad O–H band.
+
+      **(c)** Ethyl ethanoate, $\ce{CH3COOCH2CH3}$.
+
+      **(d)** Its $\ce{O-CH3}$ protons would give a singlet near $3.7\ \text{ppm}$, and its $\ce{CH2}$ quartet would be near $2.3\ \text{ppm}$, not $4.1\ \text{ppm}$.
+    explanation: |
+      **(a)** C: $\frac{54.5}{12.01} = 4.54$; H: $\frac{9.2}{1.01} = 9.11$; O: $\frac{36.3}{16.00} = 2.27$. Ratio $2 : 4 : 1$ → $\ce{C2H4O}$ ($M = 44.06$); $\frac{88}{44.06} = 2$ → $\ce{C4H8O2}$.
+
+      **(c)** Using the $n + 1$ rule:
+
+      - $1.3$ ppm, triplet, 3H: a $\ce{CH3}$ next to a $\ce{CH2}$ (2 neighbours → 3 peaks).
+      - $2.0$ ppm, singlet, 3H: a $\ce{CH3}$ attached to C=O, no neighbouring H.
+      - $4.1$ ppm, quartet, 2H: a $\ce{CH2}$ bonded to O (deshielded) next to a $\ce{CH3}$ (3 neighbours → 4 peaks).
+
+      **(d)** Chemical shift reveals whether the $\ce{CH2}$ is next to the ester oxygen (high shift) or the carbonyl carbon (lower shift).
+
+      **Common mistake:** applying the $n + 1$ rule to the H atoms *on* the carbon rather than on the **neighbouring** carbons.
+  - id: chem-s-more-32
+    topic: chem-s3
+    syllabus: "S3.2 AHL · S2.2 AHL"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      **(HL)**
+
+      **(a)** Calculate the IHD of benzene, $\ce{C6H6}$, and of cyclohexane, $\ce{C6H12}$. **[2]**
+
+      **(b)** A compound with formula $\ce{C6H12}$ does not decolorize bromine water. Deduce what this suggests about its structure. **[1]**
+
+      **(c)** Describe the bonding in benzene in terms of $\sigma$ and $\pi$ bonds, and state the hybridization of the carbon atoms. **[2]**
+
+      **(d)** State **one** piece of physical evidence that benzene does not contain alternating single and double bonds. **[1]**
+    answer: |
+      **(a)** Benzene: 4; cyclohexane: 1
+
+      **(b)** It has no C=C double bond, so its one degree of unsaturation must be a ring (e.g. cyclohexane).
+
+      **(c)** Each carbon is $sp^2$ hybridized and forms three $\sigma$ bonds (two C–C, one C–H) in a planar ring; the unhybridized $p$ orbitals overlap sideways to form a delocalized $\pi$ system above and below the ring.
+
+      **(d)** All six C–C bond lengths are equal (intermediate between single and double bond lengths). (Alternatively: its enthalpy of hydrogenation is less exothermic than predicted for three C=C bonds.)
+    explanation: |
+      **(a)** $\text{IHD} = \dfrac{2C + 2 - H}{2}$: benzene $\dfrac{14 - 6}{2} = 4$ (one ring + three π bonds); $\ce{C6H12}$ $\dfrac{14 - 12}{2} = 1$.
+
+      **(b)** Bromine water tests for C=C; no reaction → saturated → ring.
+
+      **(c)** Six delocalized π electrons are shared by all six carbon atoms.
+
+      **(d)** The extra stability of the delocalized system is also why benzene undergoes substitution rather than addition.
+  - id: chem-s-more-33
+    topic: chem-s2
+    syllabus: "S2.2 · S2.2 AHL"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Diamond, graphite and $\ce{C60}$ fullerene are allotropes of carbon.
+
+      **(a)** Explain why graphite conducts electricity but diamond does not. **[2]**
+
+      **(b)** Explain why diamond has a very high melting point while $\ce{C60}$ fullerene sublimes at a much lower temperature. **[2]**
+
+      **(c)** **(HL)** State the hybridization of carbon in diamond and in graphite. **[1]**
+
+      **(d)** Silicon dioxide has a structure similar to diamond. Predict one physical property of silicon dioxide. **[1]**
+    answer: |
+      **(a)** In graphite each C forms three covalent bonds and the fourth electron is delocalized across the layers, free to move; in diamond all four valence electrons are used in localized covalent bonds.
+
+      **(b)** Melting diamond requires breaking strong covalent bonds throughout a giant network; $\ce{C60}$ is a simple molecular substance, so only weak London dispersion forces between molecules are overcome.
+
+      **(c)** Diamond $sp^3$; graphite $sp^2$
+
+      **(d)** Very high melting point (or hard, insoluble in water, non-conductor).
+    explanation: |
+      **(c)** Diamond: 4 σ bonds per C (tetrahedral). Graphite: 3 σ bonds per C (trigonal planar) plus a delocalized π system.
+
+      **(d)** $\ce{SiO2}$ is a covalent network: each Si is bonded to four O, each O to two Si.
+
+      **Common mistake:** saying graphite has a lower melting point than diamond because "the layers are held by weak forces". Melting graphite requires breaking the strong covalent bonds within the layers, so its melting point is also very high.
+  - id: chem-s-more-34
+    topic: chem-s2
+    syllabus: "S2.1 · S1.4"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      $1.00\ \text{g}$ of magnesium ribbon is heated in pure nitrogen and forms $1.384\ \text{g}$ of magnesium nitride.
+
+      **(a)** Determine the empirical formula of magnesium nitride from these data. **[3]**
+
+      **(b)** Explain how this formula is consistent with the charges on the ions, including the electron configuration of the nitride ion. **[2]**
+
+      **(c)** Predict, with a reason, whether magnesium nitride or sodium chloride has the larger lattice enthalpy. **[2]**
+    answer: |
+      **(a)** $\ce{Mg3N2}$
+
+      **(b)** Mg (group 2) loses 2 electrons → $\ce{Mg^2+}$; N (group 15) gains 3 electrons → $\ce{N^3-}$, configuration $1s^2 2s^2 2p^6$. Neutrality: $3(+2) + 2(-3) = 0$.
+
+      **(c)** Magnesium nitride: its ions carry larger charges ($2+$ and $3-$ vs $1+$ and $1-$), so the electrostatic attractions are much stronger.
+    explanation: |
+      **(a)** Mass of N $= 1.384 - 1.00 = 0.384\ \text{g}$
+
+      $n(\ce{Mg}) = \dfrac{1.00}{24.31} = 0.04114\ \text{mol}$; $n(\ce{N}) = \dfrac{0.384}{14.01} = 0.02741\ \text{mol}$
+
+      Ratio $\ce{Mg : N} = 1.50 : 1 = 3 : 2$ → $\ce{Mg3N2}$.
+
+      **(b)** Both ions are isoelectronic with neon.
+
+      **(c)** $\ce{N^3-}$ is a relatively large ion, but the product of the charges dominates.
+
+      **Common mistake:** writing the ratio $1.5 : 1$ as "$\ce{Mg_{1.5}N}$" or rounding it to $2 : 1$. Multiply by 2 to obtain whole numbers.

@@ -1,8 +1,4 @@
-MAYA: Welcome back. Today we're leaving the world of things that slide and entering the world of things that spin. And we're starting with one deceptively simple question: why is the handle of a door on the side furthest from the hinges?
-
-JONAH: Because whoever designed doors wanted us to walk further?
-
-MAYA: Ha. Try this at home. Push a door right next to the hinges. It barely moves, even if you shove hard. Now push at the handle with a gentle finger, and it swings open easily. Same door, same push, totally different result.
+MAYA: Welcome back. Today we're leaving the world of things that slide and entering the world of things that spin. And we're starting with one simple question: why is a door handle on the side furthest from the hinges? Try this. Push a door right next to the hinges. It barely moves, even if you shove hard. Now push at the handle with a gentle finger, and it swings open easily.
 
 JONAH: Okay, so where you push matters, not just how hard.
 
@@ -26,7 +22,7 @@ MAYA: Theta is zero, sine of zero is zero, no torque. You just squash the door i
 
 JONAH: And in between, only part of the push counts.
 
-MAYA: Right. There are two equivalent ways to see it. Either you take the component of the force perpendicular to the door, F sine theta, and multiply by the full distance r. Or you keep the whole force and multiply by the perpendicular distance from the axis to the force's line of action, which is r sine theta. Same answer either way.
+MAYA: Right. Either take the perpendicular component, F sine theta, times r, or the whole force times the perpendicular distance from the axis to its line of action, r sine theta. Same answer.
 
 JONAH: Let's do one properly. Give me numbers.
 
@@ -34,11 +30,7 @@ MAYA: A mechanic uses a spanner thirty centimetres long, so r is zero point thre
 
 JONAH: Torque equals F r sine theta. So fifty times zero point three zero times sine sixty. Fifty times zero point three is fifteen. Sine sixty is about zero point eight seven. So about thirteen newton metres.
 
-MAYA: Spot on, thirteen newton metres to two significant figures. And if she'd pulled at ninety degrees she'd get the full fifteen. That's why mechanics instinctively pull perpendicular to the spanner. They're maximising sine theta.
-
-JONAH: And if the bolt is really stuck?
-
-MAYA: Get a longer spanner, or slide a pipe over the handle. Doubling r doubles the torque for the same force. That's the whole idea behind levers, crowbars, even the long handle of a wheelbarrow.
+MAYA: Spot on, thirteen newton metres to two significant figures. And if she'd pulled at ninety degrees she'd get the full fifteen. That's why mechanics instinctively pull perpendicular to the spanner. They're maximising sine theta. And for a stuck bolt, a longer spanner helps: doubling r doubles the torque.
 
 JONAH: Okay, now something I've seen in the syllabus: a couple. What's that?
 
@@ -54,7 +46,7 @@ MAYA: Which brings us to the big misconception. Students often say, the forces b
 
 JONAH: And if the resultant torque isn't zero?
 
-MAYA: Then the body undergoes angular acceleration. An unbalanced torque on a rigid body changes how fast it spins, just like an unbalanced force changes how fast something moves. We'll make that precise later with torque equals I alpha.
+MAYA: Then the body undergoes angular acceleration. An unbalanced torque on a rigid body changes how fast it spins, just like an unbalanced force changes how fast something moves.
 
 JONAH: Exam tip time.
 

@@ -1,0 +1,208 @@
+id: phy-fission
+title: "Nuclear Fission and Reactors"
+topic: phy-e
+order: 8
+syllabus: "E.4"
+level: SL
+description: >-
+  Splitting heavy nuclei for energy. Spontaneous and neutron-induced fission, chain
+  reactions, critical mass, what the moderator, control rods and heat exchanger do, and
+  the problem of nuclear waste.
+tracks:
+  - id: phy-fission-01
+    title: "Splitting the Atom: How Fission Works"
+    description: "A neutron, a wobbling uranium nucleus and 200 MeV of energy."
+    style: podcast
+  - id: phy-fission-02
+    title: Chain Reactions and Critical Mass
+    description: "One neutron becomes many: controlled reactors versus uncontrolled bombs."
+    style: podcast
+  - id: phy-fission-03
+    title: "Inside a Reactor: Moderator, Control Rods and Coolant"
+    description: "Thermal neutrons, absorbing rods, heat exchangers and shielding."
+    style: podcast
+  - id: phy-fission-04
+    title: "Energy, Waste and the Fission Debate"
+    description: "Energy density, fission products, spent fuel and safety."
+    style: podcast
+  - id: phy-fission-05
+    title: Fission Exam Clinic
+    description: "Balancing equations, energy from mass defect and explaining reactor components."
+    style: podcast
+questions:
+  - id: phy-fission-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the role of the moderator in a thermal fission reactor?
+
+      **A.** To absorb neutrons so the reaction rate is controlled
+
+      **B.** To slow neutrons down so they are more likely to cause fission
+
+      **C.** To transfer thermal energy to the turbines
+
+      **D.** To prevent radiation escaping from the reactor
+    answer: |
+      B
+    explanation: |
+      Fission neutrons are fast (about $2\ \text{MeV}$). Uranium-235 is much more likely to absorb slow (thermal) neutrons, so the moderator (e.g. water or graphite) slows them through collisions. A describes control rods, C the coolant/heat exchanger, and D the shielding.
+  - id: phy-fission-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      In the fission reaction
+
+      $$^{235}_{92}\text{U} + {}^{1}_{0}\text{n} \rightarrow {}^{144}_{56}\text{Ba} + {}^{89}_{36}\text{Kr} + x\,{}^{1}_{0}\text{n}$$
+
+      what is the value of $x$?
+
+      **A.** 1
+
+      **B.** 2
+
+      **C.** 3
+
+      **D.** 4
+    answer: |
+      C
+    explanation: |
+      Conserve nucleon number: $235 + 1 = 236 = 144 + 89 + x$, so $x = 3$. Check proton number: $92 = 56 + 36$ ✓.
+  - id: phy-fission-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A nuclear power station has a thermal power output of $1.0\ \text{GW}$. Each fission of uranium-235 releases $200\ \text{MeV}$.
+
+      **(a)** Calculate the number of fissions per second. [2]
+
+      **(b)** Calculate the mass of uranium-235 used per day. (Mass of a U-235 atom $= 235\ \text{u}$, $1\ \text{u} = 1.661\times10^{-27}\ \text{kg}$) [2]
+    answer: |
+      **(a)** $3.1\times10^{19}\ \text{s}^{-1}$
+
+      **(b)** $1.1\ \text{kg}$
+    explanation: |
+      **(a)** Energy per fission: $200\times1.60\times10^{-13} = 3.2\times10^{-11}\ \text{J}$
+
+      $$n = \frac{1.0\times10^{9}}{3.2\times10^{-11}} = 3.1\times10^{19}\ \text{fissions per second}$$
+
+      **(b)** Fissions per day: $3.125\times10^{19}\times86400 = 2.70\times10^{24}$
+
+      Mass $= 2.70\times10^{24}\times235\times1.661\times10^{-27} = 1.05\ \text{kg} \approx 1.1\ \text{kg}$
+  - id: phy-fission-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      The power output of a reactor starts to rise. What should be done to the control rods, and why?
+
+      **A.** Withdraw them, so that fewer neutrons are absorbed
+
+      **B.** Insert them further, so that more neutrons are absorbed
+
+      **C.** Insert them further, so that neutrons are slowed down more
+
+      **D.** Withdraw them, so that the coolant flows faster
+    answer: |
+      B
+    explanation: |
+      Control rods (e.g. boron or cadmium) absorb neutrons. Inserting them further removes more neutrons, reducing the number of fissions per second, so that on average exactly one neutron per fission goes on to cause another fission and the power stays constant.
+  - id: phy-fission-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      Use the following atomic masses to calculate the energy released, in MeV, in the reaction
+
+      $$^{235}_{92}\text{U} + {}^{1}_{0}\text{n} \rightarrow {}^{141}_{56}\text{Ba} + {}^{92}_{36}\text{Kr} + 3\,{}^{1}_{0}\text{n}$$
+
+      | Particle | Mass / u |
+      |---|---|
+      | $^{235}\text{U}$ | 235.0439 |
+      | $^{141}\text{Ba}$ | 140.9144 |
+      | $^{92}\text{Kr}$ | 91.9262 |
+      | $^{1}\text{n}$ | 1.0087 |
+    answer: |
+      $173\ \text{MeV}$
+    explanation: |
+      Mass before: $235.0439 + 1.0087 = 236.0526\ \text{u}$
+
+      Mass after: $140.9144 + 91.9262 + 3\times1.0087 = 235.8667\ \text{u}$
+
+      Mass defect: $\Delta m = 0.1859\ \text{u}$
+
+      $E = 0.1859\times931.5 = 173\ \text{MeV}$
+
+      (Atomic masses are fine here: the numbers of electrons on each side are equal, $92 = 56 + 36$.)
+  - id: phy-fission-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A nuclear power station produces $1000\ \text{MW}$ of electrical power with an overall efficiency of 33%.
+
+      **(a)** Calculate the thermal power produced in the reactor core. [1]
+
+      **(b)** Assuming $200\ \text{MeV}$ per fission, estimate the mass of uranium-235 that undergoes fission in one year. ($1\ \text{yr} = 3.16\times10^{7}\ \text{s}$) [3]
+
+      **(c)** Outline the role of (i) the heat exchanger and (ii) the shielding. [2]
+
+      **(d)** Explain why the fission products in spent fuel are highly radioactive. [2]
+    answer: |
+      **(a)** $3.0\times10^{3}\ \text{MW}$
+
+      **(b)** About $1.2\times10^{3}\ \text{kg}$
+
+      **(c)** (i) Transfers thermal energy from the reactor coolant to water in a separate circuit, producing steam for the turbines. (ii) Absorbs neutrons and gamma radiation to protect workers.
+
+      **(d)** Fission products are neutron-rich (they lie above the stability band), so they undergo beta-minus decay, many with short half-lives and high activity.
+    explanation: |
+      **(a)** $P_\text{th} = \dfrac{1000}{0.33} = 3.0\times10^{3}\ \text{MW}$
+
+      **(b)** Energy per year: $3.03\times10^{9}\times3.16\times10^{7} = 9.58\times10^{16}\ \text{J}$
+
+      Fissions: $\dfrac{9.58\times10^{16}}{3.2\times10^{-11}} = 2.99\times10^{27}$
+
+      Mass: $2.99\times10^{27}\times235\times1.661\times10^{-27} = 1.2\times10^{3}\ \text{kg}$
+
+      **(c)** (i) The coolant carries energy from the core to the heat exchanger, where it boils water in a secondary circuit; the resulting steam drives turbines. Keeping the circuits separate keeps radioactive coolant away from the turbines. (ii) Thick concrete and steel shielding absorbs neutrons and gamma rays escaping from the core.
+
+      **(d)** Heavy nuclei have a higher neutron-to-proton ratio than medium nuclei. When uranium splits, the medium-mass fragments have too many neutrons for stability, so they decay by beta-minus emission (often followed by gamma emission), frequently through several steps with short half-lives, giving high activity.
+  - id: phy-fission-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      In a graphite-moderated reactor, fast neutrons are slowed by elastic collisions with carbon-12 nuclei. In a head-on elastic collision between a neutron (mass $m$) and a stationary nucleus of mass $M$, the fraction of the neutron's kinetic energy that it keeps is $\left(\dfrac{M - m}{M + m}\right)^2$.
+
+      **(a)** Calculate this fraction for a collision with carbon-12. [1]
+
+      **(b)** Estimate the minimum number of collisions needed to reduce a neutron's energy from $2.0\ \text{MeV}$ to $0.025\ \text{eV}$. [3]
+
+      **(c)** Suggest why ordinary water (containing hydrogen) is a more effective moderator per collision. [2]
+    answer: |
+      **(a)** $0.72$
+
+      **(b)** About 55 collisions
+
+      **(c)** A hydrogen nucleus (proton) has almost the same mass as a neutron, so in a head-on collision the neutron can lose almost all its kinetic energy.
+    explanation: |
+      **(a)** $\left(\dfrac{12 - 1}{12 + 1}\right)^2 = \left(\dfrac{11}{13}\right)^2 = 0.716$
+
+      **(b)** After $n$ head-on collisions the energy is $2.0\times10^{6}\times0.716^n\ \text{eV}$. Setting this equal to $0.025\ \text{eV}$:
+
+      $$0.716^n = \frac{0.025}{2.0\times10^{6}} = 1.25\times10^{-8} \Rightarrow n = \frac{\ln(1.25\times10^{-8})}{\ln 0.716} = \frac{-18.2}{-0.334} \approx 55$$
+
+      This is a minimum, since most collisions are not head-on (in practice over 100 collisions are needed).
+
+      **(c)** With $M = m$, the fraction kept is $\left(\dfrac{0}{2m}\right)^2 = 0$: a head-on collision with a proton transfers all of the neutron's kinetic energy, like one snooker ball hitting another. So far fewer collisions are needed. (A drawback is that hydrogen also absorbs some neutrons.)

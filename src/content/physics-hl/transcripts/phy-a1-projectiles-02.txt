@@ -24,7 +24,7 @@ MAYA: Horizontal component: eighteen times cos thirty five. Cos thirty five is a
 
 JONAH: Vertical component: eighteen times sin thirty five. Sin thirty five is about zero point five seven four, so about ten point three metres per second.
 
-MAYA: Quick sanity check. Square them and add: fourteen point seven squared is about two hundred and seventeen, ten point three squared is about a hundred and six, total three hundred and twenty three, and the square root is about eighteen. So the components rebuild the original speed. Good.
+MAYA: Quick sanity check: square them, add, and take the square root, and you get back to about eighteen. Good.
 
 JONAH: Now the horizontal component, fourteen point seven metres per second, stays the same for the whole flight. The vertical component starts at ten point three upward and decreases by nine point eight one metres per second every second.
 
@@ -44,11 +44,7 @@ MAYA: And the direction comes from tan. The angle below the horizontal is the in
 
 JONAH: And you must say "below the horizontal". An angle on its own isn't a direction.
 
-MAYA: Something nice to notice. The speed at one point five seconds, fifteen point four, is less than the launch speed of eighteen. That's because the ball is still higher than where it started, so some kinetic energy is stored as gravitational potential energy.
-
-JONAH: Which leads to a really useful shortcut. If you only need the speed, not the direction, at some height, you can use energy conservation instead of components.
-
-MAYA: Right. Ignoring air resistance, half m u squared equals half m v squared plus m g h, and the mass cancels. We'll use that trick a lot in the exam lab episode.
+MAYA: And notice the speed, fifteen point four, is less than the launch speed of eighteen, because the ball is still higher than where it started. Some kinetic energy is stored as gravitational potential energy.
 
 JONAH: Let's do misconceptions.
 
