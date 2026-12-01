@@ -8,7 +8,7 @@ JONAH: In school, you learn that squaring any real number gives you something po
 
 MAYA: But here's the thing. Mathematics has done this before. Once upon a time, people said you can't subtract five from three. Then negative numbers were invented, and suddenly that problem had an answer. People said you can't divide two by three into whole pieces, and fractions came along.
 
-JONAH: So let's build that bigger system. We invent a new number called i, and the only rule is: i squared equals negative one.
+JONAH: So, just like then, we build a bigger number system. We invent a new number called i, and the only rule is: i squared equals negative one.
 
 MAYA: For example, the square root of negative nine. That's the square root of nine times negative one, which is three times i. So three i. And check it: three i, squared, is nine times i squared, which is nine times negative one, negative nine. Perfect.
 

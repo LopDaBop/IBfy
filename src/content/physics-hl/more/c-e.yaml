@@ -1,0 +1,985 @@
+questions:
+  - id: phy-ce-more-001
+    topic: phy-c
+    syllabus: "C.1 · D.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      An astronaut on the Moon sets up a simple pendulum of length $0.500\ \text{m}$ and measures its period as $3.49\ \text{s}$ for small oscillations.
+
+      **(a)** Determine the gravitational field strength at the Moon's surface. [2]
+
+      **(b)** The radius of the Moon is $1.74\times10^{6}\ \text{m}$. Determine the mass of the Moon. [2]
+
+      **(c)** The astronaut uses a larger amplitude of about $40^\circ$. Predict and explain the effect on the measured value of the field strength if the same formula is used. [2]
+    answer: |
+      **(a)** $1.62\ \text{N kg}^{-1}$
+
+      **(b)** $7.4\times10^{22}\ \text{kg}$
+
+      **(c)** The measured period would be longer than the small-angle value, so the calculated $g$ would be too small.
+    explanation: |
+      **(a)** $T = 2\pi\sqrt{l/g} \Rightarrow g = \dfrac{4\pi^2l}{T^2} = \dfrac{4\pi^2\times0.500}{3.49^2} = 1.62\ \text{N kg}^{-1}$
+
+      **(b)** $g = \dfrac{GM}{R^2} \Rightarrow M = \dfrac{gR^2}{G} = \dfrac{1.62\times(1.74\times10^{6})^2}{6.67\times10^{-11}} = 7.4\times10^{22}\ \text{kg}$
+
+      **(c)** For large amplitudes $\sin\theta < \theta$, so the restoring force is smaller than in the SHM approximation and the true period is longer than $2\pi\sqrt{l/g}$. Using the formula with this longer $T$ underestimates $g$ (and therefore the Moon's mass).
+  - id: phy-ce-more-002
+    topic: phy-c
+    syllabus: "C.1 · C.4"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A car of mass $1200\ \text{kg}$ is supported on springs with a combined spring constant of $6.0\times10^{4}\ \text{N m}^{-1}$.
+
+      **(a)** Calculate the natural frequency of vertical oscillation of the car. [2]
+
+      **(b)** The car drives along a road with small bumps spaced $9.0\ \text{m}$ apart. Determine the speed at which the car oscillates with the largest amplitude. [2]
+
+      **(c)** Explain why shock absorbers are designed to give close to critical damping. [2]
+    answer: |
+      **(a)** $1.1\ \text{Hz}$
+
+      **(b)** $10\ \text{m s}^{-1}$
+
+      **(c)** So that after a bump the car returns to equilibrium as quickly as possible without oscillating, and the resonance amplitude is kept small.
+    explanation: |
+      **(a)** $f = \dfrac{1}{2\pi}\sqrt{\dfrac{k}{m}} = \dfrac{1}{2\pi}\sqrt{\dfrac{6.0\times10^{4}}{1200}} = \dfrac{7.07}{2\pi} = 1.13\ \text{Hz}$
+
+      **(b)** Resonance occurs when the bumps are met at the natural frequency: $f = \dfrac{v}{d}$, so $v = fd = 1.13\times9.0 = 10\ \text{m s}^{-1}$.
+
+      **(c)** Light damping would let the car bounce for several cycles (uncomfortable and reduces tyre grip) and give a large resonance peak; heavy damping would make the suspension slow to recover and transmit shocks to the passengers. Critical damping returns the car to equilibrium in the shortest time without overshoot.
+  - id: phy-ce-more-003
+    topic: phy-c
+    syllabus: "C.2 · C.3 (AHL)"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A ship's sonar transducer emits short pulses of ultrasound of frequency $40\ \text{kHz}$ vertically downwards. The speed of sound in sea water is $1500\ \text{m s}^{-1}$.
+
+      **(a)** An echo from the sea bed is received $0.24\ \text{s}$ after the pulse is emitted. Calculate the depth of the water. [2]
+
+      **(b)** Calculate the wavelength of the ultrasound in water. [1]
+
+      **(c)** The transducer has a circular face of diameter $0.15\ \text{m}$. Estimate the angular half-width of the ultrasound beam, treating the face as a single slit, and the width of the region of sea bed it illuminates. [3]
+
+      **(d)** Suggest one advantage of using a higher frequency. [1]
+    answer: |
+      **(a)** $180\ \text{m}$
+
+      **(b)** $3.8\ \text{cm}$
+
+      **(c)** $0.25\ \text{rad}$; about $90\ \text{m}$ wide
+
+      **(d)** Narrower beam (less diffraction), giving finer detail of the sea bed.
+    explanation: |
+      **(a)** $d = \dfrac{vt}{2} = \dfrac{1500\times0.24}{2} = 180\ \text{m}$
+
+      **(b)** $\lambda = \dfrac{v}{f} = \dfrac{1500}{40\times10^{3}} = 0.0375\ \text{m}$
+
+      **(c)** $\theta \approx \dfrac{\lambda}{b} = \dfrac{0.0375}{0.15} = 0.25\ \text{rad}$
+
+      Width $\approx 2d\theta = 2\times180\times0.25 = 90\ \text{m}$ (an estimate: the small-angle approximation is only rough at $0.25\ \text{rad}$).
+
+      **(d)** Shorter wavelength gives less diffraction spreading, so a narrower beam and better resolution of features (at the cost of greater absorption in water).
+  - id: phy-ce-more-004
+    topic: phy-c
+    syllabus: "C.3 (AHL) · E.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Light from a hydrogen discharge tube is viewed through a diffraction grating with 600 lines per millimetre. In the first order, a red line is seen at $23.2^\circ$ and a blue-green line at $17.0^\circ$.
+
+      **(a)** Calculate the wavelengths of the two lines. [3]
+
+      **(b)** Using $E_n = -\dfrac{13.6}{n^2}\ \text{eV}$, show that the blue-green line is produced by the transition from $n = 4$ to $n = 2$. [3]
+
+      **(c)** State why no line from the transition $n = 2$ to $n = 1$ is seen. [1]
+    answer: |
+      **(a)** $656\ \text{nm}$ and $487\ \text{nm}$
+
+      **(b)** $\Delta E = 2.55\ \text{eV}$ gives $\lambda = 488\ \text{nm}$, matching.
+
+      **(c)** Its wavelength ($122\ \text{nm}$) is in the ultraviolet, invisible to the eye.
+    explanation: |
+      **(a)** $d = \dfrac{1.0\times10^{-3}}{600} = 1.667\times10^{-6}\ \text{m}$; $\lambda = d\sin\theta$ (first order)
+
+      - Red: $1.667\times10^{-6}\times\sin23.2^\circ = 6.57\times10^{-7}\ \text{m} \approx 656\ \text{nm}$
+      - Blue-green: $1.667\times10^{-6}\times\sin17.0^\circ = 4.87\times10^{-7}\ \text{m}$
+
+      **(b)** $\Delta E = 13.6\left(\dfrac{1}{2^2} - \dfrac{1}{4^2}\right) = 13.6\times0.1875 = 2.55\ \text{eV} = 4.08\times10^{-19}\ \text{J}$
+
+      $$\lambda = \frac{hc}{\Delta E} = \frac{6.63\times10^{-34}\times3.00\times10^{8}}{4.08\times10^{-19}} = 4.88\times10^{-7}\ \text{m}$$
+
+      This agrees with the measured $487\ \text{nm}$ to within experimental uncertainty.
+
+      **(c)** $\Delta E = 10.2\ \text{eV}$, $\lambda = 122\ \text{nm}$ (ultraviolet), so it cannot be seen by eye (and is absorbed by glass).
+  - id: phy-ce-more-005
+    topic: phy-c
+    syllabus: "C.4 · B.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      An organ pipe of length $0.60\ \text{m}$ is open at both ends. At $20\ ^\circ\text{C}$ the speed of sound is $343\ \text{m s}^{-1}$.
+
+      **(a)** Calculate the frequency of the first harmonic at $20\ ^\circ\text{C}$. [2]
+
+      **(b)** The speed of sound in air is proportional to $\sqrt{T}$, where $T$ is the absolute temperature. Calculate the first-harmonic frequency when the air in the pipe is at $30\ ^\circ\text{C}$. [2]
+
+      **(c)** State the effect on the pitch of a closed pipe of the same length in the same temperature change. [1]
+    answer: |
+      **(a)** $286\ \text{Hz}$
+
+      **(b)** $291\ \text{Hz}$
+
+      **(c)** It also rises by the same factor (about 1.7%).
+    explanation: |
+      **(a)** Open at both ends: $L = \lambda/2$, $\lambda = 1.20\ \text{m}$, $f_1 = \dfrac{343}{1.20} = 286\ \text{Hz}$
+
+      **(b)** $v_{30} = 343\sqrt{\dfrac{303}{293}} = 349\ \text{m s}^{-1}$, so $f_1 = \dfrac{349}{1.20} = 291\ \text{Hz}$
+
+      **Common mistake:** using Celsius temperatures in the ratio.
+
+      **(c)** For any fixed pipe, $f \propto v \propto \sqrt{T}$, so all harmonics rise by the factor $\sqrt{303/293} = 1.017$.
+  - id: phy-ce-more-006
+    topic: phy-c
+    syllabus: "C.5 · D.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A spectroscopic binary consists of two identical stars orbiting their common centre of mass in circular orbits, with the orbital plane edge-on to Earth. A spectral line of rest wavelength $500.00\ \text{nm}$ is seen to split periodically into two lines; the maximum separation of each line from $500.00\ \text{nm}$ is $0.10\ \text{nm}$. The pattern repeats every $10.0$ days.
+
+      **(a)** Explain why the line splits into two. [2]
+
+      **(b)** Calculate the orbital speed of each star. [2]
+
+      **(c)** Calculate the radius of each star's orbit. [2]
+
+      **(d)** Determine the mass of each star. [2]
+    answer: |
+      **(a)** At times one star approaches (blueshift) while the other recedes (redshift).
+
+      **(b)** $6.0\times10^{4}\ \text{m s}^{-1}$
+
+      **(c)** $8.3\times10^{9}\ \text{m}$
+
+      **(d)** $1.8\times10^{30}\ \text{kg}$ (about $0.9\,M_\odot$)
+    explanation: |
+      **(a)** When the stars move along the line of sight, one moves towards Earth and its light is blueshifted, while the other moves away and its light is redshifted, so the single line splits. When they move across the line of sight there is no shift and the lines merge.
+
+      **(b)** $v = c\dfrac{\Delta\lambda}{\lambda} = 3.00\times10^{8}\times\dfrac{0.10}{500} = 6.0\times10^{4}\ \text{m s}^{-1}$
+
+      **(c)** $T = 10.0\times86400 = 8.64\times10^{5}\ \text{s}$; $r = \dfrac{vT}{2\pi} = \dfrac{6.0\times10^{4}\times8.64\times10^{5}}{2\pi} = 8.3\times10^{9}\ \text{m}$
+
+      **(d)** The stars are separated by $2r$. Gravity on one star provides its centripetal force:
+
+      $$\frac{GM^2}{(2r)^2} = \frac{Mv^2}{r} \Rightarrow M = \frac{4rv^2}{G} = \frac{4\times8.25\times10^{9}\times(6.0\times10^{4})^2}{6.67\times10^{-11}} = 1.8\times10^{30}\ \text{kg}$$
+
+      **Common mistake:** using $r$ instead of $2r$ as the separation in the gravitational force.
+  - id: phy-ce-more-007
+    topic: phy-c
+    syllabus: "C.5 (AHL)"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      A police car travelling at $30\ \text{m s}^{-1}$ sounds a siren of frequency $1000\ \text{Hz}$ as it chases a car moving in the same direction at $20\ \text{m s}^{-1}$. The speed of sound is $340\ \text{m s}^{-1}$ (still air).
+
+      **(a)** Determine the frequency heard by the driver of the car ahead. [3]
+
+      **(b)** State the frequency heard once the police car has matched the car's speed. [1]
+    answer: |
+      **(a)** $1.03\times10^{3}\ \text{Hz}$ ($1032\ \text{Hz}$)
+
+      **(b)** $1000\ \text{Hz}$
+    explanation: |
+      **(a)** Treat the motion in two steps. The source moves towards the observer, compressing the wavelength in front of it:
+
+      $$\lambda' = \frac{v - u_s}{f} = \frac{340 - 30}{1000} = 0.310\ \text{m}$$
+
+      The observer moves away from the source, so the waves pass the observer at a relative speed of $v - u_o = 320\ \text{m s}^{-1}$:
+
+      $$f' = \frac{v - u_o}{\lambda'} = \frac{320}{0.310} = 1032\ \text{Hz}$$
+
+      Equivalently $f' = f\,\dfrac{v - u_o}{v - u_s}$.
+
+      **(b)** With no relative motion between source and observer (in still air), $f' = f\,\dfrac{v - u}{v - u} = 1000\ \text{Hz}$.
+  - id: phy-ce-more-008
+    topic: phy-c
+    syllabus: "C.1 (AHL)"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A $0.50\ \text{kg}$ glider on a horizontal air track is attached to a spring and oscillates with SHM. A graph of its elastic potential energy $E_\text{P}$ against displacement $x$ is a parabola, with $E_\text{P} = 0.090\ \text{J}$ at $x = \pm0.030\ \text{m}$, which are the turning points.
+
+      **(a)** Determine the spring constant. [2]
+
+      **(b)** Calculate the period of the oscillation. [2]
+
+      **(c)** Calculate the speed of the glider when $x = 0.010\ \text{m}$. [2]
+
+      **(d)** Sketch, on the same axes, the kinetic energy against displacement. [1]
+    answer: |
+      **(a)** $200\ \text{N m}^{-1}$
+
+      **(b)** $0.31\ \text{s}$
+
+      **(c)** $0.57\ \text{m s}^{-1}$
+
+      **(d)** An inverted parabola, $0.090\ \text{J}$ at $x = 0$, zero at $x = \pm0.030\ \text{m}$.
+    explanation: |
+      **(a)** $E_\text{P} = \tfrac{1}{2}kx^2 \Rightarrow k = \dfrac{2E_\text{P}}{x^2} = \dfrac{2\times0.090}{0.030^2} = 200\ \text{N m}^{-1}$
+
+      **(b)** $\omega = \sqrt{k/m} = \sqrt{400} = 20\ \text{rad s}^{-1}$, $T = \dfrac{2\pi}{20} = 0.31\ \text{s}$
+
+      **(c)** $v = \omega\sqrt{x_0^2 - x^2} = 20\sqrt{0.030^2 - 0.010^2} = 20\times0.0283 = 0.57\ \text{m s}^{-1}$
+
+      (Check by energy: $E_\text{K} = 0.090 - \tfrac{1}{2}\times200\times0.010^2 = 0.080\ \text{J}$, $v = \sqrt{2\times0.080/0.50} = 0.57\ \text{m s}^{-1}$.)
+
+      **(d)** $E_\text{K} = E_\text{T} - E_\text{P}$: an inverted parabola with maximum $0.090\ \text{J}$ at $x = 0$, touching zero at the turning points; at every $x$ the two curves add up to $0.090\ \text{J}$.
+  - id: phy-ce-more-009
+    topic: phy-c
+    syllabus: "C.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A right-angled isosceles glass prism (angles $45^\circ$, $45^\circ$, $90^\circ$) of refractive index $1.50$ is used to turn a light ray through $90^\circ$. The ray enters one short face normally and meets the long face at an angle of incidence of $45^\circ$.
+
+      **(a)** Show that total internal reflection occurs at the long face when the prism is in air. [2]
+
+      **(b)** Determine the minimum refractive index of glass for which this prism would work in air. [1]
+
+      **(c)** The prism is now immersed in water ($n = 1.33$). Determine what happens at the long face, calculating any relevant angle. [3]
+    answer: |
+      **(a)** Critical angle $= 41.8^\circ < 45^\circ$
+
+      **(b)** $1.41$
+
+      **(c)** No TIR: critical angle is now $62.5^\circ$; the ray refracts into the water at $52.9^\circ$ to the normal.
+    explanation: |
+      **(a)** $\sin c = \dfrac{1}{1.50} \Rightarrow c = 41.8^\circ$. The angle of incidence ($45^\circ$) exceeds $c$, and the light is travelling into a less optically dense medium, so it is totally internally reflected.
+
+      **(b)** Need $c \le 45^\circ$: $n \ge \dfrac{1}{\sin45^\circ} = 1.41$
+
+      **(c)** $\sin c = \dfrac{1.33}{1.50} = 0.887 \Rightarrow c = 62.5^\circ > 45^\circ$, so TIR does not occur. Refraction:
+
+      $$1.50\sin45^\circ = 1.33\sin\theta \Rightarrow \sin\theta = 0.797 \Rightarrow \theta = 52.9^\circ$$
+
+      (A weak partially reflected ray also exists.)
+  - id: phy-ce-more-010
+    topic: phy-c
+    syllabus: "C.4 · C.2"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A violin string has a vibrating length of $0.330\ \text{m}$ and sounds a first harmonic of $440\ \text{Hz}$. The speed of transverse waves on a string is $v = \sqrt{\dfrac{T}{\mu}}$, where $T$ is the tension and $\mu$ the mass per unit length.
+
+      **(a)** Calculate the speed of waves on the string. [2]
+
+      **(b)** The string has $\mu = 6.0\times10^{-4}\ \text{kg m}^{-1}$. Calculate the tension. [2]
+
+      **(c)** The violinist presses the string so that the vibrating length becomes $0.250\ \text{m}$. Calculate the new first-harmonic frequency. [1]
+
+      **(d)** State how the sound wave in the air differs from the wave on the string. [1]
+    answer: |
+      **(a)** $290\ \text{m s}^{-1}$
+
+      **(b)** $51\ \text{N}$
+
+      **(c)** $581\ \text{Hz}$
+
+      **(d)** Sound in air is longitudinal (and travelling) with a different speed and wavelength; the string wave is a transverse standing wave. The frequency is the same.
+    explanation: |
+      **(a)** $\lambda_1 = 2L = 0.660\ \text{m}$; $v = f\lambda = 440\times0.660 = 290\ \text{m s}^{-1}$
+
+      **(b)** $T = \mu v^2 = 6.0\times10^{-4}\times290.4^2 = 51\ \text{N}$
+
+      **(c)** Same tension, so same wave speed: $f = \dfrac{v}{2L} = \dfrac{290.4}{0.500} = 581\ \text{Hz}$
+
+      **(d)** The string's vibration drives the air at the same frequency, but sound in air is a longitudinal travelling wave moving at about $340\ \text{m s}^{-1}$, so its wavelength ($0.77\ \text{m}$ at $440\ \text{Hz}$) differs from that on the string.
+  - id: phy-ce-more-011
+    topic: phy-d
+    syllabus: "D.1 · D.2 · E.1"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      In a simple model of the hydrogen atom, an electron moves in a circular orbit of radius $5.29\times10^{-11}\ \text{m}$ around a proton.
+
+      **(a)** Show that the ratio of the electric force to the gravitational force between the electron and proton is about $2\times10^{39}$, and explain why this ratio does not depend on the separation. [3]
+
+      **(b)** Calculate the speed of the electron. [2]
+    answer: |
+      **(a)** $\dfrac{ke^2}{Gm_em_p} = 2.3\times10^{39}$; both forces obey an inverse-square law, so $r^2$ cancels.
+
+      **(b)** $2.2\times10^{6}\ \text{m s}^{-1}$
+    explanation: |
+      **(a)** $$\frac{F_E}{F_G} = \frac{ke^2/r^2}{Gm_em_p/r^2} = \frac{8.99\times10^{9}\times(1.60\times10^{-19})^2}{6.67\times10^{-11}\times9.11\times10^{-31}\times1.673\times10^{-27}} = 2.3\times10^{39}$$
+
+      Both forces are proportional to $1/r^2$, so the ratio is independent of $r$. Gravity is utterly negligible in atomic physics.
+
+      **(b)** The electric force provides the centripetal force: $\dfrac{ke^2}{r^2} = \dfrac{m_ev^2}{r}$
+
+      $$v = \sqrt{\frac{ke^2}{m_er}} = \sqrt{\frac{8.99\times10^{9}\times(1.60\times10^{-19})^2}{9.11\times10^{-31}\times5.29\times10^{-11}}} = 2.2\times10^{6}\ \text{m s}^{-1}$$
+  - id: phy-ce-more-012
+    topic: phy-d
+    syllabus: "D.1 (AHL) · B.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The Moon has mass $7.35\times10^{22}\ \text{kg}$ and radius $1.74\times10^{6}\ \text{m}$.
+
+      **(a)** Calculate the escape speed from the Moon's surface. [2]
+
+      **(b)** The root-mean-square speed of gas molecules is $\sqrt{\dfrac{3RT}{M}}$, where $M$ is the molar mass. The daytime surface temperature of the Moon is about $400\ \text{K}$. Calculate the r.m.s. speed of hydrogen molecules ($M = 0.002\ \text{kg mol}^{-1}$) and of nitrogen molecules ($M = 0.028\ \text{kg mol}^{-1}$) at this temperature. [2]
+
+      **(c)** Use your answers to explain why the Moon has no atmosphere while the Earth (escape speed $11.2\ \text{km s}^{-1}$) retains nitrogen. [3]
+    answer: |
+      **(a)** $2.4\ \text{km s}^{-1}$
+
+      **(b)** $2.2\ \text{km s}^{-1}$ (H₂); $0.60\ \text{km s}^{-1}$ (N₂)
+
+      **(c)** Molecular speeds are distributed; on the Moon a significant fraction exceed $2.4\ \text{km s}^{-1}$ and escape over time. Earth's escape speed is far above typical speeds of nitrogen.
+    explanation: |
+      **(a)** $v_\text{esc} = \sqrt{\dfrac{2GM}{R}} = \sqrt{\dfrac{2\times6.67\times10^{-11}\times7.35\times10^{22}}{1.74\times10^{6}}} = 2.37\times10^{3}\ \text{m s}^{-1}$
+
+      **(b)** H₂: $\sqrt{\dfrac{3\times8.31\times400}{0.002}} = 2.2\times10^{3}\ \text{m s}^{-1}$; N₂: $\sqrt{\dfrac{3\times8.31\times400}{0.028}} = 6.0\times10^{2}\ \text{m s}^{-1}$
+
+      **(c)** The r.m.s. speed is only an average: some molecules move several times faster. For hydrogen on the Moon the r.m.s. speed is almost equal to the escape speed, so hydrogen escapes rapidly; for nitrogen, a small but significant fraction exceed $2.4\ \text{km s}^{-1}$, and over billions of years the gas leaks away. On Earth the escape speed is about 19 times the r.m.s. speed of nitrogen, so almost no nitrogen molecules can escape.
+  - id: phy-ce-more-013
+    topic: phy-d
+    syllabus: "D.1 (AHL)"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A $500\ \text{kg}$ satellite is in a circular orbit of radius $6.80\times10^{6}\ \text{m}$ around the Earth ($M_E = 5.97\times10^{24}\ \text{kg}$).
+
+      **(a)** Calculate the orbital speed. [2]
+
+      **(b)** Determine the minimum additional energy needed for the satellite to escape the Earth completely from this orbit. [2]
+
+      **(c)** Show that the speed needed to escape from this orbit is $\sqrt{2}$ times the orbital speed. [2]
+    answer: |
+      **(a)** $7.65\times10^{3}\ \text{m s}^{-1}$
+
+      **(b)** $1.46\times10^{10}\ \text{J}$
+
+      **(c)** $v_\text{esc} = \sqrt{2GM/r} = \sqrt{2}\sqrt{GM/r}$
+    explanation: |
+      **(a)** $v = \sqrt{\dfrac{GM}{r}} = \sqrt{\dfrac{6.67\times10^{-11}\times5.97\times10^{24}}{6.80\times10^{6}}} = 7.65\times10^{3}\ \text{m s}^{-1}$
+
+      **(b)** Total energy in orbit: $E_\text{T} = -\dfrac{GMm}{2r} = -1.46\times10^{10}\ \text{J}$. To escape, the total energy must be raised to zero, so $1.46\times10^{10}\ \text{J}$ must be supplied.
+
+      **(c)** Escape requires $\tfrac{1}{2}mv^2 - \dfrac{GMm}{r} = 0$, so $v_\text{esc} = \sqrt{\dfrac{2GM}{r}} = \sqrt{2}\,v_\text{orbit}$ ($= 1.08\times10^{4}\ \text{m s}^{-1}$).
+  - id: phy-ce-more-014
+    topic: phy-d
+    syllabus: "D.2 · D.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      In an experiment similar to J. J. Thomson's, electrons are accelerated from rest through $2.0\ \text{kV}$. They then pass undeflected through a region with a uniform electric field of $1.0\times10^{5}\ \text{V m}^{-1}$ and a perpendicular uniform magnetic field of $3.75\times10^{-3}\ \text{T}$.
+
+      **(a)** Determine the speed of the electrons from the crossed fields. [2]
+
+      **(b)** The electric field is switched off. The electrons move in a circle of radius $4.05\ \text{cm}$. Determine the specific charge $e/m_e$ of the electron. [3]
+
+      **(c)** Show that the speed found in (a) is consistent with the accelerating voltage. [2]
+
+      **(d)** Explain why the speed of the electrons stays constant in the magnetic field alone. [1]
+    answer: |
+      **(a)** $2.7\times10^{7}\ \text{m s}^{-1}$
+
+      **(b)** $1.76\times10^{11}\ \text{C kg}^{-1}$
+
+      **(c)** $\sqrt{2eV/m_e} = 2.65\times10^{7}\ \text{m s}^{-1}$, agreeing to within 1%.
+
+      **(d)** The magnetic force is always perpendicular to the velocity, so it does no work.
+    explanation: |
+      **(a)** Undeflected: $eE = evB \Rightarrow v = \dfrac{E}{B} = \dfrac{1.0\times10^{5}}{3.75\times10^{-3}} = 2.67\times10^{7}\ \text{m s}^{-1}$
+
+      **(b)** $evB = \dfrac{m_ev^2}{r} \Rightarrow \dfrac{e}{m_e} = \dfrac{v}{rB} = \dfrac{2.67\times10^{7}}{0.0405\times3.75\times10^{-3}} = 1.76\times10^{11}\ \text{C kg}^{-1}$
+
+      **(c)** $v = \sqrt{\dfrac{2eV}{m_e}} = \sqrt{2\times1.76\times10^{11}\times2000} = 2.65\times10^{7}\ \text{m s}^{-1}$, consistent with (a).
+
+      **(d)** $\vec{F} = q\vec{v}\times\vec{B}$ is perpendicular to the motion; it changes direction only, so kinetic energy and speed are unchanged.
+  - id: phy-ce-more-015
+    topic: phy-d
+    syllabus: "D.3 · D.4 (AHL)"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A model "rail launcher" consists of two horizontal parallel rails $0.10\ \text{m}$ apart connected to a $12\ \text{V}$ supply. A metal rod of mass $0.020\ \text{kg}$ rests across the rails, completing the circuit, which has total resistance $0.30\ \Omega$. A uniform vertical magnetic field of $0.50\ \text{T}$ acts over the rails. Friction is negligible.
+
+      **(a)** Calculate the initial current and the initial acceleration of the rod. [3]
+
+      **(b)** As the rod speeds up, the current decreases. Explain why. [2]
+
+      **(c)** Determine the maximum speed the rod could reach on very long rails. [2]
+
+      **(d)** State what happens to the current at this speed. [1]
+    answer: |
+      **(a)** $40\ \text{A}$; $100\ \text{m s}^{-2}$
+
+      **(b)** The moving rod has an induced (back) emf $BvL$ opposing the supply emf (Lenz's law).
+
+      **(c)** $240\ \text{m s}^{-1}$
+
+      **(d)** It falls to zero.
+    explanation: |
+      **(a)** $I = \dfrac{12}{0.30} = 40\ \text{A}$; $F = BIL = 0.50\times40\times0.10 = 2.0\ \text{N}$; $a = \dfrac{2.0}{0.020} = 100\ \text{m s}^{-2}$
+
+      **(b)** The rod cuts magnetic flux, so an emf $\varepsilon = BvL$ is induced in it. By Lenz's law it opposes the change causing it, i.e. it opposes the current driven by the supply. Net emf $= 12 - BvL$, so $I = \dfrac{12 - BvL}{R}$ falls as $v$ rises.
+
+      **(c)** The current (and force) fall to zero when $BvL = 12\ \text{V}$:
+
+      $$v_\text{max} = \frac{12}{0.50\times0.10} = 240\ \text{m s}^{-1}$$
+
+      **(d)** The back emf equals the supply emf, so the current is zero and there is no further acceleration.
+  - id: phy-ce-more-016
+    topic: phy-d
+    syllabus: "D.4 (AHL) · A.2"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A square wire loop of side $0.10\ \text{m}$, mass $0.010\ \text{kg}$ and resistance $0.020\ \Omega$ hangs in a vertical plane with its lower part in a horizontal uniform magnetic field of $0.40\ \text{T}$ perpendicular to the plane of the loop. The upper edge of the loop is above the field region. The loop is released and falls, with its upper edge still outside the field.
+
+      **(a)** Explain why there is an induced current in the loop as it falls. [2]
+
+      **(b)** Explain why the loop reaches a terminal speed if the field region is deep enough. [2]
+
+      **(c)** Determine the terminal speed. [3]
+    answer: |
+      **(a)** The area of loop inside the field increases, so flux linkage changes and an emf is induced.
+
+      **(b)** The induced current in the lower horizontal side (inside the field) experiences an upward force $BIL$ that opposes the motion; it grows with speed until it equals the weight.
+
+      **(c)** $1.2\ \text{m s}^{-1}$
+    explanation: |
+      **(a)** The upper boundary of the field crosses the loop. As the loop falls, a greater area of it lies inside the field, so the flux through the loop increases at a rate $BLv$. By Faraday's law this changing flux linkage induces an emf, which drives a current round the closed loop.
+
+      **(b)** The lower horizontal side lies in the field and carries the induced current $I = \dfrac{BLv}{R}$, so it experiences a force $BIL$. By Lenz's law this force opposes the motion (it acts upwards); the forces on the two vertical sides are equal and opposite and cancel. Since $I \propto v$, the upward force grows as the loop speeds up, until it equals the weight. The resultant force is then zero and the loop falls at constant (terminal) speed, as long as the upper edge has not yet entered the field.
+
+      **(c)** $mg = BIL = \dfrac{B^2L^2v}{R}$
+
+      $$v = \frac{mgR}{B^2L^2} = \frac{0.010\times9.81\times0.020}{0.40^2\times0.10^2} = 1.2\ \text{m s}^{-1}$$
+  - id: phy-ce-more-017
+    topic: phy-d
+    syllabus: "D.2 (AHL)"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A point charge of $+2.0\ \text{nC}$ is isolated in space.
+
+      **(a)** Calculate the distances from the charge at which the potential is $60\ \text{V}$, $120\ \text{V}$ and $180\ \text{V}$. [2]
+
+      **(b)** Explain why equipotential surfaces drawn at equal potential steps are not equally spaced. [2]
+
+      **(c)** Calculate the work done by an external agent in moving a $+1.0\ \text{nC}$ charge from the $60\ \text{V}$ surface to the $180\ \text{V}$ surface. [2]
+    answer: |
+      **(a)** $0.30\ \text{m}$, $0.15\ \text{m}$, $0.10\ \text{m}$
+
+      **(b)** $V \propto 1/r$, so the field (potential gradient) is stronger closer in; equal $\Delta V$ needs smaller $\Delta r$ there.
+
+      **(c)** $1.2\times10^{-7}\ \text{J}$
+    explanation: |
+      **(a)** $r = \dfrac{kQ}{V}$ with $kQ = 8.99\times10^{9}\times2.0\times10^{-9} = 17.98\ \text{V m}$: $r = 0.30\ \text{m}$, $0.15\ \text{m}$ and $0.10\ \text{m}$.
+
+      **(b)** The field strength equals the magnitude of the potential gradient, $E = \left|\dfrac{\Delta V}{\Delta r}\right|$. The field is strongest near the charge (inverse square), so equal steps of potential occur over shorter distances near the charge: the equipotentials crowd together.
+
+      **(c)** $W = q\Delta V = 1.0\times10^{-9}\times(180 - 60) = 1.2\times10^{-7}\ \text{J}$ (independent of the path).
+  - id: phy-ce-more-018
+    topic: phy-d
+    syllabus: "D.1"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      An Earth-observation satellite is placed in a circular orbit with a period of exactly $2.00$ hours. ($M_E = 5.97\times10^{24}\ \text{kg}$, $R_E = 6.37\times10^{6}\ \text{m}$)
+
+      **(a)** Determine the radius of the orbit and the altitude of the satellite. [3]
+
+      **(b)** Calculate the orbital speed. [1]
+
+      **(c)** An astronaut inside a similar spacecraft feels "weightless". Explain this, given that the gravitational field strength at this altitude is about $6\ \text{N kg}^{-1}$. [2]
+    answer: |
+      **(a)** $8.06\times10^{6}\ \text{m}$; altitude $1.69\times10^{6}\ \text{m}$
+
+      **(b)** $7.03\times10^{3}\ \text{m s}^{-1}$
+
+      **(c)** Astronaut and craft are both in free fall with the same acceleration, so there is no contact force between them.
+    explanation: |
+      **(a)** $r^3 = \dfrac{GMT^2}{4\pi^2} = \dfrac{6.67\times10^{-11}\times5.97\times10^{24}\times7200^2}{4\pi^2} \Rightarrow r = 8.06\times10^{6}\ \text{m}$
+
+      Altitude $= 8.06\times10^{6} - 6.37\times10^{6} = 1.69\times10^{6}\ \text{m}$
+
+      **(b)** $v = \dfrac{2\pi r}{T} = \dfrac{2\pi\times8.06\times10^{6}}{7200} = 7.03\times10^{3}\ \text{m s}^{-1}$
+
+      **(c)** Gravity still acts ($g = GM/r^2 \approx 6.1\ \text{N kg}^{-1}$), but it is entirely used to provide the centripetal acceleration. The astronaut and the spacecraft fall around the Earth together with the same acceleration, so the floor exerts no normal force on the astronaut. The sensation of weight comes from contact forces, so the astronaut feels weightless.
+  - id: phy-ce-more-019
+    topic: phy-d
+    syllabus: "D.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Protons circulate in a uniform magnetic field of $1.2\ \text{T}$ perpendicular to their velocity.
+
+      **(a)** Show that the frequency of revolution is independent of the proton speed, and calculate it. [3]
+
+      **(b)** The largest circular path that fits in the device has a radius of $0.50\ \text{m}$. Calculate the maximum kinetic energy of the protons in MeV. [3]
+
+      **(c)** State why the magnetic field alone cannot increase the protons' energy. [1]
+    answer: |
+      **(a)** $f = \dfrac{qB}{2\pi m} = 1.8\times10^{7}\ \text{Hz}$
+
+      **(b)** $17\ \text{MeV}$
+
+      **(c)** The magnetic force is perpendicular to the velocity and does no work.
+    explanation: |
+      **(a)** $qvB = \dfrac{mv^2}{r} \Rightarrow r = \dfrac{mv}{qB}$; period $T = \dfrac{2\pi r}{v} = \dfrac{2\pi m}{qB}$, independent of $v$.
+
+      $$f = \frac{qB}{2\pi m} = \frac{1.60\times10^{-19}\times1.2}{2\pi\times1.673\times10^{-27}} = 1.8\times10^{7}\ \text{Hz}$$
+
+      **(b)** $p = mv = qBr$, so $E_\text{K} = \dfrac{(qBr)^2}{2m} = \dfrac{(1.60\times10^{-19}\times1.2\times0.50)^2}{2\times1.673\times10^{-27}} = 2.75\times10^{-12}\ \text{J}$
+
+      $E_\text{K} = \dfrac{2.75\times10^{-12}}{1.60\times10^{-13}} = 17\ \text{MeV}$
+
+      **(c)** Work done $= Fs\cos90^\circ = 0$; an electric field is needed to accelerate the protons.
+  - id: phy-ce-more-020
+    topic: phy-d
+    syllabus: "D.2"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      In a Millikan-type experiment, the charges on five different oil drops are measured as:
+
+      $3.2\times10^{-19}\ \text{C}$, $4.8\times10^{-19}\ \text{C}$, $8.0\times10^{-19}\ \text{C}$, $6.4\times10^{-19}\ \text{C}$, $11.2\times10^{-19}\ \text{C}$
+
+      **(a)** Suggest a value for the elementary charge and justify your answer. [2]
+
+      **(b)** A drop of mass $4.9\times10^{-15}\ \text{kg}$ with the largest charge listed is held stationary between horizontal plates $10\ \text{mm}$ apart. Calculate the potential difference between the plates. [3]
+    answer: |
+      **(a)** $1.6\times10^{-19}\ \text{C}$: every charge is a whole-number multiple (2, 3, 5, 4, 7) of it.
+
+      **(b)** $4.3\times10^{2}\ \text{V}$
+    explanation: |
+      **(a)** The largest value that divides all the charges exactly is $1.6\times10^{-19}\ \text{C}$; the charges are $2e, 3e, 5e, 4e, 7e$. (Strictly, $0.8\times10^{-19}\ \text{C}$ would also fit, but no measured charge is an odd multiple of it, so $1.6\times10^{-19}\ \text{C}$ is the simplest consistent value.)
+
+      **(b)** $qE = mg$ with $E = V/d$: $V = \dfrac{mgd}{q} = \dfrac{4.9\times10^{-15}\times9.81\times0.010}{11.2\times10^{-19}} = 4.3\times10^{2}\ \text{V}$
+  - id: phy-ce-more-021
+    topic: phy-d
+    syllabus: "D.4 (AHL)"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      A bicycle dynamo contains a magnet that rotates inside a fixed coil. At a rotation frequency of $15\ \text{Hz}$ the output emf is sinusoidal with a peak value of $6.0\ \text{V}$.
+
+      **(a)** Explain why the emf is alternating. [2]
+
+      **(b)** The cyclist speeds up so that the rotation frequency becomes $25\ \text{Hz}$. State the new peak emf and the new frequency of the emf. [2]
+
+      **(c)** The cyclist notices that it is harder to pedal when the lamp is switched on. Explain why. [2]
+    answer: |
+      **(a)** The flux linkage through the coil rises and falls (and reverses) as the magnet turns, so the induced emf changes sign every half-turn.
+
+      **(b)** $10\ \text{V}$; $25\ \text{Hz}$
+
+      **(c)** The lamp completes the circuit so a current flows; by Lenz's law this current produces a force/torque opposing the rotation, so the cyclist must do more work.
+    explanation: |
+      **(a)** As the magnet rotates, the flux through the coil varies sinusoidally, reversing direction every half-turn. The induced emf equals the rate of change of flux linkage, which is positive while the flux increases and negative while it decreases, giving an alternating emf.
+
+      **(b)** Both peak emf and frequency are proportional to the rotation rate: $6.0\times\dfrac{25}{15} = 10\ \text{V}$, at $25\ \text{Hz}$.
+
+      **(c)** With the lamp off there is no complete circuit and no current, so no opposing force. With the lamp on, the induced current creates a magnetic field that opposes the change producing it, so it resists the magnet's rotation. The extra work the cyclist does becomes electrical energy in the lamp (energy conservation).
+  - id: phy-ce-more-022
+    topic: phy-e
+    syllabus: "E.1 · E.2 (AHL)"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Photons emitted by hydrogen atoms in the transition from $n = 3$ to $n = 1$ fall on a tungsten surface with work function $4.5\ \text{eV}$. Use $E_n = -\dfrac{13.6}{n^2}\ \text{eV}$.
+
+      **(a)** Calculate the photon energy in eV. [2]
+
+      **(b)** Determine the stopping potential for the photoelectrons. [2]
+
+      **(c)** Calculate the de Broglie wavelength of the fastest photoelectrons. [3]
+
+      **(d)** State whether photons from the transition $n = 3$ to $n = 2$ would release electrons from tungsten. [1]
+    answer: |
+      **(a)** $12.1\ \text{eV}$
+
+      **(b)** $7.6\ \text{V}$
+
+      **(c)** $4.5\times10^{-10}\ \text{m}$
+
+      **(d)** No: $1.89\ \text{eV} < 4.5\ \text{eV}$.
+    explanation: |
+      **(a)** $E = 13.6\left(1 - \dfrac{1}{9}\right) = 12.09\ \text{eV}$
+
+      **(b)** $E_\text{max} = 12.09 - 4.5 = 7.59\ \text{eV}$, so $V_s = 7.6\ \text{V}$.
+
+      **(c)** $E_\text{max} = 7.59\times1.60\times10^{-19} = 1.21\times10^{-18}\ \text{J}$
+
+      $p = \sqrt{2m_eE_\text{max}} = \sqrt{2\times9.11\times10^{-31}\times1.21\times10^{-18}} = 1.49\times10^{-24}\ \text{kg m s}^{-1}$
+
+      $\lambda = \dfrac{h}{p} = \dfrac{6.63\times10^{-34}}{1.49\times10^{-24}} = 4.5\times10^{-10}\ \text{m}$
+
+      **(d)** $E = 13.6\left(\dfrac{1}{4} - \dfrac{1}{9}\right) = 1.89\ \text{eV}$, which is below the work function, so no electrons are emitted however intense the light.
+  - id: phy-ce-more-023
+    topic: phy-e
+    syllabus: "E.3 (AHL)"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A radioisotope thermoelectric generator (RTG) on a space probe contains $1.0\ \text{kg}$ of plutonium-238, which has a half-life of $87.7$ years and emits alpha particles of energy $5.59\ \text{MeV}$. ($1\ \text{yr} = 3.16\times10^{7}\ \text{s}$, $N_A = 6.02\times10^{23}\ \text{mol}^{-1}$)
+
+      **(a)** Calculate the number of plutonium-238 nuclei. [1]
+
+      **(b)** Calculate the decay constant in $\text{s}^{-1}$ and the initial activity. [3]
+
+      **(c)** Determine the initial thermal power output, assuming all the alpha energy is absorbed in the source. [2]
+
+      **(d)** Calculate the thermal power after 20 years. [2]
+    answer: |
+      **(a)** $2.5\times10^{24}$
+
+      **(b)** $2.5\times10^{-10}\ \text{s}^{-1}$; $6.3\times10^{14}\ \text{Bq}$
+
+      **(c)** $5.7\times10^{2}\ \text{W}$
+
+      **(d)** $4.8\times10^{2}\ \text{W}$
+    explanation: |
+      **(a)** $N = \dfrac{1000}{238}\times6.02\times10^{23} = 2.53\times10^{24}$
+
+      **(b)** $\lambda = \dfrac{\ln2}{87.7\times3.16\times10^{7}} = 2.50\times10^{-10}\ \text{s}^{-1}$; $A = \lambda N = 2.50\times10^{-10}\times2.53\times10^{24} = 6.3\times10^{14}\ \text{Bq}$
+
+      **(c)** $P = A\times E_\alpha = 6.33\times10^{14}\times5.59\times1.60\times10^{-13} = 5.7\times10^{2}\ \text{W}$
+
+      **(d)** Power is proportional to activity: $P = P_0\left(\tfrac{1}{2}\right)^{t/T_{1/2}} = 566\times0.5^{20/87.7} = 4.8\times10^{2}\ \text{W}$
+  - id: phy-ce-more-024
+    topic: phy-e
+    syllabus: "E.3 (AHL)"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Technetium-99m, used in medical imaging, has a half-life of $6.0$ hours. A patient must receive a dose with an activity of $400\ \text{MBq}$ at the moment of injection. The dose is prepared $3.0$ hours before injection.
+
+      **(a)** Calculate the activity the dose must have when it is prepared. [2]
+
+      **(b)** Calculate the number of technetium-99m nuclei in the dose at the moment of injection. [3]
+    answer: |
+      **(a)** $5.7\times10^{2}\ \text{MBq}$
+
+      **(b)** $1.2\times10^{13}$
+    explanation: |
+      **(a)** 3.0 h is half a half-life: $A_0 = 400\times2^{0.5} = 566\ \text{MBq}$
+
+      **(b)** $\lambda = \dfrac{\ln2}{6.0\times3600} = 3.21\times10^{-5}\ \text{s}^{-1}$
+
+      $N = \dfrac{A}{\lambda} = \dfrac{4.0\times10^{8}}{3.21\times10^{-5}} = 1.2\times10^{13}$
+
+      **Common mistake:** using $\lambda$ in $\text{h}^{-1}$ with $A$ in Bq.
+  - id: phy-ce-more-025
+    topic: phy-e
+    syllabus: "E.4 · B.1"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A reactor core produces $3.0\ \text{GW}$ of thermal power. Water (specific heat capacity $4200\ \text{J kg}^{-1}\ \text{K}^{-1}$) flows through the core as coolant and its temperature rises by $30\ \text{K}$.
+
+      **(a)** Calculate the mass of coolant that must flow through the core each second. [2]
+
+      **(b)** Calculate the number of uranium-235 fissions per second, taking $200\ \text{MeV}$ per fission. [2]
+
+      **(c)** State one reason why the coolant circuit is separated from the turbine circuit by a heat exchanger. [1]
+    answer: |
+      **(a)** $2.4\times10^{4}\ \text{kg s}^{-1}$
+
+      **(b)** $9.4\times10^{19}\ \text{s}^{-1}$
+
+      **(c)** The coolant becomes radioactive; keeping it in a closed primary circuit prevents radioactive material reaching the turbines.
+    explanation: |
+      **(a)** $P = \dfrac{m}{t}c\Delta T \Rightarrow \dfrac{m}{t} = \dfrac{3.0\times10^{9}}{4200\times30} = 2.4\times10^{4}\ \text{kg s}^{-1}$
+
+      **(b)** $\dfrac{3.0\times10^{9}}{200\times1.60\times10^{-13}} = 9.4\times10^{19}\ \text{fissions per second}$
+
+      **(c)** Neutron irradiation makes the coolant (and impurities in it) radioactive; the heat exchanger transfers energy to a separate secondary circuit, so the turbine and condenser stay uncontaminated.
+  - id: phy-ce-more-026
+    topic: phy-e
+    syllabus: "E.5"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The Sun has luminosity $3.83\times10^{26}\ \text{W}$ and radius $6.96\times10^{8}\ \text{m}$. The Earth is $1.50\times10^{11}\ \text{m}$ from the Sun.
+
+      **(a)** Calculate the apparent brightness of the Sun at the Earth. [2]
+
+      **(b)** Determine the surface temperature of the Sun and the wavelength at which its spectrum peaks. [3]
+
+      **(c)** In about 5 billion years the Sun will become a red giant with radius $100\,R_\odot$ and surface temperature $3500\ \text{K}$. Estimate its new luminosity as a multiple of the present value. [2]
+    answer: |
+      **(a)** $1.35\times10^{3}\ \text{W m}^{-2}$
+
+      **(b)** $5.77\times10^{3}\ \text{K}$; $503\ \text{nm}$
+
+      **(c)** About $1.4\times10^{3}$ times
+    explanation: |
+      **(a)** $b = \dfrac{L}{4\pi d^2} = \dfrac{3.83\times10^{26}}{4\pi\times(1.50\times10^{11})^2} = 1.35\times10^{3}\ \text{W m}^{-2}$
+
+      **(b)** $T = \left(\dfrac{L}{4\pi R^2\sigma}\right)^{1/4} = \left(\dfrac{3.83\times10^{26}}{4\pi\times(6.96\times10^{8})^2\times5.67\times10^{-8}}\right)^{1/4} = 5.77\times10^{3}\ \text{K}$
+
+      $\lambda_\text{max} = \dfrac{2.9\times10^{-3}}{5770} = 5.03\times10^{-7}\ \text{m}$
+
+      **(c)** $\dfrac{L}{L_\odot} = \left(\dfrac{R}{R_\odot}\right)^2\left(\dfrac{T}{T_\odot}\right)^4 = 100^2\times\left(\dfrac{3500}{5770}\right)^4 = 10^4\times0.135 = 1.4\times10^{3}$
+  - id: phy-ce-more-027
+    topic: phy-e
+    syllabus: "E.5"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Proxima Centauri has a parallax angle of $0.768$ arcsec, a luminosity of $1.7\times10^{-3}\,L_\odot$ and a surface temperature of $3040\ \text{K}$. ($L_\odot = 3.83\times10^{26}\ \text{W}$, $T_\odot = 5800\ \text{K}$, $1\ \text{pc} = 3.09\times10^{16}\ \text{m} = 3.26\ \text{ly}$)
+
+      **(a)** Calculate its distance in parsecs, metres and light years. [2]
+
+      **(b)** Calculate its apparent brightness at the Earth. [2]
+
+      **(c)** Determine its radius in terms of $R_\odot$. [2]
+
+      **(d)** State and explain the position of Proxima Centauri on an HR diagram. [2]
+    answer: |
+      **(a)** $1.30\ \text{pc} = 4.02\times10^{16}\ \text{m} = 4.24\ \text{ly}$
+
+      **(b)** $3.2\times10^{-11}\ \text{W m}^{-2}$
+
+      **(c)** $0.15\,R_\odot$
+
+      **(d)** Bottom right of the main sequence: a cool, low-luminosity red dwarf.
+    explanation: |
+      **(a)** $d = \dfrac{1}{0.768} = 1.30\ \text{pc}$; $1.30\times3.09\times10^{16} = 4.02\times10^{16}\ \text{m}$; $1.30\times3.26 = 4.24\ \text{ly}$
+
+      **(b)** $b = \dfrac{L}{4\pi d^2} = \dfrac{1.7\times10^{-3}\times3.83\times10^{26}}{4\pi\times(4.02\times10^{16})^2} = 3.2\times10^{-11}\ \text{W m}^{-2}$
+
+      **(c)** $\dfrac{R}{R_\odot} = \sqrt{\dfrac{L}{L_\odot}}\left(\dfrac{T_\odot}{T}\right)^2 = \sqrt{1.7\times10^{-3}}\times\left(\dfrac{5800}{3040}\right)^2 = 0.0412\times3.64 = 0.15$
+
+      **(d)** It has low temperature (right-hand side) and low luminosity (low down), and is a hydrogen-fusing star, so it lies at the lower-right end of the main sequence.
+  - id: phy-ce-more-028
+    topic: phy-e
+    syllabus: "E.1 (AHL) · E.2 (AHL)"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Alpha particles of kinetic energy $5.30\ \text{MeV}$ are directed at a thin copper foil (copper-63, $Z = 29$). The mass of an alpha particle is $6.64\times10^{-27}\ \text{kg}$ and $R_0 = 1.20\times10^{-15}\ \text{m}$.
+
+      **(a)** Calculate the distance of closest approach for a head-on collision, assuming the copper nucleus does not recoil. [3]
+
+      **(b)** Calculate the radius of a copper-63 nucleus. [1]
+
+      **(c)** Calculate the de Broglie wavelength of the alpha particles. [2]
+
+      **(d)** Comment on whether these alpha particles are likely to show deviations from Rutherford scattering. [2]
+    answer: |
+      **(a)** $1.6\times10^{-14}\ \text{m}$
+
+      **(b)** $4.8\times10^{-15}\ \text{m}$
+
+      **(c)** $6.2\times10^{-15}\ \text{m}$
+
+      **(d)** Unlikely: the closest approach ($16\ \text{fm}$) is well beyond the sum of the copper and alpha radii (about $6.7\ \text{fm}$), so only the electric force acts. However, the de Broglie wavelength is comparable to nuclear sizes, so the classical-trajectory picture is only approximate.
+    explanation: |
+      **(a)** $d = \dfrac{k(2e)(29e)}{E_\text{K}} = \dfrac{8.99\times10^{9}\times58\times(1.60\times10^{-19})^2}{5.30\times1.60\times10^{-13}} = 1.6\times10^{-14}\ \text{m}$
+
+      **(b)** $R = 1.20\times10^{-15}\times63^{1/3} = 1.20\times10^{-15}\times3.98 = 4.8\times10^{-15}\ \text{m}$
+
+      **(c)** $p = \sqrt{2mE_\text{K}} = \sqrt{2\times6.64\times10^{-27}\times8.48\times10^{-13}} = 1.06\times10^{-19}\ \text{kg m s}^{-1}$; $\lambda = \dfrac{h}{p} = 6.2\times10^{-15}\ \text{m}$
+
+      **(d)** The alpha radius is $1.20\times10^{-15}\times4^{1/3} = 1.9\times10^{-15}\ \text{m}$, so the surfaces would touch at a separation of about $6.7\times10^{-15}\ \text{m}$. The closest approach ($1.6\times10^{-14}\ \text{m}$) is more than twice this, so the alpha stays outside the range of the strong force and the scattering should follow Rutherford's (Coulomb-only) prediction. Much higher-energy alphas (above roughly $12\ \text{MeV}$) would reach the nucleus and show deviations. Also, since the de Broglie wavelength is similar to nuclear dimensions, a purely classical trajectory model is only approximate.
+  - id: phy-ce-more-029
+    topic: phy-e
+    syllabus: "E.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A free neutron decays by beta-minus emission: $n \rightarrow p + e^- + \bar{\nu}_e$.
+
+      Masses: $m_n = 1.008665\ \text{u}$, $m_p = 1.007276\ \text{u}$, $m_e = 0.000549\ \text{u}$; $1\ \text{u} = 931.5\ \text{MeV}\,c^{-2}$.
+
+      **(a)** Calculate the energy released in the decay. [2]
+
+      **(b)** Experiments show that the electrons have a continuous range of kinetic energies up to about this value. Explain how this observation led to the prediction of the antineutrino. [3]
+    answer: |
+      **(a)** $0.78\ \text{MeV}$
+
+      **(b)** Without a third particle, energy and momentum conservation would fix the electron's energy; a spread of energies implies an undetected particle carrying the remainder.
+    explanation: |
+      **(a)** $\Delta m = 1.008665 - 1.007276 - 0.000549 = 0.000840\ \text{u}$; $E = 0.000840\times931.5 = 0.78\ \text{MeV}$ (the antineutrino's mass is negligible).
+
+      **(b)** If only two particles (proton and electron) were produced, conservation of energy and momentum would require the electron always to have the same kinetic energy. The observed continuous spectrum, with most electrons having less than the maximum energy, appeared to violate energy conservation. Pauli proposed that a third, neutral, very light particle (the antineutrino) shares the released energy in varying proportions, restoring conservation of energy and momentum.
+  - id: phy-ce-more-030
+    topic: phy-e
+    syllabus: "E.2 (AHL)"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A laser emits $5.0\ \text{mW}$ of red light of wavelength $650\ \text{nm}$.
+
+      **(a)** Calculate the number of photons emitted per second. [2]
+
+      **(b)** Calculate the momentum of one photon. [1]
+
+      **(c)** The beam is completely absorbed by a black surface. Show that the force on the surface is about $1.7\times10^{-11}\ \text{N}$, and state the force if the surface were a perfect mirror at normal incidence. [3]
+    answer: |
+      **(a)** $1.6\times10^{16}\ \text{s}^{-1}$
+
+      **(b)** $1.0\times10^{-27}\ \text{kg m s}^{-1}$
+
+      **(c)** $F = P/c = 1.7\times10^{-11}\ \text{N}$; mirror: $3.3\times10^{-11}\ \text{N}$
+    explanation: |
+      **(a)** $E = \dfrac{hc}{\lambda} = 3.06\times10^{-19}\ \text{J}$; $n = \dfrac{5.0\times10^{-3}}{3.06\times10^{-19}} = 1.6\times10^{16}\ \text{s}^{-1}$
+
+      **(b)** $p = \dfrac{h}{\lambda} = \dfrac{6.63\times10^{-34}}{650\times10^{-9}} = 1.02\times10^{-27}\ \text{kg m s}^{-1}$
+
+      **(c)** Force = rate of change of momentum $= n\times p = 1.63\times10^{16}\times1.02\times10^{-27} = 1.7\times10^{-11}\ \text{N}$ (equivalently $P/c$). A mirror reverses each photon's momentum, doubling the change: $3.3\times10^{-11}\ \text{N}$.
+  - id: phy-ce-more-031
+    topic: phy-e
+    syllabus: "E.5 · E.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Estimate the main-sequence lifetime of the Sun, using these assumptions:
+
+      - only the inner 10% of the Sun's mass ($1.99\times10^{30}\ \text{kg}$) is hot enough to undergo hydrogen fusion;
+      - 0.7% of the mass of hydrogen fused is converted into energy;
+      - the luminosity stays constant at $3.83\times10^{26}\ \text{W}$.
+
+      **(a)** Calculate the total energy released by fusion in the core. [3]
+
+      **(b)** Estimate the lifetime in years, and comment on your answer given that the Sun is $4.6\times10^{9}$ years old. [3]
+    answer: |
+      **(a)** $1.3\times10^{44}\ \text{J}$
+
+      **(b)** About $1\times10^{10}$ years; the Sun is roughly halfway through its main-sequence life.
+    explanation: |
+      **(a)** Mass converted: $0.007\times0.10\times1.99\times10^{30} = 1.39\times10^{27}\ \text{kg}$
+
+      $E = mc^2 = 1.39\times10^{27}\times(3.00\times10^{8})^2 = 1.25\times10^{44}\ \text{J}$
+
+      **(b)** $t = \dfrac{E}{L} = \dfrac{1.25\times10^{44}}{3.83\times10^{26}} = 3.3\times10^{17}\ \text{s} = \dfrac{3.3\times10^{17}}{3.16\times10^{7}} \approx 1.0\times10^{10}\ \text{years}$
+
+      At $4.6\times10^{9}$ years old, the Sun has used just under half of its core hydrogen and will remain on the main sequence for roughly another 5 billion years.
+  - id: phy-ce-more-032
+    topic: phy-e
+    syllabus: "E.3 · A.2"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A radium-226 nucleus at rest decays by alpha emission to radon-222. The total energy released is $4.87\ \text{MeV}$.
+
+      **(a)** Write the decay equation. [1]
+
+      **(b)** Using conservation of momentum, show that the kinetic energy of the alpha particle is about $4.78\ \text{MeV}$ and find the recoil energy of the radon nucleus. [4]
+
+      **(c)** Explain why the alpha particles from a single decay mode all have the same energy. [1]
+    answer: |
+      **(a)** $^{226}_{88}\text{Ra} \rightarrow {}^{222}_{86}\text{Rn} + {}^{4}_{2}\alpha$
+
+      **(b)** $E_\alpha = 4.78\ \text{MeV}$; $E_\text{Rn} = 0.086\ \text{MeV}$
+
+      **(c)** It is a two-body decay: momentum and energy conservation fix how the energy is shared.
+    explanation: |
+      **(a)** Nucleon numbers $226 = 222 + 4$; proton numbers $88 = 86 + 2$.
+
+      **(b)** Initial momentum zero, so $p_\alpha = p_\text{Rn}$. Using $E_\text{K} = \dfrac{p^2}{2m}$, $\dfrac{E_\alpha}{E_\text{Rn}} = \dfrac{m_\text{Rn}}{m_\alpha} = \dfrac{222}{4}$.
+
+      $$E_\alpha = 4.87\times\frac{222}{226} = 4.78\ \text{MeV}, \quad E_\text{Rn} = 4.87\times\frac{4}{226} = 0.086\ \text{MeV}$$
+
+      **(c)** With only two products, the equal-and-opposite momentum condition gives a unique split of the energy, so alpha energies are discrete (unlike beta decay, which has three products).
+  - id: phy-ce-more-033
+    topic: phy-e
+    syllabus: "E.1 (AHL) · D.2 (AHL)"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      In the Bohr model, the electron in the ground state of hydrogen orbits at radius $5.29\times10^{-11}\ \text{m}$.
+
+      **(a)** Calculate the electric potential energy of the electron–proton system, in eV. [2]
+
+      **(b)** Show that the kinetic energy of the electron is half the magnitude of the potential energy, and hence find the total energy in eV. [3]
+
+      **(c)** State the ionisation energy of hydrogen. [1]
+    answer: |
+      **(a)** $-27.2\ \text{eV}$
+
+      **(b)** $E_\text{K} = 13.6\ \text{eV}$; total $= -13.6\ \text{eV}$
+
+      **(c)** $13.6\ \text{eV}$
+    explanation: |
+      **(a)** $E_\text{P} = -\dfrac{ke^2}{r} = -\dfrac{8.99\times10^{9}\times(1.60\times10^{-19})^2}{5.29\times10^{-11}} = -4.35\times10^{-18}\ \text{J} = -27.2\ \text{eV}$
+
+      **(b)** Centripetal force: $\dfrac{ke^2}{r^2} = \dfrac{m_ev^2}{r} \Rightarrow \tfrac{1}{2}m_ev^2 = \dfrac{ke^2}{2r} = \tfrac{1}{2}|E_\text{P}|$
+
+      $E_\text{K} = 13.6\ \text{eV}$; $E_\text{T} = 13.6 - 27.2 = -13.6\ \text{eV}$ (matching $-13.6/n^2$ with $n = 1$, and the same structure as a satellite's orbital energy).
+
+      **(c)** $13.6\ \text{eV}$: the energy needed to raise the total energy from $-13.6\ \text{eV}$ to zero.
