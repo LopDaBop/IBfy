@@ -1,0 +1,1233 @@
+questions:
+  - id: aa-t34-more-001
+    topic: aa-t3
+    syllabus: "SL 3.2 · SL 3.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A boat leaves harbour $H$ and sails $12$ km on a bearing of $040^\circ$ to point $A$. It then sails $9$ km on a bearing of $130^\circ$ to point $B$.
+
+      **(a)** Show that $H\hat{A}B = 90^\circ$.
+
+      **(b)** Find the distance $HB$.
+
+      **(c)** Find the bearing of $H$ from $B$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $15$ km
+
+      **(c)** $257^\circ$ (to the nearest degree)
+    explanation: |
+      **(a)** At $A$, the bearing back to $H$ is $040^\circ + 180^\circ = 220^\circ$. The bearing of the next leg is $130^\circ$. The angle between these two directions is $220^\circ - 130^\circ = 90^\circ$, so $H\hat{A}B = 90^\circ$.
+
+      **(b)** Triangle $HAB$ is right-angled at $A$:
+      $$HB = \sqrt{12^2 + 9^2} = \sqrt{225} = 15 \text{ km}.$$
+
+      **(c)** In the triangle, $A\hat{H}B = \arctan\dfrac{9}{12} = 36.87^\circ$. So the bearing of $B$ from $H$ is $040^\circ + 36.87^\circ = 076.87^\circ$.
+
+      The bearing of $H$ from $B$ is the back bearing: $076.87^\circ + 180^\circ = 256.87^\circ \approx 257^\circ$.
+
+      **Common mistake:** giving the bearing of $B$ from $H$ ($077^\circ$) instead of $H$ from $B$. "Bearing of $H$ from $B$" means stand at $B$ and look towards $H$.
+  - id: aa-t34-more-002
+    topic: aa-t3
+    syllabus: "SL 3.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A right pyramid has a square base $ABCD$ of side $8$ cm. Its apex $V$ is directly above the centre $M$ of the base, and each sloping edge has length $9$ cm.
+
+      **(a)** Show that the height $VM$ of the pyramid is $7$ cm.
+
+      **(b)** Find the angle between the edge $VA$ and the base.
+
+      **(c)** Find the volume of the pyramid.
+
+      **(d)** Find the total surface area of the pyramid.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $51.1^\circ$
+
+      **(c)** $149$ cm³ ($149\tfrac13$)
+
+      **(d)** $193$ cm²
+    explanation: |
+      **(a)** $AC = \sqrt{8^2 + 8^2} = 8\sqrt2$, so $AM = 4\sqrt2$. In right triangle $VMA$:
+      $$VM = \sqrt{9^2 - (4\sqrt2)^2} = \sqrt{81 - 32} = \sqrt{49} = 7 \text{ cm}.$$
+
+      **(b)** The angle between $VA$ and the base is $V\hat{A}M$, because $AM$ is the projection of $VA$ onto the base:
+      $$\tan V\hat{A}M = \frac{7}{4\sqrt2} \;\Rightarrow\; V\hat{A}M = 51.06^\circ \approx 51.1^\circ.$$
+
+      **(c)** $V = \dfrac13 \times 8^2 \times 7 = \dfrac{448}{3} = 149.3$ cm³.
+
+      **(d)** Each triangular face has base $8$ and equal sides $9$. Its height (slant height) is $\sqrt{9^2 - 4^2} = \sqrt{65}$. Each face has area $\tfrac12 \times 8 \times \sqrt{65} = 4\sqrt{65}$.
+      $$S = 64 + 4 \times 4\sqrt{65} = 64 + 16\sqrt{65} = 193.0 \text{ cm}^2.$$
+
+      **Common mistake:** using the sloping edge ($9$) as the height of a triangular face. The face height is measured to the midpoint of a base edge, so it is $\sqrt{65}$, not $9$.
+  - id: aa-t34-more-003
+    topic: aa-t3
+    syllabus: "SL 3.4"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      A circle has centre $O$ and radius $6$ cm. Points $A$ and $B$ lie on the circle with $A\hat{O}B = \dfrac{2\pi}{3}$.
+
+      **(a)** Find the exact length of the minor arc $AB$.
+
+      **(b)** Find the exact perimeter of the minor sector $OAB$.
+
+      **(c)** Find the exact area of the minor segment bounded by the chord $AB$ and the minor arc.
+    answer: |
+      **(a)** $4\pi$ cm
+
+      **(b)** $12 + 4\pi$ cm
+
+      **(c)** $12\pi - 9\sqrt3$ cm²
+    explanation: |
+      **(a)** $l = r\theta = 6 \times \dfrac{2\pi}{3} = 4\pi$ cm.
+
+      **(b)** Perimeter $= 2r + l = 12 + 4\pi$ cm.
+
+      **(c)** Segment $=$ sector $-$ triangle:
+      $$\frac12 r^2\theta - \frac12 r^2\sin\theta = \frac12(36)\left(\frac{2\pi}{3}\right) - \frac12(36)\sin\frac{2\pi}{3} = 12\pi - 18\cdot\frac{\sqrt3}{2} = 12\pi - 9\sqrt3.$$
+      (About $22.1$ cm², which is less than the sector area $12\pi \approx 37.7$ cm². ✓)
+
+      **Common mistake:** using degrees in $\tfrac12 r^2\theta$. The formula needs $\theta$ in radians.
+  - id: aa-t34-more-004
+    topic: aa-t3
+    syllabus: "SL 3.6 · SL 3.8"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Show that the equation $\cos 2x + 3\sin x = 2$ can be written as $2\sin^2 x - 3\sin x + 1 = 0$.
+
+      **(b)** Hence solve $\cos 2x + 3\sin x = 2$ for $0 \le x \le 2\pi$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $x = \dfrac{\pi}{6}, \dfrac{\pi}{2}, \dfrac{5\pi}{6}$
+    explanation: |
+      **(a)** Use the sine-only form $\cos 2x = 1 - 2\sin^2 x$:
+      $$1 - 2\sin^2 x + 3\sin x = 2 \;\Rightarrow\; 2\sin^2 x - 3\sin x + 1 = 0.$$
+
+      **(b)** Factorise: $(2\sin x - 1)(\sin x - 1) = 0$, so $\sin x = \dfrac12$ or $\sin x = 1$.
+
+      $\sin x = \dfrac12$: $x = \dfrac{\pi}{6}$ or $x = \pi - \dfrac{\pi}{6} = \dfrac{5\pi}{6}$.
+
+      $\sin x = 1$: $x = \dfrac{\pi}{2}$.
+
+      **Common mistake:** choosing $\cos 2x = 2\cos^2 x - 1$, which leaves a mixture of sine and cosine that cannot be factorised as a single quadratic.
+  - id: aa-t34-more-005
+    topic: aa-t3
+    syllabus: "SL 3.7 · SL 3.8"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A Ferris wheel has diameter $36$ m and its centre is $22$ m above the ground. It rotates at a constant speed, completing one revolution every $12$ minutes. A passenger boards at the lowest point at time $t = 0$.
+
+      The height of the passenger above the ground, $h$ metres, is modelled by $h(t) = d - a\cos(bt)$, where $t$ is in minutes.
+
+      **(a)** Find the values of $a$, $b$ and $d$.
+
+      **(b)** Find the height of the passenger after $2$ minutes.
+
+      **(c)** Find the length of time, during one revolution, for which the passenger is more than $30$ m above the ground.
+    answer: |
+      **(a)** $a = 18$, $b = \dfrac{\pi}{6}$, $d = 22$
+
+      **(b)** $13$ m
+
+      **(c)** $4.24$ minutes
+    explanation: |
+      **(a)** Amplitude $a$ = radius $= 18$. Principal axis $d = 22$. Period $= 12$, so $b = \dfrac{2\pi}{12} = \dfrac{\pi}{6}$. (Check $t = 0$: $h = 22 - 18 = 4$ m, the lowest point. ✓)
+
+      **(b)** $h(2) = 22 - 18\cos\dfrac{\pi}{3} = 22 - 9 = 13$ m.
+
+      **(c)** Solve $22 - 18\cos\dfrac{\pi t}{6} > 30$, i.e. $\cos\dfrac{\pi t}{6} < -\dfrac49$.
+
+      GDC: graph $Y_1 = 22 - 18\cos(\pi X/6)$ and $Y_2 = 30$ for $0 \le X \le 12$ (radian mode); intersections at $t = 3.8796$ and $t = 8.1204$.
+
+      Duration $= 8.1204 - 3.8796 = 4.2408 \approx 4.24$ minutes.
+
+      (Analytically: $\dfrac{\pi t}{6} = \arccos\left(-\dfrac49\right) = 2.0314$ gives $t = 3.880$, and by symmetry the other time is $12 - 3.880 = 8.120$.)
+
+      **Common mistake:** using $\sin$ instead of $-\cos$. Starting at the lowest point means the graph starts at a minimum, which is the shape of $-\cos$.
+  - id: aa-t34-more-006
+    topic: aa-t3
+    syllabus: "AHL 3.9 · AHL 3.10"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Show that $\arctan\dfrac12 + \arctan\dfrac13 = \dfrac{\pi}{4}$.
+
+      **(b)** Find the exact value of $\sin\left(2\arctan\dfrac12\right)$.
+
+      **(c)** Find the exact value of $\cos\left(\arcsin\dfrac35 + \arccos\dfrac{5}{13}\right)$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\dfrac45$
+
+      **(c)** $-\dfrac{16}{65}$
+    explanation: |
+      **(a)** Let $A = \arctan\frac12$ and $B = \arctan\frac13$. Then
+      $$\tan(A + B) = \frac{\frac12 + \frac13}{1 - \frac12\cdot\frac13} = \frac{\frac56}{\frac56} = 1.$$
+      Both $A$ and $B$ lie in $\left(0, \frac{\pi}{4}\right)$ (since $\frac12, \frac13 < 1$), so $0 < A + B < \frac{\pi}{2}$, and the only angle there with tangent $1$ is $\frac{\pi}{4}$.
+
+      **(b)** Let $\theta = \arctan\frac12$, so $\tan\theta = \frac12$ with $\theta$ acute. A right triangle with opposite $1$, adjacent $2$ has hypotenuse $\sqrt5$: $\sin\theta = \frac{1}{\sqrt5}$, $\cos\theta = \frac{2}{\sqrt5}$.
+      $$\sin 2\theta = 2\cdot\frac{1}{\sqrt5}\cdot\frac{2}{\sqrt5} = \frac45.$$
+
+      **(c)** Let $A = \arcsin\frac35$ and $B = \arccos\frac{5}{13}$. Both are acute (by the ranges of arcsin and arccos with positive inputs), so $\cos A = \frac45$ and $\sin B = \frac{12}{13}$.
+      $$\cos(A + B) = \cos A\cos B - \sin A\sin B = \frac45\cdot\frac{5}{13} - \frac35\cdot\frac{12}{13} = \frac{20 - 36}{65} = -\frac{16}{65}.$$
+
+      **Common mistake:** in (a), stopping at $\tan(A+B) = 1$ without justifying that $A + B$ is $\frac{\pi}{4}$ and not, say, $\frac{5\pi}{4}$.
+  - id: aa-t34-more-007
+    topic: aa-t3
+    syllabus: "SL 3.7 · AHL 3.11"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Let $f(x) = 3\sin\left(2\left(x - \dfrac{\pi}{6}\right)\right) + 1$, for $0 \le x \le \pi$.
+
+      **(a)** Write down the amplitude and the period of $f$.
+
+      **(b)** Write down the range of $f$.
+
+      **(c)** Find the coordinates of the maximum point of the graph of $f$.
+
+      **(d)** Describe a sequence of transformations that maps the graph of $y = \sin x$ onto the graph of $y = f(x)$.
+    answer: |
+      **(a)** Amplitude $3$, period $\pi$
+
+      **(b)** $-2 \le f(x) \le 4$
+
+      **(c)** $\left(\dfrac{5\pi}{12},\ 4\right)$
+
+      **(d)** Horizontal stretch scale factor $\tfrac12$; translation by $\begin{pmatrix}\pi/6\\ 1\end{pmatrix}$ after a vertical stretch scale factor $3$ (see explanation for one valid order).
+    explanation: |
+      **(a)** Amplitude $= 3$. Period $= \dfrac{2\pi}{2} = \pi$.
+
+      **(b)** Sine ranges over $[-1, 1]$, so $f$ ranges over $[3(-1) + 1,\ 3(1) + 1] = [-2, 4]$. Since the domain is a full period, every value is attained.
+
+      **(c)** Maximum when $2\left(x - \frac{\pi}{6}\right) = \frac{\pi}{2}$, i.e. $x = \frac{\pi}{4} + \frac{\pi}{6} = \frac{5\pi}{12}$, which is in the domain. Maximum point $\left(\frac{5\pi}{12}, 4\right)$.
+
+      **(d)** One correct order:
+      1. Horizontal stretch, scale factor $\frac12$ (gives $\sin 2x$).
+      2. Horizontal translation $\frac{\pi}{6}$ to the right (gives $\sin 2(x - \frac{\pi}{6})$).
+      3. Vertical stretch, scale factor $3$.
+      4. Vertical translation $1$ up.
+
+      **Common mistake:** translating by $\frac{\pi}{3}$ because the inside expands to $2x - \frac{\pi}{3}$. The shift is read from the factorised form $2(x - \frac{\pi}{6})$.
+  - id: aa-t34-more-008
+    topic: aa-t3
+    syllabus: "AHL 3.13 · AHL 3.16"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The points $A(1, 2, -1)$, $B(3, -1, 1)$ and $C(0, 1, 2)$ are vertices of a triangle.
+
+      **(a)** Find $\overrightarrow{AB}$ and $\overrightarrow{AC}$.
+
+      **(b)** Find $B\hat{A}C$.
+
+      **(c)** Find $\overrightarrow{AB} \times \overrightarrow{AC}$.
+
+      **(d)** Hence find the area of triangle $ABC$.
+    answer: |
+      **(a)** $\overrightarrow{AB} = \begin{pmatrix}2\\-3\\2\end{pmatrix}$, $\overrightarrow{AC} = \begin{pmatrix}-1\\-1\\3\end{pmatrix}$
+
+      **(b)** $59.2^\circ$
+
+      **(c)** $\begin{pmatrix}-7\\-8\\-5\end{pmatrix}$
+
+      **(d)** $5.87$ (exactly $\tfrac12\sqrt{138}$)
+    explanation: |
+      **(a)** $\overrightarrow{AB} = \mathbf{b} - \mathbf{a} = (2, -3, 2)$, $\overrightarrow{AC} = \mathbf{c} - \mathbf{a} = (-1, -1, 3)$.
+
+      **(b)** $\overrightarrow{AB}\cdot\overrightarrow{AC} = -2 + 3 + 6 = 7$, $|\overrightarrow{AB}| = \sqrt{17}$, $|\overrightarrow{AC}| = \sqrt{11}$.
+      $$\cos B\hat{A}C = \frac{7}{\sqrt{17}\sqrt{11}} = \frac{7}{\sqrt{187}} \;\Rightarrow\; B\hat{A}C = 59.2^\circ.$$
+
+      **(c)**
+      $$\begin{pmatrix}2\\-3\\2\end{pmatrix}\times\begin{pmatrix}-1\\-1\\3\end{pmatrix} = \begin{pmatrix}(-3)(3) - (2)(-1)\\ (2)(-1) - (2)(3)\\ (2)(-1) - (-3)(-1)\end{pmatrix} = \begin{pmatrix}-7\\-8\\-5\end{pmatrix}.$$
+
+      **(d)** Area $= \frac12|\overrightarrow{AB}\times\overrightarrow{AC}| = \frac12\sqrt{49 + 64 + 25} = \frac12\sqrt{138} = 5.87$.
+
+      Check: $\frac12|AB||AC|\sin\hat A = \frac12\sqrt{187}\sin 59.21^\circ = 5.87$. ✓
+
+      **Common mistake:** using $\overrightarrow{BA}$ with $\overrightarrow{AC}$ in (b). Both vectors must point **away** from the vertex $A$, otherwise you get the supplementary angle.
+  - id: aa-t34-more-009
+    topic: aa-t3
+    syllabus: "AHL 3.14 · AHL 3.15"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 11
+    question: |
+      Two drones move in straight lines at constant velocity. Distances are in kilometres and time $t$ is in minutes. At time $t$ their positions are
+      $$\mathbf{r}_P = \begin{pmatrix}2\\1\\0\end{pmatrix} + t\begin{pmatrix}1\\2\\2\end{pmatrix}, \qquad \mathbf{r}_Q = \begin{pmatrix}5\\-2\\1\end{pmatrix} + t\begin{pmatrix}0\\3\\1\end{pmatrix}.$$
+
+      **(a)** Find the speed of drone $P$.
+
+      **(b)** Show that the drones never collide.
+
+      **(c)** Show that the flight paths of the drones are skew.
+
+      **(d)** Find the minimum distance between the drones and the time at which it occurs.
+    answer: |
+      **(a)** $3$ km per minute
+
+      **(b)** Shown.
+
+      **(c)** Shown.
+
+      **(d)** $\dfrac{2\sqrt6}{3}$ km (about $1.63$ km) at $t = \dfrac73$ minutes
+    explanation: |
+      **(a)** Speed $= \left|\begin{pmatrix}1\\2\\2\end{pmatrix}\right| = \sqrt{1 + 4 + 4} = 3$ km min⁻¹.
+
+      **(b)** A collision needs the **same position at the same time**:
+      $$\mathbf{r}_Q - \mathbf{r}_P = \begin{pmatrix}3 - t\\ -3 + t\\ 1 - t\end{pmatrix}.$$
+      The first component is zero only at $t = 3$, but then the third is $1 - 3 = -2 \ne 0$. So they never collide.
+
+      **(c)** Use different parameters: $(2 + \lambda, 1 + 2\lambda, 2\lambda) = (5, -2 + 3\mu, 1 + \mu)$.
+
+      From $x$: $\lambda = 3$. From $y$: $7 = -2 + 3\mu \Rightarrow \mu = 3$. Check $z$: $2\lambda = 6$ but $1 + \mu = 4$. Contradiction, so the paths do not intersect.
+
+      The direction vectors $(1, 2, 2)$ and $(0, 3, 1)$ are not scalar multiples, so the paths are not parallel. Not parallel and not intersecting means **skew**.
+
+      **(d)** Let $D$ be the distance at time $t$:
+      $$D^2 = (3 - t)^2 + (t - 3)^2 + (1 - t)^2 = 2(t - 3)^2 + (t - 1)^2.$$
+      $$\frac{d(D^2)}{dt} = 4(t - 3) + 2(t - 1) = 6t - 14 = 0 \;\Rightarrow\; t = \frac73.$$
+      $$D^2 = 2\left(-\frac23\right)^2 + \left(\frac43\right)^2 = \frac89 + \frac{16}{9} = \frac{24}{9} = \frac83, \qquad D = \sqrt{\frac83} = \frac{2\sqrt6}{3} \approx 1.63 \text{ km}.$$
+      (It is a minimum because $D^2$ is a quadratic in $t$ with positive leading coefficient.)
+
+      **Common mistake:** in (b), solving with two different parameters and concluding "no intersection, so no collision". Collision needs the same $t$; intersection of paths uses independent parameters. They are different questions.
+  - id: aa-t34-more-010
+    topic: aa-t3
+    syllabus: "AHL 3.14 · AHL 3.15 · AHL 3.17"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      The lines $L_1$ and $L_2$ have equations
+      $$L_1: \mathbf{r} = \begin{pmatrix}1\\0\\2\end{pmatrix} + \lambda\begin{pmatrix}2\\1\\-1\end{pmatrix}, \qquad L_2: \mathbf{r} = \begin{pmatrix}3\\k\\0\end{pmatrix} + \mu\begin{pmatrix}1\\-1\\1\end{pmatrix}.$$
+
+      **(a)** Given that $L_1$ and $L_2$ intersect, find the value of $k$ and the coordinates of the point of intersection.
+
+      **(b)** Show that $L_1$ and $L_2$ are perpendicular.
+
+      **(c)** Find the Cartesian equation of the plane that contains $L_1$ and $L_2$.
+    answer: |
+      **(a)** $k = 2$; intersection $\left(\dfrac{11}{3}, \dfrac43, \dfrac23\right)$
+
+      **(b)** Shown.
+
+      **(c)** $y + z = 2$
+    explanation: |
+      **(a)** Equate components:
+      $$1 + 2\lambda = 3 + \mu, \qquad \lambda = k - \mu, \qquad 2 - \lambda = \mu.$$
+      From the third, $\lambda = 2 - \mu$. Substitute into the first: $1 + 4 - 2\mu = 3 + \mu \Rightarrow \mu = \frac23$, so $\lambda = \frac43$.
+
+      Then $k = \lambda + \mu = \frac43 + \frac23 = 2$.
+
+      Point: $L_1$ at $\lambda = \frac43$: $\left(1 + \frac83,\ \frac43,\ 2 - \frac43\right) = \left(\frac{11}{3}, \frac43, \frac23\right)$. (Check on $L_2$ with $\mu = \frac23$: $\left(\frac{11}{3}, 2 - \frac23, \frac23\right)$. ✓)
+
+      **(b)** $(2, 1, -1)\cdot(1, -1, 1) = 2 - 1 - 1 = 0$, so the direction vectors are perpendicular, hence so are the lines.
+
+      **(c)** A normal is $\mathbf{n} = (2, 1, -1)\times(1, -1, 1)$:
+      $$\mathbf{n} = \begin{pmatrix}(1)(1) - (-1)(-1)\\ (-1)(1) - (2)(1)\\ (2)(-1) - (1)(1)\end{pmatrix} = \begin{pmatrix}0\\-3\\-3\end{pmatrix} \parallel \begin{pmatrix}0\\1\\1\end{pmatrix}.$$
+      Using the point $(1, 0, 2)$: $0 + 0 + 2 = 2$, so the plane is $y + z = 2$. (Check $(3, 2, 0)$: $2 + 0 = 2$. ✓)
+
+      **Common mistake:** using the same parameter letter for both lines when solving for intersection.
+  - id: aa-t34-more-011
+    topic: aa-t3
+    syllabus: "AHL 3.16 · AHL 3.17 · AHL 3.18"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 12
+    question: |
+      The points $A(1, 0, 2)$, $B(3, 1, 0)$ and $C(0, 2, 1)$ lie in the plane $\Pi$.
+
+      **(a)** Find $\overrightarrow{AB} \times \overrightarrow{AC}$.
+
+      **(b)** Hence find the Cartesian equation of $\Pi$.
+
+      **(c)** Find the acute angle between $\Pi$ and the plane $z = 0$.
+
+      The point $P$ has coordinates $(4, 4, 5)$. The line $L$ passes through $P$ and is perpendicular to $\Pi$.
+
+      **(d)** Find the coordinates of the point $F$ where $L$ meets $\Pi$.
+
+      **(e)** Hence find the volume of the tetrahedron $PABC$.
+    answer: |
+      **(a)** $\begin{pmatrix}3\\4\\5\end{pmatrix}$
+
+      **(b)** $3x + 4y + 5z = 13$
+
+      **(c)** $45^\circ$ $\left(\dfrac{\pi}{4}\right)$
+
+      **(d)** $F(1.6,\ 0.8,\ 1)$
+
+      **(e)** $\dfrac{20}{3}$
+    explanation: |
+      **(a)** $\overrightarrow{AB} = (2, 1, -2)$, $\overrightarrow{AC} = (-1, 2, -1)$.
+      $$\overrightarrow{AB}\times\overrightarrow{AC} = \begin{pmatrix}(1)(-1) - (-2)(2)\\ (-2)(-1) - (2)(-1)\\ (2)(2) - (1)(-1)\end{pmatrix} = \begin{pmatrix}3\\4\\5\end{pmatrix}.$$
+
+      **(b)** $\mathbf{r}\cdot\mathbf{n} = \mathbf{a}\cdot\mathbf{n}$: $3x + 4y + 5z = 3(1) + 0 + 5(2) = 13$. (Check $B$: $9 + 4 + 0 = 13$ ✓; $C$: $0 + 8 + 5 = 13$ ✓.)
+
+      **(c)** The angle between planes equals the angle between their normals, $(3, 4, 5)$ and $(0, 0, 1)$:
+      $$\cos\theta = \frac{5}{\sqrt{50}\cdot 1} = \frac{5}{5\sqrt2} = \frac{1}{\sqrt2} \;\Rightarrow\; \theta = 45^\circ.$$
+
+      **(d)** $L: \mathbf{r} = (4, 4, 5) + t(3, 4, 5)$. Substitute into $\Pi$:
+      $$3(4 + 3t) + 4(4 + 4t) + 5(5 + 5t) = 13 \;\Rightarrow\; 53 + 50t = 13 \;\Rightarrow\; t = -\frac45.$$
+      $F = (4 - 2.4,\ 4 - 3.2,\ 5 - 4) = (1.6,\ 0.8,\ 1)$.
+
+      **(e)** Height $PF = |t|\,|\mathbf{n}| = \frac45\sqrt{50} = 4\sqrt2$.
+
+      Base area $= \frac12|\overrightarrow{AB}\times\overrightarrow{AC}| = \frac12\sqrt{50} = \frac{5\sqrt2}{2}$.
+      $$V = \frac13 \times \frac{5\sqrt2}{2} \times 4\sqrt2 = \frac13 \times 20 = \frac{20}{3}.$$
+
+      **Common mistake:** in (c), using $\sin$ instead of $\cos$. For two planes you use the normals directly with cosine; the sine version is for the angle between a **line** and a plane.
+  - id: aa-t34-more-012
+    topic: aa-t3
+    syllabus: "AHL 3.18"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Consider the planes
+      $$\Pi_1: x + y + z = 3, \qquad \Pi_2: 2x - y + z = 2, \qquad \Pi_3: x - 2y + kz = m.$$
+
+      **(a)** Given that $k = 2$ and $m = 1$, find the point of intersection of the three planes.
+
+      **(b)** Find the value of $k$ for which the three planes do not meet at a unique point.
+
+      **(c)** For this value of $k$, find the value of $m$ for which the three planes meet in a line, and find a vector equation of that line.
+    answer: |
+      **(a)** $(1, 1, 1)$
+
+      **(b)** $k = 0$
+
+      **(c)** $m = -1$; $\mathbf{r} = \begin{pmatrix}-1\\0\\4\end{pmatrix} + t\begin{pmatrix}2\\1\\-3\end{pmatrix}$
+    explanation: |
+      **(a)** $\Pi_2 - \Pi_1$: $x - 2y = -1$. With $k = 2$, $m = 1$, $\Pi_3$ is $x - 2y + 2z = 1$, so $-1 + 2z = 1 \Rightarrow z = 1$.
+
+      Then $x + y = 2$ and $x - 2y = -1$. Subtracting: $3y = 3$, so $y = 1$ and $x = 1$. Point $(1, 1, 1)$.
+
+      **(b)** No unique solution when the coefficient determinant is zero:
+      $$\begin{vmatrix}1 & 1 & 1\\ 2 & -1 & 1\\ 1 & -2 & k\end{vmatrix} = 1(-k + 2) - 1(2k - 1) + 1(-4 + 1) = -3k = 0 \;\Rightarrow\; k = 0.$$
+
+      (Without determinants: $\Pi_2 - \Pi_1$ gives $x - 2y = -1$, which has no $z$. $\Pi_3$ is $x - 2y + kz = m$, which also loses its $z$ term only when $k = 0$.)
+
+      **(c)** With $k = 0$, $\Pi_3$ is $x - 2y = m$, but $\Pi_1$ and $\Pi_2$ force $x - 2y = -1$. So the system is consistent (a line) only if $m = -1$. (Otherwise the planes form a triangular prism with no common point.)
+
+      Let $y = t$. Then $x = 2t - 1$, and from $\Pi_1$, $z = 3 - x - y = 4 - 3t$:
+      $$\mathbf{r} = \begin{pmatrix}-1\\0\\4\end{pmatrix} + t\begin{pmatrix}2\\1\\-3\end{pmatrix}.$$
+      Check in $\Pi_2$: $2(2t - 1) - t + (4 - 3t) = 2$. ✓
+
+      **Common mistake:** finding $k$ and stopping. A zero determinant only says "not unique"; you must then check consistency to decide between a line and no solution.
+  - id: aa-t34-more-013
+    topic: aa-t3
+    syllabus: "SL 3.2 · SL 3.5"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      In triangle $ABC$, $AB = 10$ cm, $BC = 7$ cm and $B\hat{A}C = 35^\circ$.
+
+      **(a)** Show that there are two possible triangles, and find the two possible values of $A\hat{C}B$.
+
+      **(b)** Find the difference between the areas of the two possible triangles.
+    answer: |
+      **(a)** $A\hat{C}B = 55.0^\circ$ or $125.0^\circ$
+
+      **(b)** $23.0$ cm²
+    explanation: |
+      **(a)** Sine rule:
+      $$\frac{\sin C}{10} = \frac{\sin 35^\circ}{7} \;\Rightarrow\; \sin C = \frac{10\sin 35^\circ}{7} = 0.81939.$$
+      $C = 55.02^\circ$ or $C = 180^\circ - 55.02^\circ = 124.98^\circ$. In both cases $A + C < 180^\circ$ ($90.0^\circ$ and $160.0^\circ$), so both triangles exist.
+
+      **(b)** Find $B$ and then $AC$ in each case.
+
+      Case 1: $B = 180 - 35 - 55.02 = 89.98^\circ$, $AC = \dfrac{7\sin 89.98^\circ}{\sin 35^\circ} = 12.204$, area $= \frac12(10)(12.204)\sin 35^\circ = 35.00$.
+
+      Case 2: $B = 180 - 35 - 124.98 = 20.02^\circ$, $AC = \dfrac{7\sin 20.02^\circ}{\sin 35^\circ} = 4.1789$, area $= \frac12(10)(4.1789)\sin 35^\circ = 11.98$.
+
+      Difference $= 35.00 - 11.98 = 23.0$ cm².
+
+      **Common mistake:** accepting only the calculator value $55.0^\circ$. When the side opposite the given angle ($BC = 7$) is shorter than the other given side ($AB = 10$), always test the obtuse alternative.
+  - id: aa-t34-more-014
+    topic: aa-t3
+    syllabus: "SL 3.2 · SL 3.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      From a point $A$ on level ground, the angle of elevation of the top $T$ of a vertical tower is $32^\circ$. From point $B$, which is $40$ m closer to the tower along the same straight line, the angle of elevation is $51^\circ$.
+
+      **(a)** Find $A\hat{T}B$.
+
+      **(b)** Find $BT$.
+
+      **(c)** Hence find the height of the tower.
+    answer: |
+      **(a)** $19^\circ$
+
+      **(b)** $65.1$ m
+
+      **(c)** $50.6$ m
+    explanation: |
+      **(a)** In triangle $ABT$, the angle at $B$ is $180^\circ - 51^\circ = 129^\circ$ (angles on a straight line). So $A\hat{T}B = 180^\circ - 32^\circ - 129^\circ = 19^\circ$.
+
+      (Equivalently, the exterior angle $51^\circ$ equals $32^\circ + A\hat{T}B$.)
+
+      **(b)** Sine rule in triangle $ABT$:
+      $$\frac{BT}{\sin 32^\circ} = \frac{40}{\sin 19^\circ} \;\Rightarrow\; BT = \frac{40\sin 32^\circ}{\sin 19^\circ} = 65.107\ldots \approx 65.1 \text{ m}.$$
+
+      **(c)** In the right triangle from $B$ to the foot of the tower:
+      $$h = BT\sin 51^\circ = 65.107 \times \sin 51^\circ = 50.598 \approx 50.6 \text{ m}.$$
+
+      **Common mistake:** trying to use right-angled trigonometry in triangle $ABT$. It is not right-angled; you need the sine rule first, then a right triangle.
+  - id: aa-t34-more-015
+    topic: aa-t3
+    syllabus: "AHL 3.13 · AHL 3.16"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The vectors $\mathbf{a}$ and $\mathbf{b}$ satisfy $|\mathbf{a}| = 3$, $|\mathbf{b}| = 4$ and $\mathbf{a}\cdot\mathbf{b} = 6$.
+
+      **(a)** Find the angle between $\mathbf{a}$ and $\mathbf{b}$.
+
+      **(b)** Find $|\mathbf{a}\times\mathbf{b}|$.
+
+      **(c)** Find $|\mathbf{a} + \mathbf{b}|$.
+    answer: |
+      **(a)** $\dfrac{\pi}{3}$ ($60^\circ$)
+
+      **(b)** $6\sqrt3$
+
+      **(c)** $\sqrt{37}$
+    explanation: |
+      **(a)** $\cos\theta = \dfrac{\mathbf{a}\cdot\mathbf{b}}{|\mathbf{a}||\mathbf{b}|} = \dfrac{6}{12} = \dfrac12$, so $\theta = \dfrac{\pi}{3}$.
+
+      **(b)** $|\mathbf{a}\times\mathbf{b}| = |\mathbf{a}||\mathbf{b}|\sin\theta = 12\cdot\dfrac{\sqrt3}{2} = 6\sqrt3$.
+
+      **(c)** $|\mathbf{a} + \mathbf{b}|^2 = (\mathbf{a} + \mathbf{b})\cdot(\mathbf{a} + \mathbf{b}) = |\mathbf{a}|^2 + 2\,\mathbf{a}\cdot\mathbf{b} + |\mathbf{b}|^2 = 9 + 12 + 16 = 37$, so $|\mathbf{a} + \mathbf{b}| = \sqrt{37}$.
+
+      **Common mistake:** writing $|\mathbf{a} + \mathbf{b}| = |\mathbf{a}| + |\mathbf{b}| = 7$. That only holds when the vectors point the same way.
+  - id: aa-t34-more-016
+    topic: aa-t3
+    syllabus: "SL 3.1 · AHL 3.13"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A cuboid $OABCDEFG$ has $O$ at the origin, with $A(6, 0, 0)$, $C(0, 4, 0)$ and $D(0, 0, 3)$. The vertex $F$ is opposite $O$, so $F$ has coordinates $(6, 4, 3)$, and $E$ is the vertex directly above $A$.
+
+      **(a)** Find the length of the space diagonal $OF$.
+
+      **(b)** Find the angle between $OF$ and the base $OABC$.
+
+      **(c)** Write down the coordinates of the midpoint of $OF$.
+
+      **(d)** Find the acute angle between the diagonals $OF$ and $AG$, where $G$ is the vertex $(0, 4, 3)$.
+    answer: |
+      **(a)** $\sqrt{61} = 7.81$
+
+      **(b)** $22.6^\circ$
+
+      **(c)** $(3, 2, 1.5)$
+
+      **(d)** $79.6^\circ$
+    explanation: |
+      **(a)** $OF = \sqrt{6^2 + 4^2 + 3^2} = \sqrt{61} = 7.81$.
+
+      **(b)** The projection of $OF$ on the base is $OB$, where $B = (6, 4, 0)$ and $OB = \sqrt{52}$. The angle $\theta$ satisfies
+      $$\tan\theta = \frac{3}{\sqrt{52}} \;\Rightarrow\; \theta = 22.6^\circ.$$
+
+      **(c)** Midpoint $= \left(\frac{0 + 6}{2}, \frac{0 + 4}{2}, \frac{0 + 3}{2}\right) = (3, 2, 1.5)$.
+
+      **(d)** $\overrightarrow{OF} = (6, 4, 3)$ and $\overrightarrow{AG} = (0 - 6, 4 - 0, 3 - 0) = (-6, 4, 3)$.
+      $$\cos\phi = \frac{-36 + 16 + 9}{\sqrt{61}\sqrt{61}} = -\frac{11}{61} \;\Rightarrow\; \phi = 100.4^\circ.$$
+      The acute angle between the lines is $180^\circ - 100.4^\circ = 79.6^\circ$.
+
+      **Common mistake:** in (b), using the angle with an edge of the base instead of with the projection $OB$.
+  - id: aa-t34-more-017
+    topic: aa-t4
+    syllabus: "SL 4.2 · SL 4.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The times, in minutes, that $50$ customers spent in a library are summarised below.
+
+      | Time $t$ (min) | $0 \le t < 10$ | $10 \le t < 20$ | $20 \le t < 30$ | $30 \le t < 40$ | $40 \le t < 60$ |
+      |---|---|---|---|---|---|
+      | Frequency | $5$ | $12$ | $18$ | $10$ | $5$ |
+
+      **(a)** Write down the modal class.
+
+      **(b)** Write down the class containing the median.
+
+      **(c)** Find an estimate of the mean and of the standard deviation.
+
+      **(d)** Explain why your answers to (c) are only estimates.
+    answer: |
+      **(a)** $20 \le t < 30$
+
+      **(b)** $20 \le t < 30$
+
+      **(c)** Mean $\approx 25.1$ min, standard deviation $\approx 12.1$ min
+
+      **(d)** The exact times are unknown; each value is replaced by its class mid-point.
+    explanation: |
+      **(a)** The class with the highest frequency ($18$) is $20 \le t < 30$. Note the last class is wider, but the frequencies here are not being compared as densities.
+
+      **(b)** The median is the $25.5$th value. Cumulative frequencies: $5, 17, 35, \ldots$; the $25$th and $26$th values lie in $20 \le t < 30$.
+
+      **(c)** Mid-points: $5, 15, 25, 35, 50$.
+
+      GDC: enter mid-points in L1 and frequencies in L2, then 1-Var Stats with frequency list L2.
+      $$\bar{x} = \frac{5(5) + 15(12) + 25(18) + 35(10) + 50(5)}{50} = \frac{1255}{50} = 25.1.$$
+      $\sigma = 12.1$ (GDC gives $12.103$).
+
+      **(d)** Within each class the individual values are unknown, so the mid-point is used as a representative value.
+
+      **Common mistake:** using the class width or the upper boundary instead of the mid-point, or using $40$ instead of $50$ for the last (wider) class.
+  - id: aa-t34-more-018
+    topic: aa-t4
+    syllabus: "SL 4.3"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      A set of $10$ temperature readings has mean $12^\circ$C and standard deviation $3^\circ$C.
+
+      **(a)** Each reading is converted using $y = 2x - 5$. Find the mean, standard deviation and variance of the converted readings.
+
+      **(b)** An eleventh reading of $23^\circ$C is added to the **original** data. Find the new mean.
+    answer: |
+      **(a)** Mean $19$, standard deviation $6$, variance $36$
+
+      **(b)** $13^\circ$C
+    explanation: |
+      **(a)** Multiplying by $2$ doubles both the mean and the spread; subtracting $5$ shifts the mean but does not change the spread.
+
+      Mean: $2(12) - 5 = 19$. Standard deviation: $2 \times 3 = 6$. Variance: $6^2 = 36$.
+
+      **(b)** Original total $= 10 \times 12 = 120$. New total $= 120 + 23 = 143$. New mean $= \dfrac{143}{11} = 13$.
+
+      **Common mistake:** subtracting $5$ from the standard deviation as well. Adding or subtracting a constant does not change spread.
+  - id: aa-t34-more-019
+    topic: aa-t4
+    syllabus: "SL 4.4 · SL 4.10"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      The table shows the number of hours, $x$, that eight students revised and their test score, $y$.
+
+      | $x$ | $2$ | $4$ | $5$ | $7$ | $8$ | $10$ | $11$ | $13$ |
+      |---|---|---|---|---|---|---|---|---|
+      | $y$ | $48$ | $55$ | $57$ | $66$ | $64$ | $75$ | $79$ | $86$ |
+
+      **(a)** Find Pearson's product-moment correlation coefficient, $r$, and interpret its value.
+
+      **(b)** Find the equation of the regression line of $y$ on $x$.
+
+      **(c)** Use your equation to estimate the score of a student who revised for $9$ hours.
+
+      **(d)** Interpret the gradient of the line in context.
+
+      **(e)** A student scored $70$. Find the regression line of $x$ on $y$ and use it to estimate how long this student revised.
+
+      **(f)** Explain why it would not be appropriate to use the line in (b) to predict the score of a student who revised for $30$ hours.
+    answer: |
+      **(a)** $r = 0.991$; very strong positive linear correlation.
+
+      **(b)** $y = 3.44x + 40.5$
+
+      **(c)** $71.4$
+
+      **(d)** Each extra hour of revision is associated with about $3.44$ more marks.
+
+      **(e)** $x = 0.286y - 11.4$; about $8.57$ hours
+
+      **(f)** $30$ is far outside the data range ($2$ to $13$): extrapolation.
+    explanation: |
+      **(a)** GDC: enter $x$ in L1 and $y$ in L2, then 2-Var Stats / LinReg$(ax+b)$ L1, L2. $r = 0.99122 \approx 0.991$. This shows a very strong positive linear relationship.
+
+      **(b)** LinReg gives $a = 3.43878$, $b = 40.4592$, so $y = 3.44x + 40.5$.
+
+      **(c)** $y = 3.43878(9) + 40.4592 = 71.408 \approx 71.4$.
+
+      **(d)** The gradient $3.44$ means that, on average, the score increases by about $3.44$ marks for each additional hour of revision.
+
+      **(e)** To predict $x$ from $y$, use the regression line of **$x$ on $y$**: LinReg with L2 as the independent list and L1 as the dependent list gives $x = 0.285714y - 11.4286$.
+
+      At $y = 70$: $x = 0.285714(70) - 11.4286 = 8.571 \approx 8.57$ hours.
+
+      **(f)** The data only cover $2 \le x \le 13$. Predicting at $x = 30$ is extrapolation; the linear pattern may not continue (and the predicted score, about $144$, may exceed the maximum mark).
+
+      **Common mistake:** in (e), rearranging the $y$-on-$x$ line to get $x$. That gives $8.59$, which is close here only because $r$ is very near $1$; the correct method is the $x$-on-$y$ line.
+  - id: aa-t34-more-020
+    topic: aa-t4
+    syllabus: "SL 4.2"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      The masses, in kg, of the luggage of passengers on a small flight have the following five-number summary.
+
+      | Minimum | $Q_1$ | Median | $Q_3$ | Maximum |
+      |---|---|---|---|---|
+      | $12$ | $25$ | $31$ | $36$ | $58$ |
+
+      **(a)** Find the interquartile range.
+
+      **(b)** Determine whether there are any outliers, showing your working.
+
+      **(c)** Hence describe how the box-and-whisker diagram should be drawn.
+    answer: |
+      **(a)** $11$ kg
+
+      **(b)** $58$ is an outlier (above $52.5$); no outliers at the lower end.
+
+      **(c)** Box from $25$ to $36$ with median line at $31$; left whisker to $12$; right whisker to the largest non-outlier value; $58$ marked with a cross.
+    explanation: |
+      **(a)** $\text{IQR} = Q_3 - Q_1 = 36 - 25 = 11$ kg.
+
+      **(b)** Outliers are values more than $1.5 \times \text{IQR} = 16.5$ beyond the quartiles.
+
+      Lower fence: $25 - 16.5 = 8.5$. The minimum, $12$, is above this, so no low outliers.
+
+      Upper fence: $36 + 16.5 = 52.5$. The maximum, $58$, is above this, so $58$ is an outlier.
+
+      **(c)** Draw the box from $Q_1 = 25$ to $Q_3 = 36$ with a line at the median $31$. The lower whisker goes to $12$. The upper whisker goes to the largest data value that is not an outlier (at most $52.5$), and $58$ is plotted separately as a cross.
+
+      **Common mistake:** using $1.5 \times \text{IQR}$ beyond the **median** instead of beyond the quartiles.
+  - id: aa-t34-more-021
+    topic: aa-t4
+    syllabus: "SL 4.6 · SL 4.11"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Events $A$ and $B$ satisfy $P(A) = 0.5$, $P(B) = 0.4$ and $P(A \cup B) = 0.7$.
+
+      **(a)** Find $P(A \cap B)$.
+
+      **(b)** Determine whether $A$ and $B$ are independent.
+
+      **(c)** Find $P(A \mid B')$.
+
+      **(d)** Find $P(A' \cap B')$.
+    answer: |
+      **(a)** $0.2$
+
+      **(b)** Independent, since $P(A)P(B) = 0.2 = P(A \cap B)$.
+
+      **(c)** $0.5$
+
+      **(d)** $0.3$
+    explanation: |
+      **(a)** $P(A \cap B) = P(A) + P(B) - P(A \cup B) = 0.5 + 0.4 - 0.7 = 0.2$.
+
+      **(b)** $P(A) \times P(B) = 0.5 \times 0.4 = 0.2 = P(A \cap B)$, so $A$ and $B$ are independent.
+
+      **(c)** $P(A \cap B') = P(A) - P(A \cap B) = 0.3$ and $P(B') = 0.6$:
+      $$P(A \mid B') = \frac{0.3}{0.6} = 0.5.$$
+      This equals $P(A)$, as expected for independent events.
+
+      **(d)** $P(A' \cap B') = 1 - P(A \cup B) = 1 - 0.7 = 0.3$.
+
+      **Common mistake:** confusing independent with mutually exclusive. Mutually exclusive would need $P(A \cap B) = 0$, which is not the case here.
+  - id: aa-t34-more-022
+    topic: aa-t4
+    syllabus: "AHL 4.13"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      A factory has three machines. Machine $A$ makes $50\%$ of the components, machine $B$ makes $30\%$ and machine $C$ makes $20\%$. The proportions of faulty components are $2\%$ for $A$, $3\%$ for $B$ and $5\%$ for $C$.
+
+      **(a)** Find the probability that a randomly chosen component is faulty.
+
+      **(b)** A component is found to be faulty. Find the probability that it was made by machine $C$.
+
+      **(c)** A component is found **not** to be faulty. Find the probability that it was made by machine $A$.
+    answer: |
+      **(a)** $0.029$
+
+      **(b)** $\dfrac{10}{29}$
+
+      **(c)** $\dfrac{490}{971}$
+    explanation: |
+      **(a)** Law of total probability:
+      $$P(F) = 0.5(0.02) + 0.3(0.03) + 0.2(0.05) = 0.010 + 0.009 + 0.010 = 0.029.$$
+
+      **(b)** Bayes' theorem:
+      $$P(C \mid F) = \frac{P(C)P(F \mid C)}{P(F)} = \frac{0.010}{0.029} = \frac{10}{29}.$$
+
+      **(c)** $P(F') = 1 - 0.029 = 0.971$ and $P(A \cap F') = 0.5 \times 0.98 = 0.49$:
+      $$P(A \mid F') = \frac{0.49}{0.971} = \frac{490}{971}.$$
+
+      Notice that although $C$ makes only $20\%$ of components, it is responsible for over a third of faulty ones.
+
+      **Common mistake:** answering (b) with $P(F \mid C) = 0.05$. The question gives the outcome (faulty) and asks about the cause, so it needs Bayes.
+  - id: aa-t34-more-023
+    topic: aa-t4
+    syllabus: "SL 4.7 · AHL 4.14"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      The discrete random variable $X$ has probability distribution $P(X = x) = k(x^2 + 1)$ for $x = 0, 1, 2, 3$.
+
+      **(a)** Show that $k = \dfrac{1}{18}$.
+
+      **(b)** Find $E(X)$.
+
+      **(c)** Find $\text{Var}(X)$.
+
+      **(d)** Hence find $E(3X - 2)$ and $\text{Var}(3X - 2)$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\dfrac73$
+
+      **(c)** $\dfrac79$
+
+      **(d)** $E(3X - 2) = 5$, $\text{Var}(3X - 2) = 7$
+    explanation: |
+      **(a)** The probabilities must sum to $1$: $k(1 + 2 + 5 + 10) = 18k = 1$, so $k = \dfrac{1}{18}$.
+
+      | $x$ | $0$ | $1$ | $2$ | $3$ |
+      |---|---|---|---|---|
+      | $P(X = x)$ | $\frac{1}{18}$ | $\frac{2}{18}$ | $\frac{5}{18}$ | $\frac{10}{18}$ |
+
+      **(b)** $E(X) = \dfrac{0 + 2 + 10 + 30}{18} = \dfrac{42}{18} = \dfrac73$.
+
+      **(c)** $E(X^2) = \dfrac{0 + 2 + 20 + 90}{18} = \dfrac{112}{18} = \dfrac{56}{9}$.
+      $$\text{Var}(X) = E(X^2) - [E(X)]^2 = \frac{56}{9} - \frac{49}{9} = \frac79.$$
+
+      **(d)** $E(3X - 2) = 3\cdot\dfrac73 - 2 = 5$. $\text{Var}(3X - 2) = 3^2\cdot\dfrac79 = 7$.
+
+      **Common mistake:** writing $\text{Var}(3X - 2) = 3\,\text{Var}(X) - 2$. The constant disappears and the multiplier is squared.
+  - id: aa-t34-more-024
+    topic: aa-t4
+    syllabus: "SL 4.8"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A basketball player misses $15\%$ of her free throws, independently. In a season she takes $20$ free throws in one particular game. Let $X$ be the number she misses.
+
+      **(a)** Find $P(X = 4)$.
+
+      **(b)** Find the probability that she misses at least $5$.
+
+      **(c)** Find the mean and variance of $X$.
+    answer: |
+      **(a)** $0.182$
+
+      **(b)** $0.170$
+
+      **(c)** Mean $3$, variance $2.55$
+    explanation: |
+      $X \sim B(20, 0.15)$.
+
+      **(a)** GDC: Binomial pdf, $n = 20$, $p = 0.15$, $x = 4$:
+      $$P(X = 4) = \binom{20}{4}(0.15)^4(0.85)^{16} = 0.18212 \approx 0.182.$$
+
+      **(b)** $P(X \ge 5) = 1 - P(X \le 4)$. Binomial cdf, $n = 20$, $p = 0.15$, upper $4$: $P(X \le 4) = 0.82985$. So $P(X \ge 5) = 0.17015 \approx 0.170$.
+
+      **(c)** $E(X) = np = 20(0.15) = 3$. $\text{Var}(X) = np(1 - p) = 20(0.15)(0.85) = 2.55$.
+
+      **Common mistake:** $1 - P(X \le 5)$ for "at least 5", which wrongly removes $X = 5$.
+  - id: aa-t34-more-025
+    topic: aa-t4
+    syllabus: "SL 4.8"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      A lottery scratch card has a probability of $0.08$ of being a winner, independently of other cards. Find the least number of cards that must be bought so that the probability of at least one winning card is greater than $0.95$.
+    answer: |
+      $36$ cards
+    explanation: |
+      Let $X \sim B(n, 0.08)$. We need $P(X \ge 1) > 0.95$:
+      $$1 - P(X = 0) > 0.95 \;\Rightarrow\; 1 - 0.92^n > 0.95 \;\Rightarrow\; 0.92^n < 0.05.$$
+      Take logs (dividing by $\ln 0.92 < 0$ reverses the inequality):
+      $$n > \frac{\ln 0.05}{\ln 0.92} = 35.93.$$
+      So the least $n$ is $36$.
+
+      Check: $1 - 0.92^{35} = 0.9460$ (not enough) and $1 - 0.92^{36} = 0.9503$ (enough). ✓
+
+      GDC alternative: table of $Y = 1 - 0.92^X$ and scroll to the first value above $0.95$.
+
+      **Common mistake:** forgetting to reverse the inequality when dividing by a negative logarithm, or rounding $35.93$ down to $35$.
+  - id: aa-t34-more-026
+    topic: aa-t4
+    syllabus: "AHL 4.14"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      The continuous random variable $X$ has probability density function
+      $$f(x) = \begin{cases} kx(4 - x), & 0 \le x \le 4\\ 0, & \text{otherwise.}\end{cases}$$
+
+      **(a)** Show that $k = \dfrac{3}{32}$.
+
+      **(b)** Write down the mode and the median of $X$, giving a reason.
+
+      **(c)** Find $P(X < 1)$.
+
+      **(d)** Find $\text{Var}(X)$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** Mode $= 2$, median $= 2$ (the graph is symmetric about $x = 2$).
+
+      **(c)** $\dfrac{5}{32}$
+
+      **(d)** $\dfrac45$
+    explanation: |
+      **(a)** $$\int_0^4 k(4x - x^2)\,dx = k\left[2x^2 - \frac{x^3}{3}\right]_0^4 = k\left(32 - \frac{64}{3}\right) = \frac{32k}{3} = 1 \;\Rightarrow\; k = \frac{3}{32}.$$
+
+      **(b)** $f$ is a downward parabola with maximum at $x = 2$, so the mode is $2$. The graph is symmetric about $x = 2$, so the median (and mean) is $2$.
+
+      **(c)** $$P(X < 1) = \frac{3}{32}\left[2x^2 - \frac{x^3}{3}\right]_0^1 = \frac{3}{32}\left(2 - \frac13\right) = \frac{3}{32}\cdot\frac53 = \frac{5}{32}.$$
+
+      **(d)** $$E(X^2) = \frac{3}{32}\int_0^4 (4x^3 - x^4)\,dx = \frac{3}{32}\left[x^4 - \frac{x^5}{5}\right]_0^4 = \frac{3}{32}\left(256 - \frac{1024}{5}\right) = \frac{3}{32}\cdot\frac{256}{5} = \frac{24}{5}.$$
+      $$\text{Var}(X) = E(X^2) - [E(X)]^2 = \frac{24}{5} - 4 = \frac45.$$
+
+      **Common mistake:** computing $\int x^2 f(x)\,dx$ and calling that the variance, without subtracting $[E(X)]^2$.
+  - id: aa-t34-more-027
+    topic: aa-t4
+    syllabus: "AHL 4.14"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      The time, $X$ hours, that a phone battery lasts after a warning message appears is modelled by the probability density function
+      $$f(x) = \begin{cases} \dfrac{k}{x^2}, & 1 \le x \le 4\\ 0, & \text{otherwise.}\end{cases}$$
+
+      **(a)** Find the value of $k$.
+
+      **(b)** Write down the mode of $X$.
+
+      **(c)** Find the median of $X$.
+
+      **(d)** Find $E(X)$ and $\text{Var}(X)$.
+
+      **(e)** Find $P(X > 2)$.
+    answer: |
+      **(a)** $k = \dfrac43$
+
+      **(b)** $1$
+
+      **(c)** $1.6$ hours
+
+      **(d)** $E(X) = \dfrac43\ln 4 \approx 1.85$; $\text{Var}(X) \approx 0.583$
+
+      **(e)** $\dfrac13$
+    explanation: |
+      **(a)** $$\int_1^4 kx^{-2}\,dx = k\left[-\frac1x\right]_1^4 = k\left(1 - \frac14\right) = \frac{3k}{4} = 1 \;\Rightarrow\; k = \frac43.$$
+
+      **(b)** $f$ is decreasing on $[1, 4]$, so it is largest at $x = 1$: mode $= 1$.
+
+      **(c)** Solve $\displaystyle\int_1^m \frac{4}{3x^2}\,dx = 0.5$:
+      $$\frac43\left(1 - \frac1m\right) = \frac12 \;\Rightarrow\; 1 - \frac1m = \frac38 \;\Rightarrow\; m = \frac85 = 1.6.$$
+
+      **(d)** $$E(X) = \int_1^4 x\cdot\frac{4}{3x^2}\,dx = \frac43[\ln x]_1^4 = \frac43\ln 4 = 1.8484.$$
+      $$E(X^2) = \int_1^4 x^2\cdot\frac{4}{3x^2}\,dx = \frac43 \times 3 = 4.$$
+      $$\text{Var}(X) = 4 - \left(\frac43\ln 4\right)^2 = 4 - 3.4166 = 0.583.$$
+      GDC check: fnInt$(X \cdot 4/(3X^2), X, 1, 4) = 1.8484$.
+
+      **(e)** $P(X > 2) = \dfrac43\left(\dfrac12 - \dfrac14\right) = \dfrac13$.
+
+      Notice mode $<$ median $<$ mean ($1 < 1.6 < 1.85$), typical of a positively skewed distribution.
+
+      **Common mistake:** setting the median by solving $f(m) = 0.5$. The median splits the **area**, so you integrate.
+  - id: aa-t34-more-028
+    topic: aa-t4
+    syllabus: "SL 4.8 · SL 4.9 · SL 4.12"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 10
+    question: |
+      Ana's journey time to work, $T$ minutes, is normally distributed with mean $35$ minutes and standard deviation $\sigma$ minutes. She is late if her journey takes longer than $40$ minutes. On $12\%$ of days she is late.
+
+      **(a)** Find $\sigma$.
+
+      **(b)** Find the probability that, in $10$ independent working days, Ana is late on at most $2$ days.
+
+      **(c)** On a particular day Ana is late. Find the probability that her journey took longer than $45$ minutes.
+    answer: |
+      **(a)** $\sigma = 4.26$
+
+      **(b)** $0.891$
+
+      **(c)** $0.0782$
+    explanation: |
+      **(a)** $P(T > 40) = 0.12 \Rightarrow P(T < 40) = 0.88$. Inverse normal on $Z$ with area $0.88$: $z = 1.17499$.
+      $$\frac{40 - 35}{\sigma} = 1.17499 \;\Rightarrow\; \sigma = \frac{5}{1.17499} = 4.2554 \approx 4.26.$$
+
+      **(b)** Let $L$ be the number of late days: $L \sim B(10, 0.12)$. Binomial cdf, $n = 10$, $p = 0.12$, upper $2$:
+      $$P(L \le 2) = 0.89132 \approx 0.891.$$
+
+      **(c)** $$P(T > 45 \mid T > 40) = \frac{P(T > 45)}{P(T > 40)}.$$
+      Normal cdf, lower $45$, upper $10^{99}$, $\mu = 35$, $\sigma = 4.2554$: $P(T > 45) = 0.0093874$.
+      $$\frac{0.0093874}{0.12} = 0.078228 \approx 0.0782.$$
+
+      **Common mistake:** in (c), computing $P(T > 45)$ only. "On a day when she is late" restricts to $T > 40$, so divide by $0.12$.
+  - id: aa-t34-more-029
+    topic: aa-t4
+    syllabus: "SL 4.6 · SL 4.11"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      A bag contains $5$ red and $3$ blue counters. Two counters are taken at random without replacement.
+
+      **(a)** Find the probability that both counters are the same colour.
+
+      **(b)** Given that both counters are the same colour, find the probability that they are both red.
+    answer: |
+      **(a)** $\dfrac{13}{28}$
+
+      **(b)** $\dfrac{10}{13}$
+    explanation: |
+      **(a)** From a tree diagram:
+      $$P(RR) = \frac58\cdot\frac47 = \frac{20}{56}, \qquad P(BB) = \frac38\cdot\frac27 = \frac{6}{56}.$$
+      $$P(\text{same}) = \frac{26}{56} = \frac{13}{28}.$$
+
+      **(b)** $$P(RR \mid \text{same}) = \frac{P(RR)}{P(\text{same})} = \frac{20/56}{26/56} = \frac{20}{26} = \frac{10}{13}.$$
+
+      **Common mistake:** using $\frac58$ for the second red counter. Without replacement, the second draw is out of $7$ counters, with one fewer red.
+  - id: aa-t34-more-030
+    topic: aa-t4
+    syllabus: "SL 4.1"
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      A school has $360$ students in Grade 11, $300$ in Grade 12 and $240$ in Grade 13. The principal wants a sample of $60$ students to survey about the canteen.
+
+      **(a)** Find how many students from each grade should be chosen for a stratified sample.
+
+      **(b)** The principal instead surveys the first $60$ students in the canteen queue at lunch. State the name of this sampling method and explain one reason why it may be biased.
+
+      **(c)** State whether "number of meals bought per week" is discrete or continuous data.
+    answer: |
+      **(a)** Grade 11: $24$, Grade 12: $20$, Grade 13: $16$
+
+      **(b)** Convenience sampling; it only includes students who use the canteen (and arrive early), so it over-represents canteen users.
+
+      **(c)** Discrete
+    explanation: |
+      **(a)** Total $= 900$. Each grade gets a share proportional to its size:
+      $$\frac{360}{900}\times 60 = 24, \qquad \frac{300}{900}\times 60 = 20, \qquad \frac{240}{900}\times 60 = 16.$$
+      Check: $24 + 20 + 16 = 60$. ✓
+
+      **(b)** Choosing whoever is easiest to reach is **convenience sampling**. Students who never use the canteen have no chance of being selected, and early arrivals may differ systematically (for example by timetable), so the sample is not representative.
+
+      **(c)** Meals are counted in whole numbers, so the data are **discrete**.
+
+      **Common mistake:** choosing $20$ from each grade. Stratified sampling is proportional to the size of each stratum.
+  - id: aa-t34-more-031
+    topic: aa-t4
+    syllabus: "SL 4.5 · SL 4.7"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      In a fairground game a player pays \$2 to roll two fair six-sided dice. If the dice show a double, the player receives \$8. If the total is $7$, the player receives \$3. Otherwise the player receives nothing.
+
+      **(a)** Find the probability of rolling a double and the probability of a total of $7$.
+
+      **(b)** Find the expected **profit** of the player per game.
+
+      **(c)** Find the amount the player should pay for the game to be fair.
+
+      **(d)** In $180$ games, find the expected number of times the total is $7$.
+    answer: |
+      **(a)** $\dfrac16$ and $\dfrac16$
+
+      **(b)** $-\tfrac16$ dollars (a loss of about 17 cents)
+
+      **(c)** $\tfrac{11}{6}$ dollars (about \$1.83)
+
+      **(d)** $30$
+    explanation: |
+      **(a)** There are $36$ equally likely outcomes. Doubles: $6$, so $\frac{6}{36} = \frac16$. Total $7$: $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$, so $\frac16$. (A double can never total $7$, so the events are mutually exclusive.)
+
+      **(b)** Let $W$ be the amount received:
+
+      | $w$ | $8$ | $3$ | $0$ |
+      |---|---|---|---|
+      | $P(W = w)$ | $\frac16$ | $\frac16$ | $\frac23$ |
+
+      $E(W) = \frac86 + \frac36 = \frac{11}{6}$. Expected profit $= \frac{11}{6} - 2 = -\frac16$ dollars.
+
+      **(c)** Fair means expected profit $0$, so the stake should equal $E(W) = \frac{11}{6} \approx 1.83$ dollars.
+
+      **(d)** Expected number $= np = 180 \times \frac16 = 30$.
+
+      **Common mistake:** forgetting to subtract the \$2 stake when asked for profit rather than winnings.
+  - id: aa-t34-more-032
+    topic: aa-t4
+    syllabus: "AHL 4.13"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      A screening test for a condition is used on a population in which $2\%$ of people have the condition. If a person has the condition, the test is positive with probability $0.95$. If a person does not have the condition, the test is negative with probability $0.90$.
+
+      **(a)** Find the probability that a randomly chosen person tests positive.
+
+      **(b)** A person tests positive. Find the probability that they have the condition.
+
+      **(c)** A person who tests positive is tested a second time. Assume that, given a person's true condition status, the two test results are independent. Find the probability that a person who tests positive **twice** has the condition.
+
+      **(d)** Comment on your answers to (b) and (c).
+    answer: |
+      **(a)** $0.117$
+
+      **(b)** $0.162$
+
+      **(c)** $0.648$
+
+      **(d)** A single positive is weak evidence because the condition is rare; a second positive raises the probability greatly.
+    explanation: |
+      Let $C$ = has the condition, $+$ = positive test.
+
+      **(a)** $$P(+) = P(C)P(+ \mid C) + P(C')P(+ \mid C') = 0.02(0.95) + 0.98(0.10) = 0.019 + 0.098 = 0.117.$$
+
+      **(b)** $$P(C \mid +) = \frac{0.019}{0.117} = 0.16239 \approx 0.162.$$
+
+      **(c)** Given $C$, two positives have probability $0.95^2 = 0.9025$; given $C'$, it is $0.10^2 = 0.01$.
+      $$P(C \mid ++) = \frac{0.02(0.9025)}{0.02(0.9025) + 0.98(0.01)} = \frac{0.01805}{0.01805 + 0.0098} = 0.64811 \approx 0.648.$$
+      (Equivalently, use $0.16239$ from (b) as the new prior and apply Bayes once more.)
+
+      **(d)** Because only $2\%$ have the condition, most positives come from the large healthy group (false positives), so one positive gives only about a $16\%$ chance. A second independent positive is much less likely for a healthy person, so the probability rises to about $65\%$.
+
+      **Common mistake:** answering (b) with $0.95$. That is $P(+ \mid C)$, the reverse of what is asked.
+  - id: aa-t34-more-033
+    topic: aa-t4
+    syllabus: "SL 4.2 · SL 4.3"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      The numbers of goals scored by a hockey team in $11$ matches were
+      $$3,\ 5,\ 7,\ 8,\ 8,\ 9,\ 10,\ 12,\ 13,\ 15,\ 27.$$
+
+      **(a)** Find the median and the interquartile range.
+
+      **(b)** Show that $27$ is an outlier.
+
+      **(c)** Find the mean, and the mean if the outlier is removed.
+
+      **(d)** State, with a reason, whether the mean or the median is the better measure of the centre of the original data.
+    answer: |
+      **(a)** Median $9$; IQR $= 13 - 7 = 6$
+
+      **(b)** $27 > 13 + 9 = 22$
+
+      **(c)** $10.6$ (exactly $\tfrac{117}{11}$); $9$ without the outlier
+
+      **(d)** The median, because it is not affected by the outlier.
+    explanation: |
+      **(a)** With $11$ ordered values the median is the $6$th: $9$.
+
+      Lower half (values below the median): $3, 5, 7, 8, 8$, so $Q_1 = 7$. Upper half: $10, 12, 13, 15, 27$, so $Q_3 = 13$.
+
+      $\text{IQR} = 13 - 7 = 6$.
+
+      **(b)** Upper fence $= Q_3 + 1.5 \times \text{IQR} = 13 + 9 = 22$. Since $27 > 22$, it is an outlier.
+
+      **(c)** Sum $= 117$, so mean $= \dfrac{117}{11} = 10.6$ (3 s.f.). Without $27$: $\dfrac{90}{10} = 9$.
+
+      **(d)** The single value $27$ pulls the mean up from $9$ to $10.6$, while the median stays at $9$. The median better represents a typical match.
+
+      **Common mistake:** including the median in each half when finding the quartiles. The IB (and GDC) method excludes it for an odd number of values.
+  - id: aa-t34-more-034
+    topic: aa-t4
+    syllabus: "AHL 4.14 · SL 3.5"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 10
+    question: |
+      The continuous random variable $X$ has probability density function $f(x) = k\cos x$ for $0 \le x \le \dfrac{\pi}{2}$, and $f(x) = 0$ otherwise.
+
+      **(a)** Find the value of $k$.
+
+      **(b)** Find the median of $X$.
+
+      **(c)** Use integration by parts to show that $E(X) = \dfrac{\pi}{2} - 1$.
+
+      **(d)** Given that $E(X^2) = \dfrac{\pi^2}{4} - 2$, show that $\text{Var}(X) = \pi - 3$.
+    answer: |
+      **(a)** $k = 1$
+
+      **(b)** $\dfrac{\pi}{6}$
+
+      **(c)** Shown.
+
+      **(d)** Shown.
+    explanation: |
+      **(a)** $\displaystyle\int_0^{\pi/2} k\cos x\,dx = k[\sin x]_0^{\pi/2} = k = 1$.
+
+      **(b)** Solve $\displaystyle\int_0^m \cos x\,dx = \frac12$: $\sin m = \dfrac12$, and $0 \le m \le \dfrac{\pi}{2}$, so $m = \dfrac{\pi}{6}$.
+
+      **(c)** $E(X) = \displaystyle\int_0^{\pi/2} x\cos x\,dx$. Let $u = x$, $dv = \cos x\,dx$, so $du = dx$, $v = \sin x$:
+      $$\int_0^{\pi/2} x\cos x\,dx = [x\sin x]_0^{\pi/2} - \int_0^{\pi/2}\sin x\,dx = \frac{\pi}{2} - [-\cos x]_0^{\pi/2} = \frac{\pi}{2} - 1.$$
+
+      **(d)** $$\text{Var}(X) = E(X^2) - [E(X)]^2 = \frac{\pi^2}{4} - 2 - \left(\frac{\pi^2}{4} - \pi + 1\right) = \pi - 3.$$
+      (About $0.142$, positive as a variance must be.)
+
+      **Common mistake:** in (b), taking $m = \dfrac{5\pi}{6}$ as well. Only solutions inside the domain $\left[0, \dfrac{\pi}{2}\right]$ are valid.

@@ -141,7 +141,7 @@ export function Settings() {
             <button
               className="pill-btn outline"
               onClick={() => {
-                const data = localStorage.getItem('ibfy-library') ?? '{}';
+                const data = JSON.stringify({ state: useLibrary.getState(), version: 1 }, null, 1);
                 const a = document.createElement('a');
                 a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
                 a.download = 'ibfy-backup.json';
@@ -161,8 +161,8 @@ export function Settings() {
                   if (!f) return;
                   try {
                     const j = JSON.parse(await f.text());
-                    localStorage.setItem('ibfy-library', JSON.stringify(j));
-                    location.reload();
+                    useLibrary.setState(j.state ?? j);
+                    toast('Backup restored');
                   } catch {
                     toast('That file is not an IBfy backup');
                   }

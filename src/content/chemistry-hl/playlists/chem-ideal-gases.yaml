@@ -1,0 +1,206 @@
+id: chem-ideal-gases
+title: Ideal Gases
+topic: chem-s1
+order: 7
+syllabus: "S1.5"
+level: SL
+description: >-
+  Bouncing billiard balls that never stick together. The ideal gas model,
+  why real gases misbehave, molar volume, the gas laws and p V equals n R T
+  with every unit conversion nailed down.
+tracks:
+  - id: chem-ideal-gases-01
+    title: "The Ideal Gas Model: Perfect Billiard Balls"
+    description: "The assumptions behind an ideal gas and what each one means physically."
+    style: podcast
+  - id: chem-ideal-gases-02
+    title: When Real Gases Misbehave
+    description: "Why high pressure and low temperature push real gases away from ideal behaviour."
+    style: podcast
+  - id: chem-ideal-gases-03
+    title: "Molar Volume: Twenty-Two Point Seven"
+    description: "Why one mole of any ideal gas takes up the same volume at STP, and how to use it."
+    style: podcast
+  - id: chem-ideal-gases-04
+    title: "Boyle, Charles and the Pressure Law"
+    description: "Pressure, volume and temperature relationships, the graphs, and the combined gas law."
+    style: podcast
+  - id: chem-ideal-gases-05
+    title: "p V Equals n R T, Units and All"
+    description: "The ideal gas equation with pascals, cubic metres and kelvin, plus finding a molar mass."
+    style: podcast
+  - id: chem-ideal-gases-06
+    title: "Exam Strategy: Gas Calculations"
+    description: "The unit traps, the data booklet values, and how to evaluate a gas experiment."
+    style: podcast
+questions:
+  - id: chem-ideal-gases-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which is an assumption of the ideal gas model?
+
+      **A.** Gas particles attract each other weakly.
+
+      **B.** The volume of the gas particles is negligible compared with the volume of the container.
+
+      **C.** Collisions between particles cause a loss of kinetic energy.
+
+      **D.** All particles move at the same speed.
+    answer: |
+      **B**
+    explanation: |
+      Ideal gas assumptions: particles are in random straight-line motion; their own volume is negligible; there are **no** intermolecular forces; collisions are perfectly elastic; average kinetic energy is proportional to absolute temperature.
+
+      D is wrong: particles have a range of speeds; only the *average* kinetic energy is fixed by temperature.
+  - id: chem-ideal-gases-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the volume occupied by $0.500\ \text{mol}$ of an ideal gas at STP ($273\ \text{K}$, $100\ \text{kPa}$)?
+
+      Molar volume of an ideal gas at STP $= 22.7\ \text{dm}^3\ \text{mol}^{-1}$
+
+      **A.** $11.4\ \text{dm}^3$
+
+      **B.** $22.7\ \text{dm}^3$
+
+      **C.** $45.4\ \text{dm}^3$
+
+      **D.** $0.0220\ \text{dm}^3$
+    answer: |
+      **A**
+    explanation: |
+      $V = n \times V_m = 0.500 \times 22.7 = 11.4\ \text{dm}^3$
+
+      The identity of the gas does not matter for an ideal gas.
+  - id: chem-ideal-gases-q3
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Under which conditions does a real gas behave most like an ideal gas?
+
+      | | Temperature | Pressure |
+      |---|---|---|
+      | **A.** | low | low |
+      | **B.** | low | high |
+      | **C.** | high | low |
+      | **D.** | high | high |
+    answer: |
+      **C**
+    explanation: |
+      At **high temperature**, particles move fast, so intermolecular attractions have little effect. At **low pressure**, particles are far apart, so their own volume is negligible and attractions are weak.
+
+      **Common mistake:** choosing high pressure "because more collisions". High pressure squeezes particles together so their volume and attractions matter more.
+  - id: chem-ideal-gases-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 2
+    question: |
+      A sample of gas occupies $2.00\ \text{dm}^3$ at $25\ ^\circ\text{C}$ and $100\ \text{kPa}$.
+
+      Calculate its volume at $75\ ^\circ\text{C}$ and $150\ \text{kPa}$.
+    answer: |
+      $1.56\ \text{dm}^3$
+    explanation: |
+      The amount of gas is constant, so use the combined gas law:
+
+      $$\frac{p_1V_1}{T_1} = \frac{p_2V_2}{T_2} \Rightarrow V_2 = \frac{p_1V_1T_2}{p_2T_1} = \frac{100 \times 2.00 \times 348}{150 \times 298} = 1.56\ \text{dm}^3$$
+
+      Temperatures must be in kelvin: $25\ ^\circ\text{C} = 298\ \text{K}$, $75\ ^\circ\text{C} = 348\ \text{K}$. Pressure and volume may stay in any consistent units because they appear on both sides.
+
+      **Common mistake:** using Celsius temperatures, which gives $V_2 = 4.00\ \text{dm}^3$ — clearly wrong, since tripling the Celsius value does not triple the particles' kinetic energy.
+  - id: chem-ideal-gases-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A $5.00\ \text{dm}^3$ steel cylinder contains oxygen gas at a pressure of $1.50 \times 10^4\ \text{kPa}$ and a temperature of $20\ ^\circ\text{C}$.
+
+      Calculate the mass of oxygen in the cylinder, assuming ideal behaviour. $R = 8.31\ \text{J K}^{-1}\ \text{mol}^{-1}$
+    answer: |
+      $986\ \text{g}$ (0.986 kg)
+    explanation: |
+      Convert to SI units: $p = 1.50 \times 10^7\ \text{Pa}$; $V = 5.00 \times 10^{-3}\ \text{m}^3$; $T = 293\ \text{K}$
+
+      $$n = \frac{pV}{RT} = \frac{1.50 \times 10^7 \times 5.00 \times 10^{-3}}{8.31 \times 293} = 30.8\ \text{mol}$$
+
+      $m = 30.80 \times 32.00 = 986\ \text{g}$
+
+      **Common mistake:** using kPa with m³ (or Pa with dm³). With $R = 8.31$, use Pa and m³ together, or kPa and dm³ together.
+  - id: chem-ideal-gases-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A student determines the molar mass of a volatile liquid. A $0.250\ \text{g}$ sample is injected into a gas syringe in an oven at $100\ ^\circ\text{C}$, where it vaporizes completely. The vapour occupies $85.0\ \text{cm}^3$ at a pressure of $101\ \text{kPa}$.
+
+      **(a)** Calculate the molar mass of the liquid. **[3]**
+
+      **(b)** The empirical formula of the liquid is $\ce{C2H5O}$. Deduce its molecular formula. **[1]**
+
+      **(c)** At $100\ ^\circ\text{C}$ the vapour is only just above its boiling point. Explain whether this would make the experimental molar mass higher or lower than the true value. **[2]**
+    answer: |
+      **(a)** $90.3\ \text{g mol}^{-1}$
+
+      **(b)** $\ce{C4H10O2}$
+
+      **(c)** Higher: attractions between molecules close to condensation make the measured volume smaller than ideal, so $n$ calculated from $pV/RT$ is too small and $M = m/n$ is too large.
+    explanation: |
+      **(a)** $p = 1.01 \times 10^5\ \text{Pa}$; $V = 85.0 \times 10^{-6}\ \text{m}^3$; $T = 373\ \text{K}$
+
+      $$M = \frac{mRT}{pV} = \frac{0.250 \times 8.31 \times 373}{1.01 \times 10^5 \times 8.50 \times 10^{-5}} = 90.3\ \text{g mol}^{-1}$$
+
+      **(b)** $M(\ce{C2H5O}) = 2(12.01) + 5(1.01) + 16.00 = 45.07$; $\dfrac{90.3}{45.07} \approx 2$, so $\ce{C4H10O2}$.
+
+      **(c)** Near the boiling point the gas deviates from ideal behaviour because intermolecular forces are significant. The real volume is less than predicted, so the calculated amount is too low.
+
+      **Common mistake:** converting cm³ to m³ by dividing by $10^3$ instead of $10^6$ — this gives a molar mass 1000 times too small.
+  - id: chem-ideal-gases-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      The ratio $\dfrac{pV}{nRT}$ for one mole of a real gas X at $300\ \text{K}$ is shown at several pressures.
+
+      | $p$ / kPa | 100 | 5 000 | 20 000 | 60 000 |
+      |---|---|---|---|---|
+      | $\dfrac{pV}{nRT}$ | 0.998 | 0.90 | 0.80 | 1.15 |
+
+      **(a)** State the value of $\dfrac{pV}{nRT}$ for an ideal gas. **[1]**
+
+      **(b)** Calculate the volume, in $\text{dm}^3$, occupied by $1.00\ \text{mol}$ of X at $5000\ \text{kPa}$ and $300\ \text{K}$, and compare it with the ideal value. **[2]**
+
+      **(c)** Explain why the ratio falls below 1 at moderate pressures. **[2]**
+
+      **(d)** Explain why the ratio rises above 1 at very high pressure. **[1]**
+    answer: |
+      **(a)** 1
+
+      **(b)** Ideal: $0.499\ \text{dm}^3$; real: $0.449\ \text{dm}^3$ (about 10% smaller)
+
+      **(c)** Intermolecular attractions pull particles together, reducing the force of collisions with the walls, so $pV$ is smaller than $nRT$.
+
+      **(d)** Particles are so close that their own volume is a significant fraction of the container volume, so the real volume is larger than ideal.
+    explanation: |
+      **(a)** For an ideal gas $pV = nRT$ exactly.
+
+      **(b)** $V_{\text{ideal}} = \dfrac{nRT}{p} = \dfrac{1.00 \times 8.31 \times 300}{5.00 \times 10^6} = 4.99 \times 10^{-4}\ \text{m}^3 = 0.499\ \text{dm}^3$
+
+      $V_{\text{real}} = 0.90 \times 0.499 = 0.449\ \text{dm}^3$
+
+      **(c)** As pressure rises the particles are closer, so attractive forces become significant; the gas is "easier to compress" than ideal.
+
+      **(d)** At very high pressure, repulsion and the finite size of particles dominate: the space available for motion is less than the container volume, and the gas resists further compression.
+
+      **Common mistake:** saying the particle volume "becomes larger" at high pressure. The particles do not grow; their volume simply becomes significant relative to the total.

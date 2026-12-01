@@ -1,0 +1,205 @@
+id: phy-photoelectric
+title: The Photoelectric Effect
+topic: phy-e
+order: 3
+syllabus: "E.2 (AHL)"
+level: AHL
+description: >-
+  The experiment that made Einstein famous. Threshold frequency, work function,
+  E_max = hf − Φ, stopping potential and why the wave model of light failed.
+tracks:
+  - id: phy-photoelectric-01
+    title: "The Photoelectric Effect: Light Knocks Out Electrons"
+    description: "The surprising observations, and why waves could not explain them."
+    style: podcast
+  - id: phy-photoelectric-02
+    title: "Einstein's Equation: E_max = hf − Φ"
+    description: "Photons, work function and threshold frequency, one collision at a time."
+    style: podcast
+  - id: phy-photoelectric-03
+    title: Stopping Potential and the Current–Voltage Graph
+    description: "Measuring the fastest electrons by turning the voltage against them."
+    style: podcast
+  - id: phy-photoelectric-04
+    title: "Why Waves Fail: The Case for Photons"
+    description: "Intensity, frequency, time delay and the death of the classical picture."
+    style: podcast
+  - id: phy-photoelectric-05
+    title: Photoelectric Exam Workout
+    description: "Planck's constant from a graph, photocurrent calculations and unit juggling."
+    style: podcast
+questions:
+  - id: phy-photoelectric-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Light of a frequency above the threshold frequency falls on a metal surface. The intensity of the light is doubled while its frequency is kept constant. What happens?
+
+      **A.** The maximum kinetic energy of the photoelectrons doubles.
+
+      **B.** The number of photoelectrons emitted per second doubles.
+
+      **C.** The threshold frequency halves.
+
+      **D.** The work function halves.
+    answer: |
+      B
+    explanation: |
+      Doubling the intensity at fixed frequency doubles the number of photons per second, so twice as many electrons are emitted per second. Each photon still has energy $hf$, so the maximum kinetic energy $hf - \Phi$ is unchanged. The work function and threshold frequency are properties of the metal.
+  - id: phy-photoelectric-q2
+    difficulty: easy
+    paper: 1
+    calculator: true
+    marks: 1
+    question: |
+      A metal has a work function of $2.3\ \text{eV}$. What is its threshold frequency?
+
+      **A.** $3.5\times10^{14}\ \text{Hz}$
+
+      **B.** $5.6\times10^{14}\ \text{Hz}$
+
+      **C.** $1.8\times10^{15}\ \text{Hz}$
+
+      **D.** $3.5\times10^{33}\ \text{Hz}$
+    answer: |
+      B
+    explanation: |
+      $hf_0 = \Phi$, so $f_0 = \dfrac{\Phi}{h} = \dfrac{2.3\times1.60\times10^{-19}}{6.63\times10^{-34}} = 5.6\times10^{14}\ \text{Hz}$.
+
+      **Common mistake:** D results from forgetting to convert eV to J.
+  - id: phy-photoelectric-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Ultraviolet light of wavelength $250\ \text{nm}$ falls on a zinc surface. The work function of zinc is $4.3\ \text{eV}$.
+
+      **(a)** Calculate the energy of an incident photon in eV. [2]
+
+      **(b)** Calculate the maximum kinetic energy of the emitted electrons in eV, and the stopping potential. [2]
+
+      **(c)** Calculate the maximum speed of the emitted electrons. [1]
+    answer: |
+      **(a)** $5.0\ \text{eV}$ ($4.97\ \text{eV}$)
+
+      **(b)** $0.67\ \text{eV}$; $0.67\ \text{V}$
+
+      **(c)** $4.9\times10^{5}\ \text{m s}^{-1}$
+    explanation: |
+      **(a)** $E = \dfrac{hc}{\lambda} = \dfrac{6.63\times10^{-34}\times3.00\times10^{8}}{250\times10^{-9}} = 7.96\times10^{-19}\ \text{J} = 4.97\ \text{eV}$
+
+      **(b)** $E_\text{max} = hf - \Phi = 4.97 - 4.3 = 0.67\ \text{eV}$. The stopping potential $V_s$ satisfies $eV_s = E_\text{max}$, so $V_s = 0.67\ \text{V}$.
+
+      **(c)** $E_\text{max} = 0.67\times1.60\times10^{-19} = 1.08\times10^{-19}\ \text{J}$
+
+      $$v = \sqrt{\frac{2E_\text{max}}{m_e}} = \sqrt{\frac{2\times1.08\times10^{-19}}{9.11\times10^{-31}}} = 4.9\times10^{5}\ \text{m s}^{-1}$$
+  - id: phy-photoelectric-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A graph is plotted of the maximum kinetic energy of photoelectrons (in J) against the frequency of the incident light for a particular metal. What do the gradient and the $E_\text{max}$-intercept represent?
+
+      | | Gradient | $E_\text{max}$-intercept |
+      |---|---|---|
+      | **A.** | $h$ | $-\Phi$ |
+      | **B.** | $h$ | $+\Phi$ |
+      | **C.** | $1/h$ | $-\Phi$ |
+      | **D.** | $\Phi$ | $h$ |
+    answer: |
+      A
+    explanation: |
+      $E_\text{max} = hf - \Phi$ has the form $y = mx + c$ with gradient $h$ and intercept $-\Phi$ (found by extrapolating the line back to $f = 0$). The $f$-intercept is the threshold frequency $f_0$. Every metal gives a line with the same gradient.
+  - id: phy-photoelectric-q5
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 4
+    question: |
+      When light of wavelength $400\ \text{nm}$ falls on a metal surface, the stopping potential is $1.10\ \text{V}$.
+
+      **(a)** Determine the work function of the metal in eV. [3]
+
+      **(b)** Calculate the threshold wavelength. [1]
+    answer: |
+      **(a)** $2.0\ \text{eV}$
+
+      **(b)** $6.2\times10^{-7}\ \text{m}$ ($620\ \text{nm}$)
+    explanation: |
+      **(a)** Photon energy: $E = \dfrac{hc}{\lambda} = \dfrac{1.99\times10^{-25}}{400\times10^{-9}} = 4.97\times10^{-19}\ \text{J} = 3.11\ \text{eV}$
+
+      $E_\text{max} = eV_s = 1.10\ \text{eV}$
+
+      $\Phi = hf - E_\text{max} = 3.11 - 1.10 = 2.0\ \text{eV}$
+
+      **(b)** $\lambda_0 = \dfrac{hc}{\Phi} = \dfrac{1.99\times10^{-25}}{2.01\times1.60\times10^{-19}} = 6.2\times10^{-7}\ \text{m}$
+
+      Light with a wavelength longer than $620\ \text{nm}$ (lower frequency) will not eject electrons.
+  - id: phy-photoelectric-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      In an experiment, the stopping potential $V_s$ is measured for light of different frequencies $f$ incident on a metal.
+
+      | $f\ /\ 10^{14}\ \text{Hz}$ | 6.0 | 7.0 | 8.0 | 9.0 | 10.0 |
+      |---|---|---|---|---|---|
+      | $V_s\ /\ \text{V}$ | 0.38 | 0.80 | 1.21 | 1.63 | 2.04 |
+
+      **(a)** Show that $V_s = \dfrac{h}{e}f - \dfrac{\Phi}{e}$. [1]
+
+      **(b)** Use the data to determine a value for Planck's constant. [3]
+
+      **(c)** Determine the threshold frequency and the work function of the metal in eV. [3]
+    answer: |
+      **(a)** $eV_s = E_\text{max} = hf - \Phi$; divide by $e$.
+
+      **(b)** $6.6\times10^{-34}\ \text{J s}$
+
+      **(c)** $f_0 = 5.1\times10^{14}\ \text{Hz}$; $\Phi = 2.1\ \text{eV}$
+    explanation: |
+      **(a)** The stopping potential stops the fastest electrons: $eV_s = E_\text{max} = hf - \Phi$, so $V_s = \dfrac{h}{e}f - \dfrac{\Phi}{e}$, a straight line in $f$.
+
+      **(b)** Gradient (using the end points) $= \dfrac{2.04 - 0.38}{(10.0 - 6.0)\times10^{14}} = \dfrac{1.66}{4.0\times10^{14}} = 4.15\times10^{-15}\ \text{V s}$
+
+      $h = e \times \text{gradient} = 1.60\times10^{-19}\times4.15\times10^{-15} = 6.6\times10^{-34}\ \text{J s}$
+
+      **(c)** Intercept on the $V_s$ axis: $c = V_s - \text{gradient}\times f = 0.38 - 4.15\times10^{-15}\times6.0\times10^{14} = 0.38 - 2.49 = -2.11\ \text{V}$
+
+      So $\Phi = 2.1\ \text{eV}$. The threshold frequency is where $V_s = 0$:
+
+      $$f_0 = \frac{2.11}{4.15\times10^{-15}} = 5.1\times10^{14}\ \text{Hz}$$
+  - id: phy-photoelectric-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Blue light of wavelength $450\ \text{nm}$ delivers a power of $3.0\ \text{mW}$ to a photocathode. On average, 2.0% of the incident photons eject an electron, and all emitted electrons are collected.
+
+      **(a)** Calculate the number of photons incident per second. [2]
+
+      **(b)** Calculate the photoelectric current. [2]
+
+      **(c)** According to the wave model, energy is spread continuously over the surface, so very dim light should produce photoemission only after a noticeable delay. Explain why no such delay is observed. [3]
+    answer: |
+      **(a)** $6.8\times10^{15}\ \text{s}^{-1}$
+
+      **(b)** $2.2\times10^{-5}\ \text{A}$ ($22\ \mu\text{A}$)
+
+      **(c)** Energy arrives in photons; a single photon gives all its energy $hf$ to one electron in one interaction, so emission is immediate if $hf > \Phi$.
+    explanation: |
+      **(a)** $E_\gamma = \dfrac{hc}{\lambda} = \dfrac{1.99\times10^{-25}}{450\times10^{-9}} = 4.42\times10^{-19}\ \text{J}$
+
+      $$n = \frac{P}{E_\gamma} = \frac{3.0\times10^{-3}}{4.42\times10^{-19}} = 6.8\times10^{15}\ \text{s}^{-1}$$
+
+      **(b)** Electrons per second $= 0.020\times6.8\times10^{15} = 1.36\times10^{14}\ \text{s}^{-1}$
+
+      $I = ne = 1.36\times10^{14}\times1.60\times10^{-19} = 2.2\times10^{-5}\ \text{A}$
+
+      **(c)** In the photon model, light energy is quantised into photons of energy $hf$. Each photon interacts with a single electron and transfers all its energy at once. If $hf$ exceeds the work function, that electron can escape immediately. Dim light simply means fewer photons per second (fewer electrons emitted), not less energy per photon, so there is no build-up time.

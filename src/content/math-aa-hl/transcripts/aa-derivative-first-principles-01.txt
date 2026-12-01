@@ -10,9 +10,7 @@ MAYA: So here's the trick. Imagine you're looking at the curve through a microsc
 
 JONAH: The curve starts to look straight. If you zoom in far enough on any smooth curve, it looks like a line. That's actually why the Earth looks flat when you're standing on it.
 
-MAYA: I love that. And the gradient of that "zoomed in line" is what we call the gradient of the curve at that point. It's the gradient of the tangent.
-
-JONAH: But we still need a way to calculate it. So we cheat slightly. We take our point, say x equals three on y equals x squared, and a second point a tiny distance further along. Call that distance h. So the second point has x coordinate three plus h.
+MAYA: And the gradient of that zoomed-in line is the gradient of the tangent. But we still need a way to calculate it. So we cheat slightly. We take our point, say x equals three on y equals x squared, and a second point a tiny distance further along. Call that distance h. So the second point has x coordinate three plus h.
 
 MAYA: And the line through those two points is called a secant. It's not quite the tangent, but it's close if h is small.
 

@@ -3,6 +3,7 @@ import { persist } from 'zustand/middleware';
 import type { UserPlaylist } from '../types';
 import { subjects } from '../data/catalog';
 import { uid } from '../lib/util';
+import { throttledStorage } from '../lib/storage';
 
 export type QStatus = 'got' | 'missed';
 export interface RecentItem {
@@ -141,6 +142,6 @@ export const useLibrary = create<LibraryState>()(
         set((s) => ({ paperLinks: { ...s.paperLinks, [key]: { ...s.paperLinks[key], [field]: value.trim() || undefined } } })),
       set: (p) => set(p),
     }),
-    { name: 'ibfy-library', version: 1 },
+    { name: 'ibfy-library', version: 1, storage: throttledStorage },
   ),
 );

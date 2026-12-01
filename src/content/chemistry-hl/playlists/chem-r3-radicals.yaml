@@ -1,0 +1,174 @@
+id: chem-r3-radicals
+title: "Radicals and Chain Reactions"
+topic: chem-r3
+order: 7
+syllabus: "R3.3"
+level: SL
+description: >-
+  Unpaired electrons make radicals reckless. Homolytic fission, UV light and the initiation,
+  propagation and termination steps of alkane halogenation.
+tracks:
+  - id: chem-r3-radicals-01
+    title: "Lone Wolves: What Makes a Radical"
+    description: "Unpaired electrons, homolytic fission and the fishhook arrow."
+    style: podcast
+  - id: chem-r3-radicals-02
+    title: "Chain Reactions: Initiation, Propagation, Termination"
+    description: "The three-stage mechanism of methane chlorination, step by step."
+    style: podcast
+  - id: chem-r3-radicals-03
+    title: "Halogenating Alkanes: Messy Mixtures"
+    description: "Why you get multiple substitution, ethane by-products and isomer mixtures."
+    style: podcast
+  - id: chem-r3-radicals-04
+    title: "Why Alkanes Are So Unreactive"
+    description: "Strong, non-polar C–H bonds and the energetics of each propagation step."
+    style: podcast
+  - id: chem-r3-radicals-05
+    title: "Radicals in the Real World"
+    description: "Ozone, smog, polymerisation and the radicals in your own cells."
+    style: podcast
+questions:
+  - id: chem-r3-radicals-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which equation represents homolytic fission?
+
+      **A.** $\ce{HCl -> H+ + Cl-}$
+
+      **B.** $\ce{Cl2 -> 2Cl^.}$
+
+      **C.** $\ce{Cl2 -> Cl+ + Cl-}$
+
+      **D.** $\ce{CH3Cl -> CH3+ + Cl-}$
+    answer: |
+      **B**
+    explanation: |
+      In homolytic fission the bonding pair splits evenly: each atom takes one electron, forming two radicals (species with an unpaired electron). The others are heterolytic: one atom takes both electrons, forming ions.
+  - id: chem-r3-radicals-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which condition is required for methane to react with chlorine?
+
+      **A.** A nickel catalyst
+
+      **B.** Ultraviolet light
+
+      **C.** Concentrated sulfuric acid
+
+      **D.** Aqueous sodium hydroxide
+    answer: |
+      **B**
+    explanation: |
+      UV light provides the energy to break the Cl–Cl bond homolytically (initiation). In the dark at room temperature, methane and chlorine do not react.
+  - id: chem-r3-radicals-q3
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 4
+    question: |
+      Methane reacts with chlorine in UV light to form chloromethane. Write equations for:
+
+      **(a)** the initiation step;
+
+      **(b)** two propagation steps;
+
+      **(c)** one termination step that forms chloromethane.
+    answer: |
+      **(a)** $\ce{Cl2 ->[UV] 2Cl^.}$
+
+      **(b)** $\ce{CH4 + Cl^. -> CH3^. + HCl}$; $\ce{CH3^. + Cl2 -> CH3Cl + Cl^.}$
+
+      **(c)** $\ce{CH3^. + Cl^. -> CH3Cl}$
+    explanation: |
+      - **Initiation** creates radicals from a non-radical.
+      - **Propagation**: a radical reacts with a molecule to make a new radical — the chlorine radical is regenerated, so the chain continues.
+      - **Termination**: two radicals combine; the number of radicals falls.
+
+      **Common mistake:** writing $\ce{CH4 + Cl^. -> CH3Cl + H^.}$. Hydrogen radicals are not formed; the H is removed as HCl.
+  - id: chem-r3-radicals-q4
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 3
+    question: |
+      When methane reacts with excess chlorine in UV light, the products include dichloromethane, trichloromethane and small amounts of ethane. Explain the formation of **(a)** dichloromethane and **(b)** ethane, using equations.
+    answer: |
+      **(a)** $\ce{CH3Cl + Cl^. -> CH2Cl^. + HCl}$, then $\ce{CH2Cl^. + Cl2 -> CH2Cl2 + Cl^.}$
+
+      **(b)** Two methyl radicals combine in a termination step: $\ce{2CH3^. -> C2H6}$
+    explanation: |
+      Chlorine radicals are not selective: they remove H atoms from chloromethane as well as from methane, so further substitution occurs. Excess chlorine makes multiple substitution more likely. Ethane can only form by a termination step, which is evidence for the radical mechanism.
+  - id: chem-r3-radicals-q5
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Ethane reacts with bromine in UV light.
+
+      **(a)** Write the mechanism for the formation of bromoethane, naming each stage.
+
+      **(b)** Butane is detected in small amounts in the product. Write an equation to explain its formation and state the stage of the mechanism involved.
+
+      **(c)** Explain why the reaction does not occur in the dark at room temperature.
+    answer: |
+      **(a)** Initiation: $\ce{Br2 ->[UV] 2Br^.}$. Propagation: $\ce{C2H6 + Br^. -> C2H5^. + HBr}$; $\ce{C2H5^. + Br2 -> C2H5Br + Br^.}$. Termination: e.g. $\ce{C2H5^. + Br^. -> C2H5Br}$ or $\ce{2Br^. -> Br2}$.
+
+      **(b)** $\ce{2C2H5^. -> C4H10}$; termination.
+
+      **(c)** Without UV light there is not enough energy to break Br–Br bonds homolytically, so no radicals form to start the chain.
+    explanation: |
+      Initiation needs energy at least equal to the Br–Br bond enthalpy (193 kJ mol⁻¹). UV photons supply this; visible light can also work for bromine since the bond is relatively weak, but at room temperature in the dark, collisions are not energetic enough.
+  - id: chem-r3-radicals-q6
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Propane reacts with chlorine in UV light to give a mixture of monochlorinated products.
+
+      **(a)** Draw or name the two possible structural isomers of $\ce{C3H7Cl}$.
+
+      **(b)** Propane has six hydrogen atoms on terminal carbons and two on the central carbon. Predict the ratio of the two isomers if every H atom were equally likely to be substituted.
+
+      **(c)** Suggest why radical substitution is a poor method for making a single pure halogenoalkane.
+    answer: |
+      **(a)** 1-chloropropane, $\ce{CH3CH2CH2Cl}$; 2-chloropropane, $\ce{CH3CHClCH3}$
+
+      **(b)** 1-chloropropane : 2-chloropropane $= 3 : 1$
+
+      **(c)** It gives a mixture of isomers plus multiply substituted products (and termination by-products), which must be separated; the yield of any single product is low.
+    explanation: |
+      **(b)** Six "terminal" H atoms lead to 1-chloropropane and two "central" H atoms lead to 2-chloropropane: $6 : 2 = 3 : 1$. (In practice, more 2-chloropropane forms than this statistical prediction because the secondary radical is more stable — a useful extension.)
+  - id: chem-r3-radicals-q7
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Use the bond enthalpies (C–H 414, Cl–Cl 242, H–Cl 431, C–Cl 324 $\text{kJ mol}^{-1}$) to answer the following.
+
+      **(a)** Calculate the enthalpy change for each of the two propagation steps in the chlorination of methane.
+
+      **(b)** Show that the sum equals the enthalpy change of the overall reaction $\ce{CH4 + Cl2 -> CH3Cl + HCl}$.
+
+      **(c)** Explain why the initiation step requires UV light even though the overall reaction is exothermic.
+    answer: |
+      **(a)** Step 1: $-17\ \text{kJ mol}^{-1}$; step 2: $-82\ \text{kJ mol}^{-1}$
+
+      **(b)** $-99\ \text{kJ mol}^{-1}$ for both.
+
+      **(c)** Breaking Cl–Cl (242 kJ mol⁻¹) is strongly endothermic and has a high activation energy; UV photons supply this energy. Once radicals form, the exothermic chain continues without further input.
+    explanation: |
+      **(a)** $\ce{CH4 + Cl^. -> CH3^. + HCl}$: break C–H (+414), form H–Cl (−431): $-17\ \text{kJ mol}^{-1}$
+
+      $\ce{CH3^. + Cl2 -> CH3Cl + Cl^.}$: break Cl–Cl (+242), form C–Cl (−324): $-82\ \text{kJ mol}^{-1}$
+
+      **(b)** Sum $= -99$. Overall: broken C–H + Cl–Cl $= 656$; formed C–Cl + H–Cl $= 755$; $\Delta H = 656 - 755 = -99\ \text{kJ mol}^{-1}$ ✓ — the propagation steps add up to the overall equation.

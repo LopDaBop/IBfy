@@ -6,6 +6,7 @@ import { fitToDuration, lineAt, parseTranscript } from '../data/transcript';
 import { getTrack, importedAudioUrl, useImports } from './imports';
 import { useLibrary, type RecentItem } from './library';
 import { shuffle as shuffleArr } from '../lib/util';
+import { throttledStorage } from '../lib/storage';
 
 export interface PlayContext {
   kind: RecentItem['kind'] | 'search' | 'track' | 'queue';
@@ -63,6 +64,7 @@ export const usePlayer = create<PlayerState>()(
     }),
     {
       name: 'ibfy-player',
+      storage: throttledStorage,
       partialize: (s) => ({
         context: s.context,
         baseOrder: s.baseOrder,
@@ -94,6 +96,7 @@ let ttsT0 = 0;
 let ticker: number | undefined;
 let lastSave = 0;
 let lastTick = 0;
+let pendingListen = 0;
 const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
 
 function getAudio() {
@@ -170,9 +173,11 @@ function tick() {
     active = ttsLine;
   }
   set({ position, active });
-  useLibrary.getState().addListen(dt);
+  pendingListen += dt;
   if (now - lastSave > 4000 && s.currentId) {
     lastSave = now;
+    useLibrary.getState().addListen(pendingListen);
+    pendingListen = 0;
     useLibrary.getState().saveProgress(s.currentId, position, s.duration);
   }
 }

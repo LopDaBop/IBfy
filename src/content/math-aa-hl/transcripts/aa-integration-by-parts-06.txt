@@ -22,8 +22,6 @@ MAYA: Next exam pattern: the "hence" chain. Part a: find the integral of x sine 
 
 JONAH: The "hence" means use part a. Don't start again. x sine x integrates to minus x cos x plus sine x. Evaluate from zero to pi. At pi: minus pi times minus one, plus zero, which is pi. At zero: zero. So the area is pi.
 
-MAYA: And for areas, always check whether the curve dips below the axis in the interval. Here, x sine x is positive between zero and pi, so the integral equals the area.
-
 JONAH: Next pattern: volumes of revolution that need parts. For example, rotate y equals ln x from one to e around the x axis. The volume is pi times the integral of ln x squared.
 
 MAYA: And the integral of ln x squared needs parts twice. Or, often, the exam gives you a derivative to check first, like "show that the derivative of x ln x squared minus two x ln x plus two x is ln x squared". Then the integral is immediate.
@@ -47,8 +45,6 @@ MAYA: Common mistakes in exams. Number one: evaluating limits incorrectly, espec
 JONAH: Number two: forgetting the boundary term's lower limit. If the lower limit isn't zero, it often contributes something.
 
 MAYA: Number three: losing the negative sign before the second integral in definite problems. Treat it exactly like the indefinite version.
-
-JONAH: Number four: on Paper 2, using parts when the calculator would do. If a definite integral appears on a calculator paper with no "exact value" requested, just use the calculator.
 
 MAYA: Some final strategy. If you're stuck, ask three questions. Is it a product where one part simplifies when differentiated? Use parts with LIATE. Is it a single log or inverse trig? Multiply by one. Do both parts cycle, like e to the x and sine? Use the loop.
 
