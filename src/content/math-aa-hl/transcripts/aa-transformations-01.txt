@@ -22,21 +22,17 @@ JONAH: Take f of x equals x squared, with its vertex at zero. Now look at x minu
 
 MAYA: Here's my favourite way to think about it. The new function needs a bigger x to do the same job. To get the output that f gave at x equals zero, the new function needs x equals three, because three minus three is zero. Everything happens three units later. Later means to the right.
 
-JONAH: Like a train timetable. If every train is delayed by three minutes, each event happens three minutes further along the timeline.
+JONAH: So, the rule. Changes outside the function, added on the end, affect y and do exactly what they say. Changes inside the function, attached to x, affect x and do the opposite of what they look like.
 
-MAYA: So, the rule. Changes outside the function, added on the end, affect y and do exactly what they say. Changes inside the function, attached to x, affect x and do the opposite of what they look like.
+MAYA: f of x plus two moves left two. f of x minus two moves right two.
 
-JONAH: f of x plus two moves left two. f of x minus two moves right two.
+JONAH: And we can describe a translation with a column vector. The top number is the horizontal shift, the bottom is the vertical shift. So y equals f of x minus three, plus one, is a translation by the vector three, one. Three right, one up.
 
-MAYA: And we can describe a translation with a column vector. The top number is the horizontal shift, the bottom is the vertical shift. So y equals f of x minus three, plus one, is a translation by the vector three, one. Three right, one up.
+MAYA: Let's do a worked example. The point two, five is on the graph of y equals f of x. What's the image of that point on y equals f of x minus three, plus one?
 
-JONAH: Let's do a worked example. The point two, five is on the graph of y equals f of x. What's the image of that point on y equals f of x minus three, plus one?
+JONAH: Inside minus three: move right three, so x goes from two to five. Outside plus one: move up one, so y goes from five to six. The image is five, six.
 
-MAYA: Inside minus three: move right three, so x goes from two to five. Outside plus one: move up one, so y goes from five to six. The image is five, six.
-
-JONAH: And we can check it makes sense. The new function at x equals five is f of five minus three, plus one, which is f of two plus one. f of two is five. So five plus one is six. It works.
-
-MAYA: That check is a really good habit. Plug the new x into the new function and make sure you land on a known point of f.
+MAYA: And we can check it makes sense. The new function at x equals five is f of five minus three, plus one, which is f of two plus one. f of two is five. So five plus one is six. It works.
 
 JONAH: Now let's apply translations to features. If f has a vertical asymptote at x equals zero, like one over x, then f of x minus three has a vertical asymptote at x equals three. Asymptotes move with the graph.
 
@@ -45,10 +41,6 @@ MAYA: And a horizontal asymptote at y equals zero, after adding two, becomes y e
 JONAH: Let's do the quadratic version, because it connects to vertex form. y equals x plus one, squared, minus four. Compared to x squared, that's left one and down four. So the vertex is at negative one, negative four.
 
 MAYA: Which is why vertex form, a times x minus h squared plus k, has its vertex at h, k. It's the basic parabola translated by the vector h, k.
-
-JONAH: Another everyday example. Suppose the height of the tide in a harbour is modelled by a function of time, and a second harbour has the same tide pattern but two hours later and half a metre higher. If the first is h of t, the second is h of t minus two, plus zero point five.
-
-MAYA: Two hours later means minus two inside. Half a metre higher means plus zero point five outside. Lovely.
 
 JONAH: Common mistakes. One: moving the wrong way for horizontal shifts. Two: mixing up which changes affect x and which affect y. Three: forgetting to move asymptotes and intercepts along with the graph.
 

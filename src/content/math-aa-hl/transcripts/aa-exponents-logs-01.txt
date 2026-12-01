@@ -34,17 +34,9 @@ JONAH: Now here's where logarithms come in. With powers, we've been asking: if I
 
 MAYA: A logarithm turns that question around. It asks: two to the what equals thirty two? The answer is five. And we write that as log base two of thirty two equals five.
 
-JONAH: I like thinking of it like a game show. The log is the host asking, "What power do I need?" Log base ten of one thousand? Ten to the what is one thousand? Three.
+JONAH: Log base three of one over nine? Three to the what is one ninth? Three squared is nine, and a negative power flips it, so the answer is negative two.
 
-MAYA: Log base three of one over nine? Three to the what is one ninth? Three squared is nine, and a negative power flips it, so the answer is negative two.
-
-JONAH: And log base five of one?
-
-MAYA: Five to the what is one? Zero. The log of one is always zero, in any base.
-
-JONAH: Okay, so the formal link, which is in the formula booklet: a to the x equals b is exactly the same statement as x equals log base a of b. The base stays the base. The exponent becomes the answer to the log.
-
-MAYA: I tell students to draw a little loop. The base of the log goes under the answer, and the power goes up top. Log base two of thirty two equals five becomes two to the five equals thirty two.
+MAYA: Okay, so the formal link, which is in the formula booklet: a to the x equals b is exactly the same statement as x equals log base a of b. The base stays the base. The exponent becomes the answer to the log.
 
 JONAH: Two special logs get their own buttons on your calculator. Log base ten, which is often just written log, and log base e, written l n, the natural logarithm. e is about two point seven one eight, and it'll become your best friend in calculus.
 

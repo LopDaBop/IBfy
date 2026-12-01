@@ -20,10 +20,6 @@ MAYA: Now combine. Three times forty x squared is one hundred and twenty x squar
 
 JONAH: Total: one hundred and twenty minus ten, which is one hundred and ten. The coefficient of x squared is one hundred and ten.
 
-MAYA: The most common mistake is forgetting the cross term, and just doing three times forty. Always ask yourself: what are all the ways to make this power?
-
-JONAH: In my working I literally write: x squared comes from three times the x squared term plus negative x times the x term. Then fill it in.
-
 MAYA: Now unknown constants. In the expansion of one plus k x, to the power six, the coefficient of x squared is sixty. Find the possible values of k.
 
 JONAH: General term with r equals two: six choose two, times k x squared. Six choose two is fifteen. k x, squared, is k squared x squared. So the coefficient is fifteen k squared.
@@ -57,10 +53,6 @@ MAYA: Expand: n a minus a equals negative eight. But n a is negative ten. So neg
 JONAH: Then n equals negative ten divided by negative two, which is five. So it's one minus two x, to the power five.
 
 MAYA: And check it: five times negative two is negative ten. Ten times four is forty. Both match.
-
-JONAH: That substitution trick, splitting into n a times something, is gold. It saves you from messy simultaneous equations.
-
-MAYA: One more variant you'll see: the ratio of two coefficients. If the coefficient of x cubed is twice the coefficient of x squared, you set up the equation with n choose three and n choose two and simplify. Write each as a product over a factorial, cancel common factors, and usually you get something linear in n.
 
 JONAH: Exam tip. When a question says "hence", it means use what you just found. So if part a finds a and n, part b will often ask for the next coefficient, and you just plug in. Don't start from scratch.
 

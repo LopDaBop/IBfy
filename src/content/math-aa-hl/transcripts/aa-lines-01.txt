@@ -46,24 +46,18 @@ MAYA: A lot of students say three. But that's wrong. You need y on its own. Rear
 
 JONAH: So the gradient is three quarters, and the y intercept is three. For the x intercept, set y equal to zero: three x plus twelve equals zero, so x is negative four.
 
-MAYA: There's a shortcut too. In a x plus b y plus d equals zero, the gradient is negative a over b. Here, negative three over negative four, which is three quarters. But I'd always show the rearrangement in an exam.
+MAYA: Let's do an everyday example, because the IB loves linear models. A phone plan costs fifteen dollars a month plus five cents per megabyte of data.
 
-JONAH: Let's do an everyday example, because the IB loves linear models. A phone plan costs fifteen dollars a month plus five cents per megabyte of data.
+JONAH: So the cost C equals zero point zero five times d, plus fifteen, where d is megabytes. The gradient, zero point zero five, is the rate: the extra cost for each extra megabyte. The intercept, fifteen, is the fixed cost: what you pay even with no data.
 
-MAYA: So the cost C equals zero point zero five times d, plus fifteen, where d is megabytes. The gradient, zero point zero five, is the rate: the extra cost for each extra megabyte. The intercept, fifteen, is the fixed cost: what you pay even with no data.
+MAYA: Questions often ask you to interpret the gradient or the intercept in context. And the answer must mention units and the actual situation. Not "the gradient is the slope", but "each additional megabyte costs five cents".
 
-JONAH: Questions often ask you to interpret the gradient or the intercept in context. And the answer must mention units and the actual situation. Not "the gradient is the slope", but "each additional megabyte costs five cents".
+JONAH: Common mistakes, quickly. Sign errors in point gradient form when the point has negative coordinates. Reading the gradient straight from general form without rearranging. And leaving fractions in general form when the question wants integers. Multiply through to clear them.
 
-MAYA: Another skill: finding where two lines meet. That's just solving simultaneous equations. If one line is y equals two x plus one and another is y equals negative x plus seven, set them equal. Two x plus one equals negative x plus seven, so three x equals six, x equals two, and y equals five.
+MAYA: Exam tip. Read the last line of the question carefully to see which form they want. If it says "in the form a x plus b y plus d equals zero where a, b and d are integers", then y equals three quarters x plus three will lose a mark, even though it's the same line.
 
-JONAH: So they meet at two, five. On a calculator paper, you can use the intersect function on your GDC.
+JONAH: Recap. Gradient is rise over run, change in y over change in x, in the same order. There are three forms: y equals m x plus c, y minus y one equals m times x minus x one, and a x plus b y plus d equals zero. Use point gradient form to find equations. Rearrange to y equals form to read off the gradient. And in context, the gradient is a rate and the intercept is a starting value.
 
-MAYA: Common mistakes, quickly. Sign errors in point gradient form when the point has negative coordinates. Reading the gradient straight from general form without rearranging. And leaving fractions in general form when the question wants integers. Multiply through to clear them.
+MAYA: Next episode: parallel and perpendicular lines, and that famous negative reciprocal.
 
-JONAH: Exam tip. Read the last line of the question carefully to see which form they want. If it says "in the form a x plus b y plus d equals zero where a, b and d are integers", then y equals three quarters x plus three will lose a mark, even though it's the same line.
-
-MAYA: Recap. Gradient is rise over run, change in y over change in x, in the same order. There are three forms: y equals m x plus c, y minus y one equals m times x minus x one, and a x plus b y plus d equals zero. Use point gradient form to find equations. Rearrange to y equals form to read off the gradient. And in context, the gradient is a rate and the intercept is a starting value.
-
-JONAH: Next episode: parallel and perpendicular lines, and that famous negative reciprocal.
-
-MAYA: See you there.
+JONAH: See you there.

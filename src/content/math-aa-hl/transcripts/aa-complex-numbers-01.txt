@@ -8,62 +8,52 @@ JONAH: In school, you learn that squaring any real number gives you something po
 
 MAYA: But here's the thing. Mathematics has done this before. Once upon a time, people said you can't subtract five from three. Then negative numbers were invented, and suddenly that problem had an answer. People said you can't divide two by three into whole pieces, and fractions came along.
 
-JONAH: So the move is: if an equation has no solution, maybe we just need a bigger number system.
-
-MAYA: The historical story is actually fun. In the fifteen hundreds, Italian mathematicians were solving cubic equations, and their formula sometimes made them take square roots of negative numbers in the middle of the working. And then, magically, those weird bits cancelled out and gave perfectly real answers.
-
-JONAH: So these impossible numbers were useful long before anyone believed in them. They were like a secret tunnel that got you to the right answer.
-
-MAYA: So let's define the tunnel. We invent a new number called i, and the only rule is: i squared equals negative one.
-
-JONAH: That's it. That's the whole definition. And from it, everything follows.
+JONAH: So let's build that bigger system. We invent a new number called i, and the only rule is: i squared equals negative one.
 
 MAYA: For example, the square root of negative nine. That's the square root of nine times negative one, which is three times i. So three i. And check it: three i, squared, is nine times i squared, which is nine times negative one, negative nine. Perfect.
 
-JONAH: The square root of negative two is root two i. The square root of negative twenty five is five i.
+JONAH: Now let's play with powers of i, because there's a lovely pattern. i to the one is i. i squared is negative one. i cubed is i squared times i, which is negative i.
 
-MAYA: Now let's play with powers of i, because there's a lovely pattern. i to the one is i. i squared is negative one. i cubed is i squared times i, which is negative i.
+MAYA: And i to the four is i squared times i squared, which is negative one times negative one, which is one.
 
-JONAH: And i to the four is i squared times i squared, which is negative one times negative one, which is one.
+JONAH: Then i to the five is i to the four times i, which is just i again. So the pattern repeats every four: i, negative one, negative i, one, and round we go.
 
-MAYA: Then i to the five is i to the four times i, which is just i again. So the pattern repeats every four: i, negative one, negative i, one, and round we go.
+MAYA: So if someone asks for i to the power twenty three, you don't multiply twenty three times. You divide twenty three by four. It goes five times with remainder three. So i to the twenty three is the same as i cubed, which is negative i.
 
-JONAH: So if someone asks for i to the power twenty three, you don't multiply twenty three times. You divide twenty three by four. It goes five times with remainder three. So i to the twenty three is the same as i cubed, which is negative i.
+JONAH: Think of it like a clock with four positions. Every multiplication by i moves you one step round. We'll see later that this is literally a rotation.
 
-MAYA: Think of it like a clock with four positions. Every multiplication by i moves you one step round. We'll see later that this is literally a rotation.
+MAYA: Okay, now we combine i with ordinary numbers. A complex number is anything of the form a plus b i, where a and b are real numbers. This is called Cartesian form.
 
-JONAH: Okay, now we combine i with ordinary numbers. A complex number is anything of the form a plus b i, where a and b are real numbers. This is called Cartesian form.
+JONAH: a is the real part, and b is the imaginary part. So for three minus four i, the real part is three and the imaginary part is negative four.
 
-MAYA: a is the real part, and b is the imaginary part. So for three minus four i, the real part is three and the imaginary part is negative four.
+MAYA: Careful here. The imaginary part is negative four, not negative four i. It's just the real number sitting in front of the i.
 
-JONAH: Careful here. The imaginary part is negative four, not negative four i. It's just the real number sitting in front of the i.
+JONAH: That's a classic mark loser. And notice that every real number is a complex number too. Seven is seven plus zero i. So complex numbers include the reals, the same way fractions include whole numbers.
 
-MAYA: That's a classic mark loser. And notice that every real number is a complex number too. Seven is seven plus zero i. So complex numbers include the reals, the same way fractions include whole numbers.
+MAYA: Let's put this to work. Solve x squared plus two x plus five equals zero.
 
-JONAH: Let's put this to work. Solve x squared plus two x plus five equals zero.
+JONAH: Quadratic formula. x equals negative two, plus or minus the square root of b squared minus four a c, all over two. b squared minus four a c is four minus twenty, which is negative sixteen.
 
-MAYA: Quadratic formula. x equals negative two, plus or minus the square root of b squared minus four a c, all over two. b squared minus four a c is four minus twenty, which is negative sixteen.
+MAYA: In the real numbers, we'd stop there and say no real solutions. But now the square root of negative sixteen is four i.
 
-JONAH: In the real numbers, we'd stop there and say no real solutions. But now the square root of negative sixteen is four i.
+JONAH: So x equals negative two plus or minus four i, over two. Which simplifies to negative one plus two i, or negative one minus two i.
 
-MAYA: So x equals negative two plus or minus four i, over two. Which simplifies to negative one plus two i, or negative one minus two i.
+MAYA: Two complex solutions. And notice they're mirror images: same real part, opposite imaginary parts. That's not a coincidence, and we'll come back to it in episode five.
 
-JONAH: Two complex solutions. And notice they're mirror images: same real part, opposite imaginary parts. That's not a coincidence, and we'll come back to it in episode five.
+JONAH: Let's check one, just to build trust. Take negative one plus two i. Square it: one minus four i plus four i squared, which is one minus four i minus four, so negative three minus four i. Then two times it: negative two plus four i. Add five.
 
-MAYA: Let's check one, just to build trust. Take negative one plus two i. Square it: one minus four i plus four i squared, which is one minus four i minus four, so negative three minus four i. Then two times it: negative two plus four i. Add five.
+MAYA: Negative three minus four i, plus negative two plus four i, plus five. The i terms cancel. Negative three minus two plus five is zero. It works!
 
-JONAH: Negative three minus four i, plus negative two plus four i, plus five. The i terms cancel. Negative three minus two plus five is zero. It works!
+JONAH: Common mistakes. First, forgetting that i squared is negative one, not positive one. Every time you see i squared, immediately replace it with negative one.
 
-MAYA: Common mistakes. First, forgetting that i squared is negative one, not positive one. Every time you see i squared, immediately replace it with negative one.
+MAYA: Second, a sneaky one. The rule that root a times root b equals root a b only works for positive numbers. Root negative four times root negative nine is two i times three i, which is six i squared, which is negative six. Not root thirty six, which would be positive six.
 
-JONAH: Second, a sneaky one. The rule that root a times root b equals root a b only works for positive numbers. Root negative four times root negative nine is two i times three i, which is six i squared, which is negative six. Not root thirty six, which would be positive six.
+JONAH: So always convert square roots of negatives into i form first, before multiplying.
 
-MAYA: So always convert square roots of negatives into i form first, before multiplying.
+MAYA: Exam tip. Paper one questions with complex numbers expect exact answers in the form a plus b i. So simplify fully, collect real and imaginary parts, and write the real part first.
 
-JONAH: Exam tip. Paper one questions with complex numbers expect exact answers in the form a plus b i. So simplify fully, collect real and imaginary parts, and write the real part first.
+JONAH: Recap. i is defined by i squared equals negative one. The square root of negative k is root k times i. Powers of i cycle every four: i, negative one, negative i, one. A complex number in Cartesian form is a plus b i, with real part a and imaginary part b. And quadratics with negative discriminants now have two complex solutions.
 
-MAYA: Recap. i is defined by i squared equals negative one. The square root of negative k is root k times i. Powers of i cycle every four: i, negative one, negative i, one. A complex number in Cartesian form is a plus b i, with real part a and imaginary part b. And quadratics with negative discriminants now have two complex solutions.
+MAYA: Next episode, we learn to add, multiply and, trickiest of all, divide complex numbers.
 
-JONAH: Next episode, we learn to add, multiply and, trickiest of all, divide complex numbers.
-
-MAYA: See you there.
+JONAH: See you there.

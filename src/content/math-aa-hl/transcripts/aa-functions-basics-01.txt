@@ -10,60 +10,54 @@ JONAH: And here's the key property. Every time you press A three, you get the sa
 
 MAYA: That's the definition of a function. A rule that takes each input and gives exactly one output.
 
-JONAH: Exactly one. Not zero, not two. One.
+JONAH: But notice, it's fine for two different buttons to give the same snack. A three and B seven could both give crisps. Many inputs can share an output. What's not allowed is one input with many outputs.
 
-MAYA: But notice, it's fine for two different buttons to give the same snack. A three and B seven could both give crisps. Many inputs can share an output. What's not allowed is one input with many outputs.
+MAYA: In maths, we write f of x. f is the name of the machine, and x is the input. So if f of x equals three x squared minus two x, then f of negative two means: put negative two in wherever you see x.
 
-JONAH: In maths, we write f of x. f is the name of the machine, and x is the input. So if f of x equals three x squared minus two x, then f of negative two means: put negative two in wherever you see x.
+JONAH: Three times negative two squared, minus two times negative two. Negative two squared is four, times three is twelve. Minus negative four is plus four. So f of negative two is sixteen.
 
-MAYA: Three times negative two squared, minus two times negative two. Negative two squared is four, times three is twelve. Minus negative four is plus four. So f of negative two is sixteen.
+MAYA: And the brackets around negative two really matter. If you type three times negative two squared into a calculator without brackets, some calculators square only the two, giving negative twelve.
 
-JONAH: And the brackets around negative two really matter. If you type three times negative two squared into a calculator without brackets, some calculators square only the two, giving negative twelve.
+JONAH: Now a slightly sneakier one. What's f of a plus one?
 
-MAYA: Now a slightly sneakier one. What's f of a plus one?
+MAYA: Same idea. Put a plus one in wherever you see x, and keep it in brackets. Three times a plus one, squared, minus two times a plus one.
 
-JONAH: Same idea. Put a plus one in wherever you see x, and keep it in brackets. Three times a plus one, squared, minus two times a plus one.
+JONAH: Expand. a plus one squared is a squared plus two a plus one, times three gives three a squared plus six a plus three. Minus two a minus two. Collect: three a squared plus four a plus one.
 
-MAYA: Expand. a plus one squared is a squared plus two a plus one, times three gives three a squared plus six a plus three. Minus two a minus two. Collect: three a squared plus four a plus one.
+MAYA: The mistake people make is writing f of a, plus one. That's a completely different thing: you'd put a in the machine and then add one to the output.
 
-JONAH: The mistake people make is writing f of a, plus one. That's a completely different thing: you'd put a in the machine and then add one to the output.
+JONAH: Okay, how do you tell from a graph whether something is a function? There's a lovely test. The vertical line test.
 
-MAYA: Okay, how do you tell from a graph whether something is a function? There's a lovely test. The vertical line test.
+MAYA: Imagine sliding a vertical ruler across the graph from left to right. If at any point the ruler hits the graph more than once, it's not a function.
 
-JONAH: Imagine sliding a vertical ruler across the graph from left to right. If at any point the ruler hits the graph more than once, it's not a function.
+JONAH: Because a vertical line is a single x value. If it hits the graph twice, that x has two outputs, so the machine is broken.
 
-MAYA: Because a vertical line is a single x value. If it hits the graph twice, that x has two outputs, so the machine is broken.
+MAYA: So a parabola, y equals x squared, passes the test. Every vertical line hits it once. But a circle, like x squared plus y squared equals twenty five, fails. The line x equals three hits it at three, four and three, negative four.
 
-JONAH: So a parabola, y equals x squared, passes the test. Every vertical line hits it once. But a circle, like x squared plus y squared equals twenty five, fails. The line x equals three hits it at three, four and three, negative four.
+JONAH: Which is why a circle is a relation, but not a function.
 
-MAYA: Which is why a circle is a relation, but not a function.
+MAYA: Now two key words: domain and range. We'll do a whole episode on them next, but here's the intuition.
 
-JONAH: Now two key words: domain and range. We'll do a whole episode on them next, but here's the intuition.
+JONAH: The domain is the set of inputs the machine accepts. The range is the set of outputs it can actually produce.
 
-MAYA: The domain is the set of inputs the machine accepts. The range is the set of outputs it can actually produce.
+MAYA: Back to the vending machine. The domain is the set of valid buttons. The range is the set of snacks that are actually stocked.
 
-JONAH: Back to the vending machine. The domain is the set of valid buttons. The range is the set of snacks that are actually stocked.
+JONAH: For f of x equals the square root of x, the domain is x greater than or equal to zero, because you can't take the real square root of a negative number. And the range is also greater than or equal to zero, because a square root is never negative.
 
-MAYA: For f of x equals the square root of x, the domain is x greater than or equal to zero, because you can't take the real square root of a negative number. And the range is also greater than or equal to zero, because a square root is never negative.
+MAYA: Let's do one everyday function to make this concrete. A taxi charges three dollars plus two dollars per kilometre. The cost function is C of d equals three plus two d.
 
-JONAH: And you'll sometimes see a function written with an arrow, like f colon x maps to three x squared minus two x. That's just another notation for the same rule.
+JONAH: The domain, in context, is d greater than or equal to zero, because you can't drive negative kilometres. And maybe there's a maximum, like the taxi won't go more than one hundred kilometres. So the domain might be zero to one hundred.
 
-MAYA: Another word you'll see is "mapping". The input x is mapped to the output f of x. And the graph of a function is just all the points x, f of x plotted together.
+MAYA: And the range would then be from three dollars up to two hundred and three dollars.
 
-JONAH: Let's do one everyday function to make this concrete. A taxi charges three dollars plus two dollars per kilometre. The cost function is C of d equals three plus two d.
+JONAH: That's an important exam point. In a modelling question, the domain is often restricted by the real world, not just by the algebra.
 
-MAYA: The domain, in context, is d greater than or equal to zero, because you can't drive negative kilometres. And maybe there's a maximum, like the taxi won't go more than one hundred kilometres. So the domain might be zero to one hundred.
+MAYA: Common mistakes. First, confusing f of x with f times x. f of x isn't multiplication. Second, substituting without brackets. Third, mixing up domain and range. The domain is about x, inputs, horizontal axis. The range is about y, outputs, vertical axis.
 
-JONAH: And the range would then be from three dollars up to two hundred and three dollars.
+JONAH: Exam tip. When you substitute an expression like a plus one, or two x minus three, into a function, always write it in brackets first, then expand. It's the single easiest way to avoid algebra mistakes.
 
-MAYA: That's an important exam point. In a modelling question, the domain is often restricted by the real world, not just by the algebra.
+MAYA: Recap. A function is a rule that gives each input exactly one output. f of x means the output when x is the input. A graph is a function if every vertical line meets it at most once. The domain is the set of allowed inputs, and the range is the set of possible outputs.
 
-JONAH: Common mistakes. First, confusing f of x with f times x. f of x isn't multiplication. Second, substituting without brackets. Third, mixing up domain and range. The domain is about x, inputs, horizontal axis. The range is about y, outputs, vertical axis.
+JONAH: Next time, domain and range in much more detail, including the three things that can restrict a domain.
 
-MAYA: Exam tip. When you substitute an expression like a plus one, or two x minus three, into a function, always write it in brackets first, then expand. It's the single easiest way to avoid algebra mistakes.
-
-JONAH: Recap. A function is a rule that gives each input exactly one output. f of x means the output when x is the input. A graph is a function if every vertical line meets it at most once. The domain is the set of allowed inputs, and the range is the set of possible outputs.
-
-MAYA: Next time, domain and range in much more detail, including the three things that can restrict a domain.
-
-JONAH: See you there.
+MAYA: See you there.

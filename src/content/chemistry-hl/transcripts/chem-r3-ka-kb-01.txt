@@ -26,9 +26,7 @@ MAYA: Ethanoic acid's K a of one point seven four times ten to the minus five be
 
 JONAH: But careful. Because of the minus sign, the relationship flips. Larger K a means smaller p K a. So the strongest acid has the smallest p K a. Same with bases: the strongest base has the smallest p K b.
 
-MAYA: That's a classic multiple-choice trap. "Which acid is strongest?" with four p K a values. Pick the smallest.
-
-MAYA: Let's do a worked example. Calculate K a for a weak acid from its pH. A zero point zero five zero zero moles per decimetre cubed solution of an acid, H A, has a pH of three point one zero.
+MAYA: That's a classic multiple-choice trap. "Which acid is strongest?" with four p K a values. Pick the smallest. Let's do a worked example. Calculate K a for a weak acid from its pH. A zero point zero five zero zero moles per decimetre cubed solution of an acid, H A, has a pH of three point one zero.
 
 JONAH: Step one: find H plus. Ten to the minus three point one zero, which is seven point nine four times ten to the minus four.
 
@@ -38,11 +36,7 @@ JONAH: Step three: how much H A is left? The starting zero point zero five zero 
 
 MAYA: Step four: substitute. K a equals seven point nine four times ten to the minus four, squared, divided by zero point zero four nine two. That's six point three one times ten to the minus seven over zero point zero four nine two, which is about one point two eight times ten to the minus five.
 
-JONAH: And the p K a is minus log of that, about four point eight nine.
-
-MAYA: Notice something. The amount dissociated, about zero point zero zero zero eight, is tiny compared with zero point zero five. So we could have just used zero point zero five zero zero for the H A concentration, and we'd have got almost the same answer. That's the approximation we'll use a lot in episode three.
-
-JONAH: Misconceptions. One: putting water into the K a expression. It's not included.
+JONAH: And the p K a is minus log of that, about four point eight nine. Misconceptions. One: putting water into the K a expression. It's not included.
 
 MAYA: Two: "a larger p K a means a stronger acid." Backwards. Smaller p K a, stronger acid.
 

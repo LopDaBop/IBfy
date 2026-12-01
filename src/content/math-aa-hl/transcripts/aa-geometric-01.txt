@@ -6,39 +6,35 @@ JONAH: Geometric sequences. Instead of adding the same amount each time, you mul
 
 MAYA: Here's the classic story. You put one grain of rice on the first square of a chessboard, two on the second, four on the third, eight on the fourth. Double every time.
 
-JONAH: And by the last square you'd need more rice than has ever been grown on Earth. That's the shock of geometric growth. It starts slow, then explodes.
+JONAH: So the vocabulary. The first term is still u one. The number you multiply by is called the common ratio, r. In one, two, four, eight, r is two.
 
-MAYA: So the vocabulary. The first term is still u one. The number you multiply by is called the common ratio, r. In one, two, four, eight, r is two.
+MAYA: And you find r by dividing a term by the one before it. Divide, not subtract. That's the single most important switch in your head between arithmetic and geometric.
 
-JONAH: And you find r by dividing a term by the one before it. Divide, not subtract. That's the single most important switch in your head between arithmetic and geometric.
+JONAH: What about eighty, forty, twenty, ten?
 
-MAYA: What about eighty, forty, twenty, ten?
+MAYA: r is forty divided by eighty, which is one half. Multiplying by a half is the same as halving. So geometric sequences can shrink too. Think of a ball that bounces back to half its previous height every time.
 
-JONAH: r is forty divided by eighty, which is one half. Multiplying by a half is the same as halving. So geometric sequences can shrink too. Think of a ball that bounces back to half its previous height every time.
+JONAH: And r can be negative. Three, negative six, twelve, negative twenty four. r is negative two, so the signs flip back and forth.
 
-MAYA: And r can be negative. Three, negative six, twelve, negative twenty four. r is negative two, so the signs flip back and forth.
+MAYA: Now the nth term formula. Same fence post logic as last time. To get from the first term to the nth term, you multiply by r, n minus one times.
 
-JONAH: Now the nth term formula. Same fence post logic as last time. To get from the first term to the nth term, you multiply by r, n minus one times.
+JONAH: So u n equals u one times r to the power n minus one.
 
-MAYA: So u n equals u one times r to the power n minus one.
+MAYA: Worked example. A geometric sequence starts five, fifteen, forty five. Find the eighth term.
 
-JONAH: Worked example. A geometric sequence starts five, fifteen, forty five. Find the eighth term.
+JONAH: u one is five. r is fifteen over five, which is three. So u eight is five times three to the power seven.
 
-MAYA: u one is five. r is fifteen over five, which is three. So u eight is five times three to the power seven.
+MAYA: Three to the seven is two thousand one hundred and eighty seven. Times five is ten thousand nine hundred and thirty five.
 
-JONAH: Three to the seven is two thousand one hundred and eighty seven. Times five is ten thousand nine hundred and thirty five.
+JONAH: Now let's do the type where you're given two terms in the middle. The third term is twelve and the sixth term is ninety six.
 
-MAYA: Now let's do the type where you're given two terms in the middle. The third term is twelve and the sixth term is ninety six.
+MAYA: Write them as equations. u one times r squared equals twelve. u one times r to the fifth equals ninety six.
 
-JONAH: Write them as equations. u one times r squared equals twelve. u one times r to the fifth equals ninety six.
+JONAH: And here's the move. In arithmetic, you subtracted to get rid of u one. Here, you divide. Ninety six over twelve is eight, and r to the fifth over r squared is r cubed. So r cubed equals eight, and r equals two.
 
-MAYA: And here's the move. In arithmetic, you subtracted to get rid of u one. Here, you divide. Ninety six over twelve is eight, and r to the fifth over r squared is r cubed. So r cubed equals eight, and r equals two.
+MAYA: Then u one times four equals twelve, so u one is three. The sequence is three, six, twelve, twenty four, forty eight, ninety six. And yes, the sixth term is ninety six. Always nice to check.
 
-JONAH: Then u one times four equals twelve, so u one is three. The sequence is three, six, twelve, twenty four, forty eight, ninety six. And yes, the sixth term is ninety six. Always nice to check.
-
-MAYA: One subtle thing. If you'd got r squared equals nine, there would be two possible values, r equals three or r equals negative three. Examiners love that, and students often forget the negative one.
-
-JONAH: Even powers give you a plus or minus. Odd powers don't.
+JONAH: One subtle thing. If you'd got r squared equals nine, there would be two possible values, r equals three or r equals negative three. Examiners love that, and students often forget the negative one.
 
 MAYA: Let's talk real life, because the IB loves context. Population growth by a fixed percentage. A town of twenty thousand people growing by three percent a year.
 

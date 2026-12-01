@@ -49,5 +49,3 @@ JONAH: And the validity condition is now on x over eight. The absolute value of 
 MAYA: Exam tip. Whenever you expand with a non integer power, state the validity condition, even if the question doesn't explicitly ask. And if you're asked to approximate something, check that your chosen x is inside that interval. Examiners often ask you to justify why your substitution is allowed.
 
 JONAH: Recap. For any rational n, one plus x to the n equals one plus n x plus n times n minus one over two factorial x squared, and so on. For negative or fractional n it's infinite and valid only when the absolute value of x is less than one. If the bracket starts with a number other than one, factor it out and raise it to the power n. And use the expansion to approximate roots by picking small x.
-
-MAYA: Last episode of the playlist next: exam strategy, with a full Section B walkthrough.

@@ -32,11 +32,7 @@ JONAH: And e to the zero point nine eight three is about two point six seven. So
 
 MAYA: There's your "roughly doubles" rule. But notice it depends on E a. A reaction with a bigger activation energy is even more sensitive to temperature. A reaction with a tiny activation energy barely notices.
 
-JONAH: Which makes intuitive sense. If the hill is tiny, most particles get over it anyway, so warming them up doesn't change much. If the hill is enormous, only the very fastest particles make it, and a small boost in temperature dramatically increases how many of those there are.
-
-MAYA: And here's a lovely real-world example. Food in a fridge. Decomposition reactions from bacteria slow down enormously when you drop the temperature from twenty to four degrees, much more than you'd expect from just "a bit colder".
-
-JONAH: Okay, misconceptions. One: using Celsius. If you put twenty-five into the Arrhenius equation instead of two hundred and ninety-eight, the answer is complete nonsense. Always kelvin.
+JONAH: Which makes intuitive sense. If the hill is tiny, most particles get over it anyway, so warming them up doesn't change much. If the hill is enormous, only the very fastest particles make it, and a small boost in temperature dramatically increases how many of those there are. Okay, misconceptions. One: using Celsius. If you put twenty-five into the Arrhenius equation instead of two hundred and ninety-eight, the answer is complete nonsense. Always kelvin.
 
 MAYA: Two: mixing kilojoules and joules. If E a is given in kilojoules per mole, multiply by a thousand before dividing by R.
 

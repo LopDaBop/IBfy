@@ -8,11 +8,7 @@ JONAH: Here's a classic warning. Take the expression n squared plus n plus forty
 
 MAYA: Thirty nine examples in a row. Any scientist would call that a law. But at n equals forty, you get one thousand six hundred and eighty one, which is forty one squared. Not prime.
 
-JONAH: So examples can suggest something is true, but they can never prove it. A proof has to cover every case at once.
-
-MAYA: Let's start with the most basic kind, which is in the SL course: deductive proof. You start from things you know are true, like definitions and algebra rules, and take logical steps until you arrive at what you wanted to show.
-
-JONAH: Think of a detective. You don't guess the culprit and then hunt for evidence. You start with the clues, and each deduction follows from the last, until the conclusion is unavoidable.
+JONAH: Let's start with the most basic kind, which is in the SL course: deductive proof. You start from things you know are true, like definitions and algebra rules, and take logical steps until you arrive at what you wanted to show.
 
 MAYA: Let's prove something. The sum of any two odd numbers is even.
 
@@ -40,24 +36,22 @@ JONAH: Left hand side. n plus one squared is n squared plus two n plus one. n mi
 
 MAYA: Watch the signs from the bracket. The n squareds cancel, the ones cancel, and we're left with four n. Which is the right hand side. So the identity is proved.
 
-JONAH: And here's a lovely consequence. Four n is always a multiple of four. So the difference between the squares of two integers that are two apart is always a multiple of four. Try eleven squared minus nine squared: one hundred and twenty one minus eighty one, forty. Which is four times ten.
+JONAH: Now the big mistake with identities. Students often write the whole equation down, then do the same thing to both sides until they get something true, like zero equals zero, and call it proved.
 
-MAYA: Now the big mistake with identities. Students often write the whole equation down, then do the same thing to both sides until they get something true, like zero equals zero, and call it proved.
+MAYA: The problem is that it's backwards logic. You've assumed the thing you wanted to prove at the start. And you can "prove" false things that way. If you start with negative one equals one and square both sides, you get one equals one, which is true. But negative one doesn't equal one.
 
-JONAH: The problem is that it's backwards logic. You've assumed the thing you wanted to prove at the start. And you can "prove" false things that way. If you start with negative one equals one and square both sides, you get one equals one, which is true. But negative one doesn't equal one.
+JONAH: So the golden rule is: work on one side only, and let it turn into the other side. Or, if both sides are messy, simplify each one separately and show they reach the same expression.
 
-MAYA: So the golden rule is: work on one side only, and let it turn into the other side. Or, if both sides are messy, simplify each one separately and show they reach the same expression.
+MAYA: Now, in the HL course, there are three more weapons in the proof toolkit, which the rest of this playlist covers.
 
-JONAH: Now, in the HL course, there are three more weapons in the proof toolkit, which the rest of this playlist covers.
+JONAH: Proof by induction, which is like knocking over an infinite row of dominoes. Proof by contradiction, where you assume the opposite and show it leads to nonsense. And disproof by counterexample, which is what we did with n squared plus n plus forty one.
 
-MAYA: Proof by induction, which is like knocking over an infinite row of dominoes. Proof by contradiction, where you assume the opposite and show it leads to nonsense. And disproof by counterexample, which is what we did with n squared plus n plus forty one.
+MAYA: Exam tip. In proof questions, the marks are for the logic and the communication, not just the algebra. So write words. "Let the odd numbers be two m plus one and two n plus one, where m and n are integers." "Since m plus n plus one is an integer, the sum is even." Those sentences earn marks.
 
-JONAH: Exam tip. In proof questions, the marks are for the logic and the communication, not just the algebra. So write words. "Let the odd numbers be two m plus one and two n plus one, where m and n are integers." "Since m plus n plus one is an integer, the sum is even." Those sentences earn marks.
+JONAH: And finish with a clear concluding sentence that matches the question. If it asked you to show the expression is a multiple of twelve, end by saying "which is a multiple of twelve".
 
-MAYA: And finish with a clear concluding sentence that matches the question. If it asked you to show the expression is a multiple of twelve, end by saying "which is a multiple of twelve".
+MAYA: Recap. Examples can't prove a general statement, but one counterexample can disprove it. A deductive proof starts from known facts and moves logically to the conclusion. Use algebra like two m plus one for odd numbers, with different letters for different numbers. For identities, start from one side and transform it into the other. Never start by assuming what you want to prove.
 
-JONAH: Recap. Examples can't prove a general statement, but one counterexample can disprove it. A deductive proof starts from known facts and moves logically to the conclusion. Use algebra like two m plus one for odd numbers, with different letters for different numbers. For identities, start from one side and transform it into the other. Never start by assuming what you want to prove.
+JONAH: Next episode: dominoes. Proof by induction.
 
-MAYA: Next episode: dominoes. Proof by induction.
-
-JONAH: See you there.
+MAYA: See you there.

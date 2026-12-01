@@ -22,21 +22,17 @@ MAYA: Now decay. Imagine a hot drink losing half its excess heat every ten minut
 
 JONAH: Which is the mirror image. It starts high on the left, passes through zero, one, and decreases towards zero on the right. Same asymptote, y equals zero.
 
-MAYA: And there's a neat link. A half to the x is the same as two to the negative x. So decay is just growth reflected in the y axis.
+MAYA: In general, for y equals a to the x: if a is bigger than one, it's growth. If a is between zero and one, it's decay. And the bigger a is, the steeper the growth.
 
-JONAH: In general, for y equals a to the x: if a is bigger than one, it's growth. If a is between zero and one, it's decay. And the bigger a is, the steeper the growth.
+JONAH: Now let's meet the most important base of all: e. It's an irrational number, about two point seven one eight.
 
-MAYA: Now let's meet the most important base of all: e. It's an irrational number, about two point seven one eight.
+MAYA: Why that strange number? Here's one way in. Imagine a bank that pays one hundred percent interest per year. Compounded once, one dollar becomes two dollars. Compounded twice, at fifty percent each half year, you get one point five squared, which is two point two five.
 
-JONAH: Why that strange number? Here's one way in. Imagine a bank that pays one hundred percent interest per year. Compounded once, one dollar becomes two dollars. Compounded twice, at fifty percent each half year, you get one point five squared, which is two point two five.
+JONAH: Compounded monthly, you get about two point six one. Daily, about two point seven one five. And if you compound every instant, continuously, you get exactly e dollars. Two point seven one eight and a bit.
 
-MAYA: Compounded monthly, you get about two point six one. Daily, about two point seven one five. And if you compound every instant, continuously, you get exactly e dollars. Two point seven one eight and a bit.
+MAYA: So e is the natural number for continuous growth. And in calculus you'll discover its superpower: the gradient of y equals e to the x at any point equals its height at that point.
 
-JONAH: So e is the natural number for continuous growth. And in calculus you'll discover its superpower: the gradient of y equals e to the x at any point equals its height at that point.
-
-MAYA: The graph of y equals e to the x sits between two to the x and three to the x. Same features: y intercept one, asymptote y equals zero, always positive.
-
-JONAH: And y equals e to the negative x is the decay version.
+JONAH: The graph of y equals e to the x sits between two to the x and three to the x. Same features: y intercept one, asymptote y equals zero, always positive.
 
 MAYA: Now let's do a transformed one, because that's what exams love. Sketch y equals three plus two e to the negative x.
 
@@ -44,24 +40,22 @@ JONAH: Start with e to the negative x: decay, through zero, one, asymptote y equ
 
 MAYA: So the range is y greater than three. As x gets large, the graph flattens out towards three from above.
 
-JONAH: And that's a very common model shape. Something that starts at five and settles down to three. Like a cup of tea cooling towards room temperature.
+JONAH: The key insight: the number added on the end is the long term value, the horizontal asymptote. The coefficient in front tells you how far above or below the asymptote you start.
 
-MAYA: The key insight: the number added on the end is the long term value, the horizontal asymptote. The coefficient in front tells you how far above or below the asymptote you start.
+MAYA: And here's a version that grows towards a limit: y equals ten minus ten e to the negative x. It starts at zero, rises, and levels off at ten. That models things like a phone battery charging, or learning a skill: fast at first, then slowing down.
 
-JONAH: And here's a version that grows towards a limit: y equals ten minus ten e to the negative x. It starts at zero, rises, and levels off at ten. That models things like a phone battery charging, or learning a skill: fast at first, then slowing down.
+JONAH: Common mistakes. First, drawing an exponential graph that touches or crosses its horizontal asymptote. It never does.
 
-MAYA: Common mistakes. First, drawing an exponential graph that touches or crosses its horizontal asymptote. It never does.
+MAYA: Second, forgetting that the y intercept of a to the x is one, not zero. Students sometimes draw it through the origin.
 
-JONAH: Second, forgetting that the y intercept of a to the x is one, not zero. Students sometimes draw it through the origin.
+JONAH: Third, confusing two to the x with x squared. The graph of x squared is a parabola, symmetric and passing through the origin. Two to the x is not symmetric at all.
 
-MAYA: Third, confusing two to the x with x squared. The graph of x squared is a parabola, symmetric and passing through the origin. Two to the x is not symmetric at all.
+MAYA: Fourth, getting the asymptote wrong after a transformation. Always ask: what happens to the exponential part as x goes to infinity or negative infinity? It goes to zero, so whatever is left is the asymptote.
 
-JONAH: Fourth, getting the asymptote wrong after a transformation. Always ask: what happens to the exponential part as x goes to infinity or negative infinity? It goes to zero, so whatever is left is the asymptote.
+JONAH: Exam tip. When you sketch an exponential, label three things: the y intercept, the asymptote as a dashed line with its equation, and the general direction. Those are where the marks are.
 
-MAYA: Exam tip. When you sketch an exponential, label three things: the y intercept, the asymptote as a dashed line with its equation, and the general direction. Those are where the marks are.
+MAYA: Recap. y equals a to the x has domain all reals, range y greater than zero, y intercept one, and asymptote y equals zero. a bigger than one is growth, between zero and one is decay. e, about two point seven one eight, is the natural base for continuous growth. In transformed models like a plus b e to the negative k x, the asymptote is y equals a.
 
-JONAH: Recap. y equals a to the x has domain all reals, range y greater than zero, y intercept one, and asymptote y equals zero. a bigger than one is growth, between zero and one is decay. e, about two point seven one eight, is the natural base for continuous growth. In transformed models like a plus b e to the negative k x, the asymptote is y equals a.
+JONAH: Next time, the mirror image of exponentials: logarithmic functions.
 
-MAYA: Next time, the mirror image of exponentials: logarithmic functions.
-
-JONAH: See you there.
+MAYA: See you there.

@@ -48,10 +48,6 @@ JONAH: And the sign convention is the bit that confuses everyone. Think of it fr
 
 MAYA: So when Priya invests two thousand five hundred, PV is negative two thousand five hundred. When she collects the money at the end, FV is positive. If you put both as positive, the solver gives an error, because it thinks you're getting free money with no investment.
 
-JONAH: Let me give one quick everyday scenario for depreciation, since it's the same idea backwards. A new phone costs one thousand two hundred dollars and loses twenty percent of its value each year.
-
-MAYA: Losing twenty percent means keeping eighty percent, so the multiplier is zero point eight. After three years it's worth one thousand two hundred times zero point eight cubed, which is six hundred and fourteen dollars and forty cents.
-
 JONAH: Exam tip. In your working, always write the formula or the TVM inputs. If you only write the final number and you've made a typing slip, you get zero. If you write N equals seven, I percent equals three point two, PV equals negative two thousand five hundred, you can still earn method marks.
 
 MAYA: Recap time. Compound interest means interest on interest, which is a geometric sequence. Multiply by one plus the rate each period. Give money to the nearest cent. When finding how long, round up and check. And on the TVM solver, money out is negative, money in is positive.

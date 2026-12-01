@@ -4,11 +4,7 @@ MAYA: At its heart, every neutralisation between an acid and a hydroxide is the 
 
 JONAH: Which is why the enthalpy of neutralisation for any strong acid with any strong base is almost the same, about minus fifty-seven kilojoules per mole of water. It's the same reaction every time.
 
-MAYA: Acid plus base gives a salt plus water. Hydrochloric acid plus sodium hydroxide gives sodium chloride and water. Sulfuric acid plus potassium hydroxide gives potassium sulfate and water.
-
-JONAH: And acids also react with carbonates to give a salt, water and carbon dioxide, which is the fizzing you see. And with metal oxides to give a salt and water.
-
-MAYA: Now, titrations. A titration is how we use neutralisation to find an unknown concentration. You put a known volume of one solution in a conical flask, add an indicator, and add the other solution from a burette until the indicator just changes colour. That's the end point.
+MAYA: Acid plus base gives a salt plus water. Hydrochloric acid plus sodium hydroxide gives sodium chloride and water. Sulfuric acid plus potassium hydroxide gives potassium sulfate and water. Now, titrations. A titration is how we use neutralisation to find an unknown concentration. You put a known volume of one solution in a conical flask, add an indicator, and add the other solution from a burette until the indicator just changes colour. That's the end point.
 
 JONAH: Let's do a worked example. Twenty-five point zero zero centimetres cubed of sodium hydroxide is titrated with zero point one zero zero moles per decimetre cubed sulfuric acid. The average titre is eighteen point four zero centimetres cubed. What's the concentration of the sodium hydroxide?
 
@@ -36,11 +32,7 @@ MAYA: Then after the equivalence point, the curve flattens out again, heading to
 
 JONAH: So the key features of a strong acid, strong base curve: starting pH around one, a long gentle rise, a very steep vertical section from roughly pH three to pH eleven, the equivalence point at pH seven, and a flattening out at high pH.
 
-MAYA: And that steep vertical section is why indicators work. Any indicator that changes colour somewhere between pH three and eleven will change at almost exactly the same volume. Phenolphthalein or methyl orange both work well here.
-
-JONAH: At higher level, you'll see curves involving weak acids and weak bases, where the shapes change, and you choose indicators more carefully. That's in the next playlist.
-
-MAYA: Misconceptions. One: "the equivalence point is always pH seven." Only for a strong acid with a strong base. With weak acids or weak bases, the salt formed affects the pH.
+MAYA: And that steep vertical section is why indicators work. Any indicator that changes colour somewhere between pH three and eleven will change at almost exactly the same volume. Phenolphthalein or methyl orange both work well here. Misconceptions. One: "the equivalence point is always pH seven." Only for a strong acid with a strong base. With weak acids or weak bases, the salt formed affects the pH.
 
 JONAH: Two: forgetting the mole ratio with diprotic acids like sulfuric acid. One mole of sulfuric acid neutralises two moles of sodium hydroxide.
 

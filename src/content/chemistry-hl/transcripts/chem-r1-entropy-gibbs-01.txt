@@ -8,11 +8,7 @@ MAYA: The quick and slightly sloppy definition is "disorder". But let's do bette
 
 JONAH: Here's the analogy I like. Put a drop of food colouring in a glass of water. There's one very specific arrangement where all the dye molecules stay in a little blob. But there are trillions upon trillions of arrangements where they're spread throughout the glass.
 
-MAYA: So random motion almost guarantees the dye ends up spread out. Not because spreading is "preferred" in some mystical sense, but because there are overwhelmingly more spread-out arrangements than clumped ones. That's entropy. Nature drifts towards the states with the most possible arrangements.
-
-JONAH: Same with energy. Energy concentrated in one hot cup of coffee will spread out into the cooler room. There are far more ways to share the energy across all the air molecules than to keep it locked in the coffee.
-
-MAYA: So let's build intuition for predicting entropy. Rule one: gases have much higher entropy than liquids, and liquids higher than solids.
+MAYA: So random motion almost guarantees the dye ends up spread out. Not because spreading is "preferred" in some mystical sense, but because there are overwhelmingly more spread-out arrangements than clumped ones. That's entropy. Nature drifts towards the states with the most possible arrangements. So let's build intuition for predicting entropy. Rule one: gases have much higher entropy than liquids, and liquids higher than solids.
 
 JONAH: In a solid, particles are locked in fixed positions, only vibrating. In a liquid, they can move past each other. In a gas, they're flying freely through a huge volume. Gas wins by a mile.
 

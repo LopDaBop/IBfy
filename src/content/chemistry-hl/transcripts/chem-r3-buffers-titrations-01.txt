@@ -22,11 +22,7 @@ JONAH: So the H plus concentration barely changes, and the pH barely changes. Th
 
 MAYA: Now add a little alkali, some O H minus. This time the ethanoic acid molecules deal with it. C H three C O O H plus O H minus goes to C H three C O O minus plus H two O. The hydroxide is neutralised, and turned into ethanoate and water.
 
-JONAH: So the weak acid is the "alkali sponge". Two sponges, one for each direction. That's why you need both components in large amounts.
-
-MAYA: Let's check that against Le Chatelier, because it's a nice way to see it too. Adding H plus pushes the equilibrium to the left, using up most of the added H plus. Adding O H minus removes H plus, so the equilibrium shifts right to replace it. Either way, the system counteracts the change.
-
-JONAH: Now a worked example with an alkaline buffer, because examiners like those too. Ammonia and ammonium chloride. Write equations to show how it responds to added acid and to added alkali.
+JONAH: So the weak acid is the "alkali sponge". Two sponges, one for each direction. That's why you need both components in large amounts. Now a worked example with an alkaline buffer, because examiners like those too. Ammonia and ammonium chloride. Write equations to show how it responds to added acid and to added alkali.
 
 MAYA: Added acid: ammonia accepts the proton. N H three plus H plus goes to N H four plus.
 

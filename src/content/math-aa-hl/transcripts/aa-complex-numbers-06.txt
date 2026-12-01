@@ -36,13 +36,9 @@ MAYA: Then the imaginary part is two times negative eight minus four, which is n
 
 JONAH: Let me check that directly. Four minus eight i over two plus i. Is that negative four i? Negative four i times two plus i is negative eight i minus four i squared, which is negative eight i plus four. Yes! Four minus eight i. Confirmed.
 
-MAYA: That's the checking habit I want everyone to build. For division, multiply your answer by the denominator and see if you get the numerator back.
+MAYA: Part c. z is negative four i. On the Argand diagram, that's four units straight down the imaginary axis.
 
-JONAH: Part c. z is negative four i. On the Argand diagram, that's four units straight down the imaginary axis.
-
-MAYA: The modulus is four. And the argument: pointing straight down is a quarter turn clockwise, so negative pi over two.
-
-JONAH: And notice: no inverse tan needed. If a point is on an axis, just look at the diagram. In fact, inverse tan of negative four over zero is undefined, so the calculator would just give an error.
+JONAH: The modulus is four. And the argument: pointing straight down is a quarter turn clockwise, so negative pi over two.
 
 MAYA: Now let's talk about the checks you should do on every complex numbers question.
 
@@ -56,21 +52,13 @@ MAYA: Check four: for quadratics with real coefficients, the complex roots must 
 
 JONAH: Now, calculator strategy for paper two. Most GDCs have a complex mode where you can type i directly, and they'll compute products, quotients, moduli and arguments. Some even convert to polar form. That's perfect for checking, and for questions where the arithmetic is horrible.
 
-MAYA: But be careful with arguments on a calculator. Make sure it's in radian mode, and know whether it returns the principal argument between negative pi and pi.
+MAYA: On paper one, everything must be by hand, and answers should be exact. So root two, not one point four one four. And pi over three, not one point zero five.
 
-JONAH: On paper one, everything must be by hand, and answers should be exact. So root two, not one point four one four. And pi over three, not one point zero five.
+JONAH: Let's talk about notation and wording, which can cost marks unexpectedly.
 
-MAYA: Let's talk about notation and wording, which can cost marks unexpectedly.
+MAYA: "Express in the form a plus b i, where a and b are real" means you must separate the real and imaginary parts. Seven plus seventeen i over thirteen should be written as seven thirteenths plus seventeen thirteenths i.
 
-JONAH: "Express in the form a plus b i, where a and b are real" means you must separate the real and imaginary parts. Seven plus seventeen i over thirteen should be written as seven thirteenths plus seventeen thirteenths i.
-
-MAYA: "Purely imaginary" means real part zero. Some students think it means the imaginary part is nonzero, which is a different condition.
-
-JONAH: "Real" means imaginary part zero. And remember, real numbers are complex numbers too, so "z is real" is a perfectly normal condition.
-
-MAYA: Re of z and Im of z are notations for the real and imaginary parts. And Im of z is a real number. The imaginary part of three plus four i is four, not four i.
-
-JONAH: Time management. These Cartesian questions are usually short, three to six marks, on paper one. They're very gettable, so don't rush and drop easy marks on sign errors. Write out each product in full.
+JONAH: "Purely imaginary" means real part zero. Some students think it means the imaginary part is nonzero, which is a different condition.
 
 MAYA: Final recap of the playlist. i squared is negative one, and powers of i cycle every four. Complex numbers in Cartesian form are a plus b i. Multiply by expanding, divide using the conjugate. The Argand diagram plots them as points, with modulus as distance and argument as angle. Equate real and imaginary parts to turn one complex equation into two real ones. And quadratics with real coefficients have complex roots in conjugate pairs.
 

@@ -14,9 +14,7 @@ MAYA: A rough guide that works well for exams. K c much greater than one, produc
 
 JONAH: Let's make it concrete with real examples. Hydrogen burning in oxygen to make water at room temperature has a K c that's astronomically large, around ten to the eighty. Once it reacts, you're never getting the hydrogen and oxygen back.
 
-MAYA: On the other hand, nitrogen and oxygen in the air forming nitrogen monoxide at room temperature has a tiny K c, around ten to the minus thirty. Which is lucky for us, because otherwise the atmosphere would turn into toxic nitrogen oxides.
-
-MAYA: Now, a crucial point. K c tells you how far, not how fast. A huge K c doesn't mean the reaction is quick.
+MAYA: On the other hand, nitrogen and oxygen in the air forming nitrogen monoxide at room temperature has a tiny K c, around ten to the minus thirty. Which is lucky for us, because otherwise the atmosphere would turn into toxic nitrogen oxides. Now, a crucial point. K c tells you how far, not how fast. A huge K c doesn't mean the reaction is quick.
 
 JONAH: Hydrogen and oxygen again. K c of ten to the eighty. But a balloon of hydrogen and oxygen mixed together can sit there for years without reacting, until you supply a spark. The activation energy is high, so the rate is tiny. Thermodynamics says "yes, eventually", kinetics says "not today".
 
@@ -34,9 +32,7 @@ JONAH: First: what's K c for the reverse reaction, two S O three in equilibrium 
 
 MAYA: Second: what's K c for S O three in equilibrium with S O two plus half an O two? That's the reverse reaction, halved. So take the reverse value and square-root it.
 
-JONAH: Square root of three point five seven times ten to the minus three is about zero point zero five nine eight. So about zero point zero six zero.
-
-JONAH: So the quick summary: flip the equation, take the reciprocal. Multiply the coefficients by n, raise K to the power n.
+JONAH: Square root of three point five seven times ten to the minus three is about zero point zero five nine eight. So about zero point zero six zero. So the quick summary: flip the equation, take the reciprocal. Multiply the coefficients by n, raise K to the power n.
 
 MAYA: Misconceptions. First: "a large K means a fast reaction." No, it means a large extent. Speed depends on activation energy.
 

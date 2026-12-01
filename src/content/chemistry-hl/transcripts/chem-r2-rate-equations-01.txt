@@ -22,11 +22,7 @@ MAYA: The overall order is just the sum of the individual orders. So if rate equ
 
 JONAH: Now here's the single most important fact about rate equations. The orders come from experiments. You cannot read them off the balanced equation.
 
-MAYA: This is the big trap. Students look at two N O plus O two, and write rate equals k times N O squared times O two, just copying the coefficients. Sometimes that happens to be right. Often it isn't.
-
-JONAH: Because the balanced equation only tells you the overall recipe. It doesn't tell you how the reaction actually happens, step by step. And the rate depends on the slowest step in that sequence, which we'll explore properly in the mechanisms playlist.
-
-MAYA: Let's do a worked example with an initial rates table. Reaction A plus B gives products. Experiment one: A is zero point one zero, B is zero point one zero, rate is two point zero times ten to the minus four.
+MAYA: This is the big trap. Students look at two N O plus O two, and write rate equals k times N O squared times O two, just copying the coefficients. Sometimes that happens to be right. Often it isn't. Let's do a worked example with an initial rates table. Reaction A plus B gives products. Experiment one: A is zero point one zero, B is zero point one zero, rate is two point zero times ten to the minus four.
 
 JONAH: Experiment two: A is doubled to zero point two zero, B stays at zero point one zero, and the rate is eight point zero times ten to the minus four.
 

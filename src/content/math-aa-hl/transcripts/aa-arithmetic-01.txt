@@ -8,10 +8,6 @@ JONAH: That's an arithmetic sequence. A list of numbers where you add the same f
 
 MAYA: And that fixed amount has a name. It's the common difference, which we call d. The first term is called u one. So in five, eight, eleven, fourteen, u one is five and d is three.
 
-JONAH: Quick check for listeners. Is ten, seven, four, one arithmetic?
-
-MAYA: Yes! People sometimes think d has to be positive, but here you're adding negative three each time. The staircase just goes down instead of up.
-
 JONAH: Okay, so here's the real question. If I want the hundredth term, I don't want to write out a hundred numbers.
 
 MAYA: Right, and this is where the formula comes from, and I want people to understand it rather than memorise it. To get from the first term to the second term, you add d once. To get to the third term, you add d twice. To the fourth term, three times.
@@ -48,22 +44,20 @@ JONAH: Write both as equations. u one plus four d equals twenty three. u one plu
 
 MAYA: Subtract the first from the second. The u ones cancel and you get seven d equals twenty eight, so d is four. Then put that back in: u one plus sixteen equals twenty three, so u one is seven.
 
-JONAH: And here's an intuition shortcut. Between the fifth term and the twelfth term there are seven jumps. The value went up by twenty eight. Twenty eight shared across seven jumps is four per jump.
+JONAH: Where do these show up in real life? Anything with a constant rate. A gym membership with a joining fee and then the same fee each month. A taxi that charges a fixed amount plus the same amount per kilometre. Rows in a theatre where each row has two more seats than the one in front.
 
-MAYA: Where do these show up in real life? Anything with a constant rate. A gym membership with a joining fee and then the same fee each month. A taxi that charges a fixed amount plus the same amount per kilometre. Rows in a theatre where each row has two more seats than the one in front.
+MAYA: And in the exam, the context questions often hide the off by one trap. If a plant is thirty centimetres tall at the start of week one, and grows four centimetres a week, how tall is it at the start of week ten?
 
-JONAH: And in the exam, the context questions often hide the off by one trap. If a plant is thirty centimetres tall at the start of week one, and grows four centimetres a week, how tall is it at the start of week ten?
+JONAH: Nine weeks of growth, not ten. Thirty plus thirty six is sixty six centimetres.
 
-MAYA: Nine weeks of growth, not ten. Thirty plus thirty six is sixty six centimetres.
+MAYA: Exam tip time.
 
-JONAH: Exam tip time.
+JONAH: Two things. One, when a question says "show that a sequence is arithmetic", you need to show that u n plus one minus u n is a constant, the same for every n. Showing it for the first three terms is not a proof.
 
-MAYA: Two things. One, when a question says "show that a sequence is arithmetic", you need to show that u n plus one minus u n is a constant, the same for every n. Showing it for the first three terms is not a proof.
+MAYA: Two, on calculator papers, use the sequence or table function on your GDC to check your answers. It takes ten seconds and catches arithmetic slips.
 
-JONAH: Two, on calculator papers, use the sequence or table function on your GDC to check your answers. It takes ten seconds and catches arithmetic slips.
+JONAH: Let's recap. An arithmetic sequence adds the same common difference d each time. The nth term is u one plus n minus one times d, because there are n minus one jumps between the first and nth terms. To find unknowns, write two terms as equations and subtract. And a value is only a term if n comes out as a positive whole number.
 
-MAYA: Let's recap. An arithmetic sequence adds the same common difference d each time. The nth term is u one plus n minus one times d, because there are n minus one jumps between the first and nth terms. To find unknowns, write two terms as equations and subtract. And a value is only a term if n comes out as a positive whole number.
+MAYA: Next episode, we stop listing terms and start adding them up, with a trick from a very impatient schoolboy named Gauss.
 
-JONAH: Next episode, we stop listing terms and start adding them up, with a trick from a very impatient schoolboy named Gauss.
-
-MAYA: See you there.
+JONAH: See you there.

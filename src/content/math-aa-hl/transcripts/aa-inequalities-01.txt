@@ -12,19 +12,15 @@ MAYA: So the whole strategy is: find where the two curves cross, because that's 
 
 JONAH: Those crossing points are called critical values or boundary points. And here's the key insight: between two consecutive crossings, the order can't change. If A is ahead at one moment between crossings, A is ahead for that whole stretch.
 
-MAYA: So you only need to test one point in each interval. That's the core of every method in this playlist.
+MAYA: Let's make it algebraic. Instead of comparing f and g, it's often cleaner to compare their difference with zero. f of x greater than g of x is the same as f of x minus g of x greater than zero.
 
-JONAH: Let's make it algebraic. Instead of comparing f and g, it's often cleaner to compare their difference with zero. f of x greater than g of x is the same as f of x minus g of x greater than zero.
+JONAH: Then the question becomes: where is the graph of the difference above the x axis? And its crossing points are where it equals zero.
 
-MAYA: Then the question becomes: where is the graph of the difference above the x axis? And its crossing points are where it equals zero.
+MAYA: Worked example. Solve x squared greater than or equal to four x.
 
-JONAH: Worked example. Solve x squared greater than or equal to four x.
+JONAH: The tempting move is to divide both sides by x. Then you'd get x greater than or equal to four. But that's wrong, or at least incomplete.
 
-MAYA: The tempting move is to divide both sides by x. Then you'd get x greater than or equal to four. But that's wrong, or at least incomplete.
-
-JONAH: Why? Because when you divide an inequality by a negative number, you have to flip the sign. And x might be negative. Dividing by something whose sign you don't know is like walking blindfolded.
-
-MAYA: Also, x might be zero, and you can't divide by zero at all.
+MAYA: Why? Because when you divide an inequality by a negative number, you have to flip the sign. And x might be negative. Dividing by something whose sign you don't know is like walking blindfolded.
 
 JONAH: So instead, bring everything to one side. x squared minus four x is greater than or equal to zero. Factorise: x times x minus four is greater than or equal to zero.
 
@@ -32,19 +28,15 @@ MAYA: Critical values: zero and four. Now picture the graph of y equals x times 
 
 JONAH: It's above the axis outside the roots and below between them. We want greater than or equal to zero, so above or on the axis. That's x less than or equal to zero, or x greater than or equal to four.
 
-MAYA: Notice what dividing by x would have lost: the whole region x less than or equal to zero. Try x equals negative one: x squared is one, four x is negative four, and one is definitely bigger than negative four. So negative one is a solution, and the divide-by-x method would have missed it.
+MAYA: Let's do a cubic. Solve x minus one, times x plus three, times x minus four, greater than zero.
 
-JONAH: Let's do a cubic. Solve x minus one, times x plus three, times x minus four, greater than zero.
+JONAH: Critical values: negative three, one and four. Now we build a sign diagram. Draw a number line, mark the three critical values, which splits it into four intervals.
 
-MAYA: Critical values: negative three, one and four. Now we build a sign diagram. Draw a number line, mark the three critical values, which splits it into four intervals.
+MAYA: For a positive cubic, the far right is positive. And for single roots, the sign flips each time you cross one. So going right to left: positive, negative, positive, negative.
 
-JONAH: For a positive cubic, the far right is positive. And for single roots, the sign flips each time you cross one. So going right to left: positive, negative, positive, negative.
+JONAH: Or test a point in each interval. For x greater than four, try five: four times eight times one, positive. Between one and four, try two: one times five times negative two, negative. Between negative three and one, try zero: negative one times three times negative four, positive. Below negative three, try negative four: negative five times negative one times negative eight, negative.
 
-MAYA: Or test a point in each interval. For x greater than four, try five: four times eight times one, positive. Between one and four, try two: one times five times negative two, negative. Between negative three and one, try zero: negative one times three times negative four, positive. Below negative three, try negative four: negative five times negative one times negative eight, negative.
-
-JONAH: We want positive. So negative three less than x less than one, or x greater than four.
-
-MAYA: And strict inequality, so we use strict signs at the endpoints. If it were greater than or equal to, we'd include negative three, one and four.
+MAYA: We want positive. So negative three less than x less than one, or x greater than four.
 
 JONAH: One more case: when you can't solve it algebraically. Like e to the x greater than x plus two. There's no algebraic way to find where those meet.
 
@@ -54,12 +46,10 @@ JONAH: Then decide which is on top in each region. At x equals zero, e to the ze
 
 MAYA: Common mistakes. First, multiplying or dividing by an expression whose sign you don't know. Second, solving the equation and forgetting to decide which side of the critical values you want. Third, getting the endpoints wrong: strict inequality means open endpoints, and points where a denominator is zero are always excluded.
 
-JONAH: Fourth, on graphical questions, giving the intersection points as the answer. The answer is a set of intervals, not a list of points.
+JONAH: Exam tip. Always state your critical values clearly, show a sign diagram or a sketch, and write your final answer as inequalities in x. Something like "x less than negative three, or one less than x less than four." And use a test value as a final check.
 
-MAYA: Exam tip. Always state your critical values clearly, show a sign diagram or a sketch, and write your final answer as inequalities in x. Something like "x less than negative three, or one less than x less than four." And use a test value as a final check.
+MAYA: Recap. Rewrite f greater than g as f minus g greater than zero. Find the critical values where the expression is zero or undefined. The sign can only change at those values, so test one point in each interval or use a sign diagram. Never multiply or divide by an expression with unknown sign. And when algebra fails, use the GDC to find the intersections, then decide which curve is on top.
 
-JONAH: Recap. Rewrite f greater than g as f minus g greater than zero. Find the critical values where the expression is zero or undefined. The sign can only change at those values, so test one point in each interval or use a sign diagram. Never multiply or divide by an expression with unknown sign. And when algebra fails, use the GDC to find the intersections, then decide which curve is on top.
+JONAH: Next episode, polynomial inequalities and sign diagrams in more depth.
 
-MAYA: Next episode, polynomial inequalities and sign diagrams in more depth.
-
-JONAH: See you there.
+MAYA: See you there.

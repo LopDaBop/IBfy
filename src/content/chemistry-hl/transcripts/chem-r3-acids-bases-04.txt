@@ -40,13 +40,9 @@ MAYA: So is hot pure water acidic?
 
 JONAH: No! This is the trap. It's still neutral, because H plus still equals O H minus. Both went up by the same amount. Neutral means equal concentrations of H plus and O H minus. It only means pH seven at twenty-five degrees.
 
-MAYA: Misconceptions. One: "pH seven always means neutral." Only at twenty-five degrees. The proper definition of neutral is H plus equals O H minus.
+MAYA: Misconceptions. One: "pH seven always means neutral." Only at twenty-five degrees. The proper definition of neutral is H plus equals O H minus. Two: "acids contain no O H minus." Every aqueous solution contains both ions. An acid just has much more H plus than O H minus.
 
-JONAH: Two: "pure water has no ions." It does, a tiny amount. Which is why pure water conducts electricity very, very slightly.
-
-MAYA: Three: "acids contain no O H minus." Every aqueous solution contains both ions. An acid just has much more H plus than O H minus.
-
-JONAH: Four: using K w equals ten to the minus fourteen at other temperatures. If the question gives you a different K w, use the value they give.
+JONAH: Three: using K w equals ten to the minus fourteen at other temperatures. If the question gives you a different K w, use the value they give.
 
 MAYA: Exam tip. For any alkali pH calculation, write two lines. Line one: H plus equals K w over O H minus. Line two: pH equals minus log H plus. And if a question mentions a temperature other than twenty-five degrees, it's almost certainly testing whether you know neutral isn't always pH seven.
 

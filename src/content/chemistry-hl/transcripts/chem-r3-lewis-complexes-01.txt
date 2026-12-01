@@ -34,11 +34,7 @@ MAYA: Aluminium in A l C l three has only six outer electrons, like boron. Empty
 
 JONAH: Reaction two: carbon dioxide plus hydroxide goes to hydrogencarbonate. This one's trickier.
 
-MAYA: Hydroxide has lone pairs on oxygen, so it's the Lewis base. It donates a pair to the carbon in C O two. Carbon is delta plus, because it's bonded to two electronegative oxygens. As the new bond forms, one of the C double bond O pi bonds breaks, and those electrons move onto oxygen. So C O two is the Lewis acid, even though it has no empty orbital to begin with.
-
-JONAH: Reaction three: silver plus plus two ammonia goes to the diamminesilver complex. Silver ion is the Lewis acid, each ammonia is a Lewis base. That's the complex in Tollens' reagent, by the way.
-
-MAYA: Misconceptions. One: "Lewis acids must contain hydrogen." No. That's the whole point. B F three, A l C l three and metal ions are Lewis acids with no protons.
+MAYA: Hydroxide has lone pairs on oxygen, so it's the Lewis base. It donates a pair to the carbon in C O two. Carbon is delta plus, because it's bonded to two electronegative oxygens. As the new bond forms, one of the C double bond O pi bonds breaks, and those electrons move onto oxygen. So C O two is the Lewis acid, even though it has no empty orbital to begin with. Misconceptions. One: "Lewis acids must contain hydrogen." No. That's the whole point. B F three, A l C l three and metal ions are Lewis acids with no protons.
 
 JONAH: Two: "a coordination bond is weaker or different from a normal covalent bond." Once it forms, it's just a shared pair of electrons. In ammonium, all four N–H bonds are identical. You can't tell which one was the dative bond.
 

@@ -8,35 +8,31 @@ MAYA: Three unknowns: the price of a coffee, a tea and a juice. Call them c, t a
 
 JONAH: Here's the intuition for why we need three. With one equation, like two c plus t plus three j equals sixteen fifty, there are loads of possible prices that work. Each new independent clue narrows things down. Three unknowns need three independent clues to pin down a single answer.
 
-MAYA: Like a detective needing three separate witnesses to identify a suspect's height, hair colour and coat.
+MAYA: Now, how do we solve it? The core method is elimination. You combine equations to get rid of one variable at a time, until you have one equation with one unknown.
 
-JONAH: Now, how do we solve it? The core method is elimination. You combine equations to get rid of one variable at a time, until you have one equation with one unknown.
+JONAH: Let's use a cleaner example to see the steps. Equation one: x plus y plus z equals four. Equation two: x minus y plus two z equals nine. Equation three: two x plus y minus z equals zero.
 
-MAYA: Let's use a cleaner example to see the steps. Equation one: x plus y plus z equals four. Equation two: x minus y plus two z equals nine. Equation three: two x plus y minus z equals zero.
+MAYA: Step one: pick a variable to eliminate. x is easy, because equation one has just one x.
 
-JONAH: Step one: pick a variable to eliminate. x is easy, because equation one has just one x.
+JONAH: Equation two minus equation one: x minus x is zero. Minus y minus y is negative two y. Two z minus z is z. Nine minus four is five. So negative two y plus z equals five. Call that equation A.
 
-MAYA: Equation two minus equation one: x minus x is zero. Minus y minus y is negative two y. Two z minus z is z. Nine minus four is five. So negative two y plus z equals five. Call that equation A.
+MAYA: Equation three minus two times equation one. Two x minus two x is zero. y minus two y is negative y. Negative z minus two z is negative three z. Zero minus eight is negative eight. So negative y minus three z equals negative eight. Call that equation B.
 
-JONAH: Equation three minus two times equation one. Two x minus two x is zero. y minus two y is negative y. Negative z minus two z is negative three z. Zero minus eight is negative eight. So negative y minus three z equals negative eight. Call that equation B.
+JONAH: Now we've got two equations in two unknowns. That's the simultaneous equations you've done since middle school.
 
-MAYA: Now we've got two equations in two unknowns. That's the simultaneous equations you've done since middle school.
+MAYA: Step two: eliminate y. Equation A has negative two y, equation B has negative y. So A minus two times B.
 
-JONAH: Step two: eliminate y. Equation A has negative two y, equation B has negative y. So A minus two times B.
+JONAH: Negative two y minus negative two y is zero. z minus negative six z is seven z. Five minus negative sixteen is twenty one. So seven z equals twenty one, and z equals three.
 
-MAYA: Negative two y minus negative two y is zero. z minus negative six z is seven z. Five minus negative sixteen is twenty one. So seven z equals twenty one, and z equals three.
+MAYA: Step three: back substitute. Put z equals three into equation B. Negative y minus nine equals negative eight. So negative y equals one, and y equals negative one.
 
-JONAH: Step three: back substitute. Put z equals three into equation B. Negative y minus nine equals negative eight. So negative y equals one, and y equals negative one.
+JONAH: Then put both into equation one. x minus one plus three equals four. So x equals two.
 
-MAYA: Then put both into equation one. x minus one plus three equals four. So x equals two.
+MAYA: Solution: x equals two, y equals negative one, z equals three.
 
-JONAH: Solution: x equals two, y equals negative one, z equals three.
+JONAH: And step four, which too many people skip: check in an equation you didn't use at the end. Equation three: two times two plus negative one minus three. Four minus one minus three is zero. Correct!
 
-MAYA: And step four, which too many people skip: check in an equation you didn't use at the end. Equation three: two times two plus negative one minus three. Four minus one minus three is zero. Correct!
-
-JONAH: The general strategy is a triangle shape. You turn the system into one where the last equation has only z, the middle one has y and z, and the top one has all three. Then you solve from the bottom up.
-
-MAYA: That shape is called triangular form or echelon form, and in the next episode we'll do the same thing with a tidy grid of numbers called an augmented matrix.
+MAYA: The general strategy is a triangle shape. You turn the system into one where the last equation has only z, the middle one has y and z, and the top one has all three. Then you solve from the bottom up.
 
 JONAH: Now there's a geometric picture that helps a lot. In three dimensions, each linear equation in x, y and z is a flat plane. Solving the system means finding the points that lie on all three planes at once.
 
@@ -56,10 +52,8 @@ MAYA: Third, not checking. It takes twenty seconds and catches almost everything
 
 JONAH: Exam tip. On paper two, your GDC can solve a three by three system instantly. Write down the system clearly, say you used the GDC, and state the answer. On paper one, you need elimination by hand, so show each combination of equations, like "equation two minus equation one", so the examiner can follow you.
 
-MAYA: Back to the café, by the way. If you solve those three equations, coffee is three fifty, tea is two dollars, and juice is two fifty.
+MAYA: Recap. Three unknowns need three independent equations. Eliminate one variable from two different pairs to get two equations in two unknowns. Then eliminate a second variable, solve, and back substitute. Always check in an original equation. Geometrically, each equation is a plane, and the solution is where all three planes meet.
 
-JONAH: Recap. Three unknowns need three independent equations. Eliminate one variable from two different pairs to get two equations in two unknowns. Then eliminate a second variable, solve, and back substitute. Always check in an original equation. Geometrically, each equation is a plane, and the solution is where all three planes meet.
+JONAH: Next episode, row reduction with augmented matrices.
 
-MAYA: Next episode, row reduction with augmented matrices.
-
-JONAH: See you there.
+MAYA: See you there.

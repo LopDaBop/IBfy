@@ -24,10 +24,6 @@ JONAH: So for any quadratic with real coefficients, if the roots aren't real, th
 
 MAYA: The phrase "with real coefficients" really matters. If the coefficients have i in them, all bets are off, and the roots don't need to be conjugates.
 
-JONAH: On the Argand diagram, conjugate pairs are mirror images in the real axis. So it's like the roots are hovering symmetrically above and below the real line, at the x coordinate of the vertex.
-
-MAYA: That's a lovely picture. The real part of the roots, two, is exactly the x coordinate of the vertex. The axis of symmetry runs right through them.
-
 JONAH: Now let's flip the question. Suppose we're told that three minus i is a root of a quadratic with real coefficients. Find the quadratic.
 
 MAYA: Since the coefficients are real, the other root must be the conjugate, three plus i.
@@ -40,17 +36,13 @@ JONAH: There's an even faster method using sum and product of roots. The sum of 
 
 MAYA: And a monic quadratic is x squared minus the sum times x plus the product. So x squared minus six x plus ten. Instant.
 
-JONAH: Remember, z times z star is always a squared plus b squared. That makes the product super quick.
+JONAH: Let's do the version you see in exams. Given that two minus i is a root of z squared plus p z plus q equals zero, where p and q are real, find p and q.
 
-MAYA: Let's do the version you see in exams. Given that two minus i is a root of z squared plus p z plus q equals zero, where p and q are real, find p and q.
+MAYA: Method one: conjugate pair. Other root is two plus i. Sum is four, product is four plus one, which is five. So the quadratic is z squared minus four z plus five. So p is negative four, q is five.
 
-JONAH: Method one: conjugate pair. Other root is two plus i. Sum is four, product is four plus one, which is five. So the quadratic is z squared minus four z plus five. So p is negative four, q is five.
+JONAH: Method two: substitute and equate. Two minus i, squared, is four minus four i plus i squared, which is three minus four i. Then p times two minus i is two p minus p i. So three minus four i plus two p minus p i plus q equals zero.
 
-MAYA: Method two: substitute and equate. Two minus i, squared, is four minus four i plus i squared, which is three minus four i. Then p times two minus i is two p minus p i. So three minus four i plus two p minus p i plus q equals zero.
-
-JONAH: Real parts: three plus two p plus q equals zero. Imaginary parts: negative four minus p equals zero, so p is negative four. Then three minus eight plus q equals zero, so q is five.
-
-MAYA: Same answer. Method one is quicker, but method two works even if the question doesn't let you assume the conjugate root theorem. If it says "show that", be ready to use substitution.
+MAYA: Real parts: three plus two p plus q equals zero. Imaginary parts: negative four minus p equals zero, so p is negative four. Then three minus eight plus q equals zero, so q is five.
 
 JONAH: Common mistakes. First, getting the sign of the sum wrong. The quadratic is x squared minus sum times x plus product. Minus sum, not plus.
 
@@ -58,12 +50,10 @@ MAYA: Second, writing the square root of negative thirty six as negative six, or
 
 JONAH: Third, claiming the conjugate is also a root when the coefficients aren't real. Always check the question says real coefficients.
 
-MAYA: And fourth, when simplifying the quadratic formula, forgetting to divide both the real part and the imaginary part by two a.
+MAYA: Exam tip. In the next playlists, you'll extend this to cubics and quartics. A cubic with real coefficients has either three real roots, or one real root and a conjugate pair. So if you're told one complex root, you get its conjugate for free, and that often unlocks the whole problem.
 
-JONAH: Exam tip. In the next playlists, you'll extend this to cubics and quartics. A cubic with real coefficients has either three real roots, or one real root and a conjugate pair. So if you're told one complex root, you get its conjugate for free, and that often unlocks the whole problem.
+JONAH: Recap. When the discriminant is negative, a quadratic with real coefficients has two complex roots, and they're a conjugate pair. On the Argand diagram they're reflections in the real axis, with real part equal to the x coordinate of the vertex. To build a quadratic from a complex root, pair it with its conjugate and use x squared minus sum times x plus product.
 
-MAYA: Recap. When the discriminant is negative, a quadratic with real coefficients has two complex roots, and they're a conjugate pair. On the Argand diagram they're reflections in the real axis, with real part equal to the x coordinate of the vertex. To build a quadratic from a complex root, pair it with its conjugate and use x squared minus sum times x plus product.
+MAYA: Final episode of this playlist next time: exam strategy for complex numbers in Cartesian form.
 
-JONAH: Final episode of this playlist next time: exam strategy for complex numbers in Cartesian form.
-
-MAYA: See you there.
+JONAH: See you there.

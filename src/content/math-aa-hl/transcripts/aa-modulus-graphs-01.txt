@@ -8,29 +8,25 @@ JONAH: Here's the everyday meaning. The modulus of a number is its distance from
 
 MAYA: So the modulus of five is five. The modulus of negative five is also five, because negative five is five steps from zero, just in the other direction.
 
-JONAH: Think of a taxi meter. Whether you drive five kilometres north or five kilometres south, you pay for five kilometres. The meter doesn't care about direction.
+JONAH: So the rule is: if a number is positive or zero, the modulus leaves it alone. If it's negative, the modulus makes it positive by flipping its sign.
 
-MAYA: So the rule is: if a number is positive or zero, the modulus leaves it alone. If it's negative, the modulus makes it positive by flipping its sign.
+MAYA: Formally, the modulus of x equals x when x is greater than or equal to zero, and negative x when x is less than zero. That negative x looks odd, but if x is negative, negative x is positive. Negative of negative three is three.
 
-JONAH: Formally, the modulus of x equals x when x is greater than or equal to zero, and negative x when x is less than zero. That negative x looks odd, but if x is negative, negative x is positive. Negative of negative three is three.
+JONAH: Now the graph. y equals the modulus of x. For positive x, it's just y equals x, a diagonal line going up to the right. For negative x, it's y equals negative x, which goes up to the left.
 
-MAYA: Now the graph. y equals the modulus of x. For positive x, it's just y equals x, a diagonal line going up to the right. For negative x, it's y equals negative x, which goes up to the left.
+MAYA: So the graph is a V shape, with its point at the origin. Symmetric about the y axis.
 
-JONAH: So the graph is a V shape, with its point at the origin. Symmetric about the y axis.
+JONAH: Here's my favourite way to picture it. Draw y equals x on a sheet of paper. The part below the x axis is the problem, because those y values are negative. Now fold the paper along the x axis, so the bottom part flips up on top.
 
-MAYA: Here's my favourite way to picture it. Draw y equals x on a sheet of paper. The part below the x axis is the problem, because those y values are negative. Now fold the paper along the x axis, so the bottom part flips up on top.
+MAYA: And that's exactly what the modulus does to any graph. y equals the modulus of f of x takes the graph of f and folds every part that's below the x axis up above it. The parts already above stay exactly where they are.
 
-JONAH: And that's exactly what the modulus does to any graph. y equals the modulus of f of x takes the graph of f and folds every part that's below the x axis up above it. The parts already above stay exactly where they are.
+JONAH: Let's do an example. y equals the modulus of x squared minus four.
 
-MAYA: Let's do an example. y equals the modulus of x squared minus four.
+MAYA: Start with x squared minus four. It's a parabola with vertex at zero, negative four, crossing the x axis at negative two and two.
 
-JONAH: Start with x squared minus four. It's a parabola with vertex at zero, negative four, crossing the x axis at negative two and two.
+JONAH: The part between negative two and two dips below the axis, down to negative four. Fold that bit up. So the vertex at zero, negative four becomes a peak at zero, four.
 
-MAYA: The part between negative two and two dips below the axis, down to negative four. Fold that bit up. So the vertex at zero, negative four becomes a peak at zero, four.
-
-JONAH: And outside negative two to two, the parabola was already above the axis, so it stays the same. The result looks like a W, with sharp corners at negative two and two where it touches the axis.
-
-MAYA: Those sharp corners are typical of modulus graphs. Where the graph was crossing the axis, the fold creates a corner, a cusp-like point, not a smooth curve.
+MAYA: And outside negative two to two, the parabola was already above the axis, so it stays the same. The result looks like a W, with sharp corners at negative two and two where it touches the axis.
 
 JONAH: Now let's use the modulus to solve equations. Solve the modulus of two x minus three equals seven.
 
@@ -38,15 +34,11 @@ MAYA: Distance thinking: the expression inside is seven away from zero. So it's 
 
 JONAH: Two x minus three equals seven gives x equals five. Two x minus three equals negative seven gives x equals negative two.
 
-MAYA: Graphically, the V shape of the modulus of two x minus three crosses the horizontal line y equals seven twice. Once on each arm.
+MAYA: And inequalities. The modulus of x minus four is less than three. In distance language: the distance between x and four is less than three.
 
-JONAH: And inequalities. The modulus of x minus four is less than three. In distance language: the distance between x and four is less than three.
+JONAH: So x is within three units of four, which means between one and seven. One less than x less than seven.
 
-MAYA: So x is within three units of four, which means between one and seven. One less than x less than seven.
-
-JONAH: And the modulus of x minus four greater than three would be the opposite: more than three away from four. So x less than one or x greater than seven.
-
-MAYA: That distance idea is so powerful. The modulus of x minus a is the distance between x and a on the number line.
+MAYA: And the modulus of x minus four greater than three would be the opposite: more than three away from four. So x less than one or x greater than seven.
 
 JONAH: Now a trickier one, where you have to be careful. Solve the modulus of x plus one equals two x minus five.
 
@@ -58,11 +50,7 @@ MAYA: x equals four thirds: the modulus of seven thirds is seven thirds. Two tim
 
 JONAH: Why did it appear? Because a modulus can never equal a negative number. The right hand side, two x minus five, is negative at x equals four thirds. So reject it.
 
-MAYA: That's the biggest trap in this topic. Whenever the right hand side contains x, check every solution.
-
-JONAH: Common mistakes. First, forgetting the negative case. Second, not checking solutions when the other side has x in it. Third, in sketches, drawing smooth curves where there should be sharp corners at the x intercepts.
-
-MAYA: Fourth, mixing up the modulus of f of x with f of the modulus of x. They're completely different transformations, and that's next episode.
+MAYA: Common mistakes. First, forgetting the negative case. Second, not checking solutions when the other side has x in it. Third, in sketches, drawing smooth curves where there should be sharp corners at the x intercepts.
 
 JONAH: Exam tip. When solving modulus equations, a quick sketch of both sides tells you how many solutions to expect before you start. If your algebra gives more, some are false.
 

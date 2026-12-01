@@ -46,10 +46,6 @@ JONAH: Third: getting the subtraction backwards and ending up with plus eight hu
 
 MAYA: Fourth, double bonds are not just twice a single bond. A C double bond C is six hundred and fourteen, not two times three hundred and forty-six. Always look up the actual value.
 
-JONAH: Exam tip: write your working in two clearly labelled lines, bonds broken and bonds formed, with the multiplier shown for each bond. Even if you make an arithmetic slip, the method marks are still there for the taking.
-
-MAYA: And with bonds that appear on both sides unchanged, like the C–H bonds in hydrogenating ethene, you can cancel them out to save time, but only if you're confident. If in doubt, count everything.
-
-JONAH: Recap. Breaking bonds is endothermic, forming bonds is exothermic. Delta H equals the sum of bonds broken minus the sum of bonds formed. Bond enthalpies are averages and only apply to gases, which is why the answers are estimates.
+JONAH: Exam tip: write your working in two clearly labelled lines, bonds broken and bonds formed, with the multiplier shown for each bond. Even if you make an arithmetic slip, the method marks are still there for the taking. Recap. Breaking bonds is endothermic, forming bonds is exothermic. Delta H equals the sum of bonds broken minus the sum of bonds formed. Bond enthalpies are averages and only apply to gases, which is why the answers are estimates.
 
 MAYA: Next episode, we dig into exactly why those estimates drift from experiment, and then we'll meet Hess's law, the idea that lets you go around any obstacle. See you there.

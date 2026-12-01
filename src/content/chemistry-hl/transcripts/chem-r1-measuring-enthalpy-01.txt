@@ -46,11 +46,7 @@ MAYA: Misconception two: "exothermic reactions don't need any energy to start." 
 
 JONAH: Misconception three: writing delta H as positive just because energy is "released" and released sounds like a positive thing. Delta H is from the point of view of the system. If the system loses energy, the sign is negative. Every time.
 
-MAYA: Here's an exam tip. When a question says "describe what is observed" or asks about the temperature, think about the surroundings. When it asks for the sign or value of delta H, think about the system. Two different points of view, and a lot of lost marks come from swapping them.
-
-JONAH: And when you write a value of delta H in an answer, always include the sign, even when it's positive, plus the units, kilojoules per mole. A bare number like fifty-seven with no sign and no units is a gift you're giving back to the examiner.
-
-MAYA: Quick recap. Energy is conserved, it just moves between the system and the surroundings. Exothermic means energy leaves the system, delta H is negative, and the surroundings get hotter. Endothermic means energy enters the system, delta H is positive, and the surroundings get colder.
+MAYA: Here's an exam tip. When a question says "describe what is observed" or asks about the temperature, think about the surroundings. When it asks for the sign or value of delta H, think about the system. Two different points of view, and a lot of lost marks come from swapping them. Quick recap. Energy is conserved, it just moves between the system and the surroundings. Exothermic means energy leaves the system, delta H is negative, and the surroundings get hotter. Endothermic means energy enters the system, delta H is positive, and the surroundings get colder.
 
 JONAH: The thermometer reads the surroundings. And q equals m c delta T uses the mass of the water, not of the reactants.
 

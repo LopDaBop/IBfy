@@ -8,11 +8,7 @@ JONAH: And the more negative the score, the less it wants electrons. In fact it 
 
 MAYA: Here's the catch. You can't measure the potential of a single half-cell on its own. A voltmeter always measures a difference between two points. So we need a reference half-cell that everyone agrees to call zero.
 
-JONAH: That's the standard hydrogen electrode. A platinum electrode, coated in fine platinum black, dipping into a solution of H plus ions at one mole per decimetre cubed, with hydrogen gas bubbling over it at one hundred kilopascals, at two hundred and ninety-eight kelvin. By definition, its E standard is zero point zero zero volts.
-
-MAYA: Why platinum? Because hydrogen gas can't conduct electricity, and you need an inert metal surface where H plus and H two can swap electrons without the metal itself reacting.
-
-JONAH: So to measure a standard electrode potential, you connect your half-cell to the standard hydrogen electrode, under standard conditions, and read the voltage. Standard conditions here means one mole per decimetre cubed solutions, one hundred kilopascals for gases, and usually two hundred and ninety-eight kelvin.
+JONAH: That's the standard hydrogen electrode. A platinum electrode, coated in fine platinum black, dipping into a solution of H plus ions at one mole per decimetre cubed, with hydrogen gas bubbling over it at one hundred kilopascals, at two hundred and ninety-eight kelvin. By definition, its E standard is zero point zero zero volts. So to measure a standard electrode potential, you connect your half-cell to the standard hydrogen electrode, under standard conditions, and read the voltage. Standard conditions here means one mole per decimetre cubed solutions, one hundred kilopascals for gases, and usually two hundred and ninety-eight kelvin.
 
 MAYA: Let's look at some values from the data booklet. They're always written as reductions, with the electrons on the left.
 
@@ -48,11 +44,7 @@ JONAH: Misconceptions. One: multiplying E values when you multiply a half-equati
 
 MAYA: Two: flipping the sign of E when you reverse a half-equation and then also using E cathode minus E anode. That double-counts. Choose one method. In the IB, the cleanest method is to keep all values as written in the booklet, as reductions, and use E cathode minus E anode.
 
-JONAH: Three: thinking a positive E means a substance is a good reducing agent. Positive E means it's good at being reduced, so it's a good oxidising agent.
-
-MAYA: Four: forgetting the conditions. Standard electrode potentials apply at standard conditions. Change the concentration, and the actual potential changes too.
-
-JONAH: Exam tip. When predicting whether a reaction happens, write three lines: which species is reduced and its E, which is oxidised and its E, and E cell with the sign. Then conclude "positive, so spontaneous". It's quick, clear, and hits every mark.
+JONAH: Three: thinking a positive E means a substance is a good reducing agent. Positive E means it's good at being reduced, so it's a good oxidising agent. Exam tip. When predicting whether a reaction happens, write three lines: which species is reduced and its E, which is oxidised and its E, and E cell with the sign. Then conclude "positive, so spontaneous". It's quick, clear, and hits every mark.
 
 MAYA: Recap. Standard electrode potentials measure the tendency of a half-cell to be reduced, relative to the standard hydrogen electrode at zero volts. More positive means a stronger oxidising agent. E cell equals E cathode minus E anode, and a positive E cell means spontaneous.
 

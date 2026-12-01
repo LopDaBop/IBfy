@@ -12,11 +12,7 @@ JONAH: Who threw the proton? H C l. It lost an H plus and became C l minus. So H
 
 MAYA: Who caught it? Water. H two O gained an H plus to become H three O plus, the hydronium ion. So in this reaction, water is acting as a base.
 
-JONAH: That's a surprise for a lot of people. Water as a base? But in Brønsted–Lowry theory, roles depend on the reaction, not on the substance. Water caught the proton, so here it's the base.
-
-MAYA: Quick note about H three O plus. In solution, a bare proton never really floats around on its own. It's always attached to a water molecule. So H plus aqueous and H three O plus are two ways of writing the same thing. The IB accepts both, but if the question asks you to show proton transfer to water, use H three O plus.
-
-JONAH: Let's do another example, this time with a base. Ammonia dissolving in water. N H three plus H two O, in equilibrium with N H four plus plus O H minus.
+JONAH: That's a surprise for a lot of people. Water as a base? But in Brønsted–Lowry theory, roles depend on the reaction, not on the substance. Water caught the proton, so here it's the base. Let's do another example, this time with a base. Ammonia dissolving in water. N H three plus H two O, in equilibrium with N H four plus plus O H minus.
 
 MAYA: Who threw the proton? Water. It lost an H plus and became O H minus. So this time water is the acid.
 

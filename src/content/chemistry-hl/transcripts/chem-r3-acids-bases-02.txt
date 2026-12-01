@@ -30,11 +30,7 @@ JONAH: Let's test it. Conjugate base of H two S O four, sulfuric acid? Remove an
 
 MAYA: Conjugate base of H S O four minus? Remove another H: S O four two minus.
 
-JONAH: Conjugate acid of O H minus? Add an H, add one charge: H two O. Neutral.
-
-MAYA: Conjugate acid of water? H three O plus.
-
-JONAH: Now, amphiprotic species. That's the shape-shifter idea. An amphiprotic species can act as both a Brønsted–Lowry acid and a Brønsted–Lowry base. It can donate a proton and accept a proton.
+JONAH: Conjugate acid of O H minus? Add an H, add one charge: H two O. Neutral. Now, amphiprotic species. That's the shape-shifter idea. An amphiprotic species can act as both a Brønsted–Lowry acid and a Brønsted–Lowry base. It can donate a proton and accept a proton.
 
 MAYA: Water is the classic. We saw it donate a proton to ammonia and accept a proton from hydrogen chloride.
 
@@ -42,19 +38,11 @@ JONAH: To be amphiprotic, a species needs both a hydrogen it can lose and a lone
 
 MAYA: Let's show hydrogencarbonate in both roles, because that's a typical exam ask. As an acid: H C O three minus plus O H minus goes to C O three two minus plus H two O. It lost a proton.
 
-JONAH: As a base: H C O three minus plus H three O plus goes to H two C O three plus H two O. It gained a proton.
-
-MAYA: And this is actually why sodium hydrogencarbonate, baking soda, is a useful antacid. It can mop up excess acid in your stomach by accepting protons.
-
-JONAH: You might also hear the word amphoteric. Amphoteric is the broader term: a substance that can react as an acid and as a base. Amphiprotic is more specific, it's about donating and accepting protons. Aluminium oxide is amphoteric, it reacts with both acids and alkalis, but it doesn't have protons to donate, so it's not amphiprotic.
+JONAH: As a base: H C O three minus plus H three O plus goes to H two C O three plus H two O. It gained a proton. You might also hear the word amphoteric. Amphoteric is the broader term: a substance that can react as an acid and as a base. Amphiprotic is more specific, it's about donating and accepting protons. Aluminium oxide is amphoteric, it reacts with both acids and alkalis, but it doesn't have protons to donate, so it's not amphiprotic.
 
 MAYA: Misconceptions. One: pairing the wrong species. A conjugate pair is always one species on the left and one on the right, differing by one proton. Never two species on the same side.
 
-JONAH: Two: writing a conjugate that differs by two protons. Conjugate base of H two S O four is H S O four minus, not S O four two minus. One proton only.
-
-MAYA: Three: getting the charges wrong. Every time you remove H plus, the charge goes down by one. Check it every time.
-
-JONAH: Four: mixing up amphiprotic and amphoteric. All amphiprotic species are amphoteric, but not all amphoteric species are amphiprotic.
+JONAH: Two: writing a conjugate that differs by two protons. Conjugate base of H two S O four is H S O four minus, not S O four two minus. One proton only. And three: mixing up amphiprotic and amphoteric. All amphiprotic species are amphoteric, but not all amphoteric species are amphiprotic.
 
 MAYA: Exam tip. When asked to "identify the conjugate acid–base pairs", write each pair in the order acid slash base, like N H four plus slash N H three. Two pairs, clearly labelled. That's usually two marks.
 

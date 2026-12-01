@@ -28,11 +28,7 @@ MAYA: And Hess's law says route one must equal route two. Route one is minus fou
 
 JONAH: Rearrange: lattice enthalpy equals three hundred and seventy-five plus four hundred and eleven, which is plus seven hundred and eighty-six kilojoules per mole. Very close to the data booklet's seven hundred and ninety.
 
-MAYA: I love this result, because look at what it's telling us. Making sodium chloride from atoms is actually uphill at first. Ionising sodium costs more than chlorine gives back from gaining an electron. On their own, those gaseous ions are less stable than the atoms.
-
-JONAH: Right. A sodium atom does not "want" to lose its electron. That's a myth. It costs four hundred and ninety-six kilojoules per mole.
-
-MAYA: What makes the whole thing worthwhile is the lattice. When those gaseous ions snap together into a crystal, they release seven hundred and eighty-six kilojoules. That's the payoff that makes the formation of salt exothermic overall.
+MAYA: I love this result, because look at what it's telling us. Making sodium chloride from atoms is actually uphill at first. Ionising sodium costs more than chlorine gives back from gaining an electron. On their own, those gaseous ions are less stable than the atoms. What makes the whole thing worthwhile is the lattice. When those gaseous ions snap together into a crystal, they release seven hundred and eighty-six kilojoules. That's the payoff that makes the formation of salt exothermic overall.
 
 JONAH: That's the big conceptual takeaway. Ionic compounds are stable mainly because of the lattice energy, not because of some atomic desire for a full shell.
 
@@ -42,10 +38,6 @@ JONAH: Two: forgetting the half. You only need one mole of chlorine atoms, which
 
 MAYA: Three: mixing up atomisation and ionisation. Atomisation makes gaseous atoms from the element. Ionisation makes ions from gaseous atoms. They're different steps and both are needed.
 
-JONAH: Exam tip. When you draw a Born–Haber cycle, put endothermic steps as arrows pointing up, exothermic steps as arrows pointing down, and label every level with the species and state symbols. Examiners often award a mark per correct level, so a neat, labelled diagram can be worth three or four marks on its own.
-
-MAYA: And for the calculation, write one line: route one equals route two, then substitute. Don't try to juggle signs in your head.
-
-JONAH: Recap. Lattice enthalpy is the energy to separate one mole of ionic solid into gaseous ions, and it's positive. We can't measure it directly, so we use a Born–Haber cycle: atomisation, ionisation energy, atomisation of the non-metal, electron affinity, and the enthalpy of formation.
+JONAH: Exam tip. When you draw a Born–Haber cycle, put endothermic steps as arrows pointing up, exothermic steps as arrows pointing down, and label every level with the species and state symbols. Examiners often award a mark per correct level, so a neat, labelled diagram can be worth three or four marks on its own. Recap. Lattice enthalpy is the energy to separate one mole of ionic solid into gaseous ions, and it's positive. We can't measure it directly, so we use a Born–Haber cycle: atomisation, ionisation energy, atomisation of the non-metal, electron affinity, and the enthalpy of formation.
 
 MAYA: And the lattice is the real hero that makes ionic compounds stable. Next time, we build the cycle arrow by arrow, so you can draw one from memory. See you there.

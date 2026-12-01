@@ -20,48 +20,42 @@ JONAH: So the graph of y equals one over x has two separate pieces, called branc
 
 MAYA: And it has two lines it gets closer and closer to without ever touching. Those are asymptotes. The vertical asymptote is x equals zero, the y axis, and the horizontal asymptote is y equals zero, the x axis.
 
-JONAH: I think of an asymptote as a wall that the graph keeps creeping towards forever, but never actually reaches. Like walking halfway to a wall, then halfway again, then halfway again.
+JONAH: Let's list the key features. Domain: all real x except zero. Range: all real y except zero. No intercepts at all, since it never touches either axis.
 
-MAYA: Let's list the key features. Domain: all real x except zero. Range: all real y except zero. No intercepts at all, since it never touches either axis.
+MAYA: Now here's a lovely property. The graph is symmetric in the line y equals x. If you reflect it in that diagonal line, you get exactly the same graph.
 
-JONAH: Now here's a lovely property. The graph is symmetric in the line y equals x. If you reflect it in that diagonal line, you get exactly the same graph.
+JONAH: And reflecting in y equals x is what an inverse function does. So the inverse of one over x is one over x itself. It's a self inverse function.
 
-MAYA: And reflecting in y equals x is what an inverse function does. So the inverse of one over x is one over x itself. It's a self inverse function.
+MAYA: Now, the real exam action is with transformations of this graph. Let's look at y equals one over x minus three, plus two.
 
-JONAH: Check it with numbers. Put two in, you get a half. Put a half in, you get two. It undoes itself.
+JONAH: Using what we know about transformations, the minus three inside means shift three units right. The plus two outside means shift two units up.
 
-MAYA: It's also symmetric under a half turn about the origin. That makes it an odd function, because one over negative x is negative one over x.
+MAYA: And the asymptotes move with the graph. The vertical asymptote moves from x equals zero to x equals three. The horizontal asymptote moves from y equals zero to y equals two.
 
-JONAH: Now, the real exam action is with transformations of this graph. Let's look at y equals one over x minus three, plus two.
+JONAH: That's the quickest way to find asymptotes for this kind of function. The vertical asymptote is where the denominator is zero, x minus three equals zero. The horizontal asymptote is the constant being added, two.
 
-MAYA: Using what we know about transformations, the minus three inside means shift three units right. The plus two outside means shift two units up.
+MAYA: And the range is now all real numbers except two, the horizontal asymptote.
 
-JONAH: And the asymptotes move with the graph. The vertical asymptote moves from x equals zero to x equals three. The horizontal asymptote moves from y equals zero to y equals two.
+JONAH: Let's find the intercepts too. y intercept: put x equals zero. One over negative three plus two, which is negative a third plus two, five thirds.
 
-MAYA: That's the quickest way to find asymptotes for this kind of function. The vertical asymptote is where the denominator is zero, x minus three equals zero. The horizontal asymptote is the constant being added, two.
+MAYA: x intercept: set y equals zero. One over x minus three plus two equals zero. So one over x minus three equals negative two. Flip both sides: x minus three equals negative a half. So x equals two and a half.
 
-JONAH: And the range is now all real numbers except two, the horizontal asymptote.
+JONAH: So the graph crosses the axes at zero, five thirds, and two and a half, zero. With asymptotes at x equals three and y equals two.
 
-MAYA: Let's find the intercepts too. y intercept: put x equals zero. One over negative three plus two, which is negative a third plus two, five thirds.
+MAYA: And to sketch, think about which quadrants relative to the new centre point, three, two, the branches are in. Since the one is positive, like the original, the branches are top right and bottom left of the point where the asymptotes cross.
 
-JONAH: x intercept: set y equals zero. One over x minus three plus two equals zero. So one over x minus three equals negative two. Flip both sides: x minus three equals negative a half. So x equals two and a half.
+JONAH: Common mistakes. First, drawing the graph touching or crossing the asymptote near the vertical one. Near a vertical asymptote, the graph must shoot off towards infinity, getting closer and closer but never touching.
 
-MAYA: So the graph crosses the axes at zero, five thirds, and two and a half, zero. With asymptotes at x equals three and y equals two.
+MAYA: Second, forgetting to state the asymptotes as equations. Not "three", but "x equals three". Examiners want equations of lines.
 
-JONAH: And to sketch, think about which quadrants relative to the new centre point, three, two, the branches are in. Since the one is positive, like the original, the branches are top right and bottom left of the point where the asymptotes cross.
+JONAH: Third, drawing the branches curling back away from the asymptote. A good sketch has each branch hugging both asymptotes.
 
-MAYA: Common mistakes. First, drawing the graph touching or crossing the asymptote near the vertical one. Near a vertical asymptote, the graph must shoot off towards infinity, getting closer and closer but never touching.
+MAYA: Fourth, getting the sign wrong on the horizontal shift. One over x minus three shifts right, not left.
 
-JONAH: Second, forgetting to state the asymptotes as equations. Not "three", but "x equals three". Examiners want equations of lines.
+JONAH: Exam tip. When sketching, draw the asymptotes first as dashed lines and label them with their equations. Then plot the intercepts. Then draw the branches, making them approach the dashed lines. That order makes it almost impossible to get the shape wrong.
 
-MAYA: Third, drawing the branches curling back away from the asymptote. A good sketch has each branch hugging both asymptotes.
+MAYA: Recap. y equals one over x is a hyperbola with two branches, asymptotes x equals zero and y equals zero, domain and range all reals except zero. It's self inverse and odd. For one over x minus h plus k, the asymptotes are x equals h and y equals k, and the range excludes k. Find intercepts by setting x or y to zero.
 
-JONAH: Fourth, getting the sign wrong on the horizontal shift. One over x minus three shifts right, not left.
+JONAH: Next time, rational functions of the form a x plus b over c x plus d, and how to find their asymptotes in seconds.
 
-MAYA: Exam tip. When sketching, draw the asymptotes first as dashed lines and label them with their equations. Then plot the intercepts. Then draw the branches, making them approach the dashed lines. That order makes it almost impossible to get the shape wrong.
-
-JONAH: Recap. y equals one over x is a hyperbola with two branches, asymptotes x equals zero and y equals zero, domain and range all reals except zero. It's self inverse and odd. For one over x minus h plus k, the asymptotes are x equals h and y equals k, and the range excludes k. Find intercepts by setting x or y to zero.
-
-MAYA: Next time, rational functions of the form a x plus b over c x plus d, and how to find their asymptotes in seconds.
-
-JONAH: See you there.
+MAYA: See you there.

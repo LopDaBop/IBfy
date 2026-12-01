@@ -50,10 +50,6 @@ MAYA: Three: forgetting that pH measures H plus concentration, not acid concentr
 
 JONAH: Four: rounding H plus before taking the log. Keep the full value in your calculator.
 
-MAYA: Exam tip. For Paper 1, where there's no calculator, you need to handle powers of ten in your head. Practise questions like "by what factor does H plus change between pH two and pH five?" The answer is ten to the power three, a thousand. Just subtract the pH values and use that as the power of ten.
-
-JONAH: And you can also measure pH in the lab: universal indicator gives an approximate colour, while a pH meter gives a precise reading. If an experiment asks for an accurate pH, always choose the meter.
-
-MAYA: Recap. pH equals minus log of H plus. Each pH unit is a factor of ten. Lower pH means more H plus. H plus equals ten to the minus pH. And the number of decimal places in a pH matches the significant figures in the concentration.
+MAYA: Exam tip. For Paper 1, where there's no calculator, you need to handle powers of ten in your head. Practise questions like "by what factor does H plus change between pH two and pH five?" The answer is ten to the power three, a thousand. Just subtract the pH values and use that as the power of ten. Recap. pH equals minus log of H plus. Each pH unit is a factor of ten. Lower pH means more H plus. H plus equals ten to the minus pH. And the number of decimal places in a pH matches the significant figures in the concentration.
 
 JONAH: Next time: water's own equilibrium, K w, and how we find the pH of alkalis. See you there.

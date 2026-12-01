@@ -26,11 +26,7 @@ MAYA: Products first. Minus six hundred and thirty-five plus minus three hundred
 
 JONAH: Reactants: just minus one thousand two hundred and seven.
 
-MAYA: Products minus reactants: minus one thousand and twenty-eight point five, minus minus one thousand two hundred and seven. Two minuses make a plus, so it's plus one hundred and seventy-eight point five kilojoules per mole.
-
-JONAH: Positive, endothermic. Which matches reality. Limestone has to be heated in a kiln for hours to make lime. It doesn't happen by itself at room temperature.
-
-MAYA: And notice why the shortcut works. It's really Hess's law in disguise. You can imagine breaking the reactants back down into their elements, which reverses their formation, and then building the products up from those same elements. Same start, same finish, so the same total.
+MAYA: Products minus reactants: minus one thousand and twenty-eight point five, minus minus one thousand two hundred and seven. Two minuses make a plus, so it's plus one hundred and seventy-eight point five kilojoules per mole. And notice why the shortcut works. It's really Hess's law in disguise. You can imagine breaking the reactants back down into their elements, which reverses their formation, and then building the products up from those same elements. Same start, same finish, so the same total.
 
 JONAH: What about bigger equations, where there are multiple moles? Say two moles of something. Then you multiply its formation enthalpy by two before adding. The coefficients in the balanced equation are your multipliers.
 

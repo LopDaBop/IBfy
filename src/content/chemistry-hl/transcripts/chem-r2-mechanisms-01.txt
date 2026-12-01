@@ -10,11 +10,7 @@ JONAH: An elementary step is a single collision or a single molecule falling apa
 
 MAYA: Molecularity is the number of particles taking part in that one step. If one molecule breaks apart on its own, that's unimolecular. If two particles collide, that's bimolecular. Three particles colliding at once would be termolecular, and as we said, that's rare.
 
-JONAH: So for example, the step N O two plus N O two goes to N O three plus N O. Two particles colliding. Bimolecular.
-
-MAYA: And a step like N two O four going to two N O two, a single molecule splitting? Unimolecular.
-
-JONAH: Now there's a lovely link to rate equations. For an elementary step, because we know exactly which particles collide, the rate of that step is proportional to the concentrations of those particles. A bimolecular step between A and B has rate equals k times A times B.
+JONAH: So for example, the step N O two plus N O two goes to N O three plus N O. Two particles colliding. Bimolecular. Now there's a lovely link to rate equations. For an elementary step, because we know exactly which particles collide, the rate of that step is proportional to the concentrations of those particles. A bimolecular step between A and B has rate equals k times A times B.
 
 MAYA: That's why you can read the order directly from an elementary step, but not from an overall equation. The overall equation is the front of the box. It doesn't tell you the steps.
 

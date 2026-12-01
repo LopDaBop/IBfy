@@ -30,10 +30,6 @@ MAYA: Five slots. Five choices for the first, four for the second, three, two, o
 
 JONAH: n factorial means n times n minus one times n minus two, all the way down to one. It's the number of ways to arrange n different objects in a row.
 
-MAYA: And there's a slightly weird convention: zero factorial is defined to be one. The way I think about it, there's exactly one way to arrange nothing: you just do nothing.
-
-JONAH: Factorials grow ridiculously fast. Ten factorial is over three point six million. Fifty two factorial, the number of ways to shuffle a deck of cards, is so large that every properly shuffled deck in history is almost certainly a unique ordering.
-
 MAYA: Okay, a worked example that pulls this together. A school has a relay team of four runners chosen from seven sprinters, and the order they run in matters. How many possible relay line ups?
 
 JONAH: Slot method. First leg, seven choices. Second leg, six. Third leg, five. Fourth leg, four. Seven times six times five times four is eight hundred and forty.

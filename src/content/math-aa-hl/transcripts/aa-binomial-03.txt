@@ -36,10 +36,6 @@ JONAH: Twelve minus three r equals two. Three r equals ten. r equals ten thirds.
 
 MAYA: And that's not a whole number. r counts how many brackets give you the b. You can't choose three and a third brackets. So there is no x squared term. The coefficient is zero.
 
-JONAH: That's a real exam trick. If r comes out as a fraction, or negative, or bigger than n, the term doesn't exist. Say so clearly, and the coefficient is zero.
-
-MAYA: In fact, twelve minus three r is always a multiple of three, so the only powers that appear are twelve, nine, six, three, zero, negative three, negative six. Nice pattern.
-
 JONAH: Let's do a harder one with a negative sign. Find the constant term in three x minus one over x squared, all to the power nine.
 
 MAYA: a is three x. b is negative x to the negative two. Keep that minus sign glued to the b.
@@ -53,10 +49,6 @@ JONAH: Now the number parts. Nine choose three is eighty four. Three to the powe
 MAYA: So eighty four times seven hundred and twenty nine times negative one. Eighty four times seven hundred is fifty eight thousand eight hundred. Eighty four times twenty nine is two thousand four hundred and thirty six. Together that's sixty one thousand two hundred and thirty six. Negative.
 
 JONAH: The constant term is negative sixty one thousand two hundred and thirty six.
-
-MAYA: A common mistake here is to write three to the power nine minus r, and then forget to evaluate it as three to the six once r is three. Or to drop the negative one to the r.
-
-JONAH: I always split the general term into three separate pieces in my working: the n choose r, the number parts, and the x part. Then I deal with the x part first to find r, and only then go back to the numbers.
 
 MAYA: Another classic mistake: the power of x on the fraction. One over x squared is x to the negative two, so raising it to the r gives x to the negative two r, not negative r squared, and not negative two plus r.
 

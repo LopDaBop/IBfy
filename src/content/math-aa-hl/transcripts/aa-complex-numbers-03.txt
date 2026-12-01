@@ -2,29 +2,25 @@ MAYA: Welcome back to IBfy. I'm Maya.
 
 JONAH: And I'm Jonah. So far, complex numbers have been pure algebra. Today, we draw them.
 
-MAYA: And this is the moment where complex numbers stopped being "imaginary" and became real to a lot of mathematicians. Once you can see them, they make sense.
+MAYA: Here's the idea. Real numbers live on a number line. Left is negative, right is positive. But where would i live? It's not to the left or to the right of zero.
 
-JONAH: Here's the idea. Real numbers live on a number line. Left is negative, right is positive. But where would i live? It's not to the left or to the right of zero.
+JONAH: So we add a second direction. Going up. The horizontal axis is the real axis, and the vertical axis is the imaginary axis. That's the Argand diagram, also called the complex plane.
 
-MAYA: So we add a second direction. Going up. The horizontal axis is the real axis, and the vertical axis is the imaginary axis. That's the Argand diagram, also called the complex plane.
+MAYA: And the complex number a plus b i is plotted at the point a, b. So three plus four i is three across and four up. Negative two plus i is two to the left and one up.
 
-JONAH: And the complex number a plus b i is plotted at the point a, b. So three plus four i is three across and four up. Negative two plus i is two to the left and one up.
+JONAH: Pure real numbers sit on the horizontal axis. Pure imaginary numbers, like two i, sit on the vertical axis. And i itself is one unit straight up from zero.
 
-MAYA: Pure real numbers sit on the horizontal axis. Pure imaginary numbers, like two i, sit on the vertical axis. And i itself is one unit straight up from zero.
+MAYA: Now, the first big measurement: the modulus. It's the distance from the origin to the point, written with straight bars, like absolute value.
 
-JONAH: Now, the first big measurement: the modulus. It's the distance from the origin to the point, written with straight bars, like absolute value.
+JONAH: And it is literally an extension of absolute value. The absolute value of negative five is five, its distance from zero. The modulus of three plus four i is its distance from zero in the plane.
 
-MAYA: And it is literally an extension of absolute value. The absolute value of negative five is five, its distance from zero. The modulus of three plus four i is its distance from zero in the plane.
+MAYA: Pythagoras. Three across, four up, so the distance is the square root of three squared plus four squared, which is the square root of twenty five, which is five.
 
-JONAH: Pythagoras. Three across, four up, so the distance is the square root of three squared plus four squared, which is the square root of twenty five, which is five.
+JONAH: In general, the modulus of a plus b i is the square root of a squared plus b squared. And notice, that's the square root of z times z star from last episode. Everything connects.
 
-MAYA: In general, the modulus of a plus b i is the square root of a squared plus b squared. And notice, that's the square root of z times z star from last episode. Everything connects.
+MAYA: The second measurement: the argument. That's the angle between the positive real axis and the line from the origin to the point, measured anticlockwise.
 
-JONAH: The second measurement: the argument. That's the angle between the positive real axis and the line from the origin to the point, measured anticlockwise.
-
-MAYA: In the IB, we usually measure it in radians, and we use the principal argument, which lies between negative pi and pi, including pi itself. So points above the real axis have positive arguments, and points below have negative arguments.
-
-JONAH: Think of a lighthouse at the origin with its beam pointing right along the positive real axis. The argument is how far you need to rotate the beam to hit your point. Anticlockwise is positive, clockwise is negative.
+JONAH: In the IB, we usually measure it in radians, and we use the principal argument, which lies between negative pi and pi, including pi itself. So points above the real axis have positive arguments, and points below have negative arguments.
 
 MAYA: Let's do a worked example, and this is where the traps are. Find the modulus and argument of negative two minus two i.
 
@@ -50,18 +46,12 @@ MAYA: Now some geometry, which makes the algebra visual. Adding complex numbers 
 
 JONAH: The conjugate is a reflection in the real axis. Three plus four i reflects to three minus four i. Same modulus, opposite argument.
 
-MAYA: And multiplying by negative one is a half turn, a rotation by pi about the origin.
-
-JONAH: And here's the teaser for the next playlist. Multiplying by i rotates a point by a quarter turn anticlockwise. Take three plus four i, multiply by i: three i plus four i squared, which is negative four plus three i. Plot it and you'll see it's exactly a ninety degree rotation.
-
-MAYA: That's why the powers of i cycle every four. Four quarter turns bring you back home.
+MAYA: And here's the teaser for the next playlist. Multiplying by i rotates a point by a quarter turn anticlockwise. Take three plus four i, multiply by i: three i plus four i squared, which is negative four plus three i. Plot it and you'll see it's exactly a ninety degree rotation.
 
 JONAH: Exam tip. Whenever a question involves an argument, draw a quick Argand diagram in the margin, even a rough one. It takes five seconds and protects you from the inverse tan trap.
 
-MAYA: And another one. Give arguments in radians unless the question says otherwise, and keep them exact on paper one, like two pi over three, not two point zero nine.
+MAYA: Recap. The Argand diagram plots a plus b i at the point a, b, with the real axis horizontal and the imaginary axis vertical. The modulus is the distance from the origin, the square root of a squared plus b squared. The argument is the angle from the positive real axis, between negative pi and pi. Always sketch to find the right quadrant. Addition is vector addition, and the conjugate is a reflection in the real axis.
 
-JONAH: Recap. The Argand diagram plots a plus b i at the point a, b, with the real axis horizontal and the imaginary axis vertical. The modulus is the distance from the origin, the square root of a squared plus b squared. The argument is the angle from the positive real axis, between negative pi and pi. Always sketch to find the right quadrant. Addition is vector addition, and the conjugate is a reflection in the real axis.
+JONAH: Next episode, we use a powerful idea: two complex numbers are equal only if their real parts and their imaginary parts are both equal.
 
-MAYA: Next episode, we use a powerful idea: two complex numbers are equal only if their real parts and their imaginary parts are both equal.
-
-JONAH: See you there.
+MAYA: See you there.
