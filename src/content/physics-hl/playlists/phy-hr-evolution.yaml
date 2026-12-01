@@ -1,0 +1,178 @@
+id: phy-hr-evolution
+title: "HR Diagrams and Stellar Evolution"
+topic: phy-e
+order: 10
+syllabus: "E.5"
+level: SL
+description: >-
+  The life story of stars on one chart. Reading the Hertzsprung–Russell diagram, star
+  birth, red giants and supergiants, white dwarfs, neutron stars, black holes and the
+  origin of the elements.
+tracks:
+  - id: phy-hr-evolution-01
+    title: "The HR Diagram: A Map of the Stars"
+    description: "Backwards temperature axes, the main sequence, giants and dwarfs."
+    style: podcast
+  - id: phy-hr-evolution-02
+    title: "Birth of a Star: From Nebula to Main Sequence"
+    description: "Gravitational collapse, heating and the moment fusion switches on."
+    style: podcast
+  - id: phy-hr-evolution-03
+    title: "Life After the Main Sequence: Giants and Supergiants"
+    description: "Core contraction, shell burning and the swelling of dying stars."
+    style: podcast
+  - id: phy-hr-evolution-04
+    title: "Stellar Remnants: White Dwarfs, Neutron Stars and Black Holes"
+    description: "Planetary nebulae, supernovae and the mass limits that decide a star's fate."
+    style: podcast
+  - id: phy-hr-evolution-05
+    title: "Nucleosynthesis: Where the Elements Come From"
+    description: "Fusion up to iron, and why heavier elements need supernovae and neutron-star mergers."
+    style: podcast
+  - id: phy-hr-evolution-06
+    title: HR Diagram Exam Clinic
+    description: "Sketching evolutionary paths and comparing radii from L and T."
+    style: podcast
+questions:
+  - id: phy-hr-evolution-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Which describes the axes of a Hertzsprung–Russell (HR) diagram?
+
+      **A.** Luminosity (vertical) against surface temperature increasing to the right (horizontal)
+
+      **B.** Luminosity (vertical) against surface temperature increasing to the left (horizontal)
+
+      **C.** Mass (vertical) against radius (horizontal)
+
+      **D.** Apparent brightness (vertical) against distance (horizontal)
+    answer: |
+      B
+    explanation: |
+      An HR diagram plots luminosity (usually on a logarithmic scale, often relative to the Sun) against surface temperature, with temperature **decreasing** from left to right (also logarithmic). Hot blue stars are on the left, cool red stars on the right.
+  - id: phy-hr-evolution-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What will the Sun eventually become at the end of its evolution?
+
+      **A.** A neutron star
+
+      **B.** A black hole
+
+      **C.** A white dwarf
+
+      **D.** A red supergiant remnant
+    answer: |
+      C
+    explanation: |
+      The Sun will become a red giant, eject its outer layers as a planetary nebula, and leave its core as a white dwarf. Its core mass will be well below the Chandrasekhar limit of about $1.4\,M_\odot$, so electron degeneracy pressure can support it.
+  - id: phy-hr-evolution-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A white dwarf has a surface temperature of $12\,000\ \text{K}$ and a luminosity of $0.010\,L_\odot$. The Sun's surface temperature is $5800\ \text{K}$. Determine the radius of the white dwarf in terms of the Sun's radius $R_\odot$.
+    answer: |
+      $0.023\,R_\odot$
+    explanation: |
+      From $L = 4\pi R^2\sigma T^4$: $\dfrac{L}{L_\odot} = \left(\dfrac{R}{R_\odot}\right)^2\left(\dfrac{T}{T_\odot}\right)^4$
+
+      $$\frac{R}{R_\odot} = \sqrt{\frac{L}{L_\odot}}\left(\frac{T_\odot}{T}\right)^2 = \sqrt{0.010}\times\left(\frac{5800}{12000}\right)^2 = 0.10\times0.234 = 0.023$$
+
+      It is roughly Earth-sized, despite being hotter than the Sun, which is why it is so dim.
+  - id: phy-hr-evolution-q4
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What process provides the energy of a main-sequence star?
+
+      **A.** Fusion of hydrogen into helium in the core
+
+      **B.** Fusion of helium into carbon in the core
+
+      **C.** Gravitational contraction of the whole star
+
+      **D.** Fission of heavy elements in the core
+    answer: |
+      A
+    explanation: |
+      The main sequence is the long, stable phase in which a star fuses hydrogen into helium in its core. Helium fusion begins later, in the red giant phase.
+  - id: phy-hr-evolution-q5
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      Describe the evolution of a main-sequence star of mass $20\,M_\odot$ after it has used up the hydrogen in its core, and state its likely final state. [5]
+    answer: |
+      Core contracts and heats; hydrogen burns in a shell; the star swells into a red supergiant; successive fusion stages (He, C, O, Ne, Si) build up an iron core; fusion stops at iron; the core collapses in a supernova; the remnant is a neutron star or (for a very massive core) a black hole.
+    explanation: |
+      Marking points (one each, up to 5):
+
+      - When core hydrogen runs out, fusion in the core stops, the core contracts under gravity and heats up, while hydrogen continues to fuse in a shell around it.
+      - The outer layers expand and cool: the star becomes a red supergiant (moves up and to the right on the HR diagram).
+      - The core becomes hot enough for helium fusion, then for successively heavier elements (carbon, neon, oxygen, silicon), in an onion-like layered structure.
+      - Fusion stops at iron, since fusing iron does not release energy; the iron core can no longer support itself.
+      - When the core exceeds the Chandrasekhar limit (about $1.4\,M_\odot$) it collapses catastrophically and the outer layers are blown off in a (type II) supernova.
+      - The remnant is a neutron star (supported by neutron degeneracy pressure) if its mass is below the Oppenheimer–Volkoff limit (about $2$–$3\,M_\odot$); otherwise it becomes a black hole.
+  - id: phy-hr-evolution-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Two stars, A and B, have the same surface temperature. Star A is on the main sequence with luminosity $1.0\,L_\odot$; star B is a red giant with luminosity $100\,L_\odot$.
+
+      **(a)** Determine the ratio $\dfrac{R_B}{R_A}$. [2]
+
+      **(b)** Both stars have the same apparent brightness as seen from Earth. Determine $\dfrac{d_B}{d_A}$. [2]
+
+      **(c)** Explain, with reference to its core, why star B is much larger than star A even though it may have a similar mass. [3]
+    answer: |
+      **(a)** 10
+
+      **(b)** 10
+
+      **(c)** B's hydrogen-depleted core has contracted and heated; energy from shell fusion (and later helium fusion) increases the outward pressure on the envelope, which expands enormously and cools at the surface.
+    explanation: |
+      **(a)** With equal $T$, $L \propto R^2$: $\dfrac{R_B}{R_A} = \sqrt{\dfrac{100}{1.0}} = 10$
+
+      **(b)** $b = \dfrac{L}{4\pi d^2}$; equal $b$ means $d \propto \sqrt{L}$: $\dfrac{d_B}{d_A} = \sqrt{100} = 10$
+
+      **(c)** Star B has exhausted hydrogen in its core. With no core fusion, the core contracts under gravity and heats up, igniting hydrogen fusion in a shell around it at a higher rate than before. The increased energy output raises the outward pressure on the outer layers, which expand to a much larger radius. The large surface area means the star is very luminous despite its cool surface.
+  - id: phy-hr-evolution-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      For main-sequence stars, luminosity is related to mass approximately by $L \propto M^{3.5}$. The Sun's main-sequence lifetime is about $1\times10^{10}$ years.
+
+      **(a)** Explain why the main-sequence lifetime of a star is proportional to $\dfrac{M}{L}$. [2]
+
+      **(b)** Hence estimate the main-sequence lifetime of a star of mass $4\,M_\odot$. [3]
+
+      **(c)** Comment on what your answer suggests about the likelihood of complex life developing around such a star. [1]
+    answer: |
+      **(a)** The fuel available is proportional to $M$, and the rate of using it is proportional to $L$.
+
+      **(b)** About $3\times10^{8}$ years
+
+      **(c)** Much shorter than the roughly $4\times10^{9}$ years complex life took on Earth, so it is unlikely.
+    explanation: |
+      **(a)** The amount of hydrogen available for fusion (and so the total energy that can be released) is roughly proportional to the star's mass $M$. Luminosity $L$ is the rate at which that energy is released. Lifetime $\approx$ energy available ÷ rate of use $\propto M/L$.
+
+      **(b)** $t \propto \dfrac{M}{M^{3.5}} = M^{-2.5}$
+
+      $$t = 1\times10^{10}\times4^{-2.5} = 1\times10^{10}\times\frac{1}{32} = 3.1\times10^{8}\ \text{years}$$
+
+      **(c)** On Earth, complex life took billions of years to evolve; a few hundred million years of stable output is probably too short.

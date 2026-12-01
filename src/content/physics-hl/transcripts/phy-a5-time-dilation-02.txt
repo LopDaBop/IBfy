@@ -1,6 +1,6 @@
-JONAH: Last time Maya promised we'd derive the time dilation formula ourselves. So, Maya, pen and paper, or in this case, ears and imagination.
+JONAH: Today we derive the time dilation formula ourselves.
 
-MAYA: Let's build it. All you need is the light clock, Pythagoras, and the second postulate. Picture two parallel mirrors facing each other, one on the floor of a spaceship, one on the ceiling. The gap between them is L. A pulse of light bounces up and down. One tick is one round trip: up and back.
+MAYA: All you need is the light clock, Pythagoras, and the second postulate. Picture two parallel mirrors facing each other, one on the floor of a spaceship, one on the ceiling. The gap between them is L. A pulse of light bounces up and down. One tick is one round trip: up and back.
 
 JONAH: Fine. Let's start in the spaceship.
 
@@ -8,11 +8,11 @@ MAYA: In the spaceship frame, the clock is at rest. The light goes straight up a
 
 JONAH: And that's the proper time, because the start and end of the tick happen at the same place, the bottom mirror, which isn't moving in this frame.
 
-MAYA: Exactly right. Now switch frames. You're on Earth, and the spaceship moves past horizontally at speed v. The mirrors are horizontal, one above the other, so the motion is parallel to the mirror surfaces.
+MAYA: Exactly right. Now switch frames. You're on Earth, and the spaceship moves past horizontally at speed v.
 
 JONAH: So while the light goes up, the top mirror slides sideways.
 
-MAYA: Right. Let's call the time for one tick in your frame delta t. Then the upward half takes delta t over two. During that half, the spaceship moves sideways by v times delta t over two. Meanwhile the light has to climb the vertical gap L, but it also has to move sideways to meet the mirror. So the light travels along the hypotenuse of a right-angled triangle.
+MAYA: Right. Let's call the time for one tick in your frame delta t. Then the upward half takes delta t over two. During that half, the spaceship moves sideways by v times delta t over two. So the light travels along the hypotenuse of a right-angled triangle.
 
 JONAH: Let me draw it. Horizontal side, v delta t over two. Vertical side, L. Hypotenuse, the light's path.
 
@@ -34,9 +34,9 @@ JONAH: That's delta t naught, the proper time! So delta t equals delta t naught 
 
 MAYA: There it is. Delta t equals gamma delta t naught, from nothing but a triangle and the constancy of c.
 
-JONAH: That's genuinely satisfying. One thing, though: why is the vertical side still L in my frame? Doesn't the spaceship shrink?
+JONAH: Satisfying. But why is the vertical side still L in my frame? Doesn't the spaceship shrink?
 
-MAYA: Great question. Length contraction only happens along the direction of motion. The mirror separation is perpendicular to the motion, so both observers agree it's L. In fact you can prove it must be so: if perpendicular lengths changed, two observers could disagree about which of two passing rods was taller in a way that would single out one frame, and the first postulate forbids that.
+MAYA: Length contraction only happens along the direction of motion. The mirror separation is perpendicular to the motion, so both observers agree it's L.
 
 JONAH: Okay. Worked example?
 
@@ -64,7 +64,7 @@ MAYA: That's the whole idea in one picture. The same light, the same speed, but 
 
 JONAH: Misconceptions?
 
-MAYA: Two. First, students sometimes think the light gets a sideways boost and travels faster. No, it's c in both frames. That's the whole point. Second, people think this only applies to light clocks. But if a wristwatch on the ship ran at a different rate from the light clock beside it, the astronaut could detect their motion. So every clock, and every process, slows by the same factor.
+MAYA: Two. First, students sometimes think the light gets a sideways boost and travels faster. No, it's c in both frames. That's the whole point. Second, people think this only applies to light clocks. In fact every clock, and every process, slows by the same factor.
 
 JONAH: Exam tip?
 

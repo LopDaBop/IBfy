@@ -436,3 +436,511 @@ questions:
       Separate: $\frac1y\,dy = \frac{\cos x}{1 + \sin x}\,dx$. The right side is (derivative of denominator) over denominator:
       $$\ln|y| = \ln(1 + \sin x) + c \Rightarrow y = A(1 + \sin x).$$
       $y(0) = 2 \Rightarrow A = 2$, so $y = 2(1 + \sin x)$.
+  - id: aa-t5-more-017
+    topic: aa-t5
+    syllabus: "5.18"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A tank initially holds $100$ litres of pure water. Brine containing $2$ g of salt per litre flows in at $3$ litres per minute, and the well-mixed solution flows out at the same rate. Let $A$ grams be the mass of salt in the tank after $t$ minutes.
+
+      **(a)** Explain why $\dfrac{dA}{dt} = 6 - \dfrac{3A}{100}$.
+
+      **(b)** Solve the differential equation to show that $A = 200\left(1 - e^{-0.03t}\right)$.
+
+      **(c)** Find the time taken for the tank to contain $100$ g of salt.
+
+      **(d)** State the long-term mass of salt in the tank, and interpret it in context.
+    answer: |
+      **(a)** Rate in minus rate out.
+
+      **(b)** Shown.
+
+      **(c)** $23.1$ minutes
+
+      **(d)** $200$ g: the concentration approaches that of the incoming brine, $2$ g per litre.
+    explanation: |
+      **(a)** Salt enters at $2\times3 = 6$ g per minute. The volume stays at $100$ L, so the concentration is $\frac{A}{100}$ g per litre, and salt leaves at $3\cdot\frac{A}{100}$ g per minute.
+
+      **(b)** $\frac{dA}{dt} = \frac{600 - 3A}{100}$. Separate (for $A < 200$):
+      $$\int\frac{1}{600 - 3A}\,dA = \int\frac{1}{100}\,dt \Rightarrow -\frac13\ln(600 - 3A) = \frac{t}{100} + c.$$
+      At $t = 0$, $A = 0$: $c = -\frac13\ln600$. So $\ln\frac{600 - 3A}{600} = -0.03t$, i.e. $1 - \frac{A}{200} = e^{-0.03t}$, giving $A = 200(1 - e^{-0.03t})$.
+
+      (Alternatively, use the integrating factor $e^{0.03t}$ on $\frac{dA}{dt} + 0.03A = 6$.)
+
+      **(c)** $e^{-0.03t} = \frac12 \Rightarrow t = \frac{\ln2}{0.03} \approx 23.1$ minutes.
+
+      **(d)** As $t\to\infty$, $e^{-0.03t}\to0$, so $A\to200$ g. That is $2$ g per litre in $100$ L: the tank's concentration tends to the incoming concentration.
+  - id: aa-t5-more-018
+    topic: aa-t5
+    syllabus: "5.18"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Consider the differential equation
+      $$\frac{dy}{dx} = \frac{y^2 - x^2}{2xy}, \qquad x > 0,\ y > 0.$$
+
+      **(a)** Use the substitution $y = vx$ to show that $x\dfrac{dv}{dx} = -\dfrac{1 + v^2}{2v}$.
+
+      **(b)** Hence show that the general solution can be written as $x^2 + y^2 = Ax$, where $A$ is a constant.
+
+      **(c)** Given that $y = 1$ when $x = 1$, find the particular solution and describe its graph geometrically.
+    answer: |
+      **(a)**, **(b)** Shown.
+
+      **(c)** $x^2 + y^2 = 2x$: the upper half of the circle with centre $(1, 0)$ and radius $1$.
+    explanation: |
+      **(a)** $\frac{y^2 - x^2}{2xy} = \frac{v^2 - 1}{2v}$ and $\frac{dy}{dx} = v + x\frac{dv}{dx}$:
+      $$x\frac{dv}{dx} = \frac{v^2 - 1}{2v} - v = \frac{v^2 - 1 - 2v^2}{2v} = -\frac{1 + v^2}{2v}.$$
+
+      **(b)** Separate:
+      $$\int\frac{2v}{1 + v^2}\,dv = -\int\frac1x\,dx \Rightarrow \ln(1 + v^2) = -\ln x + c \Rightarrow 1 + v^2 = \frac{A}{x}.$$
+      With $v = \frac yx$: $1 + \frac{y^2}{x^2} = \frac Ax \Rightarrow x^2 + y^2 = Ax$.
+
+      **(c)** $1 + 1 = A \Rightarrow A = 2$, so $x^2 + y^2 = 2x$. Completing the square, $(x - 1)^2 + y^2 = 1$: a circle of radius $1$ centred at $(1, 0)$, of which the solution is the part with $y > 0$.
+  - id: aa-t5-more-019
+    topic: aa-t5
+    syllabus: "5.18"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Solve the differential equation
+      $$x\frac{dy}{dx} - 2y = x^3e^x, \qquad x > 0,$$
+      given that $y = 2e$ when $x = 1$.
+    answer: |
+      $y = x^2\left(e^x + e\right)$
+    explanation: |
+      Standard form: $\frac{dy}{dx} - \frac2xy = x^2e^x$. Integrating factor:
+      $$e^{\int-\frac2x\,dx} = e^{-2\ln x} = x^{-2}.$$
+      Then $\frac{d}{dx}\left(\frac{y}{x^2}\right) = e^x$, so $\frac{y}{x^2} = e^x + C$.
+
+      At $x = 1$: $2e = e + C \Rightarrow C = e$. Hence $y = x^2(e^x + e)$.
+
+      **Common mistake:** finding the integrating factor from the unreduced equation, using $P(x) = -2$ instead of $-\frac2x$.
+  - id: aa-t5-more-020
+    topic: aa-t5
+    syllabus: "5.19"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Write down the Maclaurin series of $e^u$ up to and including the term in $u^4$, and of $\sin x$ up to and including the term in $x^3$.
+
+      **(b)** Hence show that the Maclaurin series of $e^{\sin x}$, up to and including the term in $x^4$, is
+      $$1 + x + \frac{x^2}{2} - \frac{x^4}{8}.$$
+
+      **(c)** Use your answer to (b) to find $\displaystyle\lim_{x\to0}\frac{e^{\sin x} - 1 - x}{x^2}$.
+    answer: |
+      **(a)** $e^u \approx 1 + u + \frac{u^2}{2} + \frac{u^3}{6} + \frac{u^4}{24}$, $\sin x \approx x - \frac{x^3}{6}$
+
+      **(b)** Shown.
+
+      **(c)** $\dfrac12$
+    explanation: |
+      **(b)** Let $u = \sin x = x - \frac{x^3}{6} + \ldots$ Work out each power of $u$ up to $x^4$:
+      - $u = x - \frac{x^3}{6}$
+      - $u^2 = x^2 - \frac{x^4}{3}$
+      - $u^3 = x^3 + \ldots$ (next term is $x^5$)
+      - $u^4 = x^4 + \ldots$
+
+      Substitute:
+      $$1 + \left(x - \frac{x^3}{6}\right) + \frac12\left(x^2 - \frac{x^4}{3}\right) + \frac{x^3}{6} + \frac{x^4}{24}.$$
+      Collect: $x^3$: $-\frac16 + \frac16 = 0$; $x^4$: $-\frac16 + \frac1{24} = -\frac18$. So
+      $$e^{\sin x} \approx 1 + x + \frac{x^2}{2} - \frac{x^4}{8}.$$
+
+      **(c)** $\frac{e^{\sin x} - 1 - x}{x^2} = \frac12 - \frac{x^2}{8} + \ldots \to \frac12$.
+
+      **Common mistake:** ignoring the $-\frac{x^3}{6}$ inside $u^2$. It contributes $2\cdot x\cdot\left(-\frac{x^3}{6}\right) = -\frac{x^4}{3}$, which is needed for the $x^4$ coefficient.
+  - id: aa-t5-more-021
+    topic: aa-t5
+    syllabus: "5.19 · 5.13"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      **(a)** Write down the first three terms of the Maclaurin series for $\dfrac{1}{1 + t^2}$.
+
+      **(b)** Hence show that $\arctan x \approx x - \dfrac{x^3}{3} + \dfrac{x^5}{5}$.
+
+      **(c)** Hence find $\displaystyle\lim_{x\to0}\frac{\arctan x - x}{x^3}$.
+
+      **(d)** Use the series to show that $\displaystyle\int_0^{0.5}\arctan\left(x^2\right)dx \approx \frac{37}{896}$.
+    answer: |
+      **(a)** $1 - t^2 + t^4$
+
+      **(b)** Shown.
+
+      **(c)** $-\dfrac13$
+
+      **(d)** Shown.
+    explanation: |
+      **(a)** Binomial series $(1 + u)^{-1} = 1 - u + u^2 - \ldots$ with $u = t^2$: $1 - t^2 + t^4$.
+
+      **(b)** $\arctan x = \int_0^x\frac{1}{1 + t^2}\,dt$ (since $\arctan 0 = 0$), so integrating term by term gives $x - \frac{x^3}{3} + \frac{x^5}{5}$.
+
+      **(c)** $\frac{\arctan x - x}{x^3} = -\frac13 + \frac{x^2}{5} - \ldots \to -\frac13$.
+
+      **(d)** Replace $x$ by $x^2$: $\arctan(x^2) \approx x^2 - \frac{x^6}{3}$. Then
+      $$\int_0^{0.5}\left(x^2 - \frac{x^6}{3}\right)dx = \frac{(0.5)^3}{3} - \frac{(0.5)^7}{21} = \frac{1}{24} - \frac{1}{2688} = \frac{112 - 1}{2688} = \frac{111}{2688} = \frac{37}{896}.$$
+      This is about $0.04129$; the true value is $0.04130$ to 4 s.f.
+  - id: aa-t5-more-022
+    topic: aa-t5
+    syllabus: "5.19 · 5.18"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The function $y = f(x)$ satisfies $\dfrac{dy}{dx} = 1 + xy$ and $f(0) = 0$.
+
+      **(a)** Show that $\dfrac{d^2y}{dx^2} = y + x\dfrac{dy}{dx}$ and $\dfrac{d^3y}{dx^3} = 2\dfrac{dy}{dx} + x\dfrac{d^2y}{dx^2}$.
+
+      **(b)** Given also that $\dfrac{d^4y}{dx^4} = 3\dfrac{d^2y}{dx^2} + x\dfrac{d^3y}{dx^3}$ and $\dfrac{d^5y}{dx^5} = 4\dfrac{d^3y}{dx^3} + x\dfrac{d^4y}{dx^4}$, find the Maclaurin series for $f(x)$ up to and including the term in $x^5$.
+
+      **(c)** Explain why the series contains only odd powers of $x$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $f(x) \approx x + \dfrac{x^3}{3} + \dfrac{x^5}{15}$
+
+      **(c)** $f$ is an odd function: $-f(-x)$ satisfies the same equation and initial condition.
+    explanation: |
+      **(a)** Differentiate $y' = 1 + xy$ using the product rule: $y'' = y + xy'$. Again: $y''' = y' + (y' + xy'') = 2y' + xy''$.
+
+      **(b)** At $x = 0$:
+      - $y = 0$, $y' = 1$, $y'' = 0$, $y''' = 2$, $y'''' = 0$, $y^{(5)} = 4(2) = 8$.
+
+      $$f(x) \approx x + \frac{2}{3!}x^3 + \frac{8}{5!}x^5 = x + \frac{x^3}{3} + \frac{x^5}{15}.$$
+
+      **(c)** Let $g(x) = -f(-x)$. Then $g'(x) = f'(-x) = 1 + (-x)f(-x) = 1 + xg(x)$ and $g(0) = 0$, so $g$ solves the same problem and $g = f$. Hence $f(-x) = -f(x)$: $f$ is odd, and an odd function's Maclaurin series has only odd powers. (You can also see it in (b): every even derivative at $0$ is a multiple of the previous even one, which starts from $y(0) = 0$.)
+  - id: aa-t5-more-023
+    topic: aa-t5
+    syllabus: "5.12 · 5.13"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      The function $f$ is defined by
+      $$f(x) = \begin{cases}\dfrac{e^{2x} - 1}{x}, & x \ne 0 \\ k, & x = 0.\end{cases}$$
+
+      **(a)** Find the value of $k$ for which $f$ is continuous at $x = 0$.
+
+      **(b)** For this value of $k$, use the definition of the derivative to show that $f'(0) = 2$.
+    answer: |
+      **(a)** $k = 2$
+
+      **(b)** Shown.
+    explanation: |
+      **(a)** Continuity requires $k = \lim_{x\to0}\frac{e^{2x} - 1}{x}$. This is $\frac00$, so by L'Hôpital: $\lim\frac{2e^{2x}}{1} = 2$. So $k = 2$.
+
+      **(b)**
+      $$f'(0) = \lim_{h\to0}\frac{f(h) - f(0)}{h} = \lim_{h\to0}\frac{\frac{e^{2h} - 1}{h} - 2}{h} = \lim_{h\to0}\frac{e^{2h} - 1 - 2h}{h^2}.$$
+      Form $\frac00$; L'Hôpital twice:
+      $$\lim\frac{2e^{2h} - 2}{2h} = \lim\frac{4e^{2h}}{2} = 2.$$
+      (Series check: $e^{2h} - 1 - 2h = 2h^2 + \ldots$, so the quotient tends to $2$.)
+  - id: aa-t5-more-024
+    topic: aa-t5
+    syllabus: "5.11 · 5.16"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Let $f(x) = x^2e^{-x}$.
+
+      **(a)** Use integration by parts to show that $\displaystyle\int_0^kx^2e^{-x}\,dx = 2 - e^{-k}\left(k^2 + 2k + 2\right)$.
+
+      **(b)** The region under the graph of $f$ from $x = 0$ to $x = k$ has area $1$. Find $k$.
+
+      **(c)** Find the limit of the area under the graph of $f$ from $x = 0$ to $x = k$ as $k \to \infty$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $k \approx 2.67$
+
+      **(c)** $2$
+    explanation: |
+      **(a)** Parts twice with the polynomial as $u$:
+      $$\int x^2e^{-x}dx = -x^2e^{-x} + \int2xe^{-x}dx = -x^2e^{-x} - 2xe^{-x} - 2e^{-x} = -e^{-x}(x^2 + 2x + 2).$$
+      Evaluate from $0$ to $k$: $-e^{-k}(k^2 + 2k + 2) + 2$.
+
+      **(b)** $f \ge 0$, so area $=$ integral. Solve $2 - e^{-k}(k^2 + 2k + 2) = 1$ on the GDC: $k \approx 2.67$.
+
+      **(c)** $e^{-k}(k^2 + 2k + 2) \to 0$ (exponentials beat polynomials), so the area tends to $2$.
+  - id: aa-t5-more-025
+    topic: aa-t5
+    syllabus: "5.5 · 5.7 · 5.8 · 5.16"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The derivative of a function $f$ is $f'(x) = (x - 2)e^x$, and $f(0) = 1$.
+
+      **(a)** Find $f(x)$.
+
+      **(b)** Find the exact coordinates of the stationary point of $f$ and determine its nature.
+
+      **(c)** Find the exact coordinates of the point of inflection of $f$.
+    answer: |
+      **(a)** $f(x) = (x - 3)e^x + 4$
+
+      **(b)** $\left(2, 4 - e^2\right)$, a minimum
+
+      **(c)** $\left(1, 4 - 2e\right)$
+    explanation: |
+      **(a)** By parts with $u = x - 2$, $v = e^x$:
+      $$\int(x - 2)e^x\,dx = (x - 2)e^x - \int e^x\,dx = (x - 3)e^x + C.$$
+      $f(0) = -3 + C = 1 \Rightarrow C = 4$.
+
+      **(b)** $f'(x) = 0 \iff x = 2$ (as $e^x \ne 0$). $f'$ changes from negative to positive there, so it is a minimum: $f(2) = 4 - e^2$.
+
+      **(c)** $f''(x) = e^x + (x - 2)e^x = (x - 1)e^x$, which changes sign at $x = 1$. $f(1) = 4 - 2e$.
+  - id: aa-t5-more-026
+    topic: aa-t5
+    syllabus: "5.15 · 5.16"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Express $\dfrac{3x + 1}{x^2 - 1}$ in partial fractions.
+
+      **(b)** Hence show that $\displaystyle\int_2^3\frac{3x + 1}{x^2 - 1}\,dx = \ln\frac{16}{3}$.
+    answer: |
+      **(a)** $\dfrac{2}{x - 1} + \dfrac{1}{x + 1}$
+
+      **(b)** Shown.
+    explanation: |
+      **(a)** $3x + 1 = A(x + 1) + B(x - 1)$. $x = 1$: $4 = 2A$, $A = 2$. $x = -1$: $-2 = -2B$, $B = 1$.
+
+      **(b)**
+      $$\Bigl[2\ln(x - 1) + \ln(x + 1)\Bigr]_2^3 = (2\ln2 + \ln4) - (0 + \ln3) = \ln\frac{4\cdot4}{3} = \ln\frac{16}{3}.$$
+  - id: aa-t5-more-027
+    topic: aa-t5
+    syllabus: "5.8"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A window is in the shape of a rectangle of width $2r$ m and height $h$ m, topped by a semicircle of radius $r$ m. The total perimeter of the window is $6$ m.
+
+      **(a)** Show that the area of the window is $A = 6r - 2r^2 - \dfrac{\pi r^2}{2}$.
+
+      **(b)** Find the value of $r$ that maximises the area, and the maximum area.
+
+      **(c)** Show that for the maximum window, $h = r$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $r = \dfrac{6}{4 + \pi} \approx 0.840$ m; $A = \dfrac{18}{4 + \pi} \approx 2.52$ m$^2$
+
+      **(c)** Shown.
+    explanation: |
+      **(a)** Perimeter: $2h + 2r + \pi r = 6$, so $2h = 6 - 2r - \pi r$.
+      Area: $A = 2rh + \frac12\pi r^2 = r(6 - 2r - \pi r) + \frac12\pi r^2 = 6r - 2r^2 - \frac{\pi r^2}{2}$.
+
+      **(b)** $A'(r) = 6 - 4r - \pi r = 0 \Rightarrow r = \frac{6}{4 + \pi} \approx 0.840$. $A''(r) = -(4 + \pi) < 0$, a maximum.
+      Since $A = 6r - \frac{4 + \pi}{2}r^2$ and $(4 + \pi)r = 6$: $A = 6r - 3r = 3r = \frac{18}{4 + \pi} \approx 2.52$ m$^2$.
+
+      **(c)** $2h = 6 - (2 + \pi)r = (4 + \pi)r - (2 + \pi)r = 2r$, so $h = r$.
+  - id: aa-t5-more-028
+    topic: aa-t5
+    syllabus: "5.6 · 5.9"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      A particle oscillates on a straight line with displacement $s(t) = 3\sin2t + 4\cos2t$ cm, $t \ge 0$.
+
+      **(a)** Find expressions for the velocity and acceleration, and show that $a = -4s$.
+
+      **(b)** Find the first time at which the particle is at rest, giving your answer in terms of an inverse trigonometric function.
+
+      **(c)** Find the displacement at that time.
+
+      **(d)** Find the maximum speed of the particle.
+    answer: |
+      **(a)** $v = 6\cos2t - 8\sin2t$, $a = -12\sin2t - 16\cos2t = -4s$
+
+      **(b)** $t = \dfrac12\arctan\dfrac34$
+
+      **(c)** $5$ cm
+
+      **(d)** $10$ cm s$^{-1}$
+    explanation: |
+      **(a)** $v = \frac{ds}{dt} = 6\cos2t - 8\sin2t$; $a = -12\sin2t - 16\cos2t = -4(3\sin2t + 4\cos2t) = -4s$.
+
+      **(b)** $v = 0 \iff \tan2t = \frac68 = \frac34$. The smallest positive solution is $2t = \arctan\frac34$, i.e. $t = \frac12\arctan\frac34$.
+
+      **(c)** With $\tan2t = \frac34$ and $2t$ acute: $\sin2t = \frac35$, $\cos2t = \frac45$, so $s = \frac95 + \frac{16}{5} = 5$ cm. This is the amplitude: the particle turns at its furthest point.
+
+      **(d)** $v = 6\cos2t - 8\sin2t$ can be written as $R\cos(2t + \alpha)$ with $R = \sqrt{6^2 + 8^2} = 10$, so the maximum speed is $10$ cm s$^{-1}$ (reached when $a = 0$, i.e. $s = 0$).
+  - id: aa-t5-more-029
+    topic: aa-t5
+    syllabus: "5.11 · 5.17"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The region $R$ is enclosed by the curves $y = \sqrt{x}$ and $y = x^2$.
+
+      **(a)** Find the area of $R$.
+
+      **(b)** Find the volume of the solid formed when $R$ is rotated through $2\pi$ about the $x$-axis.
+
+      **(c)** Find the volume of the solid formed when $R$ is rotated through $2\pi$ about the $y$-axis, and explain why it equals your answer to (b).
+    answer: |
+      **(a)** $\dfrac13$
+
+      **(b)** $\dfrac{3\pi}{10}$
+
+      **(c)** $\dfrac{3\pi}{10}$; the region is symmetric in the line $y = x$.
+    explanation: |
+      The curves meet at $(0,0)$ and $(1,1)$, with $\sqrt x \ge x^2$ on $[0,1]$.
+
+      **(a)** $\int_0^1(\sqrt x - x^2)\,dx = \frac23 - \frac13 = \frac13$.
+
+      **(b)** Washers: $V = \pi\int_0^1\left(x - x^4\right)dx = \pi\left(\frac12 - \frac15\right) = \frac{3\pi}{10}$.
+
+      **(c)** In terms of $y$: the outer curve is $x = \sqrt y$ (from $y = x^2$) and the inner is $x = y^2$ (from $y = \sqrt x$):
+      $$V = \pi\int_0^1\left(y - y^4\right)dy = \frac{3\pi}{10}.$$
+      Reflecting $R$ in $y = x$ swaps the two curves and maps $R$ onto itself, while swapping the roles of the axes, so the two volumes must be equal.
+  - id: aa-t5-more-030
+    topic: aa-t5
+    syllabus: "5.15 · 5.11"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Show that $\dfrac{d}{dx}\left(x\arcsin x + \sqrt{1 - x^2}\right) = \arcsin x$.
+
+      **(b)** Hence find the exact value of $\displaystyle\int_0^{1/2}\arcsin x\,dx$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\dfrac{\pi}{12} + \dfrac{\sqrt3}{2} - 1$
+    explanation: |
+      **(a)** Product rule and chain rule:
+      $$\arcsin x + \frac{x}{\sqrt{1 - x^2}} + \frac{-2x}{2\sqrt{1 - x^2}} = \arcsin x.$$
+
+      **(b)**
+      $$\Bigl[x\arcsin x + \sqrt{1 - x^2}\Bigr]_0^{1/2} = \frac12\cdot\frac\pi6 + \frac{\sqrt3}{2} - (0 + 1) = \frac\pi{12} + \frac{\sqrt3}{2} - 1.$$
+  - id: aa-t5-more-031
+    topic: aa-t5
+    syllabus: "5.19"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** Find the Maclaurin series for $\sqrt{1 + x}$ up to and including the term in $x^3$.
+
+      **(b)** By writing $\sqrt{10} = 3\sqrt{1 + \frac19}$, use your series to find an approximation for $\sqrt{10}$ as a fraction.
+
+      **(c)** State why the series in (a) may be used with $x = \frac19$.
+    answer: |
+      **(a)** $1 + \dfrac x2 - \dfrac{x^2}{8} + \dfrac{x^3}{16}$
+
+      **(b)** $\dfrac{12295}{3888} \approx 3.16229$
+
+      **(c)** The binomial series converges for $|x| < 1$, and $\frac19 < 1$.
+    explanation: |
+      **(a)** $(1 + x)^{1/2} = 1 + \frac12x + \frac{\frac12\left(-\frac12\right)}{2!}x^2 + \frac{\frac12\left(-\frac12\right)\left(-\frac32\right)}{3!}x^3 = 1 + \frac x2 - \frac{x^2}{8} + \frac{x^3}{16}$.
+
+      **(b)** $\sqrt{10} = \sqrt{9\left(1 + \frac19\right)} = 3\sqrt{1 + \frac19}$. With $x = \frac19$:
+      $$3\left(1 + \frac1{18} - \frac1{648} + \frac1{11664}\right) = 3\cdot\frac{11664 + 648 - 18 + 1}{11664} = \frac{3\cdot12295}{11664} = \frac{12295}{3888}.$$
+      This is $3.16229\ldots$, compared with $\sqrt{10} = 3.16228\ldots$
+
+      **(c)** The series for $(1 + x)^p$ converges for $|x| < 1$; a small value like $\frac19$ also makes it converge quickly.
+  - id: aa-t5-more-032
+    topic: aa-t5
+    syllabus: "5.13 · 5.16"
+    difficulty: hard
+    paper: 3
+    calculator: false
+    marks: 11
+    question: |
+      This question investigates the integrals $I_n = \displaystyle\int_0^\infty x^ne^{-x}\,dx$ for $n \in \mathbb{N}$, where $\displaystyle\int_0^\infty g(x)\,dx$ means $\displaystyle\lim_{R\to\infty}\int_0^R g(x)\,dx$.
+
+      **(a)** Use L'Hôpital's rule to show that $\displaystyle\lim_{R\to\infty}R^2e^{-R} = 0$. State, without proof, the value of $\displaystyle\lim_{R\to\infty}R^ne^{-R}$ for any $n \in \mathbb{N}$.
+
+      **(b)** Show that $I_0 = 1$.
+
+      **(c)** Use integration by parts to show that $I_n = nI_{n-1}$ for $n \ge 1$.
+
+      **(d)** Hence find a formula for $I_n$ in terms of $n$.
+
+      **(e)** By using the substitution $u = 2x$, find the exact value of $\displaystyle\int_0^\infty x^3e^{-2x}\,dx$.
+    answer: |
+      **(a)** Shown; the limit is $0$.
+
+      **(b)** Shown.
+
+      **(c)** Shown.
+
+      **(d)** $I_n = n!$
+
+      **(e)** $\dfrac38$
+    explanation: |
+      **(a)** $R^2e^{-R} = \frac{R^2}{e^R}$, form $\frac\infty\infty$. L'Hôpital twice: $\frac{2R}{e^R}$, then $\frac{2}{e^R} \to 0$. In general, $n$ applications give $\frac{n!}{e^R} \to 0$, so $\lim R^ne^{-R} = 0$.
+
+      **(b)** $\int_0^Re^{-x}\,dx = 1 - e^{-R} \to 1$.
+
+      **(c)** On $[0, R]$, parts with $u = x^n$, $\frac{dv}{dx} = e^{-x}$, $v = -e^{-x}$:
+      $$\int_0^Rx^ne^{-x}dx = \Bigl[-x^ne^{-x}\Bigr]_0^R + n\int_0^Rx^{n-1}e^{-x}dx = -R^ne^{-R} + n\int_0^Rx^{n-1}e^{-x}dx.$$
+      Let $R\to\infty$; by (a) the boundary term tends to $0$, so $I_n = nI_{n-1}$.
+
+      **(d)** $I_n = n\,I_{n-1} = n(n-1)I_{n-2} = \cdots = n!\,I_0 = n!$.
+
+      **(e)** $u = 2x$: $x = \frac u2$, $dx = \frac12du$, and the limits stay $0$ to $\infty$:
+      $$\int_0^\infty\frac{u^3}{8}e^{-u}\cdot\frac12\,du = \frac{1}{16}I_3 = \frac{6}{16} = \frac38.$$
+  - id: aa-t5-more-033
+    topic: aa-t5
+    syllabus: "5.6 · 5.8 · 5.13 · 5.14"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Let $f(x) = x^{1/x}$, $x > 0$.
+
+      **(a)** By considering $\ln f(x)$, show that $f'(x) = x^{1/x}\cdot\dfrac{1 - \ln x}{x^2}$.
+
+      **(b)** Find the exact maximum value of $f$, justifying that it is a maximum.
+
+      **(c)** Find $\displaystyle\lim_{x\to\infty}f(x)$.
+
+      **(d)** Hence, without a calculator, prove that $e^\pi > \pi^e$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $e^{1/e}$, at $x = e$
+
+      **(c)** $1$
+
+      **(d)** Shown.
+    explanation: |
+      **(a)** $\ln f = \frac{\ln x}{x}$. Differentiate implicitly (quotient rule on the right):
+      $$\frac{f'(x)}{f(x)} = \frac{x\cdot\frac1x - \ln x}{x^2} = \frac{1 - \ln x}{x^2}.$$
+      Multiply by $f(x) = x^{1/x}$.
+
+      **(b)** $x^{1/x} > 0$ and $x^2 > 0$, so the sign of $f'$ is the sign of $1 - \ln x$: positive for $x < e$, negative for $x > e$. Hence $x = e$ gives the global maximum, $f(e) = e^{1/e}$.
+
+      **(c)** $\ln f = \frac{\ln x}{x}$, form $\frac\infty\infty$; L'Hôpital gives $\frac{1/x}{1} \to 0$. So $f(x) = e^{\ln f} \to e^0 = 1$.
+
+      **(d)** Since $x = e$ is the global maximum and $\pi \ne e$: $\pi^{1/\pi} < e^{1/e}$. Both sides are positive, so raise both to the power $e\pi > 0$ (which preserves the inequality):
+      $$\pi^{e} < e^{\pi}.$$

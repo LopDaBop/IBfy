@@ -1,0 +1,978 @@
+questions:
+  - id: aa-t12-more-001
+    topic: aa-t1
+    syllabus: "1.2 · 1.3"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      An arithmetic sequence has first term $3$ and common difference $d \neq 0$. A geometric sequence has first term $3$ and common ratio $r$. The second terms of the two sequences are equal, and the sixth term of the arithmetic sequence equals the third term of the geometric sequence.
+
+      **(a)** Show that $r^2 - 5r + 4 = 0$.
+
+      **(b)** Find the values of $r$ and $d$.
+
+      **(c)** Find the least value of $n$ for which the sum of the first $n$ terms of the geometric sequence exceeds the sum of the first $n$ terms of the arithmetic sequence by more than $1000$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $r = 4$, $d = 9$
+
+      **(c)** $n = 6$
+    explanation: |
+      **(a)** $3 + d = 3r \Rightarrow d = 3r - 3$, and $3 + 5d = 3r^2$. Substituting: $3 + 15r - 15 = 3r^2 \Rightarrow 3r^2 - 15r + 12 = 0 \Rightarrow r^2 - 5r + 4 = 0$.
+
+      **(b)** $(r - 1)(r - 4) = 0$. If $r = 1$ then $d = 0$, which is not allowed. So $r = 4$ and $d = 9$.
+
+      **(c)** Geometric: $S_n = \frac{3(4^n - 1)}{3} = 4^n - 1$. Arithmetic: $S_n = \frac{n}{2}(6 + 9(n - 1)) = \frac{n(9n - 3)}{2}$.
+
+      | $n$ | geometric | arithmetic | difference |
+      |---|---|---|---|
+      | 4 | 255 | 66 | 189 |
+      | 5 | 1023 | 105 | 918 |
+      | 6 | 4095 | 153 | 3942 |
+
+      The least $n$ is $6$.
+  - id: aa-t12-more-002
+    topic: aa-t1
+    syllabus: "1.4"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Kai deposits \$200 at the end of every month into a savings account paying a nominal annual interest rate of 4.8%, compounded monthly.
+
+      **(a)** Find the value of the account after 10 years, to the nearest cent.
+
+      **(b)** Find the total interest earned in this time.
+
+      At the end of the 10 years Kai stops depositing and instead withdraws a fixed amount at the end of every month, so that the account is empty after a further 15 years. The interest rate is unchanged.
+
+      **(c)** Find the monthly withdrawal, to the nearest cent.
+    answer: |
+      **(a)** \$30 726.39
+
+      **(b)** \$6726.39
+
+      **(c)** \$239.79
+    explanation: |
+      **(a)** TVM: $N = 120$, $I\% = 4.8$, $PV = 0$, $PMT = -200$, $P/Y = C/Y = 12$; solve $FV = 30\,726.39$.
+
+      Equivalently $FV = 200 \cdot \dfrac{1.004^{120} - 1}{0.004} = 30\,726.39$.
+
+      **(b)** Deposits total $120 \times 200 = 24\,000$, so interest $= 30\,726.39 - 24\,000 = \$6726.39$.
+
+      **(c)** TVM: $N = 180$, $I\% = 4.8$, $PV = -30\,726.39$, $FV = 0$, $P/Y = C/Y = 12$; solve $PMT = 239.79$.
+
+      **Common mistake:** using $N = 15$ instead of $N = 180$ when payments are monthly.
+  - id: aa-t12-more-003
+    topic: aa-t1
+    syllabus: "1.7 · 2.9"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Solve $\log_2(x + 3) + \log_2(x - 1) = 5$.
+
+      Let $f(x) = \log_2(x + 3)$, for $x > -3$.
+
+      **(b)** Write down the equation of the vertical asymptote of the graph of $f$, and find its $x$-intercept and $y$-intercept.
+
+      **(c)** Find $f^{-1}(x)$.
+    answer: |
+      **(a)** $x = 5$
+
+      **(b)** $x = -3$; $(-2, 0)$; $(0, \log_2 3)$
+
+      **(c)** $f^{-1}(x) = 2^x - 3$
+    explanation: |
+      **(a)** $\log_2\left((x + 3)(x - 1)\right) = 5 \Rightarrow x^2 + 2x - 3 = 32 \Rightarrow x^2 + 2x - 35 = 0 \Rightarrow (x + 7)(x - 5) = 0$. Since we need $x > 1$, $x = 5$.
+
+      **(b)** Asymptote $x = -3$. $x$-intercept: $x + 3 = 1 \Rightarrow x = -2$. $y$-intercept: $f(0) = \log_2 3$.
+
+      **(c)** $x = \log_2(y + 3) \Rightarrow y + 3 = 2^x \Rightarrow f^{-1}(x) = 2^x - 3$.
+  - id: aa-t12-more-004
+    topic: aa-t1
+    syllabus: "1.9"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      The coefficient of $x^2$ in the expansion of $(1 + 2x)^n$ is $180$, where $n \in \mathbb{Z}^+$.
+
+      **(a)** Show that $n(n - 1) = 90$, and hence find $n$.
+
+      **(b)** Find the coefficient of $x^3$ in the expansion of $(1 - x)(1 + 2x)^n$.
+    answer: |
+      **(a)** $n = 10$
+
+      **(b)** $780$
+    explanation: |
+      **(a)** $\binom{n}{2}(2x)^2 = \frac{n(n - 1)}{2} \cdot 4x^2 = 2n(n - 1)x^2$. So $2n(n - 1) = 180 \Rightarrow n(n - 1) = 90 = 10 \times 9 \Rightarrow n = 10$ (rejecting $n = -9$).
+
+      **(b)** In $(1 + 2x)^{10}$: $x^2$ coefficient $180$; $x^3$ coefficient $\binom{10}{3}2^3 = 120 \times 8 = 960$.
+
+      $x^3$ in the product: $1 \times 960 + (-1) \times 180 = 780$.
+  - id: aa-t12-more-005
+    topic: aa-t1
+    syllabus: "1.10 · 1.11"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Let $f(x) = \dfrac{4 - 5x}{(1 - 2x)(1 + x)}$.
+
+      **(a)** Express $f(x)$ in partial fractions.
+
+      **(b)** Hence find the expansion of $f(x)$ in ascending powers of $x$, up to and including the term in $x^3$.
+
+      **(c)** State the set of values of $x$ for which this expansion is valid.
+    answer: |
+      **(a)** $\dfrac{1}{1 - 2x} + \dfrac{3}{1 + x}$
+
+      **(b)** $4 - x + 7x^2 + 5x^3$
+
+      **(c)** $|x| < \frac{1}{2}$
+    explanation: |
+      **(a)** $4 - 5x \equiv A(1 + x) + B(1 - 2x)$. $x = -1$: $9 = 3B$, $B = 3$. $x = \frac{1}{2}$: $\frac{3}{2} = \frac{3}{2}A$, $A = 1$.
+
+      **(b)** $(1 - 2x)^{-1} = 1 + 2x + 4x^2 + 8x^3 + \dots$ and $3(1 + x)^{-1} = 3 - 3x + 3x^2 - 3x^3 + \dots$
+
+      Adding: $4 - x + 7x^2 + 5x^3$.
+
+      **(c)** The first expansion needs $|2x| < 1$, the second $|x| < 1$. Both hold when $|x| < \frac{1}{2}$.
+
+      **Common mistake:** in (c), giving $|x| < 1$. The combined expansion is only valid where *both* parts are valid.
+  - id: aa-t12-more-006
+    topic: aa-t1
+    syllabus: "1.13 · 1.14"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Let $z = 1 - \sqrt{3}\,i$.
+
+      **(a)** Find the modulus and argument of $z$.
+
+      **(b)** Find $z^6$.
+
+      **(c)** Find the smallest positive integer $n$ for which $z^n$ is real, and the value of $z^n$ for this $n$.
+
+      **(d)** Solve $w^3 = z$, giving your answers in the form $re^{i\theta}$, where $r > 0$ and $-\pi < \theta \le \pi$.
+    answer: |
+      **(a)** $|z| = 2$, $\arg z = -\frac{\pi}{3}$
+
+      **(b)** $64$
+
+      **(c)** $n = 3$, $z^3 = -8$
+
+      **(d)** $w = \sqrt[3]{2}\,e^{-\frac{\pi}{9}i},\ \sqrt[3]{2}\,e^{\frac{5\pi}{9}i},\ \sqrt[3]{2}\,e^{-\frac{7\pi}{9}i}$
+    explanation: |
+      **(a)** $|z| = \sqrt{1 + 3} = 2$. Fourth quadrant, reference angle $\frac{\pi}{3}$: $\arg z = -\frac{\pi}{3}$.
+
+      **(b)** $z^6 = 2^6 e^{-2\pi i} = 64$.
+
+      **(c)** $z^n$ is real when $-\frac{n\pi}{3}$ is a multiple of $\pi$, i.e. when $n$ is a multiple of 3. Smallest: $n = 3$, $z^3 = 8e^{-\pi i} = -8$.
+
+      **(d)** $z = 2e^{i\left(-\frac{\pi}{3} + 2k\pi\right)}$, so $w = 2^{1/3}e^{i\left(-\frac{\pi}{9} + \frac{2k\pi}{3}\right)}$. $k = 0$: $-\frac{\pi}{9}$; $k = 1$: $\frac{5\pi}{9}$; $k = -1$: $-\frac{7\pi}{9}$.
+  - id: aa-t12-more-007
+    topic: aa-t1
+    syllabus: "1.14 · 2.12"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Let $p(z) = z^4 - 4z^3 + 9z^2 - 16z + 20$.
+
+      **(a)** Given that $2i$ is a root of $p(z) = 0$, explain why $-2i$ is also a root.
+
+      **(b)** Hence find all the roots of $p(z) = 0$.
+
+      **(c)** The roots are plotted on an Argand diagram and form the vertices of a quadrilateral. Find the area of the quadrilateral.
+    answer: |
+      **(a)** Real coefficients, so non-real roots occur in conjugate pairs.
+
+      **(b)** $\pm 2i$, $2 \pm i$
+
+      **(c)** $6$
+    explanation: |
+      **(a)** All coefficients of $p$ are real, so the conjugate $-2i$ of the root $2i$ is also a root.
+
+      **(b)** $(z - 2i)(z + 2i) = z^2 + 4$ is a factor. Comparing coefficients, $p(z) = (z^2 + 4)(z^2 - 4z + 5)$.
+
+      Check: $(z^2 + 4)(z^2 - 4z + 5) = z^4 - 4z^3 + 5z^2 + 4z^2 - 16z + 20$ ✓
+
+      $z^2 - 4z + 5 = 0 \Rightarrow z = \frac{4 \pm \sqrt{-4}}{2} = 2 \pm i$.
+
+      **(c)** Vertices $(0, 2)$, $(0, -2)$, $(2, 1)$, $(2, -1)$: a trapezium with parallel vertical sides of lengths 4 and 2, a distance 2 apart. Area $= \frac{1}{2}(4 + 2)(2) = 6$.
+  - id: aa-t12-more-008
+    topic: aa-t1
+    syllabus: "1.11 · 1.15"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Express $\dfrac{1}{(2r - 1)(2r + 1)}$ in partial fractions.
+
+      **(b)** Hence find $\displaystyle\sum_{r=1}^{n} \frac{1}{(2r - 1)(2r + 1)}$ in terms of $n$.
+
+      **(c)** Prove your result in (b) by mathematical induction.
+    answer: |
+      **(a)** $\dfrac{1}{2}\left(\dfrac{1}{2r - 1} - \dfrac{1}{2r + 1}\right)$
+
+      **(b)** $\dfrac{n}{2n + 1}$
+
+      **(c)** Proof (see explanation).
+    explanation: |
+      **(a)** $1 \equiv A(2r + 1) + B(2r - 1)$. $r = \frac{1}{2}$: $A = \frac{1}{2}$. $r = -\frac{1}{2}$: $B = -\frac{1}{2}$.
+
+      **(b)** The sum telescopes:
+      $$\frac{1}{2}\left[\left(1 - \tfrac{1}{3}\right) + \left(\tfrac{1}{3} - \tfrac{1}{5}\right) + \dots + \left(\tfrac{1}{2n - 1} - \tfrac{1}{2n + 1}\right)\right] = \frac{1}{2}\left(1 - \frac{1}{2n + 1}\right) = \frac{n}{2n + 1}.$$
+
+      **(c)** $n = 1$: LHS $= \frac{1}{3}$, RHS $= \frac{1}{3}$ ✓.
+
+      Assume $\sum_{r=1}^{k} = \frac{k}{2k + 1}$. Then
+      $$\sum_{r=1}^{k+1} = \frac{k}{2k + 1} + \frac{1}{(2k + 1)(2k + 3)} = \frac{2k^2 + 3k + 1}{(2k + 1)(2k + 3)} = \frac{(2k + 1)(k + 1)}{(2k + 1)(2k + 3)} = \frac{k + 1}{2(k + 1) + 1}.$$
+      True for $n = 1$, and true for $n = k$ implies true for $n = k + 1$, so true for all $n \in \mathbb{Z}^+$ by induction.
+  - id: aa-t12-more-009
+    topic: aa-t1
+    syllabus: "1.15"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Prove by mathematical induction that $5^n + 9 < 6^n$ for all integers $n \ge 2$.
+    answer: |
+      Proof by induction (see explanation).
+    explanation: |
+      **Basis:** $n = 2$: $25 + 9 = 34 < 36$ ✓.
+
+      **Assume** $5^k + 9 < 6^k$ for some integer $k \ge 2$, i.e. $5^k < 6^k - 9$.
+
+      **Inductive step:**
+      $$5^{k+1} + 9 = 5 \cdot 5^k + 9 < 5(6^k - 9) + 9 = 5 \cdot 6^k - 36 < 5 \cdot 6^k < 6 \cdot 6^k = 6^{k+1}.$$
+
+      **Conclusion:** true for $n = 2$ and true for $n = k$ implies true for $n = k + 1$; hence true for all integers $n \ge 2$.
+
+      **Note:** the statement is false for $n = 1$ ($14 > 6$), which is why the induction starts at 2.
+  - id: aa-t12-more-010
+    topic: aa-t1
+    syllabus: "1.16"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Consider the system
+      $$\begin{aligned} x + y + z &= 2 \\ x + 2y + 3z &= 5 \\ 2x + 3y + az &= b \end{aligned}$$
+
+      **(a)** Show that the system reduces to $(a - 4)z = b - 7$ together with two other equations.
+
+      **(b)** Solve the system when $a = 5$ and $b = 9$.
+
+      **(c)** State the conditions on $a$ and $b$ for which the system has (i) no solution (ii) infinitely many solutions.
+
+      **(d)** In case (ii), find the general solution.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $x = 1$, $y = -1$, $z = 2$
+
+      **(c)** (i) $a = 4$, $b \neq 7$ (ii) $a = 4$, $b = 7$
+
+      **(d)** $x = \lambda - 1$, $y = 3 - 2\lambda$, $z = \lambda$
+    explanation: |
+      **(a)** $R_2 - R_1$: $y + 2z = 3$. $R_3 - 2R_1$: $y + (a - 2)z = b - 4$. Subtracting: $(a - 4)z = b - 7$.
+
+      **(b)** $z = \frac{9 - 7}{5 - 4} = 2$, $y = 3 - 4 = -1$, $x = 2 + 1 - 2 = 1$.
+
+      **(c)** If $a \neq 4$ there is a unique solution. If $a = 4$ the last equation is $0 = b - 7$: (i) no solution when $b \neq 7$; (ii) infinitely many when $b = 7$.
+
+      **(d)** $z = \lambda$, $y = 3 - 2\lambda$, $x = 2 - y - z = \lambda - 1$.
+
+      Check in $R_3$: $2(\lambda - 1) + 3(3 - 2\lambda) + 4\lambda = 7$ ✓
+  - id: aa-t12-more-011
+    topic: aa-t1
+    syllabus: "1.10"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Find the number of different arrangements of the letters of the word PARALLEL in which
+
+      **(a)** there are no restrictions
+
+      **(b)** the three L's are all together
+
+      **(c)** no two L's are next to each other.
+    answer: |
+      **(a)** $3360$
+
+      **(b)** $360$
+
+      **(c)** $1200$
+    explanation: |
+      PARALLEL has 8 letters: L three times, A twice, and P, R, E once each.
+
+      **(a)** $\dfrac{8!}{3!\,2!} = \dfrac{40320}{12} = 3360$.
+
+      **(b)** Treat LLL as one block: arrange 6 items (P, A, R, A, E, LLL) with A repeated: $\dfrac{6!}{2!} = 360$.
+
+      **(c)** First arrange the 5 non-L letters: $\dfrac{5!}{2!} = 60$ ways. This creates 6 gaps (including both ends). Choose 3 different gaps for the L's: $\binom{6}{3} = 20$. Total $60 \times 20 = 1200$.
+
+      **Common mistake:** in (c), computing "total minus all three together". That still counts arrangements with exactly two L's adjacent.
+  - id: aa-t12-more-012
+    topic: aa-t1
+    syllabus: "1.8 · 2.8"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Consider the infinite geometric series $1 + \dfrac{2}{x} + \dfrac{4}{x^2} + \dfrac{8}{x^3} + \dots$, where $x \neq 0$.
+
+      **(a)** Find the values of $x$ for which the series converges.
+
+      **(b)** Show that when it converges, the sum is $S(x) = \dfrac{x}{x - 2}$.
+
+      **(c)** Find the value of $x$ for which the sum is 3.
+
+      **(d)** Find the range of $S$ over the values of $x$ in (a).
+    answer: |
+      **(a)** $x < -2$ or $x > 2$
+
+      **(b)** Shown.
+
+      **(c)** $x = 3$
+
+      **(d)** $\frac{1}{2} < S < 1$ or $S > 1$
+    explanation: |
+      **(a)** $r = \frac{2}{x}$; converges iff $\left|\frac{2}{x}\right| < 1 \Leftrightarrow |x| > 2$.
+
+      **(b)** $S = \dfrac{1}{1 - \frac{2}{x}} = \dfrac{x}{x - 2}$.
+
+      **(c)** $\frac{x}{x - 2} = 3 \Rightarrow x = 3x - 6 \Rightarrow x = 3$ (and $|3| > 2$ ✓).
+
+      **(d)** $S(x) = 1 + \frac{2}{x - 2}$. For $x > 2$: $\frac{2}{x - 2}$ takes all positive values, so $S > 1$. For $x < -2$: $x - 2 < -4$, so $-\frac{1}{2} < \frac{2}{x - 2} < 0$ and $\frac{1}{2} < S < 1$.
+  - id: aa-t12-more-013
+    topic: aa-t2
+    syllabus: "2.5 · 2.8 · 2.14"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $f(x) = \dfrac{ax + 1}{x - a}$, $x \neq a$, where $a \in \mathbb{R}$.
+
+      **(a)** Show that $f$ is self-inverse for every value of $a$.
+
+      The graph of $f$ passes through $(3, 7)$.
+
+      **(b)** Find $a$.
+
+      **(c)** Write down the equations of the asymptotes of the graph of $f$.
+
+      **(d)** Find the exact coordinates of the points where the graph of $f$ meets the line $y = x$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $a = 2$
+
+      **(c)** $x = 2$, $y = 2$
+
+      **(d)** $\left(2 + \sqrt{5}, 2 + \sqrt{5}\right)$ and $\left(2 - \sqrt{5}, 2 - \sqrt{5}\right)$
+    explanation: |
+      **(a)** $$f(f(x)) = \frac{a\frac{ax + 1}{x - a} + 1}{\frac{ax + 1}{x - a} - a} = \frac{a(ax + 1) + (x - a)}{(ax + 1) - a(x - a)} = \frac{(a^2 + 1)x}{1 + a^2} = x.$$
+
+      **(b)** $\frac{3a + 1}{3 - a} = 7 \Rightarrow 3a + 1 = 21 - 7a \Rightarrow a = 2$.
+
+      **(c)** $f(x) = \frac{2x + 1}{x - 2}$: $x = 2$ and $y = 2$.
+
+      **(d)** $\frac{2x + 1}{x - 2} = x \Rightarrow x^2 - 4x - 1 = 0 \Rightarrow x = 2 \pm \sqrt{5}$.
+  - id: aa-t12-more-014
+    topic: aa-t2
+    syllabus: "2.7"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Consider the equation $kx^2 + (k + 3)x + 1 = 0$, where $k \neq 0$.
+
+      **(a)** Show that the discriminant is $(k + 1)^2 + 8$.
+
+      **(b)** Hence explain why the equation has two distinct real roots for every $k \neq 0$.
+
+      **(c)** Find the value of $k$ for which the sum of the roots equals the product of the roots.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\Delta \ge 8 > 0$.
+
+      **(c)** $k = -4$
+    explanation: |
+      **(a)** $\Delta = (k + 3)^2 - 4k = k^2 + 2k + 9 = (k + 1)^2 + 8$.
+
+      **(b)** $(k + 1)^2 \ge 0$, so $\Delta \ge 8 > 0$: always two distinct real roots.
+
+      **(c)** Sum $= -\frac{k + 3}{k}$, product $= \frac{1}{k}$. Equal when $-(k + 3) = 1 \Rightarrow k = -4$.
+  - id: aa-t12-more-015
+    topic: aa-t2
+    syllabus: "2.13 · 2.14"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Let $f(x) = \dfrac{x^2 - 1}{x^2 - 4}$, $x \neq \pm 2$.
+
+      **(a)** Show that $f$ is an even function.
+
+      **(b)** Write down the equations of all asymptotes of the graph of $f$.
+
+      **(c)** Find the coordinates of the axis intercepts.
+
+      **(d)** By writing $f(x) = 1 + \dfrac{3}{x^2 - 4}$, or otherwise, find the range of $f$.
+    answer: |
+      **(a)** $f(-x) = f(x)$
+
+      **(b)** $x = 2$, $x = -2$, $y = 1$
+
+      **(c)** $(\pm 1, 0)$, $\left(0, \frac{1}{4}\right)$
+
+      **(d)** $f(x) \le \frac{1}{4}$ or $f(x) > 1$
+    explanation: |
+      **(a)** $f(-x) = \frac{(-x)^2 - 1}{(-x)^2 - 4} = f(x)$.
+
+      **(b)** Denominator zero at $x = \pm 2$. As $|x| \to \infty$, $f(x) \to 1$.
+
+      **(c)** $x^2 = 1 \Rightarrow (\pm 1, 0)$; $f(0) = \frac{-1}{-4} = \frac{1}{4}$.
+
+      **(d)** $f(x) = 1 + \frac{3}{x^2 - 4}$.
+
+      For $|x| > 2$: $x^2 - 4 > 0$ takes all positive values, so $\frac{3}{x^2 - 4} > 0$ and $f > 1$ (all values above 1).
+
+      For $|x| < 2$: $-4 \le x^2 - 4 < 0$, so $\frac{3}{x^2 - 4} \le -\frac{3}{4}$, giving $f \le \frac{1}{4}$ (with equality at $x = 0$, and $f \to -\infty$ near $x = \pm 2$).
+  - id: aa-t12-more-016
+    topic: aa-t2
+    syllabus: "1.7 · 2.10"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 5
+    question: |
+      The graphs of $y = 2^{x + 1}$ and $y = 3^{x - 1}$ intersect at a single point.
+
+      **(a)** Show that the $x$-coordinate of the point of intersection is $x = \dfrac{\ln 6}{\ln 1.5}$.
+
+      **(b)** Explain why the graphs cannot intersect at any other point.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** The equation is linear in $x$ after taking logs, so it has exactly one solution.
+    explanation: |
+      **(a)** $(x + 1)\ln 2 = (x - 1)\ln 3 \Rightarrow x(\ln 3 - \ln 2) = \ln 3 + \ln 2 \Rightarrow x = \dfrac{\ln 6}{\ln \frac{3}{2}}$.
+
+      **(b)** Taking logs turns the equation into a linear equation in $x$ with non-zero coefficient $\ln 3 - \ln 2$, so it has exactly one solution. (Alternatively, $\frac{3^{x-1}}{2^{x+1}} = \frac{1}{6}\left(\frac{3}{2}\right)^x$ is strictly increasing, so it equals 1 at most once.)
+  - id: aa-t12-more-017
+    topic: aa-t2
+    syllabus: "2.11 · 2.16"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The graph of $y = f(x)$ passes through $A(-2, 3)$, $B(1, -2)$ and $C(4, 0)$, and these are the only points where $f(x)$ takes these values.
+
+      Find the images of $A$, $B$ and $C$ (where they exist) on the graphs of
+
+      **(a)** $y = |f(x)|$
+
+      **(b)** $y = 2f(x - 1) + 3$
+
+      **(c)** $y = \dfrac{1}{f(x)}$
+
+      **(d)** For $y = f(|x|)$, state which of $A$, $B$, $C$ remain on the graph, and give one additional point that must lie on it.
+    answer: |
+      **(a)** $(-2, 3)$, $(1, 2)$, $(4, 0)$
+
+      **(b)** $(-1, 9)$, $(2, -1)$, $(5, 3)$
+
+      **(c)** $\left(-2, \frac{1}{3}\right)$, $\left(1, -\frac{1}{2}\right)$; $C$ gives a vertical asymptote $x = 4$
+
+      **(d)** $B$ and $C$ remain; e.g. $(-1, -2)$ or $(-4, 0)$
+    explanation: |
+      **(a)** Negative $y$-values are made positive: only $B$ changes, to $(1, 2)$.
+
+      **(b)** Shift right 1, double $y$, then add 3: $(x, y) \to (x + 1, 2y + 3)$.
+
+      **(c)** $y \to \frac{1}{y}$. Where $f = 0$ (at $C$), $\frac{1}{f}$ has a vertical asymptote.
+
+      **(d)** $f(|x|)$ keeps the graph for $x \ge 0$ and reflects it in the $y$-axis, so $B$ and $C$ remain and their mirror images $(-1, -2)$ and $(-4, 0)$ appear. $A$ (with $x < 0$) is not necessarily on the new graph.
+  - id: aa-t12-more-018
+    topic: aa-t2
+    syllabus: "2.12 · 2.15"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Let $p(x) = 2x^3 - 3x^2 - 11x + 6$.
+
+      **(a)** Show that $(x - 3)$ is a factor of $p(x)$.
+
+      **(b)** Factorise $p(x)$ fully.
+
+      **(c)** Solve $p(x) \le 0$.
+    answer: |
+      **(a)** $p(3) = 0$
+
+      **(b)** $(x - 3)(2x - 1)(x + 2)$
+
+      **(c)** $x \le -2$ or $\frac{1}{2} \le x \le 3$
+    explanation: |
+      **(a)** $p(3) = 54 - 27 - 33 + 6 = 0$.
+
+      **(b)** $p(x) = (x - 3)(2x^2 + 3x - 2) = (x - 3)(2x - 1)(x + 2)$.
+
+      **(c)** Critical values $-2, \frac{1}{2}, 3$. Positive cubic: signs from left $-, +, -, +$. So $p(x) \le 0$ for $x \le -2$ or $\frac{1}{2} \le x \le 3$.
+  - id: aa-t12-more-019
+    topic: aa-t2
+    syllabus: "2.16"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      **(a)** On the same axes, sketch the graphs of $y = |2x + 1|$ and $y = 3 - x$.
+
+      **(b)** Hence solve $|2x + 1| < 3 - x$.
+    answer: |
+      **(a)** V-shape with vertex $\left(-\frac{1}{2}, 0\right)$; line through $(0, 3)$ and $(3, 0)$; they meet at $x = -4$ and $x = \frac{2}{3}$.
+
+      **(b)** $-4 < x < \frac{2}{3}$
+    explanation: |
+      **(a)** $y = |2x + 1|$ has vertex $\left(-\frac{1}{2}, 0\right)$ and $y$-intercept $(0, 1)$.
+
+      Right arm: $2x + 1 = 3 - x \Rightarrow x = \frac{2}{3}$. Left arm: $-(2x + 1) = 3 - x \Rightarrow x = -4$.
+
+      **(b)** Between the intersections the line is above the V (test $x = 0$: $1 < 3$ ✓). So $-4 < x < \frac{2}{3}$.
+  - id: aa-t12-more-020
+    topic: aa-t2
+    syllabus: "2.5 · 2.9"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $f(x) = e^{x} + 2$, for $x \in \mathbb{R}$, and $g(x) = \ln(x - 1)$, for $x > 1$.
+
+      **(a)** Find $(g \circ f)(x)$, and state its domain and range.
+
+      **(b)** Find $(f \circ g)(x)$ in simplest form, and state its domain and range.
+
+      **(c)** Let $h = g \circ f$. Find $h^{-1}(x)$, stating its domain.
+    answer: |
+      **(a)** $\ln(e^x + 1)$; domain $\mathbb{R}$; range $h(x) > 0$
+
+      **(b)** $x + 1$; domain $x > 1$; range $> 2$
+
+      **(c)** $h^{-1}(x) = \ln(e^x - 1)$, $x > 0$
+    explanation: |
+      **(a)** $g(f(x)) = \ln(e^x + 2 - 1) = \ln(e^x + 1)$. Since $f(x) > 2 > 1$, every real $x$ works. $e^x + 1 > 1$, so $\ln(e^x + 1) > 0$, and it takes all positive values.
+
+      **(b)** $f(g(x)) = e^{\ln(x - 1)} + 2 = x - 1 + 2 = x + 1$, valid only for $x > 1$ (domain of $g$). Range: $x + 1 > 2$.
+
+      **(c)** $x = \ln(e^y + 1) \Rightarrow e^x = e^y + 1 \Rightarrow y = \ln(e^x - 1)$. Domain = range of $h$: $x > 0$.
+
+      **Common mistake:** in (b), giving the domain as all real $x$ because $x + 1$ is defined everywhere.
+  - id: aa-t12-more-021
+    topic: aa-t2
+    syllabus: "2.13"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 9
+    question: |
+      Let $f(x) = \dfrac{2x^2 - 3x - 1}{x - 2}$, $x \neq 2$.
+
+      **(a)** Show that $f(x) = 2x + 1 + \dfrac{1}{x - 2}$.
+
+      **(b)** Write down the equations of the asymptotes of the graph of $f$.
+
+      **(c)** Find the $y$-intercept and the exact $x$-intercepts.
+
+      **(d)** By considering the equation $f(x) = k$, find the exact range of $f$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $x = 2$, $y = 2x + 1$
+
+      **(c)** $\left(0, \frac{1}{2}\right)$; $x = \frac{3 \pm \sqrt{17}}{4}$
+
+      **(d)** $f(x) \le 5 - 2\sqrt{2}$ or $f(x) \ge 5 + 2\sqrt{2}$
+    explanation: |
+      **(a)** $(x - 2)(2x + 1) = 2x^2 - 3x - 2$, so $2x^2 - 3x - 1 = (x - 2)(2x + 1) + 1$.
+
+      **(b)** Vertical $x = 2$; oblique $y = 2x + 1$ (since $\frac{1}{x - 2} \to 0$).
+
+      **(c)** $f(0) = \frac{-1}{-2} = \frac{1}{2}$. $2x^2 - 3x - 1 = 0 \Rightarrow x = \frac{3 \pm \sqrt{17}}{4}$.
+
+      **(d)** $2x^2 - 3x - 1 = k(x - 2) \Rightarrow 2x^2 - (3 + k)x + (2k - 1) = 0$. Real $x$ requires
+      $$(3 + k)^2 - 8(2k - 1) \ge 0 \Rightarrow k^2 - 10k + 17 \ge 0 \Rightarrow k \le 5 - 2\sqrt{2} \text{ or } k \ge 5 + 2\sqrt{2}.$$
+      (Note $x = 2$ never solves the quadratic, since it would give $8 - 6 - 2k + 2k - 1 = 1 \neq 0$.)
+  - id: aa-t12-more-022
+    topic: aa-t1
+    syllabus: "1.13"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      The point $P$ represents $z_1 = 2 + 2i$ on an Argand diagram. The point $Q$ represents $z_2$, obtained by rotating $P$ anticlockwise about the origin $O$ through $\frac{\pi}{3}$.
+
+      **(a)** Write $z_1$ in the form $re^{i\theta}$.
+
+      **(b)** Find $z_2$ in the form $a + bi$, with exact values.
+
+      **(c)** Explain why triangle $OPQ$ is equilateral and find its exact area.
+    answer: |
+      **(a)** $2\sqrt{2}\,e^{\frac{\pi}{4}i}$
+
+      **(b)** $(1 - \sqrt{3}) + (1 + \sqrt{3})i$
+
+      **(c)** $2\sqrt{3}$
+    explanation: |
+      **(a)** $|z_1| = \sqrt{8} = 2\sqrt{2}$, $\arg z_1 = \frac{\pi}{4}$.
+
+      **(b)** $z_2 = z_1 e^{\frac{\pi}{3}i} = (2 + 2i)\left(\frac{1}{2} + \frac{\sqrt{3}}{2}i\right) = 1 + \sqrt{3}i + i - \sqrt{3} = (1 - \sqrt{3}) + (1 + \sqrt{3})i$.
+
+      **(c)** $OP = OQ = 2\sqrt{2}$ and angle $POQ = \frac{\pi}{3}$, so the triangle is isosceles with a $60°$ apex angle, hence equilateral. Area $= \frac{\sqrt{3}}{4}(2\sqrt{2})^2 = 2\sqrt{3}$.
+  - id: aa-t12-more-023
+    topic: aa-t1
+    syllabus: "1.14"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      Let $\omega = e^{\frac{2\pi}{3}i}$.
+
+      **(a)** Show that $\omega^3 = 1$ and that $1 + \omega + \omega^2 = 0$.
+
+      **(b)** Hence find $(1 + \omega)^5$ in the form $a + bi$.
+
+      **(c)** Show that $(1 - \omega)(1 - \omega^2) = 3$.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** $\frac{1}{2} - \frac{\sqrt{3}}{2}i$
+
+      **(c)** Shown.
+    explanation: |
+      **(a)** $\omega^3 = e^{2\pi i} = 1$. Then $(\omega - 1)(1 + \omega + \omega^2) = \omega^3 - 1 = 0$, and $\omega \neq 1$, so $1 + \omega + \omega^2 = 0$.
+
+      **(b)** $1 + \omega = -\omega^2$, so $(1 + \omega)^5 = -\omega^{10} = -\omega^{9}\omega = -\omega = -\left(-\frac{1}{2} + \frac{\sqrt{3}}{2}i\right) = \frac{1}{2} - \frac{\sqrt{3}}{2}i$.
+
+      **(c)** $(1 - \omega)(1 - \omega^2) = 1 - \omega - \omega^2 + \omega^3 = 2 - (\omega + \omega^2) = 2 - (-1) = 3$.
+  - id: aa-t12-more-024
+    topic: aa-t1
+    syllabus: "1.15"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      **(a)** Prove by contradiction that $\sqrt{6}$ is irrational.
+
+      **(b)** Hence prove that $\sqrt{2} + \sqrt{3}$ is irrational.
+    answer: |
+      Proofs (see explanation).
+    explanation: |
+      **(a)** Assume $\sqrt{6} = \frac{p}{q}$ with $p, q \in \mathbb{Z}^+$ having no common factor. Then $p^2 = 6q^2$, so $p^2$ is even, so $p$ is even: $p = 2m$. Then $4m^2 = 6q^2 \Rightarrow 2m^2 = 3q^2$, so $3q^2$ is even; as 3 is odd, $q^2$ is even and $q$ is even. Then $p$ and $q$ share the factor 2, a contradiction. So $\sqrt{6}$ is irrational.
+
+      **(b)** Assume $\sqrt{2} + \sqrt{3} = r$, with $r$ rational. Squaring: $5 + 2\sqrt{6} = r^2$, so $\sqrt{6} = \frac{r^2 - 5}{2}$, which is rational (rationals are closed under $+,-,\times,\div$). This contradicts (a). Hence $\sqrt{2} + \sqrt{3}$ is irrational.
+  - id: aa-t12-more-025
+    topic: aa-t1
+    syllabus: "1.4"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Sofia takes out a mortgage of \$250 000 over 25 years at a nominal annual rate of 3.9%, compounded monthly, with equal monthly payments at the end of each month.
+
+      **(a)** Find the monthly payment, to the nearest cent.
+
+      **(b)** Find the amount still owed after 10 years, to the nearest dollar.
+
+      At this point she refinances the outstanding amount at a nominal annual rate of 3.2%, compounded monthly, to be repaid over the remaining 15 years.
+
+      **(c)** Find her new monthly payment, to the nearest cent.
+
+      **(d)** Find the total amount she saves over the 15 years by refinancing, to the nearest dollar.
+    answer: |
+      **(a)** \$1305.83
+
+      **(b)** \$177 739
+
+      **(c)** \$1244.60
+
+      **(d)** about \$11 020
+    explanation: |
+      **(a)** TVM: $N = 300$, $I\% = 3.9$, $PV = 250\,000$, $FV = 0$, $P/Y = C/Y = 12$: $PMT = -1305.83$.
+
+      **(b)** TVM with $N = 120$, $PMT = -1305.83$ (same $PV$, $I\%$), solve for $FV$: about $-177\,739$, so \$177 739 is owed.
+
+      **(c)** $N = 180$, $I\% = 3.2$, $PV = 177\,739$, $FV = 0$: $PMT \approx -1244.60$.
+
+      **(d)** Saving per month $\approx 1305.83 - 1244.60 = 61.23$; over 180 months $\approx 61.23 \times 180 \approx \$11\,020$.
+
+      **Note:** small differences (a few dollars) arise depending on whether rounded or stored values are used; show your TVM inputs.
+  - id: aa-t12-more-026
+    topic: aa-t1
+    syllabus: "1.2 · 1.7"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Consider the sequence $\log_2 3,\ \log_2 9,\ \log_2 27,\ \log_2 81,\ \dots$
+
+      **(a)** Show that the sequence is arithmetic and write down its common difference.
+
+      **(b)** Find the sum of the first 10 terms, giving your answer in the form $k\log_2 3$.
+
+      **(c)** Find the least value of $n$ for which the sum of the first $n$ terms exceeds 100.
+    answer: |
+      **(a)** $u_n = n\log_2 3$; $d = \log_2 3$
+
+      **(b)** $55\log_2 3$
+
+      **(c)** $n = 11$
+    explanation: |
+      **(a)** $u_n = \log_2 3^n = n\log_2 3$, so $u_{n+1} - u_n = \log_2 3$, a constant.
+
+      **(b)** $S_{10} = (1 + 2 + \dots + 10)\log_2 3 = 55\log_2 3$.
+
+      **(c)** $S_n = \frac{n(n + 1)}{2}\log_2 3 > 100 \Rightarrow n(n + 1) > \frac{200}{\log_2 3} \approx 126.2$.
+
+      $10 \times 11 = 110$, $11 \times 12 = 132$, so $n = 11$.
+  - id: aa-t12-more-027
+    topic: aa-t2
+    syllabus: "2.4 · 2.9 · 2.10"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The number of people who have heard a rumour $t$ days after it starts is modelled by
+      $$N(t) = \frac{1200}{1 + 11e^{-0.4t}}, \quad t \ge 0.$$
+
+      **(a)** Find $N(0)$ and interpret it.
+
+      **(b)** Write down the equation of the horizontal asymptote of the graph of $N$ and interpret it.
+
+      **(c)** Find the exact time at which 600 people have heard the rumour.
+
+      **(d)** Find the time at which 1000 people have heard the rumour.
+    answer: |
+      **(a)** $100$ people initially
+
+      **(b)** $N = 1200$; the maximum number of people who will ever hear it.
+
+      **(c)** $t = \frac{\ln 11}{0.4} \approx 5.99$ days
+
+      **(d)** $t \approx 10.0$ days
+    explanation: |
+      **(a)** $N(0) = \frac{1200}{12} = 100$: the rumour starts with 100 people.
+
+      **(b)** As $t \to \infty$, $e^{-0.4t} \to 0$, so $N \to 1200$: the long-term number who hear the rumour.
+
+      **(c)** $1 + 11e^{-0.4t} = 2 \Rightarrow e^{-0.4t} = \frac{1}{11} \Rightarrow t = \frac{\ln 11}{0.4} \approx 5.99$ days.
+
+      **(d)** $1 + 11e^{-0.4t} = 1.2 \Rightarrow e^{-0.4t} = \frac{1}{55} \Rightarrow t = \frac{\ln 55}{0.4} \approx 10.0$ days.
+  - id: aa-t12-more-028
+    topic: aa-t1
+    syllabus: "1.12 · 2.12"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The roots of $x^2 - 2x + 4 = 0$ are $\alpha$ and $\beta$.
+
+      **(a)** Find $\alpha$ and $\beta$ in the form $a + bi$.
+
+      **(b)** Using $\alpha^2 = 2\alpha - 4$, show that $\alpha^3 = -8$.
+
+      **(c)** Find the value of $\alpha^2 + \beta^2$.
+
+      **(d)** Find a quadratic equation with integer coefficients whose roots are $\alpha^2$ and $\beta^2$.
+    answer: |
+      **(a)** $1 \pm \sqrt{3}\,i$
+
+      **(b)** Shown.
+
+      **(c)** $-4$
+
+      **(d)** $x^2 + 4x + 16 = 0$
+    explanation: |
+      **(a)** $x = \frac{2 \pm \sqrt{4 - 16}}{2} = 1 \pm \sqrt{3}i$.
+
+      **(b)** $\alpha^3 = \alpha \cdot \alpha^2 = \alpha(2\alpha - 4) = 2\alpha^2 - 4\alpha = 2(2\alpha - 4) - 4\alpha = -8$.
+
+      **(c)** $\alpha + \beta = 2$, $\alpha\beta = 4$. $\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha\beta = 4 - 8 = -4$.
+
+      **(d)** Sum of new roots $-4$, product $(\alpha\beta)^2 = 16$: $x^2 + 4x + 16 = 0$.
+  - id: aa-t12-more-029
+    topic: aa-t2
+    syllabus: "2.15 · 2.16"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      Let $f(x) = x^2 - 4x + 3$.
+
+      **(a)** Sketch the graph of $y = \dfrac{1}{f(x)}$, giving the equations of all asymptotes and the coordinates of any turning point and intercepts.
+
+      **(b)** Solve $\dfrac{1}{f(x)} = 1$, giving exact answers.
+
+      **(c)** Hence solve $\dfrac{1}{f(x)} > 1$.
+    answer: |
+      **(a)** Asymptotes $x = 1$, $x = 3$, $y = 0$; local maximum $(2, -1)$; $y$-intercept $\left(0, \frac{1}{3}\right)$
+
+      **(b)** $x = 2 \pm \sqrt{2}$
+
+      **(c)** $2 - \sqrt{2} < x < 1$ or $3 < x < 2 + \sqrt{2}$
+    explanation: |
+      **(a)** $f(x) = (x - 1)(x - 3)$, vertex $(2, -1)$. Roots of $f$ give vertical asymptotes $x = 1$, $x = 3$; $y = 0$ is the horizontal asymptote. The minimum $-1$ of $f$ becomes a local maximum of $\frac{1}{f}$ at $(2, -1)$. $\frac{1}{f(0)} = \frac{1}{3}$.
+
+      **(b)** $f(x) = 1 \Rightarrow x^2 - 4x + 2 = 0 \Rightarrow x = 2 \pm \sqrt{2}$.
+
+      **(c)** $\frac{1}{f} > 1 \Leftrightarrow 0 < f(x) < 1$. $f(x) > 0$ for $x < 1$ or $x > 3$; $f(x) < 1$ for $2 - \sqrt{2} < x < 2 + \sqrt{2}$. Intersecting: $2 - \sqrt{2} < x < 1$ or $3 < x < 2 + \sqrt{2}$.
+
+      **Common mistake:** writing $f(x) < 1$ directly from $\frac{1}{f} > 1$, ignoring the sign of $f$.
+  - id: aa-t12-more-030
+    topic: aa-t1
+    syllabus: "1.3 · 1.8"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A ball is dropped from a height of 5 m. After each bounce it rises to 70% of the height from which it last fell.
+
+      **(a)** Find the height reached after the third bounce.
+
+      **(b)** Find the number of bounces after which the ball first fails to rise above 10 cm.
+
+      **(c)** Assuming the ball bounces indefinitely, find the total vertical distance it travels.
+    answer: |
+      **(a)** $1.715$ m
+
+      **(b)** $11$ bounces
+
+      **(c)** $28.3$ m
+    explanation: |
+      **(a)** $5 \times 0.7^3 = 1.715$ m.
+
+      **(b)** After $n$ bounces the height is $5 \times 0.7^n$. $5 \times 0.7^n \le 0.1 \Rightarrow 0.7^n \le 0.02 \Rightarrow n \ge \frac{\ln 0.02}{\ln 0.7} \approx 10.97$, so $n = 11$. (Check: $0.7^{10} \times 5 \approx 0.141$, $0.7^{11} \times 5 \approx 0.0989$.)
+
+      **(c)** The initial drop is 5 m. Each bounce height is travelled twice (up and down):
+      $$5 + 2 \times \frac{5(0.7)}{1 - 0.7} = 5 + \frac{7}{0.3} \approx 28.3 \text{ m}.$$
+      **Common mistake:** in (c), using $S_\infty = \frac{5}{1 - 0.7}$ for the whole motion, which counts each rebound only once.
+  - id: aa-t12-more-031
+    topic: aa-t2
+    syllabus: "2.5 · 2.14"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 6
+    question: |
+      Let $f$ be an odd function and $g$ an even function, both defined for all $x \in \mathbb{R}$.
+
+      **(a)** Prove that $f \circ g$ and $g \circ f$ are both even.
+
+      **(b)** Prove that the product $h(x) = f(x)g(x)$ is odd.
+
+      **(c)** Hence write down whether $x^3\cos x$ is odd, even or neither.
+    answer: |
+      **(a)** Shown.
+
+      **(b)** Shown.
+
+      **(c)** Odd
+    explanation: |
+      **(a)** $(f \circ g)(-x) = f(g(-x)) = f(g(x)) = (f \circ g)(x)$, so $f \circ g$ is even.
+
+      $(g \circ f)(-x) = g(f(-x)) = g(-f(x)) = g(f(x)) = (g \circ f)(x)$, so $g \circ f$ is even.
+
+      **(b)** $h(-x) = f(-x)g(-x) = -f(x)g(x) = -h(x)$, so $h$ is odd.
+
+      **(c)** $x^3$ is odd and $\cos x$ is even, so their product is odd.
+  - id: aa-t12-more-032
+    topic: aa-t1
+    syllabus: "1.9 · 1.12 · 1.14"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 7
+    question: |
+      **(a)** Use the binomial theorem to expand $(1 + i)^6$, and simplify your answer.
+
+      **(b)** Verify your answer using De Moivre's theorem.
+
+      **(c)** Hence show that $\binom{6}{1} - \binom{6}{3} + \binom{6}{5} = -8$.
+    answer: |
+      **(a)** $-8i$
+
+      **(b)** $(\sqrt{2})^6 e^{\frac{6\pi}{4}i} = 8e^{\frac{3\pi}{2}i} = -8i$
+
+      **(c)** Shown.
+    explanation: |
+      **(a)** $(1 + i)^6 = \sum_{r=0}^{6}\binom{6}{r}i^r = 1 + 6i - 15 - 20i + 15 + 6i - 1 = -8i$.
+
+      **(b)** $1 + i = \sqrt{2}e^{\frac{\pi}{4}i}$, so $(1 + i)^6 = 8e^{\frac{3\pi}{2}i} = 8(0 - i) = -8i$ ✓.
+
+      **(c)** The imaginary terms in (a) come from odd $r$, with $i^1 = i$, $i^3 = -i$, $i^5 = i$:
+      $$\left(\binom{6}{1} - \binom{6}{3} + \binom{6}{5}\right)i = -8i \Rightarrow \binom{6}{1} - \binom{6}{3} + \binom{6}{5} = -8.$$
+      (Check: $6 - 20 + 6 = -8$.)
+  - id: aa-t12-more-033
+    topic: aa-t2
+    syllabus: "2.1 · 2.7"
+    difficulty: hard
+    paper: 1
+    calculator: false
+    marks: 8
+    question: |
+      The line $L_1$: $y = 2x + c$ is a tangent to the curve $y = x^2 - 4x + 10$.
+
+      **(a)** Find the value of $c$ and the coordinates of the point of tangency $T$.
+
+      **(b)** Find the equation of the line $L_2$ through $T$ perpendicular to $L_1$.
+
+      **(c)** Find the coordinates of the other point where $L_2$ meets the curve.
+    answer: |
+      **(a)** $c = 1$, $T(3, 7)$
+
+      **(b)** $y = -\frac{1}{2}x + \frac{17}{2}$
+
+      **(c)** $\left(\frac{1}{2}, \frac{33}{4}\right)$
+    explanation: |
+      **(a)** $x^2 - 4x + 10 = 2x + c \Rightarrow x^2 - 6x + (10 - c) = 0$. Tangent: $\Delta = 36 - 4(10 - c) = 0 \Rightarrow c = 1$. Repeated root $x = 3$, $y = 7$.
+
+      **(b)** Gradient $-\frac{1}{2}$: $y - 7 = -\frac{1}{2}(x - 3) \Rightarrow y = -\frac{1}{2}x + \frac{17}{2}$.
+
+      **(c)** $x^2 - 4x + 10 = -\frac{1}{2}x + \frac{17}{2} \Rightarrow 2x^2 - 7x + 3 = 0 \Rightarrow (2x - 1)(x - 3) = 0$. The other point has $x = \frac{1}{2}$, $y = \frac{1}{4} - 2 + 10 = \frac{33}{4}$.

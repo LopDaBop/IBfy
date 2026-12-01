@@ -1,10 +1,10 @@
-JONAH: Final episode of the time dilation playlist. Maya, this one's all about the exam. If someone listens to nothing else before Paper Two, what should they hear?
+JONAH: Final episode of the time dilation playlist, all about the exam. Maya, what should people hear before Paper Two?
 
-MAYA: A method. Time dilation questions look different on the surface, spaceships, muons, pions, light clocks, satellites, but underneath they all follow the same four steps. Let me give you the method, and then we'll run a full example.
+MAYA: A method. Time dilation questions look different on the surface, but underneath they all follow the same four steps.
 
 JONAH: Step one?
 
-MAYA: Step one: name the two events in words. Not "the time", but "the pion is created" and "the pion decays", or "the ship leaves Earth" and "the ship reaches the star". Writing them down forces you to think about where each one happens.
+MAYA: Step one: name the two events in words, like "the ship leaves Earth" and "the ship reaches the star". That forces you to think about where each one happens.
 
 JONAH: Step two?
 
@@ -40,7 +40,7 @@ MAYA: Lovely. Part b?
 
 JONAH: Distance in the lab equals lab speed times lab time. Zero point nine five times three times ten to the eight is two point eight five times ten to the eight metres per second. Times eighty-three point three times ten to the minus nine seconds. That's about twenty-four metres.
 
-MAYA: Perfect: twenty-four metres to two significant figures. And notice the trap. If you used the proper lifetime, twenty-six nanoseconds, with the lab speed, you'd get about seven point four metres. That mixes a pion time with a lab speed, and it's wrong. Distances in the lab frame need times in the lab frame.
+MAYA: Perfect: twenty-four metres to two significant figures. And notice the trap. If you used the proper lifetime, twenty-six nanoseconds, with the lab speed, you'd get about seven point four metres, which is wrong. Distances in the lab frame need times in the lab frame.
 
 JONAH: So "don't mix frames" is the golden rule.
 
@@ -48,15 +48,15 @@ MAYA: The golden rule. Now let's talk units, because this is where easy marks le
 
 JONAH: And light-years?
 
-MAYA: Light-years are lovely if you use them consistently. A light-year is the distance light travels in one year, so the speed of light is exactly one light-year per year. A ship at zero point eight c covers zero point eight light-years per year. So a twelve light-year journey at zero point eight c takes fifteen years, no conversions needed. Just don't mix light-years with metres or seconds in the same line.
+MAYA: Light-years are lovely if you use them consistently. A light-year is the distance light travels in one year, so the speed of light is exactly one light-year per year. So a twelve light-year journey at zero point eight c takes fifteen years, no conversions needed. Just don't mix light-years with metres or seconds in the same line.
 
 JONAH: Significant figures?
 
-MAYA: Match the data. If the speed is given as zero point nine five c, two significant figures, then your final answer should be about two or three significant figures. But keep extra figures in gamma during the working. Round only at the end.
+MAYA: Match the data: zero point nine five c has two significant figures, so give two or three. Keep extra figures in gamma during the working and round only at the end.
 
 JONAH: What about "show that" questions?
 
-MAYA: In a "show that", the answer is given, so the marks are for the working. Show every substitution and give your result to one more significant figure than the value quoted. If they say "show that gamma is about ten", write ten point zero, or better, ten point zero one.
+MAYA: In a "show that", the answer is given, so the marks are for the working. Show every substitution and give your result to one more significant figure than the value quoted. If they say "show that gamma is about ten", write ten point zero.
 
 JONAH: Other question styles?
 
@@ -64,7 +64,7 @@ MAYA: Three more to recognise. One: the reverse question, where you're told the 
 
 JONAH: And the data booklet?
 
-MAYA: It gives you the gamma formula, time dilation, length contraction, the Lorentz transformations, velocity addition and the spacetime interval. Find that page during reading time, so you're not hunting for it later.
+MAYA: It gives the gamma formula, time dilation, length contraction, the Lorentz transformations, velocity addition and the spacetime interval. Find that page during reading time.
 
 JONAH: Lightning recap of the method.
 

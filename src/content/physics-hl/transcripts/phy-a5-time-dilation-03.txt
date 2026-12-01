@@ -10,11 +10,11 @@ MAYA: The proper time between two events is the time measured in the inertial fr
 
 JONAH: Why does "same place" matter so much?
 
-MAYA: Because one clock can just sit there and record both events directly. No synchronising clocks at different positions, no disagreement about simultaneity. That's why the proper time is special, and why every other observer, who sees the events happen at different places, measures a longer time. Delta t equals gamma delta t naught, and gamma is at least one.
+MAYA: Because one clock can record both events directly, with no need to synchronise clocks at different places. Every other observer sees the events at different places and measures a longer time. Delta t equals gamma delta t naught, and gamma is at least one.
 
 JONAH: So proper time is always the shortest time between two events.
 
-MAYA: Always. Quick word on the name, too. "Proper" here doesn't mean "correct". It comes from an old sense meaning "one's own", like the clock's own time. Other observers' times are just as valid; they're just not proper.
+MAYA: Always. And "proper" doesn't mean "correct"; it means the clock's own time.
 
 JONAH: Okay, let's practise. I'll give you scenarios. Scenario one: an astronaut on a spaceship measures her own pulse, seventy beats per minute.
 
@@ -24,9 +24,9 @@ JONAH: Scenario two: a spaceship flies from Earth to a distant star. Which obser
 
 MAYA: The events are "leaving Earth" and "arriving at the star". In the Earth frame, those happen at two different places, light-years apart. But in the spaceship frame, both happen right at the spaceship. So the crew measures the proper time. Earth measures the dilated, longer time.
 
-JONAH: That's the one that trips people up, because it feels like Earth is the "real" frame.
+JONAH: That one trips people up. It feels like Earth is the "real" frame.
 
-MAYA: Right. There's no real frame. There's just "where do the events happen?" Scenario three, please.
+MAYA: There's no real frame, just "where do the events happen?" Scenario three.
 
 JONAH: Scenario three: a lighthouse on Earth flashes every two point zero seconds. A spaceship flies past at zero point eight c. What interval does the crew measure?
 
@@ -38,7 +38,7 @@ MAYA: Then?
 
 JONAH: Delta t equals gamma times delta t naught. One point six seven times two point zero. About three point three seconds. So the crew measures three point three seconds between flashes.
 
-MAYA: Spot on. And just to be clear: this is the time between flashes after the crew corrects for light travel time. If they simply watched the flashes arrive, the Doppler effect would also change what they see. In relativity questions, "measures" means after correcting for signal delays.
+MAYA: Spot on. In relativity questions, "measures" means after correcting for light travel time.
 
 JONAH: Scenario four, the evil one: two firecrackers explode on Earth, one in London and one in Paris. A spaceship flies over. Who measures proper time?
 
@@ -56,9 +56,9 @@ JONAH: Common mistakes, in your experience?
 
 MAYA: The biggest: assuming the "stationary" observer, usually Earth, has the proper time. Second: mixing up proper time with proper length. They often belong to different observers. In the star journey, the crew has the proper time, but Earth has the proper length of the journey, because the Earth and star are at rest in Earth's frame.
 
-JONAH: That's a really useful link. Proper time and proper length are usually measured by different people.
+JONAH: Useful link.
 
-MAYA: Exactly. And exam tip: write a short sentence like "Events occur at the same place in the spaceship frame, so the spaceship measures proper time." Examiners often award a mark for that identification alone, even if your arithmetic slips.
+MAYA: Exam tip: write a short sentence like "Events occur at the same place in the spaceship frame, so the spaceship measures proper time." Examiners often award a mark for that identification alone, even if your arithmetic slips.
 
 JONAH: Recap. Proper time is the time between two events in the frame where they happen at the same place, measured by one clock present at both. It's always the shortest. Everyone else measures gamma times it. Identify the events first, then the frame. And if the events are at different places in every frame you're given, use the Lorentz transformation.
 
