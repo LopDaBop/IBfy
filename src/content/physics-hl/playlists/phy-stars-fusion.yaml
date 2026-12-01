@@ -1,0 +1,209 @@
+id: phy-stars-fusion
+title: "Fusion and Measuring the Stars"
+topic: phy-e
+order: 9
+syllabus: "E.5"
+level: SL
+description: >-
+  Why stars shine and why they don't collapse. Fusion, hydrostatic equilibrium, stellar
+  parallax, luminosity and apparent brightness, and reading a star's temperature with
+  Wien's law.
+tracks:
+  - id: phy-stars-fusion-01
+    title: "Why Stars Shine: Fusion and Stellar Equilibrium"
+    description: "Hydrogen to helium, the Coulomb barrier and the tug-of-war that keeps a star stable."
+    style: podcast
+  - id: phy-stars-fusion-02
+    title: "Parallax: Measuring the Distance to the Stars"
+    description: "The thumb trick, the parsec and why parallax only works for nearby stars."
+    style: podcast
+  - id: phy-stars-fusion-03
+    title: "Luminosity and Apparent Brightness"
+    description: "L = σAT⁴, b = L/4πd², and why a bright-looking star may just be close."
+    style: podcast
+  - id: phy-stars-fusion-04
+    title: "Wien's Law: Reading a Star's Colour"
+    description: "Black-body curves, peak wavelength and stellar temperatures."
+    style: podcast
+  - id: phy-stars-fusion-05
+    title: Star Measurement Exam Workout
+    description: "Chaining parallax, brightness, Wien and Stefan–Boltzmann to find a star's radius."
+    style: podcast
+questions:
+  - id: phy-stars-fusion-q1
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A main-sequence star is in a stable state. Which forces are in balance?
+
+      **A.** Gravitational force inwards and outward pressure from radiation and hot gas
+
+      **B.** Strong nuclear force inwards and electric repulsion outwards
+
+      **C.** Gravitational force inwards and the centripetal force outwards
+
+      **D.** Magnetic force inwards and gravitational force outwards
+    answer: |
+      A
+    explanation: |
+      Hydrostatic equilibrium: the inward gravitational pull on each layer of the star is balanced by the outward pressure of the hot gas and radiation produced by fusion in the core.
+  - id: phy-stars-fusion-q2
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      A star has a parallax angle of $0.25$ arcseconds. What is its distance from Earth?
+
+      **A.** $0.25\ \text{pc}$
+
+      **B.** $2.5\ \text{pc}$
+
+      **C.** $4.0\ \text{pc}$
+
+      **D.** $25\ \text{pc}$
+    answer: |
+      C
+    explanation: |
+      $d\ (\text{pc}) = \dfrac{1}{p\ (\text{arcsec})} = \dfrac{1}{0.25} = 4.0\ \text{pc}$
+  - id: phy-stars-fusion-q3
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      **(a)** The spectrum of a star has its peak intensity at a wavelength of $290\ \text{nm}$. Calculate the surface temperature of the star. [2]
+
+      **(b)** The Sun's spectrum peaks at about $500\ \text{nm}$. State, with a reason, which star appears bluer. [1]
+    answer: |
+      **(a)** $1.0\times10^{4}\ \text{K}$
+
+      **(b)** The $290\ \text{nm}$ star: hotter, so its output is shifted to shorter (bluer) wavelengths.
+    explanation: |
+      **(a)** Wien's law: $\lambda_\text{max}T = 2.9\times10^{-3}\ \text{m K}$
+
+      $$T = \frac{2.9\times10^{-3}}{290\times10^{-9}} = 1.0\times10^{4}\ \text{K}$$
+
+      **(b)** Its peak is in the ultraviolet, so its visible output is weighted towards blue. The Sun ($T \approx 5800\ \text{K}$) peaks in the middle of the visible range.
+  - id: phy-stars-fusion-q4
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 3
+    question: |
+      A star has a radius twice that of the Sun and a surface temperature of $8000\ \text{K}$. Calculate its luminosity, in W and as a multiple of the solar luminosity. ($R_\odot = 6.96\times10^{8}\ \text{m}$, $L_\odot = 3.83\times10^{26}\ \text{W}$)
+    answer: |
+      $5.7\times10^{27}\ \text{W} \approx 15\,L_\odot$
+    explanation: |
+      $$L = \sigma A T^4 = \sigma\,4\pi R^2T^4 = 5.67\times10^{-8}\times4\pi\times(1.39\times10^{9})^2\times8000^4$$
+
+      $L = 5.7\times10^{27}\ \text{W}$
+
+      $\dfrac{L}{L_\odot} = \dfrac{5.7\times10^{27}}{3.83\times10^{26}} = 15$
+
+      **Common mistake:** using the diameter, or forgetting to raise $T$ to the fourth power.
+  - id: phy-stars-fusion-q5
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Two stars have the same luminosity. Star P is twice as far from Earth as star Q. What is $\dfrac{\text{apparent brightness of P}}{\text{apparent brightness of Q}}$?
+
+      **A.** $\dfrac{1}{4}$
+
+      **B.** $\dfrac{1}{2}$
+
+      **C.** $2$
+
+      **D.** $4$
+    answer: |
+      A
+    explanation: |
+      $b = \dfrac{L}{4\pi d^2}$; with equal $L$, $b \propto 1/d^2$. Twice the distance gives a quarter of the brightness.
+  - id: phy-stars-fusion-q6
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 9
+    question: |
+      The following data are obtained for a star.
+
+      | Quantity | Value |
+      |---|---|
+      | parallax angle | $0.026$ arcsec |
+      | apparent brightness | $2.1\times10^{-10}\ \text{W m}^{-2}$ |
+      | wavelength of peak intensity | $420\ \text{nm}$ |
+
+      ($1\ \text{pc} = 3.09\times10^{16}\ \text{m}$, $L_\odot = 3.83\times10^{26}\ \text{W}$, $R_\odot = 6.96\times10^{8}\ \text{m}$)
+
+      **(a)** Calculate the distance to the star in metres. [2]
+
+      **(b)** Determine the luminosity of the star. [2]
+
+      **(c)** Determine the surface temperature of the star. [1]
+
+      **(d)** Determine the radius of the star, in terms of $R_\odot$. [3]
+
+      **(e)** Suggest why the parallax method cannot be used for stars more than a few thousand parsecs away. [1]
+    answer: |
+      **(a)** $1.2\times10^{18}\ \text{m}$
+
+      **(b)** $3.7\times10^{27}\ \text{W}$ ($\approx 9.7\,L_\odot$)
+
+      **(c)** $6.9\times10^{3}\ \text{K}$
+
+      **(d)** $2.2\,R_\odot$
+
+      **(e)** The parallax angles become too small to measure accurately.
+    explanation: |
+      **(a)** $d = \dfrac{1}{0.026} = 38.5\ \text{pc} = 38.5\times3.09\times10^{16} = 1.19\times10^{18}\ \text{m}$
+
+      **(b)** $L = 4\pi d^2 b = 4\pi\times(1.19\times10^{18})^2\times2.1\times10^{-10} = 3.7\times10^{27}\ \text{W}$
+
+      **(c)** $T = \dfrac{2.9\times10^{-3}}{420\times10^{-9}} = 6.9\times10^{3}\ \text{K}$
+
+      **(d)** $L = 4\pi R^2\sigma T^4 \Rightarrow R = \sqrt{\dfrac{L}{4\pi\sigma T^4}} = \sqrt{\dfrac{3.7\times10^{27}}{4\pi\times5.67\times10^{-8}\times(6.9\times10^{3})^4}} = 1.5\times10^{9}\ \text{m}$
+
+      $\dfrac{R}{R_\odot} = \dfrac{1.5\times10^{9}}{6.96\times10^{8}} = 2.2$
+
+      **(e)** $p = 1/d$; beyond a few thousand parsecs $p$ is below about $10^{-3}$ arcsec, comparable to the measurement uncertainty even for space telescopes.
+  - id: phy-stars-fusion-q7
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      In the Sun, the net effect of the proton–proton chain is
+
+      $$4\,{}^{1}_{1}\text{H} \rightarrow {}^{4}_{2}\text{He} + 2\,{}^{0}_{+1}\text{e} + 2\nu_e$$
+
+      releasing about $26.7\ \text{MeV}$ in total (including positron annihilation). The Sun's luminosity is $3.83\times10^{26}\ \text{W}$.
+
+      **(a)** Explain why fusion requires very high temperatures. [2]
+
+      **(b)** Calculate the number of helium nuclei produced per second in the Sun. [2]
+
+      **(c)** Calculate the rate at which the Sun's mass decreases. [2]
+
+      **(d)** State why this mass loss does not significantly change the Sun over a human lifetime. [1]
+    answer: |
+      **(a)** Nuclei are positively charged and repel; very high kinetic energies (temperatures of about $10^{7}\ \text{K}$) are needed to bring them close enough for the strong force to act.
+
+      **(b)** $9.0\times10^{37}\ \text{s}^{-1}$
+
+      **(c)** $4.3\times10^{9}\ \text{kg s}^{-1}$
+
+      **(d)** It is a tiny fraction of the Sun's mass ($2\times10^{30}\ \text{kg}$): about $10^{-13}$ of it per year.
+    explanation: |
+      **(a)** The electric repulsion between protons (the Coulomb barrier) must be overcome so that they come within about $10^{-15}\ \text{m}$, where the attractive strong force acts. This requires very high kinetic energies, i.e. very high temperatures, together with high density for a sufficient collision rate.
+
+      **(b)** Energy per reaction: $26.7\times1.60\times10^{-13} = 4.27\times10^{-12}\ \text{J}$
+
+      $$n = \frac{3.83\times10^{26}}{4.27\times10^{-12}} = 9.0\times10^{37}\ \text{s}^{-1}$$
+
+      **(c)** $\dfrac{\Delta m}{\Delta t} = \dfrac{L}{c^2} = \dfrac{3.83\times10^{26}}{(3.00\times10^{8})^2} = 4.3\times10^{9}\ \text{kg s}^{-1}$
+
+      **(d)** Per year: $4.3\times10^{9}\times3.16\times10^{7} = 1.4\times10^{17}\ \text{kg}$, which is about $7\times10^{-14}$ of the Sun's mass of $1.99\times10^{30}\ \text{kg}$.

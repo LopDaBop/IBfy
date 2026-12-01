@@ -1,6 +1,6 @@
-JONAH: Maya, I'll be honest. Relativity has felt like a lot of formulas so far. Gamma here, Lorentz transformations there. Is there a way to just see it?
+JONAH: Maya, relativity has felt like a lot of formulas so far. Is there a way to just see it?
 
-MAYA: There is, and it's my favourite tool in the whole topic. The spacetime diagram. It turns relativity into geometry, and once you can read one, a lot of the paradoxes become almost obvious.
+MAYA: There is: the spacetime diagram. It turns relativity into geometry, and once you can read one, many of the paradoxes become almost obvious.
 
 JONAH: Okay, sell it to me. What does it look like?
 
@@ -8,11 +8,11 @@ MAYA: It looks like a graph, but with a twist. Time goes up the vertical axis, a
 
 JONAH: Wait, that's backwards from a normal displacement-time graph. There, time is on the horizontal axis.
 
-MAYA: Exactly, and that's the first thing that trips people up. In spacetime diagrams, time always goes up the page. And here's the second twist: we don't plot t on its own. We plot c times t.
+MAYA: Exactly, and that trips people up. In spacetime diagrams, time always goes up the page. Second twist: we plot c times t, not t.
 
 JONAH: Why c t?
 
-MAYA: So both axes have units of distance. If t is one second, c t is three times ten to the eight metres, one light-second. That way, one unit up and one unit across mean the same kind of thing, and the diagram becomes symmetrical in a very useful way. You'll often see the units as light-years on both axes, with ct in light-years when t is in years.
+MAYA: So both axes have units of distance. If t is one second, c t is three times ten to the eight metres, one light-second. You'll often see light-years on both axes, with ct in light-years when t is in years.
 
 JONAH: Okay. So I've got ct going up, x going across. What do I draw on it?
 
@@ -40,7 +40,7 @@ MAYA: Light moves at v equals c, so tan theta equals one, and theta is forty-fiv
 
 JONAH: So nothing with mass can have a worldline tilted more than forty-five degrees from the vertical.
 
-MAYA: Exactly. Since nothing with mass can reach c, every massive object's worldline is always steeper than forty-five degrees. And an accelerating object has a curved worldline, but at every point the curve stays steeper than the light lines.
+MAYA: Exactly. Every massive object's worldline is steeper than forty-five degrees. An accelerating object has a curved worldline, but it stays steeper than the light lines everywhere.
 
 JONAH: Let's do a worked example, out loud.
 
@@ -56,15 +56,11 @@ MAYA: Now, at the origin, Earth also sends a radio message after the ship. Draw 
 
 JONAH: Radio is light, so a forty-five degree line from the origin, going right.
 
-MAYA: And does the radio signal ever catch the spaceship?
-
-JONAH: It's already ahead of it. They both start at the origin and the light line is flatter, so the light is always further along in x. The light was never behind, so there's nothing to catch up on.
-
 MAYA: Right. Now flip it: the ship sends a signal back to Earth when it's at x equals two light-years, ct equals five light-years. When does Earth receive it?
 
 JONAH: The signal travels left at forty-five degrees. To cover two light-years of x, it rises two light-years in ct. So it hits the ct axis at ct equals seven light-years. Earth receives it seven years after launch.
 
-MAYA: Perfect. That's the power of these diagrams. Draw the forty-five degree lines and the answers pop out.
+MAYA: Perfect. Draw the forty-five degree lines and the answers pop out.
 
 JONAH: And light cones?
 

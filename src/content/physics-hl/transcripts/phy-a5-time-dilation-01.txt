@@ -2,15 +2,11 @@ MAYA: Jonah, imagine two identical, perfect clocks. You keep one on Earth. I tak
 
 JONAH: I'm going to guess this isn't the obvious answer, which would be that it ticks exactly like mine.
 
-MAYA: Correct. You'd measure my clock ticking slowly. Not because it's broken, not because of some optical illusion, but because time itself passes differently in different frames of reference. This is time dilation, and it's one of the most tested ideas in the whole of relativity.
+MAYA: Correct. You'd measure my clock ticking slowly. Not because it's broken, not because of some optical illusion, but because time itself passes differently in different frames of reference. This is time dilation, one of the most tested ideas in relativity.
 
-JONAH: Okay, but why? Clocks are clocks. Where does this come from?
+JONAH: Okay, but why? Clocks are clocks.
 
-MAYA: It comes straight out of Einstein's second postulate: everyone measures the same speed of light, c, about three times ten to the eight metres per second, no matter how they're moving. Let me give you the intuition before any maths.
-
-JONAH: Go for it.
-
-MAYA: Picture the simplest possible clock. Two mirrors, one above the other, and a pulse of light bouncing between them. Every time the light makes a round trip, that's one tick. On my spaceship, I see the light go straight up and straight down.
+MAYA: It comes straight out of Einstein's second postulate: everyone measures the same speed of light, c, no matter how they're moving. Picture the simplest possible clock. Two mirrors, one above the other, and a pulse of light bouncing between them. Every time the light makes a round trip, that's one tick. On my spaceship, I see the light go straight up and straight down.
 
 JONAH: Sure.
 
@@ -44,15 +40,15 @@ JONAH: The flashes happen at the same place in your cabin, so your eight seconds
 
 MAYA: Perfect. Ten seconds for you, eight for me. And notice the sanity check: the proper time is always the shortest. If you ever get a dilated time smaller than the proper time, you've divided instead of multiplied.
 
-JONAH: Why haven't I ever noticed this in real life?
+JONAH: Why haven't I noticed this in real life?
 
-MAYA: Because gamma is incredibly close to one at everyday speeds. Even on a fast jet, the effect is a few nanoseconds over a long flight. But it's been measured. Atomic clocks flown around the world, particles in accelerators, muons raining down from the upper atmosphere, satellite navigation systems. Time dilation is one of the best-tested predictions in physics.
+MAYA: Because gamma is incredibly close to one at everyday speeds. But it has been measured, with atomic clocks flown on aircraft, particles in accelerators and muons from the upper atmosphere. It's one of the best-tested predictions in physics.
 
 JONAH: Let me raise the obvious objection. From your point of view, I'm the one moving. So shouldn't you see my clock running slow?
 
-MAYA: Yes! And that's not a contradiction. It's symmetric. Each observer measures the other's clock running slow. That feels paradoxical, and we'll spend a whole episode untangling it. The short version is that the two observers also disagree about which distant events are simultaneous, so they're not comparing like with like.
+MAYA: Yes! It's symmetric: each observer measures the other's clock running slow. We'll untangle that in a later episode. The short version is that the observers also disagree about which distant events are simultaneous.
 
-JONAH: Okay, I'll hold you to that. Any misconception to flag now?
+JONAH: Any misconception to flag now?
 
 MAYA: The big one: thinking time dilation is just about the delay in light signals reaching you. It isn't. Even after you correct for how long the light took to travel, the moving clock still runs slow. It's a real difference in elapsed time.
 
