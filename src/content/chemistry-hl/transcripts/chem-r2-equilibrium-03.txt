@@ -16,8 +16,6 @@ JONAH: Let's make it concrete with real examples. Hydrogen burning in oxygen to 
 
 MAYA: On the other hand, nitrogen and oxygen in the air forming nitrogen monoxide at room temperature has a tiny K c, around ten to the minus thirty. Which is lucky for us, because otherwise the atmosphere would turn into toxic nitrogen oxides.
 
-JONAH: And something like the esterification between ethanoic acid and ethanol has a K c of about four. A real mixture, which is why the yield of ester in the lab is never a hundred percent.
-
 MAYA: Now, a crucial point. K c tells you how far, not how fast. A huge K c doesn't mean the reaction is quick.
 
 JONAH: Hydrogen and oxygen again. K c of ten to the eighty. But a balloon of hydrogen and oxygen mixed together can sit there for years without reacting, until you supply a spark. The activation energy is high, so the rate is tiny. Thermodynamics says "yes, eventually", kinetics says "not today".
@@ -37,8 +35,6 @@ JONAH: First: what's K c for the reverse reaction, two S O three in equilibrium 
 MAYA: Second: what's K c for S O three in equilibrium with S O two plus half an O two? That's the reverse reaction, halved. So take the reverse value and square-root it.
 
 JONAH: Square root of three point five seven times ten to the minus three is about zero point zero five nine eight. So about zero point zero six zero.
-
-MAYA: And if you wanted to go the other way, from the original reaction to one written with four S O two plus two O two making four S O three, you'd square two hundred and eighty, which is seventy-eight thousand four hundred.
 
 JONAH: So the quick summary: flip the equation, take the reciprocal. Multiply the coefficients by n, raise K to the power n.
 

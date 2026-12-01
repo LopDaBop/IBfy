@@ -28,8 +28,6 @@ JONAH: But careful. Because of the minus sign, the relationship flips. Larger K 
 
 MAYA: That's a classic multiple-choice trap. "Which acid is strongest?" with four p K a values. Pick the smallest.
 
-JONAH: Your data booklet has a table of p K a values for common weak acids and p K b values for weak bases. Learn to use it fluently.
-
 MAYA: Let's do a worked example. Calculate K a for a weak acid from its pH. A zero point zero five zero zero moles per decimetre cubed solution of an acid, H A, has a pH of three point one zero.
 
 JONAH: Step one: find H plus. Ten to the minus three point one zero, which is seven point nine four times ten to the minus four.

@@ -1,0 +1,983 @@
+questions:
+  - id: chem-r-more-001
+    topic: chem-r1
+    syllabus: "R1.1 · R2.1"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      $30.0\ \text{cm}^3$ of $1.50\ \text{mol dm}^{-3}$ hydrochloric acid was mixed with $25.0\ \text{cm}^3$ of $2.00\ \text{mol dm}^{-3}$ sodium hydroxide in an insulated cup. The temperature rose by $9.8\ \text{K}$.
+
+      **(a)** Determine the limiting reactant.
+
+      **(b)** Calculate the enthalpy change of neutralisation in $\text{kJ mol}^{-1}$.
+
+      **(c)** The literature value is $-57\ \text{kJ mol}^{-1}$. Suggest **two** reasons for the difference, and explain why using excess NaOH does not affect the calculation.
+    answer: |
+      **(a)** HCl (0.0450 mol vs 0.0500 mol NaOH)
+
+      **(b)** $-50\ \text{kJ mol}^{-1}$
+
+      **(c)** Heat loss to surroundings/cup; heat capacity of the cup ignored; the solution's specific heat capacity or density differ from water. Only 0.0450 mol of water forms, set by the limiting HCl; the extra NaOH simply does not react.
+    explanation: |
+      **(a)** $n(\ce{HCl}) = 0.0300 \times 1.50 = 0.0450$ mol; $n(\ce{NaOH}) = 0.0250 \times 2.00 = 0.0500$ mol. 1 : 1 ratio, so HCl is limiting.
+
+      **(b)** Total volume $55.0\ \text{cm}^3$ → $m = 55.0\ \text{g}$.
+
+      $$q = 55.0 \times 4.18 \times 9.8 = 2253\ \text{J}$$
+
+      $$\Delta H = -\frac{2253}{0.0450} = -50\,067\ \text{J mol}^{-1} \approx -50\ \text{kJ mol}^{-1}$$
+
+      **Common mistake:** dividing by the amount of NaOH (the reactant in excess).
+  - id: chem-r-more-002
+    topic: chem-r1
+    syllabus: "R1.2 · R1.4"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Methanol is being considered as a fuel.
+
+      $$\ce{CH3OH(l) + 3/2 O2(g) -> CO2(g) + 2H2O(l)}$$
+
+      | Substance | $\ce{CH3OH(l)}$ | $\ce{O2(g)}$ | $\ce{CO2(g)}$ | $\ce{H2O(l)}$ |
+      |---|---|---|---|---|
+      | $\Delta H_f^{\ominus}$ / $\text{kJ mol}^{-1}$ | $-239.2$ | 0 | $-393.5$ | $-285.8$ |
+      | $S^{\ominus}$ / $\text{J K}^{-1}\ \text{mol}^{-1}$ | 126.8 | 205.0 | 213.8 | 70.0 |
+
+      **(a)** Calculate $\Delta H^{\ominus}_c$ of methanol.
+
+      **(b)** Calculate $\Delta S^{\ominus}$ and explain its sign.
+
+      **(c)** Calculate $\Delta G^{\ominus}$ at 298 K and comment on the spontaneity of the reaction.
+
+      **(d)** Explain why methanol does not burn spontaneously at room temperature despite your answer to (c).
+    answer: |
+      **(a)** $-725.9\ \text{kJ mol}^{-1}$
+
+      **(b)** $-80.5\ \text{J K}^{-1}\ \text{mol}^{-1}$; 1.5 mol of gas and a liquid form 1 mol of gas and liquid water — fewer gas particles.
+
+      **(c)** $-702\ \text{kJ mol}^{-1}$; thermodynamically spontaneous (feasible) at 298 K.
+
+      **(d)** High activation energy: the rate at room temperature is negligible until a flame or spark supplies $E_a$.
+    explanation: |
+      **(a)** $$\Delta H = [-393.5 + 2(-285.8)] - [-239.2] = -965.1 + 239.2 = -725.9\ \text{kJ mol}^{-1}$$
+
+      **(b)** $$\Delta S = [213.8 + 2(70.0)] - [126.8 + 1.5(205.0)] = 353.8 - 434.3 = -80.5\ \text{J K}^{-1}\ \text{mol}^{-1}$$
+
+      **(c)** $$\Delta G = -725.9 - 298(-0.0805) = -725.9 + 24.0 = -701.9\ \text{kJ mol}^{-1}$$
+
+      **(d)** $\Delta G$ tells us whether a reaction *can* happen, not how fast. This is the difference between thermodynamic and kinetic stability.
+  - id: chem-r-more-003
+    topic: chem-r2
+    syllabus: "R2.2 · R2.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Hydrogen peroxide decomposes: $\ce{2H2O2(aq) -> 2H2O(l) + O2(g)}$. The activation energy is $75\ \text{kJ mol}^{-1}$ uncatalysed and $23\ \text{kJ mol}^{-1}$ with the enzyme catalase.
+
+      **(a)** Calculate the maximum volume of oxygen, in $\text{cm}^3$ at 298 K and 100 kPa, from $20.0\ \text{cm}^3$ of $0.500\ \text{mol dm}^{-3}$ $\ce{H2O2}$.
+
+      **(b)** Assuming the frequency factor is unchanged, calculate the ratio $k_{\text{cat}}/k_{\text{uncat}}$ at 310 K.
+
+      **(c)** Sketch a Maxwell–Boltzmann distribution and use it to explain the effect of the catalyst.
+
+      **(d)** State the effect of the catalyst on the volume of oxygen produced.
+    answer: |
+      **(a)** $124\ \text{cm}^3$
+
+      **(b)** $\approx 5.8 \times 10^{8}$
+
+      **(c)** Mark $E_a$(cat) to the left of $E_a$(uncat); the area under the curve beyond $E_a$(cat) is much larger, so a far greater proportion of collisions have sufficient energy.
+
+      **(d)** No effect: same amount of $\ce{H2O2}$.
+    explanation: |
+      **(a)** $n(\ce{H2O2}) = 0.0200 \times 0.500 = 0.0100$ mol → $n(\ce{O2}) = 0.00500$ mol
+
+      $$V = \frac{nRT}{p} = \frac{0.00500 \times 8.31 \times 298}{1.00 \times 10^5} = 1.24 \times 10^{-4}\ \text{m}^3 = 124\ \text{cm}^3$$
+
+      **(b)** $$\frac{k_{\text{cat}}}{k_{\text{uncat}}} = e^{(75\,000 - 23\,000)/(8.31 \times 310)} = e^{20.2} \approx 5.8 \times 10^8$$
+
+      **(c)** The distribution curve itself is unchanged by a catalyst (same temperature); only the position of $E_a$ moves.
+  - id: chem-r-more-004
+    topic: chem-r2
+    syllabus: "R2.3 · R1.4"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      For $\ce{PCl5(g) <=> PCl3(g) + Cl2(g)}$, the equilibrium constant is $0.0400$ at 500 K and $1.20$ at 600 K.
+
+      **(a)** Deduce whether the forward reaction is exothermic or endothermic.
+
+      **(b)** Calculate $\Delta G^{\ominus}$ at each temperature.
+
+      **(c)** Assuming $\Delta H^{\ominus}$ and $\Delta S^{\ominus}$ are constant, use your answers to (b) to calculate $\Delta S^{\ominus}$ and $\Delta H^{\ominus}$.
+
+      **(d)** Comment on whether the signs of $\Delta H^{\ominus}$ and $\Delta S^{\ominus}$ are consistent with the equation and with (a).
+    answer: |
+      **(a)** Endothermic ($K$ increases with temperature).
+
+      **(b)** 500 K: $+13.4\ \text{kJ mol}^{-1}$; 600 K: $-0.91\ \text{kJ mol}^{-1}$
+
+      **(c)** $\Delta S^{\ominus} \approx +143\ \text{J K}^{-1}\ \text{mol}^{-1}$; $\Delta H^{\ominus} \approx +85\ \text{kJ mol}^{-1}$
+
+      **(d)** Yes: 1 mol gas → 2 mol gas gives positive $\Delta S$; positive $\Delta H$ agrees with (a); a bond (P–Cl) is broken.
+    explanation: |
+      **(b)** $$\Delta G^{\ominus}_{500} = -8.31 \times 500 \times \ln 0.0400 = +13\,374\ \text{J mol}^{-1}$$
+      $$\Delta G^{\ominus}_{600} = -8.31 \times 600 \times \ln 1.20 = -909\ \text{J mol}^{-1}$$
+
+      **(c)** $\Delta G = \Delta H - T\Delta S$ at both temperatures:
+
+      $$13.374 = \Delta H - 500\Delta S \quad\text{and}\quad -0.909 = \Delta H - 600\Delta S$$
+
+      Subtracting: $100\Delta S = 14.283$, so $\Delta S = 0.1428\ \text{kJ K}^{-1}\ \text{mol}^{-1} = +143\ \text{J K}^{-1}\ \text{mol}^{-1}$
+
+      $\Delta H = 13.374 + 500(0.1428) = +84.8\ \text{kJ mol}^{-1}$
+  - id: chem-r-more-005
+    topic: chem-r3
+    syllabus: "R3.1 · R2.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Propanoic acid, $\ce{CH3CH2COOH}$, has $\text{p}K_a = 4.87$ at 298 K.
+
+      **(a)** Write the expression for $K_a$.
+
+      **(b)** Calculate the pH of $0.0500\ \text{mol dm}^{-3}$ propanoic acid.
+
+      **(c)** Calculate $\Delta G^{\ominus}$ for the dissociation of propanoic acid at 298 K and relate its sign to the strength of the acid.
+    answer: |
+      **(a)** $K_a = \dfrac{[\ce{CH3CH2COO-}][\ce{H+}]}{[\ce{CH3CH2COOH}]}$
+
+      **(b)** pH 3.09
+
+      **(c)** $+27.8\ \text{kJ mol}^{-1}$; positive because $K_a < 1$: the equilibrium lies to the left (weak acid).
+    explanation: |
+      **(b)** $K_a = 10^{-4.87} = 1.35 \times 10^{-5}$; $[\ce{H+}] = \sqrt{1.35 \times 10^{-5} \times 0.0500} = 8.21 \times 10^{-4}$; pH $= 3.09$
+
+      **(c)** $$\Delta G^{\ominus} = -RT\ln K_a = -8.31 \times 298 \times \ln(1.35 \times 10^{-5}) = +27.8\ \text{kJ mol}^{-1}$$
+  - id: chem-r-more-006
+    topic: chem-r3
+    syllabus: "R3.2 · R2.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      A copper wire is placed in silver nitrate solution.
+
+      $E^{\ominus}(\ce{Ag+}/\ce{Ag}) = +0.80\ \text{V}$; $E^{\ominus}(\ce{Cu^2+}/\ce{Cu}) = +0.34\ \text{V}$
+
+      **(a)** Write the overall ionic equation and describe two observations.
+
+      **(b)** Calculate $E^{\ominus}_{\text{cell}}$ and $\Delta G^{\ominus}$.
+
+      **(c)** Calculate the equilibrium constant at 298 K and comment on the extent of the reaction.
+
+      **(d)** Identify the oxidising agent and the reducing agent.
+    answer: |
+      **(a)** $\ce{Cu(s) + 2Ag+(aq) -> Cu^2+(aq) + 2Ag(s)}$; grey/silver crystals form on the wire; the colourless solution turns blue.
+
+      **(b)** $+0.46\ \text{V}$; $-88.8\ \text{kJ mol}^{-1}$
+
+      **(c)** $K \approx 4 \times 10^{15}$; the reaction goes essentially to completion.
+
+      **(d)** Oxidising agent $\ce{Ag+}$; reducing agent Cu.
+    explanation: |
+      **(b)** $E^{\ominus}_{\text{cell}} = 0.80 - 0.34 = +0.46\ \text{V}$; $n = 2$
+
+      $$\Delta G^{\ominus} = -2 \times 96\,500 \times 0.46 = -88\,780\ \text{J mol}^{-1}$$
+
+      **(c)** $$\ln K = \frac{88\,780}{8.31 \times 298} = 35.9 \Rightarrow K = 3.7 \times 10^{15}$$
+  - id: chem-r-more-007
+    topic: chem-r3
+    syllabus: "R3.2 · R2.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      A bottle of hydrogen peroxide solution was analysed. $10.00\ \text{cm}^3$ was diluted to $100.0\ \text{cm}^3$. $10.00\ \text{cm}^3$ of the diluted solution, acidified, required $18.20\ \text{cm}^3$ of $0.0200\ \text{mol dm}^{-3}$ $\ce{KMnO4}$.
+
+      $$\ce{2MnO4- + 5H2O2 + 6H+ -> 2Mn^2+ + 5O2 + 8H2O}$$
+
+      **(a)** Deduce the oxidation states of oxygen in $\ce{H2O2}$ and in $\ce{O2}$, and state what is oxidised.
+
+      **(b)** Calculate the concentration of $\ce{H2O2}$ in the original bottle.
+
+      **(c)** The bottle is labelled "10 volume", meaning $1.00\ \text{dm}^3$ releases about $10\ \text{dm}^3$ of $\ce{O2}$ by $\ce{2H2O2 -> 2H2O + O2}$. Calculate the volume released at STP and comment. (Molar volume $= 22.7\ \text{dm}^3\ \text{mol}^{-1}$)
+    answer: |
+      **(a)** −1 in $\ce{H2O2}$, 0 in $\ce{O2}$; hydrogen peroxide is oxidised.
+
+      **(b)** $0.910\ \text{mol dm}^{-3}$
+
+      **(c)** $10.3\ \text{dm}^3$; consistent with the label.
+    explanation: |
+      **(b)** $n(\ce{MnO4-}) = 0.01820 \times 0.0200 = 3.64 \times 10^{-4}$ mol
+
+      $n(\ce{H2O2}) = \tfrac{5}{2} \times 3.64 \times 10^{-4} = 9.10 \times 10^{-4}$ mol in 10.00 cm³
+
+      Diluted concentration $= 0.0910\ \text{mol dm}^{-3}$; original $= 10 \times 0.0910 = 0.910\ \text{mol dm}^{-3}$
+
+      **(c)** $n(\ce{O2}) = \tfrac{1}{2} \times 0.910 = 0.455$ mol; $V = 0.455 \times 22.7 = 10.3\ \text{dm}^3$
+
+      **Common mistake:** forgetting the dilution factor of 10.
+  - id: chem-r-more-008
+    topic: chem-r2
+    syllabus: "R2.2 (AHL)"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      The reaction $\ce{2A + B -> C}$ has the rate equation $\text{rate} = k[\ce{A}][\ce{B}]$. The rate constant is $3.6 \times 10^{-3}\ \text{dm}^3\ \text{mol}^{-1}\ \text{s}^{-1}$ at 298 K and $1.62 \times 10^{-2}\ \text{dm}^3\ \text{mol}^{-1}\ \text{s}^{-1}$ at 318 K.
+
+      **(a)** Propose a two-step mechanism consistent with the rate equation, identifying the rate-determining step and any intermediate.
+
+      **(b)** Calculate the activation energy.
+
+      **(c)** Calculate the initial rate at 298 K when $[\ce{A}] = 0.20$ and $[\ce{B}] = 0.050\ \text{mol dm}^{-3}$.
+
+      **(d)** Explain why the rate equation cannot be $\text{rate} = k[\ce{A}]^2[\ce{B}]$ for the mechanism you proposed.
+    answer: |
+      **(a)** Step 1: $\ce{A + B -> X}$ (slow); step 2: $\ce{X + A -> C}$ (fast); X is the intermediate.
+
+      **(b)** $59\ \text{kJ mol}^{-1}$
+
+      **(c)** $3.6 \times 10^{-5}\ \text{mol dm}^{-3}\ \text{s}^{-1}$
+
+      **(d)** Only one A takes part in the rate-determining step; the second A reacts in a fast step afterwards.
+    explanation: |
+      **(b)** $$E_a = \frac{R \ln(k_2/k_1)}{\frac{1}{T_1} - \frac{1}{T_2}} = \frac{8.31 \times \ln 4.5}{\frac{1}{298} - \frac{1}{318}} = \frac{12.50}{2.110 \times 10^{-4}} = 5.92 \times 10^4\ \text{J mol}^{-1}$$
+
+      **(c)** $3.6 \times 10^{-3} \times 0.20 \times 0.050 = 3.6 \times 10^{-5}$
+  - id: chem-r-more-009
+    topic: chem-r3
+    syllabus: "R3.1 (AHL)"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      $25.0\ \text{cm}^3$ of $0.100\ \text{mol dm}^{-3}$ aqueous ammonia ($\text{p}K_b = 4.75$) is titrated with $0.100\ \text{mol dm}^{-3}$ hydrochloric acid.
+
+      **(a)** Calculate the initial pH.
+
+      **(b)** State the pH after $12.5\ \text{cm}^3$ of acid has been added, explaining your reasoning.
+
+      **(c)** Calculate the pH at the equivalence point.
+
+      **(d)** Select a suitable indicator from: methyl orange (3.1–4.4), methyl red (4.4–6.2), phenolphthalein (8.3–10.0).
+    answer: |
+      **(a)** pH 11.12
+
+      **(b)** pH 9.25 — half-equivalence: $[\ce{NH3}] = [\ce{NH4+}]$, so $\text{pOH} = \text{p}K_b$, pH $= 14.00 - 4.75$.
+
+      **(c)** pH 5.28
+
+      **(d)** Methyl red.
+    explanation: |
+      **(a)** $K_b = 10^{-4.75} = 1.78 \times 10^{-5}$; $[\ce{OH-}] = \sqrt{1.78 \times 10^{-6}} = 1.33 \times 10^{-3}$; pOH $= 2.88$, pH $= 11.12$
+
+      **(c)** $n(\ce{NH4+}) = 2.50 \times 10^{-3}$ mol in 50.0 cm³: $0.0500\ \text{mol dm}^{-3}$. $\text{p}K_a(\ce{NH4+}) = 9.25$, $K_a = 5.62 \times 10^{-10}$
+
+      $[\ce{H+}] = \sqrt{5.62 \times 10^{-10} \times 0.0500} = 5.30 \times 10^{-6}$, pH $= 5.28$
+
+      **(d)** The steep part of a weak base–strong acid curve is roughly pH 3–7; methyl red's range contains 5.28.
+  - id: chem-r-more-010
+    topic: chem-r1
+    syllabus: "R1.2 · R1.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      **(a)** Use bond enthalpies (H–H 436, O=O 498, O–H 463 $\text{kJ mol}^{-1}$) to estimate $\Delta H$ for $\ce{2H2(g) + O2(g) -> 2H2O(g)}$.
+
+      **(b)** Calculate the energy released per gram of hydrogen.
+
+      **(c)** The bond-enthalpy estimate for the combustion of methane to gaseous water is $-808\ \text{kJ mol}^{-1}$. Compare the energy released per gram of each fuel and suggest one disadvantage of hydrogen as a vehicle fuel.
+    answer: |
+      **(a)** $-482\ \text{kJ}$ (for 2 mol $\ce{H2}$)
+
+      **(b)** $120\ \text{kJ g}^{-1}$
+
+      **(c)** Methane $50.3\ \text{kJ g}^{-1}$; hydrogen releases about 2.4 times more per gram. Disadvantage: low density, so large pressurised/cryogenic tanks are needed (also flammability, production from fossil fuels).
+    explanation: |
+      **(a)** Broken: $2(436) + 498 = 1370$; formed: $4(463) = 1852$; $\Delta H = 1370 - 1852 = -482\ \text{kJ}$
+
+      **(b)** Per mol $\ce{H2}$: $-241\ \text{kJ}$; $\dfrac{241}{2.016} = 120\ \text{kJ g}^{-1}$
+
+      **(c)** $\dfrac{808}{16.05} = 50.3\ \text{kJ g}^{-1}$
+  - id: chem-r-more-011
+    topic: chem-r1
+    syllabus: "R1.2 (AHL)"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 5
+    question: |
+      | Process | $\Delta H$ / $\text{kJ mol}^{-1}$ |
+      |---|---|
+      | $\ce{Ca(s) -> Ca(g)}$ | $+178$ |
+      | First ionisation energy of Ca | $+590$ |
+      | Second ionisation energy of Ca | $+1145$ |
+      | $\ce{1/2 Cl2(g) -> Cl(g)}$ | $+121$ |
+      | Electron affinity of Cl | $-349$ |
+      | $\Delta H_f^{\ominus}(\ce{CaCl2(s)})$ | $-796$ |
+
+      **(a)** Calculate the lattice enthalpy of calcium chloride.
+
+      **(b)** Predict, with a reason, how the lattice enthalpy of $\ce{CaCl2}$ compares with that of $\ce{MgCl2}$ (2526 kJ mol⁻¹).
+    answer: |
+      **(a)** $+2253\ \text{kJ mol}^{-1}$
+
+      **(b)** Smaller: $\ce{Ca^2+}$ is larger than $\ce{Mg^2+}$ (same charge), so the attraction to chloride ions is weaker.
+    explanation: |
+      **(a)** $$\Delta H_{\text{latt}} = 178 + 590 + 1145 + 2(121) + 2(-349) - (-796) = +2253\ \text{kJ mol}^{-1}$$
+
+      **Common mistake:** using one chlorine atom instead of two.
+  - id: chem-r-more-012
+    topic: chem-r3
+    syllabus: "R3.1 (AHL) · R2.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      Phenolphthalein is a weak acid indicator, HIn ($\text{p}K_{\text{in}} = 9.6$). HIn is colourless and $\ce{In-}$ is pink.
+
+      **(a)** Write the equilibrium for the indicator and use Le Chatelier's principle to explain the colour in strongly alkaline solution.
+
+      **(b)** Calculate the ratio $[\ce{In-}]/[\ce{HIn}]$ at pH 9.0.
+
+      **(c)** Explain why an indicator's colour change occurs over a range of roughly $\text{p}K_{\text{in}} \pm 1$.
+    answer: |
+      **(a)** $\ce{HIn <=> H+ + In-}$; $\ce{OH-}$ removes $\ce{H+}$, shifting the equilibrium right: pink $\ce{In-}$ dominates.
+
+      **(b)** $0.25$
+
+      **(c)** The eye sees one colour when one form is about 10 times more concentrated than the other; this happens at pH $\approx \text{p}K_{\text{in}} - 1$ and $\text{p}K_{\text{in}} + 1$.
+    explanation: |
+      **(b)** $$K_{\text{in}} = \frac{[\ce{H+}][\ce{In-}]}{[\ce{HIn}]} \Rightarrow \frac{[\ce{In-}]}{[\ce{HIn}]} = \frac{K_{\text{in}}}{[\ce{H+}]} = 10^{\text{pH} - \text{p}K_{\text{in}}} = 10^{-0.6} = 0.25$$
+  - id: chem-r-more-013
+    topic: chem-r3
+    syllabus: "R3.4 · R3.2"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 8
+    question: |
+      Propanone can be made from propene in three steps:
+
+      propene → 2-bromopropane → propan-2-ol → propanone
+
+      **(a)** State the reagent and the type of reaction for each step.
+
+      **(b)** Explain why 2-bromopropane rather than 1-bromopropane is the main product of step 1.
+
+      **(c)** Deduce the oxidation state of the central carbon atom in propan-2-ol and in propanone.
+
+      **(d)** Explain why propanone cannot be oxidised further by acidified dichromate(VI), whereas propanal can.
+    answer: |
+      **(a)** Step 1: HBr, electrophilic addition. Step 2: aqueous NaOH (warm), nucleophilic substitution. Step 3: acidified $\ce{K2Cr2O7}$, heat — oxidation.
+
+      **(b)** The secondary carbocation $\ce{CH3CH+CH3}$ is more stable than the primary one (two alkyl groups, positive inductive effect), so it forms faster.
+
+      **(c)** 0 in propan-2-ol; +2 in propanone.
+
+      **(d)** Further oxidation of a ketone would require breaking a C–C bond; aldehydes have an H on the carbonyl carbon and are oxidised to carboxylic acids.
+    explanation: |
+      **(c)** Propan-2-ol central C: bonds to H (−1), O (+1), two C (0) → 0. Propanone central C: double bond to O (+2), two C (0) → +2. An increase of 2 confirms oxidation.
+
+      The dichromate colour changes from orange to green during step 3.
+  - id: chem-r-more-014
+    topic: chem-r3
+    syllabus: "R3.3 · R1.2"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      CFCs such as $\ce{CCl2F2}$ damage the ozone layer. In the stratosphere, UV radiation breaks a C–Cl bond.
+
+      **(a)** Write an equation for the formation of a chlorine radical from $\ce{CCl2F2}$ and name this type of bond fission.
+
+      **(b)** Write two propagation steps showing how chlorine radicals convert ozone and oxygen atoms into $\ce{O2}$.
+
+      **(c)** Explain why one chlorine radical can destroy thousands of ozone molecules.
+
+      **(d)** The C–Cl bond enthalpy is $324\ \text{kJ mol}^{-1}$. Calculate the maximum wavelength of radiation able to break one C–Cl bond. ($h = 6.63 \times 10^{-34}\ \text{J s}$; $c = 3.00 \times 10^8\ \text{m s}^{-1}$; $N_A = 6.02 \times 10^{23}\ \text{mol}^{-1}$)
+
+      **(e)** Suggest why the C–F bonds are not broken in the stratosphere.
+    answer: |
+      **(a)** $\ce{CCl2F2 ->[UV] CClF2^. + Cl^.}$; homolytic fission.
+
+      **(b)** $\ce{Cl^. + O3 -> ClO^. + O2}$; $\ce{ClO^. + O -> Cl^. + O2}$
+
+      **(c)** The chlorine radical is regenerated in the second step, so the chain continues (it acts as a catalyst) until termination.
+
+      **(d)** $370\ \text{nm}$ (UV)
+
+      **(e)** C–F is much stronger than C–Cl, so the photons available are not energetic enough to break it.
+    explanation: |
+      **(d)** Energy per bond: $\dfrac{324\,000}{6.02 \times 10^{23}} = 5.38 \times 10^{-19}\ \text{J}$
+
+      $$\lambda = \frac{hc}{E} = \frac{6.63 \times 10^{-34} \times 3.00 \times 10^8}{5.38 \times 10^{-19}} = 3.70 \times 10^{-7}\ \text{m} = 370\ \text{nm}$$
+  - id: chem-r-more-015
+    topic: chem-r2
+    syllabus: "R2.1 · R1.3"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      Complete combustion of $0.600\ \text{g}$ of an organic compound containing only C, H and O produced $1.199\ \text{g}$ of $\ce{CO2}$ and $0.491\ \text{g}$ of $\ce{H2O}$.
+
+      **(a)** Determine the empirical formula.
+
+      **(b)** The molar mass is $88.1\ \text{g mol}^{-1}$. Deduce the molecular formula.
+
+      **(c)** Write a balanced equation for its complete combustion.
+    answer: |
+      **(a)** $\ce{C2H4O}$
+
+      **(b)** $\ce{C4H8O2}$
+
+      **(c)** $\ce{C4H8O2 + 5O2 -> 4CO2 + 4H2O}$
+    explanation: |
+      **(a)** $n(\ce{C}) = \dfrac{1.199}{44.01} = 0.02724$ mol → mass C $= 0.3272$ g
+
+      $n(\ce{H}) = 2 \times \dfrac{0.491}{18.02} = 0.05450$ mol → mass H $= 0.0550$ g
+
+      Mass O $= 0.600 - 0.3272 - 0.0550 = 0.2178$ g → $n(\ce{O}) = 0.01361$ mol
+
+      Ratio C : H : O $= 0.02724 : 0.05450 : 0.01361 = 2 : 4 : 1$
+
+      **(b)** $M(\ce{C2H4O}) = 44.06$; $88.1 / 44.06 = 2$ → $\ce{C4H8O2}$
+
+      **(c)** O atoms: $8 + 4 = 12$ on the right; 2 from the compound, so $10$ from $5\ \ce{O2}$.
+  - id: chem-r-more-016
+    topic: chem-r2
+    syllabus: "R2.3 (AHL)"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      $0.400$ mol of $\ce{SO2}$ and $0.200$ mol of $\ce{O2}$ are sealed in a $2.00\ \text{dm}^3$ vessel at constant temperature. At equilibrium, $0.300$ mol of $\ce{SO3}$ is present.
+
+      $$\ce{2SO2(g) + O2(g) <=> 2SO3(g)}$$
+
+      **(a)** Calculate the equilibrium concentrations of all three gases.
+
+      **(b)** Calculate $K_c$.
+
+      **(c)** $0.100$ mol of $\ce{O2}$ is then injected at constant volume and temperature. Calculate $Q$ immediately afterwards and deduce the direction of the net reaction.
+
+      **(d)** State the effect on $K_c$ of the addition in (c).
+    answer: |
+      **(a)** $[\ce{SO3}] = 0.150$; $[\ce{SO2}] = 0.0500$; $[\ce{O2}] = 0.0250\ \text{mol dm}^{-3}$
+
+      **(b)** $K_c = 360$
+
+      **(c)** $Q = 120$; $Q < K_c$, so the net reaction proceeds forward.
+
+      **(d)** No change.
+    explanation: |
+      **(a)** ICE in moles: $\ce{SO2}$ $0.400 - 0.300 = 0.100$; $\ce{O2}$ $0.200 - 0.150 = 0.050$; $\ce{SO3}$ $0.300$. Divide by 2.00 dm³.
+
+      **(b)** $$K_c = \frac{(0.150)^2}{(0.0500)^2(0.0250)} = \frac{0.0225}{6.25 \times 10^{-5}} = 360$$
+
+      **(c)** New $[\ce{O2}] = \dfrac{0.150}{2.00} = 0.0750$: $Q = \dfrac{0.0225}{(0.0500)^2(0.0750)} = 120$
+  - id: chem-r-more-017
+    topic: chem-r3
+    syllabus: "R3.2 (AHL) · R2.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Concentrated sodium chloride solution (brine) is electrolysed industrially with inert electrodes.
+
+      **(a)** Write the half-equations at each electrode.
+
+      **(b)** Using $E^{\ominus}$ values ($\ce{Na+}/\ce{Na}$ $-2.71$ V; $\ce{H2O}/\ce{H2}$ $-0.83$ V; $\ce{Cl2}/\ce{Cl-}$ $+1.36$ V; $\ce{O2}/\ce{H2O}$ $+1.23$ V), explain the product at each electrode.
+
+      **(c)** Write the overall equation and identify the third product left in solution.
+
+      **(d)** Calculate the mass of this third product formed when $7.10\ \text{kg}$ of chlorine is produced.
+
+      **(e)** State how the anode product changes if very dilute NaCl solution is used.
+    answer: |
+      **(a)** Cathode: $\ce{2H2O + 2e- -> H2 + 2OH-}$; anode: $\ce{2Cl- -> Cl2 + 2e-}$
+
+      **(b)** Water is reduced much more easily than $\ce{Na+}$ ($-0.83$ vs $-2.71$ V). At the anode, $E^{\ominus}$ values of $\ce{Cl-}$ and water are close, so the high $[\ce{Cl-}]$ makes chloride oxidation preferred.
+
+      **(c)** $\ce{2NaCl + 2H2O -> 2NaOH + H2 + Cl2}$; sodium hydroxide.
+
+      **(d)** $8.00\ \text{kg}$
+
+      **(e)** Oxygen is the main anode product.
+    explanation: |
+      **(d)** $n(\ce{Cl2}) = \dfrac{7100}{71.00} = 100$ mol → $n(\ce{NaOH}) = 200$ mol → $200 \times 40.00 = 8000\ \text{g} = 8.00\ \text{kg}$
+  - id: chem-r-more-018
+    topic: chem-r1
+    syllabus: "R1.1 · R3.1"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      $50.0\ \text{cm}^3$ of $1.00\ \text{mol dm}^{-3}$ NaOH was added to $50.0\ \text{cm}^3$ of $1.00\ \text{mol dm}^{-3}$ acid. With hydrochloric acid the temperature rise was $6.8\ \text{K}$; with ethanoic acid it was $6.2\ \text{K}$.
+
+      **(a)** Calculate the enthalpy of neutralisation for each acid.
+
+      **(b)** Explain why the value for ethanoic acid is less exothermic.
+
+      **(c)** Explain why the values for HCl and HNO₃ with NaOH are almost identical.
+    answer: |
+      **(a)** HCl: $-56.8\ \text{kJ mol}^{-1}$; ethanoic acid: $-51.8\ \text{kJ mol}^{-1}$
+
+      **(b)** Ethanoic acid is weak (mostly undissociated); energy is absorbed to dissociate it as the reaction proceeds, reducing the net energy released.
+
+      **(c)** Both are strong acids, fully dissociated; the reaction in each case is just $\ce{H+ + OH- -> H2O}$ (spectator ions do not take part).
+    explanation: |
+      **(a)** $q_{\ce{HCl}} = 100 \times 4.18 \times 6.8 = 2842\ \text{J}$; $\Delta H = -2842/0.0500 = -56.8\ \text{kJ mol}^{-1}$
+
+      $q_{\text{ethanoic}} = 100 \times 4.18 \times 6.2 = 2592\ \text{J}$; $\Delta H = -51.8\ \text{kJ mol}^{-1}$
+  - id: chem-r-more-019
+    topic: chem-r2
+    syllabus: "R2.2 · R2.1"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      $0.120\ \text{g}$ of magnesium ribbon reacts with excess hydrochloric acid at 298 K and 100 kPa. The hydrogen is collected in a gas syringe.
+
+      **(a)** Calculate the total volume of hydrogen, in $\text{cm}^3$.
+
+      **(b)** After 30 s, $61\ \text{cm}^3$ had been collected. Calculate the average rate over the first 30 s and the fraction of magnesium that had reacted.
+
+      **(c)** Explain why the rate decreases as the reaction proceeds.
+
+      **(d)** Suggest one source of error in this method and an improvement.
+    answer: |
+      **(a)** $122\ \text{cm}^3$
+
+      **(b)** $2.0\ \text{cm}^3\ \text{s}^{-1}$; about half (0.50).
+
+      **(c)** The surface area of Mg and the concentration of HCl decrease, so the frequency of successful collisions decreases.
+
+      **(d)** Gas escapes before the bung is inserted / syringe sticks — use a divided flask or a bung with a tipping tube so the reactants mix after sealing.
+    explanation: |
+      **(a)** $n(\ce{Mg}) = \dfrac{0.120}{24.31} = 4.94 \times 10^{-3}$ mol $= n(\ce{H2})$
+
+      $$V = \frac{4.94 \times 10^{-3} \times 8.31 \times 298}{1.00 \times 10^5} = 1.22 \times 10^{-4}\ \text{m}^3 = 122\ \text{cm}^3$$
+
+      **(b)** $61/30 = 2.0\ \text{cm}^3\ \text{s}^{-1}$; $61/122 = 0.50$
+  - id: chem-r-more-020
+    topic: chem-r3
+    syllabus: "R3.1 · R2.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 6
+    question: |
+      A lake contains $1.00 \times 10^{6}\ \text{m}^3$ of water with pH 4.50 caused by acid rain. Powdered limestone (calcium carbonate) is added to neutralise it.
+
+      **(a)** Calculate the amount of $\ce{H+}$ ions in the lake. ($1\ \text{m}^3 = 1000\ \text{dm}^3$)
+
+      **(b)** Write an ionic equation for the reaction of $\ce{H+}$ with calcium carbonate.
+
+      **(c)** Calculate the minimum mass of calcium carbonate needed, in tonnes.
+
+      **(d)** Suggest why calcium carbonate is preferred to sodium hydroxide for this purpose.
+    answer: |
+      **(a)** $3.16 \times 10^{4}$ mol
+
+      **(b)** $\ce{CaCO3(s) + 2H+(aq) -> Ca^2+(aq) + H2O(l) + CO2(g)}$
+
+      **(c)** $1.58$ tonnes
+
+      **(d)** It is insoluble and a weak base, so excess cannot make the lake strongly alkaline; it is cheap and naturally occurring.
+    explanation: |
+      **(a)** $[\ce{H+}] = 10^{-4.50} = 3.16 \times 10^{-5}\ \text{mol dm}^{-3}$; volume $= 1.00 \times 10^9\ \text{dm}^3$; $n = 3.16 \times 10^4$ mol
+
+      **(c)** $n(\ce{CaCO3}) = 1.58 \times 10^4$ mol; mass $= 1.58 \times 10^4 \times 100.09 = 1.58 \times 10^6\ \text{g} = 1.58$ tonnes
+
+      (In practice much more is needed, because dissolved weak acids and incoming rain continue to supply $\ce{H+}$.)
+  - id: chem-r-more-021
+    topic: chem-r3
+    syllabus: "R3.4 · R3.2"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      1-bromopropane can be converted into propanoic acid in two steps.
+
+      **(a)** State the reagents and conditions for each step and name the intermediate.
+
+      **(b)** Deduce the oxidation state of carbon atom 1 (C1) in 1-bromopropane, the intermediate, propanal and propanoic acid.
+
+      **(c)** Explain why step 1 is not classed as a redox reaction even though the functional group changes.
+    answer: |
+      **(a)** Step 1: aqueous NaOH, warm (nucleophilic substitution) → propan-1-ol. Step 2: excess acidified $\ce{K2Cr2O7}$, heat under reflux → propanoic acid.
+
+      **(b)** −1, −1, +1, +3
+
+      **(c)** The oxidation state of C1 is unchanged (−1 → −1); Br (−1) is simply replaced by OH.
+    explanation: |
+      **(b)** C1 in $\ce{CH2Br}$: 2 H (−2), Br (+1), C (0) → −1. In $\ce{CH2OH}$: 2 H (−2), O (+1) → −1. In CHO: H (−1), =O (+2) → +1. In COOH: =O (+2), –OH (+1) → +3.
+
+      Reflux (not distillation) ensures the intermediate aldehyde is oxidised fully to the acid.
+  - id: chem-r-more-022
+    topic: chem-r2
+    syllabus: "R2.2 (AHL)"
+    difficulty: medium
+    paper: 2
+    calculator: true
+    marks: 5
+    question: |
+      The decomposition of ammonia on a hot tungsten surface, $\ce{2NH3(g) -> N2(g) + 3H2(g)}$, is zero order with $k = 2.5 \times 10^{-5}\ \text{mol dm}^{-3}\ \text{s}^{-1}$.
+
+      **(a)** Sketch graphs of $[\ce{NH3}]$ against time and rate against $[\ce{NH3}]$.
+
+      **(b)** Calculate the time taken for $[\ce{NH3}]$ to fall from $0.0100$ to $0.0050\ \text{mol dm}^{-3}$.
+
+      **(c)** Suggest why the reaction is zero order.
+    answer: |
+      **(a)** Straight line with constant negative gradient; horizontal line.
+
+      **(b)** $200\ \text{s}$
+
+      **(c)** The tungsten surface is saturated with $\ce{NH3}$ molecules; the rate is limited by the number of active sites, not by the gas concentration.
+    explanation: |
+      **(b)** Rate is constant: $t = \dfrac{\Delta[\ce{NH3}]}{k} = \dfrac{0.0050}{2.5 \times 10^{-5}} = 200\ \text{s}$
+
+      Note: the rate here refers to the rate of decrease of $[\ce{NH3}]$.
+  - id: chem-r-more-023
+    topic: chem-r1
+    syllabus: "R1.4 · R3.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      For the ionisation of water, $\ce{H2O(l) <=> H+(aq) + OH-(aq)}$, $K_w = 1.00 \times 10^{-14}$ at 298 K and $\Delta H^{\ominus} = +55.8\ \text{kJ mol}^{-1}$.
+
+      **(a)** Calculate $\Delta G^{\ominus}$ at 298 K.
+
+      **(b)** Calculate $\Delta S^{\ominus}$.
+
+      **(c)** Suggest why $\Delta S^{\ominus}$ is negative even though one molecule forms two ions.
+
+      **(d)** Predict how the pH of pure water changes as temperature increases, and state whether it remains neutral.
+    answer: |
+      **(a)** $+79.8\ \text{kJ mol}^{-1}$
+
+      **(b)** $-80.6\ \text{J K}^{-1}\ \text{mol}^{-1}$
+
+      **(c)** The ions strongly attract surrounding water molecules (hydration), ordering the solvent; this outweighs the increase from forming two particles.
+
+      **(d)** pH decreases (endothermic, so $K_w$ increases); it remains neutral because $[\ce{H+}] = [\ce{OH-}]$.
+    explanation: |
+      **(a)** $$\Delta G^{\ominus} = -RT\ln K_w = -8.31 \times 298 \times \ln(1.00 \times 10^{-14}) = +79\,830\ \text{J mol}^{-1}$$
+
+      **(b)** $$\Delta S^{\ominus} = \frac{\Delta H^{\ominus} - \Delta G^{\ominus}}{T} = \frac{55.8 - 79.8}{298} = -0.0806\ \text{kJ K}^{-1}\ \text{mol}^{-1}$$
+  - id: chem-r-more-024
+    topic: chem-r3
+    syllabus: "R3.2 (AHL) · R1.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      An alkaline hydrogen–oxygen fuel cell has $E^{\ominus}_{\text{cell}} = 1.23\ \text{V}$.
+
+      **(a)** Write the half-equations at the negative and positive electrodes.
+
+      **(b)** Calculate $\Delta G^{\ominus}$ per mole of $\ce{H2}$ consumed.
+
+      **(c)** $\Delta H^{\ominus}_c$ of hydrogen is $-286\ \text{kJ mol}^{-1}$. Calculate the maximum percentage of the enthalpy change that can be converted into electrical energy.
+
+      **(d)** Explain why this is much higher than the efficiency of a hydrogen-burning engine.
+    answer: |
+      **(a)** Negative: $\ce{H2 + 2OH- -> 2H2O + 2e-}$; positive: $\ce{O2 + 2H2O + 4e- -> 4OH-}$
+
+      **(b)** $-237\ \text{kJ mol}^{-1}$
+
+      **(c)** $83\ \%$
+
+      **(d)** Fuel cells convert chemical energy directly into electrical energy; heat engines must first produce heat, and much of it is lost (limited by the temperature difference).
+    explanation: |
+      **(b)** Overall $\ce{2H2 + O2 -> 2H2O}$ transfers 4 electrons:
+
+      $\Delta G^{\ominus} = -4 \times 96\,500 \times 1.23 = -474.8\ \text{kJ}$ per 2 mol $\ce{H2}$ → $-237\ \text{kJ mol}^{-1}$
+
+      **(c)** $\dfrac{237}{286} \times 100 = 83\ \%$ — the rest corresponds to $T\Delta S$ (entropy decreases).
+  - id: chem-r-more-025
+    topic: chem-r2
+    syllabus: "R2.3"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      $\ce{N2O4(g) <=> 2NO2(g)}$ $\quad \Delta H^{\ominus} = +57\ \text{kJ mol}^{-1}$ ($\ce{N2O4}$ colourless, $\ce{NO2}$ brown)
+
+      **(a)** Write the expression for $K_c$.
+
+      **(b)** A sealed syringe of the equilibrium mixture is placed in iced water. Predict and explain the colour change.
+
+      **(c)** The plunger is pushed in quickly. Describe and explain the colour changes observed immediately and after a few seconds.
+
+      **(d)** State the effect of each change in (b) and (c) on $K_c$.
+    answer: |
+      **(a)** $K_c = \dfrac{[\ce{NO2}]^2}{[\ce{N2O4}]}$
+
+      **(b)** Paler: lower temperature favours the exothermic (reverse) direction, forming colourless $\ce{N2O4}$.
+
+      **(c)** Immediately darker (same molecules in a smaller volume, higher $[\ce{NO2}]$); then fades somewhat as equilibrium shifts to the side with fewer gas molecules ($\ce{N2O4}$), but stays darker than originally.
+
+      **(d)** (b) $K_c$ decreases; (c) no change.
+    explanation: |
+      Cooling changes $K_c$ because temperature is the only factor that changes the equilibrium constant; pressure changes only shift the position.
+  - id: chem-r-more-026
+    topic: chem-r3
+    syllabus: "R3.4 (AHL) · R3.1"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 7
+    question: |
+      Solutions of iron(III) salts are acidic because of the equilibrium:
+
+      $$\ce{[Fe(H2O)6]^3+ + H2O <=> [Fe(H2O)5(OH)]^2+ + H3O+} \qquad \text{p}K_a = 2.2$$
+
+      **(a)** Identify the Lewis acid and Lewis base in the bond between iron and each water ligand.
+
+      **(b)** Explain why the hexaaquairon(III) ion is a much stronger acid than the hexaaquairon(II) ion.
+
+      **(c)** Calculate the pH of $0.100\ \text{mol dm}^{-3}$ $\ce{[Fe(H2O)6]^3+}$ using the usual approximation.
+
+      **(d)** Show that the approximation is not valid and calculate a more accurate pH.
+    answer: |
+      **(a)** Lewis acid: $\ce{Fe^3+}$; Lewis base: $\ce{H2O}$ (donates a lone pair from O).
+
+      **(b)** $\ce{Fe^3+}$ has a higher charge and smaller radius (higher charge density), so it polarises the O–H bonds of the water ligands more, making $\ce{H+}$ easier to release.
+
+      **(c)** pH 1.60
+
+      **(d)** $x = 0.0251$ is 25% of 0.100 (> 5%); solving the quadratic gives $[\ce{H+}] = 0.0222$, pH 1.65.
+    explanation: |
+      **(c)** $K_a = 10^{-2.2} = 6.31 \times 10^{-3}$; $[\ce{H+}] = \sqrt{6.31 \times 10^{-3} \times 0.100} = 0.0251$; pH $= 1.60$
+
+      **(d)** $x^2 + K_a x - K_a c = 0$:
+
+      $$x = \frac{-6.31 \times 10^{-3} + \sqrt{(6.31 \times 10^{-3})^2 + 4(6.31 \times 10^{-3})(0.100)}}{2} = 0.0222$$
+
+      pH $= 1.65$
+  - id: chem-r-more-027
+    topic: chem-r2
+    syllabus: "R2.3"
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      For an exothermic equilibrium reaction, which change increases the value of $K_c$?
+
+      **A.** Increasing the temperature
+
+      **B.** Decreasing the temperature
+
+      **C.** Adding a catalyst
+
+      **D.** Increasing the pressure
+    answer: |
+      **B**
+    explanation: |
+      Lowering the temperature favours the exothermic (forward) direction, increasing product concentrations and $K_c$. Catalysts and pressure do not change $K_c$.
+  - id: chem-r-more-028
+    topic: chem-r2
+    syllabus: "R2.1"
+    difficulty: easy
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What volume of oxygen is needed for the complete combustion of $10\ \text{cm}^3$ of propane, $\ce{C3H8}$, with all volumes measured at the same temperature and pressure?
+
+      **A.** $10\ \text{cm}^3$
+
+      **B.** $30\ \text{cm}^3$
+
+      **C.** $50\ \text{cm}^3$
+
+      **D.** $70\ \text{cm}^3$
+    answer: |
+      **C**
+    explanation: |
+      $\ce{C3H8 + 5O2 -> 3CO2 + 4H2O}$. Equal volumes of gases contain equal amounts, so the volume ratio is the mole ratio: $5 \times 10 = 50\ \text{cm}^3$.
+  - id: chem-r-more-029
+    topic: chem-r3
+    syllabus: "R3.1"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Equal volumes of hydrochloric acid at pH 2.0 and pH 4.0 are mixed. What is the approximate pH of the mixture?
+
+      **A.** 2.0
+
+      **B.** 2.3
+
+      **C.** 3.0
+
+      **D.** 3.7
+    answer: |
+      **B**
+    explanation: |
+      $[\ce{H+}] = \dfrac{0.010 + 0.00010}{2} \approx 0.0050\ \text{mol dm}^{-3}$, so pH $= -\log(0.0050) = 2.3$.
+
+      **Common mistake:** averaging the pH values (C). pH is logarithmic; average the concentrations.
+  - id: chem-r-more-030
+    topic: chem-r3
+    syllabus: "R3.2 (AHL)"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      Using $E^{\ominus}$ values $\ce{Mg^2+}/\ce{Mg}$ $-2.37$ V, $\ce{Zn^2+}/\ce{Zn}$ $-0.76$ V, $\ce{Fe^3+}/\ce{Fe^2+}$ $+0.77$ V and $\ce{Cl2}/\ce{Cl-}$ $+1.36$ V, which is the strongest reducing agent?
+
+      **A.** $\ce{Mg}$
+
+      **B.** $\ce{Mg^2+}$
+
+      **C.** $\ce{Cl2}$
+
+      **D.** $\ce{Cl-}$
+    answer: |
+      **A**
+    explanation: |
+      The strongest reducing agent is the species on the **right** of the half-equation with the **most negative** $E^{\ominus}$: Mg. $\ce{Cl2}$ is the strongest oxidising agent.
+  - id: chem-r-more-031
+    topic: chem-r2
+    syllabus: "R2.2"
+    difficulty: medium
+    paper: 1
+    calculator: false
+    marks: 1
+    question: |
+      What is the effect of a catalyst on the activation energies of the forward and reverse reactions and on $\Delta H$?
+
+      | | $E_a$ (forward) | $E_a$ (reverse) | $\Delta H$ |
+      |---|---|---|---|
+      | **A.** | decreases | increases | unchanged |
+      | **B.** | decreases | decreases | unchanged |
+      | **C.** | decreases | decreases | decreases |
+      | **D.** | decreases | unchanged | decreases |
+    answer: |
+      **B**
+    explanation: |
+      The catalyst provides an alternative pathway with a lower energy maximum, so both activation energies decrease by the same amount. The reactant and product enthalpies are unchanged, so $\Delta H$ is unchanged.
+  - id: chem-r-more-032
+    topic: chem-r1
+    syllabus: "R1.2 (AHL) · R1.4 · R2.3"
+    difficulty: hard
+    paper: 2
+    calculator: true
+    marks: 8
+    question: |
+      Hydrogen is manufactured by steam reforming: $\ce{CH4(g) + H2O(g) <=> CO(g) + 3H2(g)}$.
+
+      $\Delta H_f^{\ominus}$ / $\text{kJ mol}^{-1}$: $\ce{CH4(g)}$ $-74.0$; $\ce{H2O(g)}$ $-241.8$; $\ce{CO(g)}$ $-110.5$. $\Delta S^{\ominus} = +214.6\ \text{J K}^{-1}\ \text{mol}^{-1}$.
+
+      **(a)** Calculate $\Delta H^{\ominus}$.
+
+      **(b)** Explain the sign of $\Delta S^{\ominus}$.
+
+      **(c)** Calculate the temperature above which the reaction becomes spontaneous under standard conditions.
+
+      **(d)** Use Le Chatelier's principle to explain why a high temperature and a low pressure favour the equilibrium yield of hydrogen.
+
+      **(e)** Industry uses about 30 atm rather than 1 atm. Suggest a reason.
+    answer: |
+      **(a)** $+205.3\ \text{kJ mol}^{-1}$
+
+      **(b)** 2 mol of gas → 4 mol of gas.
+
+      **(c)** $957\ \text{K}$
+
+      **(d)** Forward reaction is endothermic, so higher $T$ shifts the equilibrium right; more gas molecules on the right, so lower pressure shifts it right.
+
+      **(e)** Higher rate (higher concentrations), smaller equipment and the hydrogen is often needed at pressure for later processes (e.g. Haber process).
+    explanation: |
+      **(a)** $$\Delta H^{\ominus} = [-110.5 + 3(0)] - [-74.0 + (-241.8)] = -110.5 + 315.8 = +205.3\ \text{kJ mol}^{-1}$$
+
+      **(c)** $$T = \frac{\Delta H^{\ominus}}{\Delta S^{\ominus}} = \frac{205\,300}{214.6} = 957\ \text{K}$$
+  - id: chem-r-more-033
+    topic: chem-r3
+    syllabus: "R3.3 · R3.4"
+    difficulty: medium
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      Chlorine reacts with both methane and ethene.
+
+      **(a)** Compare the conditions needed and the type of reaction in each case.
+
+      **(b)** Explain, in terms of bond fission, why the reaction with methane gives a mixture of products but the reaction with ethene gives one main product.
+
+      **(c)** Classify the attacking species in each reaction.
+    answer: |
+      **(a)** Methane: UV light, radical substitution. Ethene: room temperature, no UV needed — electrophilic addition.
+
+      **(b)** Methane: homolytic fission gives unselective radicals; chain steps can substitute more H atoms and termination gives by-products (e.g. ethane). Ethene: heterolytic fission of polarised $\ce{Cl2}$; both Cl atoms add across the single C=C, giving 1,2-dichloroethane.
+
+      **(c)** Methane: chlorine radical $\ce{Cl^.}$. Ethene: electrophile ($\ce{Cl^{\delta+}}$ of the polarised $\ce{Cl2}$).
+    explanation: |
+      Alkanes have only strong, non-polar σ bonds, so they need radicals to react. Alkenes have a weak, electron-rich π bond that attracts electrophiles.
+  - id: chem-r-more-034
+    topic: chem-r2
+    syllabus: "R2.3 · R2.2 (AHL)"
+    difficulty: hard
+    paper: 2
+    calculator: false
+    marks: 6
+    question: |
+      For a reversible elementary reaction $\ce{A + B <=> C}$, the forward rate is $k_f[\ce{A}][\ce{B}]$ and the reverse rate is $k_r[\ce{C}]$.
+
+      **(a)** Show that at equilibrium $K_c = \dfrac{k_f}{k_r}$.
+
+      **(b)** At 400 K, $k_f = 2.4 \times 10^{-2}\ \text{dm}^3\ \text{mol}^{-1}\ \text{s}^{-1}$ and $k_r = 6.0 \times 10^{-4}\ \text{s}^{-1}$. Calculate $K_c$.
+
+      **(c)** Use the expression in (a) to explain why a catalyst does not change $K_c$.
+
+      **(d)** The forward reaction is exothermic. Explain, in terms of activation energies, why increasing temperature decreases $K_c$.
+    answer: |
+      **(a)** At equilibrium forward rate $=$ reverse rate: $k_f[\ce{A}][\ce{B}] = k_r[\ce{C}]$, so $\dfrac{[\ce{C}]}{[\ce{A}][\ce{B}]} = \dfrac{k_f}{k_r} = K_c$.
+
+      **(b)** $K_c = 40$
+
+      **(c)** A catalyst lowers both activation energies by the same amount, so $k_f$ and $k_r$ increase by the same factor; their ratio is unchanged.
+
+      **(d)** For an exothermic forward reaction, $E_a$(reverse) $> E_a$(forward). By the Arrhenius equation, the larger $E_a$ makes $k_r$ increase by a bigger factor than $k_f$ when $T$ rises, so $k_f/k_r = K_c$ decreases.
+    explanation: |
+      **(b)** $K_c = \dfrac{2.4 \times 10^{-2}}{6.0 \times 10^{-4}} = 40$ (units: $\text{dm}^3\ \text{mol}^{-1}$)
+
+      **(d)** $E_a(\text{reverse}) = E_a(\text{forward}) - \Delta H$. Rate constants with higher $E_a$ are more temperature-sensitive.

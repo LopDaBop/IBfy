@@ -16,9 +16,9 @@ JONAH: So the light travels further in my frame.
 
 MAYA: Exactly. And here's the key. If light were like a tennis ball, it could just go faster in your frame to cover the extra distance. But the second postulate says no. Light goes at c for you too. A longer path at the same speed means it takes longer. So you measure each tick of my clock as taking longer than I do.
 
-JONAH: Wow. So it's not really about the clock at all. Any process would slow down.
+JONAH: Wow. So any process would slow down?
 
-MAYA: Any process. My heartbeat, my watch, chemical reactions, my ageing. If they didn't all slow together, I could compare them inside my spaceship and detect that I was moving, which would break the first postulate. So everything in my frame runs slow by exactly the same factor, as measured by you.
+MAYA: Any process: my heartbeat, my watch, my ageing. If they didn't all slow together, I could compare them and detect my own motion, which would break the first postulate. So everything in my frame runs slow by the same factor, as measured by you.
 
 JONAH: And what's that factor?
 
@@ -58,4 +58,4 @@ MAYA: Before you touch any formula, write down the two events, and ask: in which
 
 JONAH: Recap. The speed of light is the same for everyone, so a light clock in motion must tick slowly. Every process in a moving frame slows by the same factor. Delta t equals gamma delta t naught, where delta t naught is the proper time, measured where both events occur at the same place. Proper time is always the shortest. And the effect is symmetric between inertial observers.
 
-MAYA: Lovely. Next episode we do the light clock properly, with Pythagoras, and derive the formula ourselves.
+MAYA: Lovely. Next episode: deriving the formula with the light clock and Pythagoras.
