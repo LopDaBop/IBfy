@@ -87,6 +87,42 @@ export interface UserPlaylist {
   trackIds: string[];
   createdAt: number;
   color: string;
+  isPublic?: boolean;
+  coverUrl?: string;
+}
+
+export interface ProfileLink {
+  label: string;
+  url: string;
+}
+
+export interface UserProfile {
+  id: string;
+  username: string;
+  displayName: string;
+  email?: string;
+  role: 'admin' | 'user';
+  bio: string;
+  contact?: string;
+  avatarUrl?: string;
+  bannerUrl?: string;
+  links: ProfileLink[];
+  createdAt: number;
+  updatedAt: number;
+}
+
+export interface PublicPlaylistSummary {
+  id: string;
+  ownerId: string;
+  ownerUsername: string;
+  ownerDisplayName: string;
+  name: string;
+  description?: string;
+  trackIds: string[];
+  color: string;
+  coverUrl?: string;
+  isPublic: boolean;
+  createdAt: number;
 }
 
 export interface PastPaper {

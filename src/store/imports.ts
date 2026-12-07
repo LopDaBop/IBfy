@@ -42,13 +42,20 @@ interface ImportsState {
   removeBank: (id: string) => Promise<void>;
 }
 
-const META = 'ibfy-imports';
-const audioKey = (id: string) => `ibfy-audio:${id}`;
+let importsNamespace = 'guest';
+const metaKey = () => (importsNamespace === 'guest' ? 'ibfy-imports' : `ibfy-imports:${importsNamespace}`);
+const audioKey = (id: string) => (importsNamespace === 'guest' ? `ibfy-audio:${id}` : `ibfy-audio:${importsNamespace}:${id}`);
+
+export async function switchImportsNamespace(ns: string) {
+  importsNamespace = ns;
+  urlCache.clear();
+  await useImports.getState().load();
+}
 
 export const useImports = create<ImportsState>()((set, get) => {
   const save = () => {
     const { tracks, overrides, banks } = get();
-    return idbSet(META, { tracks, overrides, banks });
+    return idbSet(metaKey(), { tracks, overrides, banks });
   };
   return {
     loaded: false,
@@ -57,10 +64,10 @@ export const useImports = create<ImportsState>()((set, get) => {
     banks: {},
     load: async () => {
       try {
-        const data = (await idbGet(META)) as Partial<ImportsState> | undefined;
+        const data = (await idbGet(metaKey())) as Partial<ImportsState> | undefined;
         set({ tracks: data?.tracks ?? {}, overrides: data?.overrides ?? {}, banks: data?.banks ?? {}, loaded: true });
       } catch {
-        set({ loaded: true });
+        set({ tracks: {}, overrides: {}, banks: {}, loaded: true });
       }
     },
     addTrack: async (t, audio) => {

@@ -17,9 +17,11 @@ import { MorePage, PapersPage } from './pages/PracticePages';
 import { LyricsPage } from './pages/LyricsPage';
 import { ImportPage } from './pages/ImportPage';
 import { Onboarding, Settings, Wrapped } from './pages/Settings';
+import { AuthPage } from './pages/AuthPage';
+import { ProfilePage, PublicPlaylistPage } from './pages/ProfilePage';
 import { NotFound } from './pages/NotFound';
 import { useLibrary } from './store/library';
-import { useImports } from './store/imports';
+import { useAuth } from './store/auth';
 import { usePaperFiles } from './store/paperFiles';
 import { restore } from './store/player';
 
@@ -38,9 +40,9 @@ export function App() {
   useShortcuts();
   useEffect(() => {
     usePaperFiles.getState().load();
-    useImports
+    useAuth
       .getState()
-      .load()
+      .init()
       .then(() => restore());
   }, []);
   return (
@@ -60,6 +62,10 @@ export function App() {
           <Route path="/collection/episodes" element={<LikedPage />} />
           <Route path="/mix/:id" element={<MixPage />} />
           <Route path="/my/:id" element={<UserPlaylistPage />} />
+          <Route path="/pub/:id" element={<PublicPlaylistPage />} />
+          <Route path="/login" element={<AuthPage />} />
+          <Route path="/profile" element={<ProfilePage />} />
+          <Route path="/u/:handle" element={<ProfilePage />} />
           <Route path="/lyrics" element={<LyricsPage />} />
           <Route path="/import" element={<ImportPage />} />
           <Route path="/settings" element={<Settings />} />

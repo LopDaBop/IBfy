@@ -1,4 +1,4 @@
-import { CheckCircle2, Circle, Disc3, EyeOff, Heart, ListEnd, ListPlus, ListStart, Mic2, Pencil, Plus, Share2, Trash2, FileQuestion, Pin, Upload } from 'lucide-react';
+import { ArrowDownToLine, ArrowUpToLine, CheckCircle2, Circle, Disc3, EyeOff, Globe, Heart, Image, ListEnd, ListPlus, ListStart, Lock, Mic2, Pencil, Pin, Plus, Share2, Trash2, FileQuestion, Upload } from 'lucide-react';
 import type { NavigateFunction } from 'react-router-dom';
 import { playlistMap, subjectMap, topicMap, subjectTracks, topicTracks } from '../data/catalog';
 import { useLibrary } from '../store/library';
@@ -6,6 +6,7 @@ import { addToQueue, playNext, playContext } from '../store/player';
 import { getTrack } from '../store/imports';
 import { toast, useUI, type MenuItem } from '../store/ui';
 import { PromptModal } from './Overlays';
+import { openEditCoverModal } from './Cover';
 
 function copyLink(path: string) {
   const url = `${location.origin}${location.pathname}#${path}`;
@@ -107,12 +108,49 @@ export function topicMenu(id: string, nav: NavigateFunction): MenuItem[] {
   ];
 }
 
+export function likedMenu(): MenuItem[] {
+  const lib = useLibrary.getState();
+  const isBottom = lib.likedPosition === 'bottom';
+  return [
+    {
+      label: isBottom ? 'Move to top' : 'Send to bottom',
+      icon: isBottom ? <ArrowUpToLine size={16} /> : <ArrowDownToLine size={16} />,
+      onClick: () => {
+        lib.set({ likedPosition: isBottom ? 'top' : 'bottom' });
+        toast(isBottom ? 'Moved Liked Episodes to top' : 'Sent Liked Episodes to bottom');
+      },
+    },
+    {
+      label: 'Hide from Your Library',
+      icon: <EyeOff size={16} />,
+      onClick: () => {
+        lib.set({ likedHidden: true });
+        toast('Liked Episodes hidden (restore anytime in + menu or Settings)');
+      },
+    },
+  ];
+}
+
 export function subjectMenu(id: string, nav: NavigateFunction): MenuItem[] {
   const s = subjectMap.get(id);
   if (!s) return [];
   const lib = useLibrary.getState();
   const visible = lib.visibleSubjects.includes(id);
+  const pinned = lib.pinnedSubjects.includes(id);
   return [
+    {
+      label: pinned ? 'Unpin subject' : 'Pin under Liked Episodes',
+      icon: <Pin size={16} />,
+      onClick: () => {
+        lib.togglePinSubject(id);
+        toast(pinned ? `${s.short} unpinned` : `${s.short} pinned`);
+      },
+    },
+    {
+      label: 'Edit cover image',
+      icon: <Image size={16} />,
+      onClick: () => openEditCoverModal(`subject:${id}`, s.short, lib.customCovers[`subject:${id}`]),
+    },
     { label: 'Play subject mix', icon: <Disc3 size={16} />, onClick: () => playContext({ kind: 'subject', id, title: s.short }, subjectTracks(id).map((x) => x.id), undefined, { shuffle: true }) },
     {
       label: visible ? 'Hide from Your Library' : 'Show in Your Library',
@@ -135,6 +173,14 @@ export function userPlaylistMenu(id: string, nav: NavigateFunction): MenuItem[] 
   return [
     { label: 'Add to queue', icon: <ListEnd size={16} />, onClick: () => (addToQueue(p.trackIds), toast('Added to queue')) },
     { label: 'Edit details', icon: <Pencil size={16} />, onClick: () => editPlaylistDetails(id) },
+    {
+      label: p.isPublic ? 'Make private' : 'Make public',
+      icon: p.isPublic ? <Lock size={16} /> : <Globe size={16} />,
+      onClick: () => {
+        lib.setPlaylistVisibility(id, !p.isPublic);
+        toast(p.isPublic ? 'Playlist is now private' : 'Playlist is now public on your profile');
+      },
+    },
     {
       label: 'Delete',
       icon: <Trash2 size={16} />,

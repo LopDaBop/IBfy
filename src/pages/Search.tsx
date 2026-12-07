@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { searchAll, subjects, subjectTracks, topicTracks, playlistMap } from '../data/catalog';
+import { Globe } from 'lucide-react';
+import { searchAll, subjects, subjectTracks, topicTracks } from '../data/catalog';
+import { searchPublicPlaylists, searchUsers, useAuth } from '../store/auth';
 import { playContext } from '../store/player';
 import { Page } from '../components/Page';
 import { Card, Shelf } from '../components/Cards';
-import { PlaylistCover, SubjectCover, TopicCover } from '../components/Cover';
+import { Cover, PlaylistCover, SubjectCover, TopicCover, UserCover } from '../components/Cover';
 import { TrackTable } from '../components/TrackTable';
 import { QuestionCard } from '../components/QuestionBank';
 import { darken, plural } from '../lib/util';
@@ -16,10 +18,16 @@ export function Search() {
   const q = params.get('q') ?? '';
   const [chip, setChip] = useState('all');
   const visible = useLibrary((s) => s.visibleSubjects);
+  const profiles = useAuth((a) => a.profiles);
+  const publicPlaylists = useAuth((a) => a.publicPlaylists);
   const r = useMemo(() => searchAll(q), [q]);
+  const users = useMemo(() => searchUsers(q), [q, profiles]);
+  const community = useMemo(() => searchPublicPlaylists(q), [q, publicPlaylists]);
 
   if (!q.trim()) {
     const mains = subjects.filter((s) => s.topics.length);
+    const allUsers = Object.values(profiles);
+    const allPub = Object.values(publicPlaylists);
     return (
       <Page color="#222" wash={false} title="Browse">
         <section className="section">
@@ -45,6 +53,40 @@ export function Search() {
             </div>
           </div>
         </section>
+        {allUsers.length > 0 && (
+          <Shelf title="Creators & Students" grid>
+            {allUsers.map((u) => (
+              <Card
+                key={u.id}
+                to={`/u/${u.username}`}
+                art={
+                  <Cover
+                    size="100%"
+                    color={u.role === 'admin' ? '#ff8a1f' : '#1c7ed6'}
+                    round
+                    center={u.displayName.slice(0, 2).toUpperCase()}
+                    imageUrl={u.avatarUrl}
+                  />
+                }
+                title={u.displayName}
+                subtitle={u.role === 'admin' ? `@${u.username} · Creator` : `@${u.username}`}
+              />
+            ))}
+          </Shelf>
+        )}
+        {allPub.length > 0 && (
+          <Shelf title="Community public playlists" grid>
+            {allPub.map((pl) => (
+              <Card
+                key={pl.id}
+                to={`/pub/${pl.id}`}
+                art={<UserCover color={pl.color} name={pl.name} size="100%" imageUrl={pl.coverUrl} />}
+                title={pl.name}
+                subtitle={`by @${pl.ownerUsername} · ${plural(pl.trackIds.length, 'episode')}`}
+              />
+            ))}
+          </Shelf>
+        )}
         {mains.map((s) => (
           <section className="section" key={s.id}>
             <div className="section-head">
@@ -95,7 +137,7 @@ export function Search() {
     );
   }
 
-  const nothing = !r.tracks.length && !r.playlists.length && !r.topics.length && !r.subjects.length && !r.questions.length;
+  const nothing = !r.tracks.length && !r.playlists.length && !r.topics.length && !r.subjects.length && !r.questions.length && !users.length && !community.length;
   const top = r.playlists[0] ? { kind: 'playlist', p: r.playlists[0] } : null;
   const show = (k: string) => chip === 'all' || chip === k;
 
@@ -105,9 +147,11 @@ export function Search() {
         {[
           ['all', 'All'],
           ['tracks', 'Episodes'],
-          ['playlists', 'Playlists'],
+          ['playlists', 'Subtopics'],
           ['topics', 'Topics'],
           ['subjects', 'Subjects'],
+          ['users', 'Users'],
+          ['community', 'Public playlists'],
           ['questions', 'Questions'],
         ].map(([k, l]) => (
           <button key={k} className={`chip ${chip === k ? 'on' : ''}`} onClick={() => setChip(k)}>
@@ -190,6 +234,44 @@ export function Search() {
               kind="subject"
               id={s.id}
               onPlay={s.topics.length ? () => playContext({ kind: 'subject', id: s.id, title: s.short }, subjectTracks(s.id).map((t) => t.id), undefined, { shuffle: true }) : undefined}
+            />
+          ))}
+        </Shelf>
+      )}
+      {show('users') && users.length > 0 && (
+        <Shelf title="Users & Creators" grid={chip !== 'all'}>
+          {users.map((u) => (
+            <Card
+              key={u.id}
+              to={`/u/${u.username}`}
+              art={
+                <Cover
+                  size="100%"
+                  color={u.role === 'admin' ? '#ff8a1f' : '#1c7ed6'}
+                  round
+                  center={u.displayName.slice(0, 2).toUpperCase()}
+                  imageUrl={u.avatarUrl}
+                />
+              }
+              title={u.displayName}
+              subtitle={u.role === 'admin' ? `@${u.username} · Creator` : `@${u.username}`}
+            />
+          ))}
+        </Shelf>
+      )}
+      {show('community') && community.length > 0 && (
+        <Shelf title="Public user playlists" grid={chip !== 'all'}>
+          {community.map((pl) => (
+            <Card
+              key={pl.id}
+              to={`/pub/${pl.id}`}
+              art={<UserCover color={pl.color} name={pl.name} size="100%" imageUrl={pl.coverUrl} />}
+              title={pl.name}
+              subtitle={
+                <>
+                  <Globe size={12} style={{ verticalAlign: -2, marginRight: 4 }} />@{pl.ownerUsername} · {plural(pl.trackIds.length, 'episode')}
+                </>
+              }
             />
           ))}
         </Shelf>

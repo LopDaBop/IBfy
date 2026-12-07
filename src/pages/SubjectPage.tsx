@@ -1,15 +1,15 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
-import { BadgeCheck, ChevronRight, FileQuestion, FileText, Folder, ListMusic, MoreHorizontal, Pause, Play, Shuffle } from 'lucide-react';
+import { BadgeCheck, ChevronRight, FileQuestion, FileText, Folder, ListMusic, MoreHorizontal, Pencil, Shuffle } from 'lucide-react';
 import type { Question } from '../types';
 import { subjectMap, subjectTracks, subjectQuestions, loadMoreQuestions, topicTracks, topicQuestions } from '../data/catalog';
 import { useLibrary } from '../store/library';
-import { playContext, togglePlay, toggleShuffle, usePlayer } from '../store/player';
+import { CREATOR_USERNAME, useAuth } from '../store/auth';
+import { playContext, toggleShuffle, usePlayer } from '../store/player';
 import { useUI } from '../store/ui';
 import { Page } from '../components/Page';
-import { SubjectCover, TopicCover, PlaylistCover } from '../components/Cover';
+import { SubjectCover, TopicCover, PlaylistCover, openEditCoverModal } from '../components/Cover';
 import { PlayFab } from '../components/Cards';
-import { EqBars } from '../components/TrackTable';
 import { ProgressBar } from '../components/QuestionBank';
 import { SubjectQuestionBank, TopicQuestionBank, SubjectPastPapers } from './PracticePages';
 import { playlistMenu, subjectMenu, topicMenu } from '../components/menus';
@@ -23,11 +23,11 @@ export function SubjectPage() {
   const s = subjectMap.get(id);
   const visible = useLibrary((x) => x.visibleSubjects.includes(id));
   const toggleSubject = useLibrary((x) => x.toggleSubject);
+  const customCover = useLibrary((x) => x.customCovers[`subject:${id}`]);
   const progress = useLibrary((x) => x.progress);
   const shuffle = usePlayer((x) => x.shuffle);
-  const ctxPlaying = usePlayer((x) => x.playing);
-  const activeCtx = usePlayer((x) => x.context);
   const openMenu = useUI((x) => x.openMenu);
+  const creator = useAuth((a) => a.profiles[CREATOR_USERNAME]);
   const [moreQs, setMoreQs] = useState<Question[]>([]);
 
   useEffect(() => {
@@ -48,11 +48,15 @@ export function SubjectPage() {
 
   return (
     <Page color={s.color} title={s.short} play={tracks.length ? { kind: 'subject', id: s.id, onPlay: play } : undefined}>
-      <div className="hero" style={{ minHeight: 240 }}>
-        <SubjectCover id={s.id} size="100%" />
+      <div className="hero" style={{ minHeight: 210 }}>
+        <SubjectCover id={s.id} size={172} editable />
         <div>
           <div className="kind">
-            <BadgeCheck size={22} fill="#4cb3ff" color="#fff" /> IB Diploma · {s.groupName}
+            <BadgeCheck size={18} fill="#4cb3ff" color="#fff" />
+            <Link to={`/u/${CREATOR_USERNAME}`} className="creator-link">
+              {creator?.displayName ?? 'YaBoiPolygon'}
+            </Link>
+            <span>· {s.groupName}</span>
           </div>
           <h1 className={s.short.length > 14 ? 'long' : ''}>{s.short}</h1>
           <div className="desc">{s.description ?? s.name}</div>
@@ -83,6 +87,9 @@ export function SubjectPage() {
         )}
         <button className="pill-btn outline" onClick={() => toggleSubject(s.id)}>
           {visible ? 'In your library' : 'Add to library'}
+        </button>
+        <button className="pill-btn ghost" onClick={() => openEditCoverModal(`subject:${s.id}`, s.short, customCover)}>
+          <Pencil size={14} /> Edit image
         </button>
         <button className="big-icon" onClick={(e) => openMenu(e, subjectMenu(s.id, nav))} aria-label="More options">
           <MoreHorizontal size={32} />
@@ -133,30 +140,15 @@ export function SubjectPage() {
                 const tDur = tAvail.reduce((a, x) => a + wordsToSeconds(x.words), 0);
                 const tMoreCount = moreQs.filter((q) => q.topic === t.id).length;
                 const tQCount = topicQuestions(t.id).length + tMoreCount;
-                const isCur = activeCtx?.kind === 'topic' && activeCtx.id === t.id;
-                const startTopic = () => {
-                  if (isCur) togglePlay();
-                  else playContext({ kind: 'topic', id: t.id, title: t.name }, tTracks.map((x) => x.id));
-                };
                 return (
                   <div
                     key={t.id}
-                    className={`ft-row ${isCur ? 'current' : ''}`}
+                    className="ft-row"
                     onClick={() => nav(`/topic/${t.id}`)}
                     onContextMenu={(e) => openMenu(e, topicMenu(t.id, nav))}
                   >
                     <div className="num">
-                      <span className="n">{isCur && ctxPlaying ? <EqBars /> : i + 1}</span>
-                      <button
-                        className="play"
-                        aria-label={`Play ${t.name}`}
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          startTopic();
-                        }}
-                      >
-                        {isCur && ctxPlaying ? <Pause size={16} fill="currentColor" /> : <Play size={16} fill="currentColor" />}
-                      </button>
+                      <span className="n-static">{i + 1}</span>
                     </div>
                     <div className="ft-main">
                       <div className="ft-thumb">
@@ -221,10 +213,10 @@ export function TopicPage() {
   const [params, setParams] = useSearchParams();
   const nav = useNavigate();
   const shuffle = usePlayer((x) => x.shuffle);
-  const ctxPlaying = usePlayer((x) => x.playing);
-  const activeCtx = usePlayer((x) => x.context);
   const progress = useLibrary((x) => x.progress);
+  const customCover = useLibrary((x) => x.customCovers[`topic:${id}`]);
   const openMenu = useUI((x) => x.openMenu);
+  const creator = useAuth((a) => a.profiles[CREATOR_USERNAME]);
   const t = [...subjectMap.values()].flatMap((s) => s.topics).find((x) => x.id === id);
   const [topicMoreCount, setTopicMoreCount] = useState(0);
 
@@ -256,10 +248,13 @@ export function TopicPage() {
         </span>
       </div>
       <div className="hero">
-        <TopicCover id={t.id} size="100%" />
+        <TopicCover id={t.id} size={172} editable />
         <div>
           <div className="kind">
-            Topic {topicIndex > 0 ? `#${topicIndex}` : ''} · {t.code}
+            Topic {topicIndex > 0 ? `#${topicIndex}` : ''} · {t.code} ·{' '}
+            <Link to={`/u/${CREATOR_USERNAME}`} className="creator-link">
+              {creator?.displayName ?? 'YaBoiPolygon'}
+            </Link>
           </div>
           <h1 className={t.name.length > 18 ? 'long' : ''}>{t.name}</h1>
           {t.description && <div className="desc">{t.description}</div>}
@@ -281,6 +276,9 @@ export function TopicPage() {
         <PlayFab kind="topic" id={t.id} onPlay={play} />
         <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle" title="Shuffle">
           <Shuffle size={30} />
+        </button>
+        <button className="pill-btn ghost" onClick={() => openEditCoverModal(`topic:${t.id}`, t.name, customCover)}>
+          <Pencil size={14} /> Edit image
         </button>
         <button className="big-icon" onClick={(e) => openMenu(e, topicMenu(t.id, nav))} aria-label="More options">
           <MoreHorizontal size={32} />
@@ -315,30 +313,15 @@ export function TopicPage() {
               const pAvail = p.tracks.filter((x) => x.available);
               const pDone = pAvail.filter((x) => progress[x.id]?.done).length;
               const pDur = pAvail.reduce((a, x) => a + wordsToSeconds(x.words), 0);
-              const isCur = activeCtx?.kind === 'playlist' && activeCtx.id === p.id;
-              const startPlaylist = () => {
-                if (isCur) togglePlay();
-                else playContext({ kind: 'playlist', id: p.id, title: p.title }, p.tracks.map((x) => x.id));
-              };
               return (
                 <div
                   key={p.id}
-                  className={`ft-row ${isCur ? 'current' : ''}`}
+                  className="ft-row"
                   onClick={() => nav(`/playlist/${p.id}`)}
                   onContextMenu={(e) => openMenu(e, playlistMenu(p.id, nav))}
                 >
                   <div className="num">
-                    <span className="n">{isCur && ctxPlaying ? <EqBars /> : i + 1}</span>
-                    <button
-                      className="play"
-                      aria-label={`Play ${p.title}`}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        startPlaylist();
-                      }}
-                    >
-                      {isCur && ctxPlaying ? <Pause size={16} fill="currentColor" /> : <Play size={16} fill="currentColor" />}
-                    </button>
+                    <span className="n-static">{i + 1}</span>
                   </div>
                   <div className="ft-main">
                     <div className="ft-thumb">

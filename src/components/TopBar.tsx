@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
-import { ChevronLeft, ChevronRight, Home, Search, LayoutGrid, X, BarChart3, Settings, Upload, Keyboard, Download } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Home, Search, LayoutGrid, X, BarChart3, Settings, Upload, Keyboard, Download, LogIn, LogOut, User, BadgeCheck } from 'lucide-react';
 import { Logo } from './Logo';
-import { useUI } from '../store/ui';
+import { toast, useUI } from '../store/ui';
+import { CREATOR_USERNAME, useAuth } from '../store/auth';
 import { ShortcutsModal } from './Shortcuts';
 
 export function TopBar() {
@@ -14,6 +15,8 @@ export function TopBar() {
   const input = useRef<HTMLInputElement>(null);
   const openMenu = useUI((s) => s.openMenu);
   const openModal = useUI((s) => s.openModal);
+  const user = useAuth((a) => a.user);
+  const logout = useAuth((a) => a.logout);
 
   useEffect(() => {
     if (!onSearch) setQ('');
@@ -69,23 +72,54 @@ export function TopBar() {
         <button className="pill-btn white hide-sm" onClick={() => nav('/wrapped')}>
           <BarChart3 size={16} /> Study Wrapped
         </button>
-        <button className="pill-btn ghost" onClick={() => nav('/import')}>
+        <button className="pill-btn ghost hide-sm" onClick={() => nav('/import')}>
           <Download size={16} /> Import
         </button>
+        {!user && (
+          <button className="pill-btn outline" onClick={() => nav('/login')}>
+            <LogIn size={15} /> Log in
+          </button>
+        )}
         <button
           className="avatar"
-          aria-label="Menu"
+          aria-label="Account menu"
+          title={user ? `${user.displayName} (@${user.username})` : 'Menu'}
           onClick={(e) =>
             openMenu(e, [
+              ...(user
+                ? [
+                    { label: `${user.displayName} (@${user.username})`, icon: <User size={16} />, onClick: () => nav(`/u/${user.username}`) },
+                  ]
+                : [{ label: 'Sign in / Create account', icon: <LogIn size={16} />, onClick: () => nav('/login') }]),
+              { label: 'YaBoiPolygon (Creator)', icon: <BadgeCheck size={16} />, onClick: () => nav(`/u/${CREATOR_USERNAME}`) },
+              { divider: true },
               { label: 'Study stats', icon: <BarChart3 size={16} />, onClick: () => nav('/wrapped') },
               { label: 'Import content', icon: <Upload size={16} />, onClick: () => nav('/import') },
               { label: 'Keyboard shortcuts', icon: <Keyboard size={16} />, onClick: () => openModal(<ShortcutsModal />) },
-              { divider: true },
               { label: 'Settings', icon: <Settings size={16} />, onClick: () => nav('/settings') },
+              ...(user
+                ? [
+                    { divider: true },
+                    {
+                      label: 'Sign out',
+                      icon: <LogOut size={16} />,
+                      onClick: async () => {
+                        await logout();
+                        toast('Signed out');
+                      },
+                    },
+                  ]
+                : []),
             ])
           }
         >
-          IB
+          {user?.avatarUrl ? (
+            <img src={user.avatarUrl} alt={user.displayName} style={{ width: '100%', height: '100%', borderRadius: '50%', objectFit: 'cover' }} />
+          ) : user ? (
+            user.displayName.slice(0, 2).toUpperCase()
+          ) : (
+            'IB'
+          )}
         </button>
       </div>
     </header>

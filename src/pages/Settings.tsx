@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
-import { Check } from 'lucide-react';
+import { Link, useNavigate } from 'react-router-dom';
+import { Check, Pin } from 'lucide-react';
 import { groupNames, subjects, subjectTracks, allTracks, playlistMap, topicMap } from '../data/catalog';
 import { useLibrary } from '../store/library';
+import { useAuth } from '../store/auth';
 import { englishVoices, usePlayer, setRate } from '../store/player';
 import { toast } from '../store/ui';
 import { Page } from '../components/Page';
@@ -65,6 +66,7 @@ export function Onboarding() {
 
 export function Settings() {
   const lib = useLibrary();
+  const auth = useAuth();
   const rate = usePlayer((s) => s.rate);
   const [voices, setVoices] = useState(englishVoices());
   useEffect(() => {
@@ -88,6 +90,75 @@ export function Settings() {
     <Page color="#333" title="Settings">
       <div className="pad" style={{ maxWidth: 1100, paddingTop: 16 }}>
         <h1 style={{ fontSize: 48, margin: '0 0 24px', letterSpacing: '-.03em' }}>Settings</h1>
+
+        <div className="card-box">
+          <h3>Account &amp; Profile</h3>
+          {auth.user ? (
+            <>
+              <p>
+                Signed in as <b>{auth.user.displayName}</b> (@{auth.user.username})
+                {auth.user.role === 'admin' ? ' · Admin / Creator' : ''}. Your pins, custom covers, and progress are saved to this account.
+              </p>
+              <div className="row wrap">
+                <Link className="pill-btn white" to={`/u/${auth.user.username}`}>
+                  Open my profile
+                </Link>
+                <button
+                  className="pill-btn outline"
+                  onClick={async () => {
+                    await auth.logout();
+                    toast('Signed out');
+                  }}
+                >
+                  Sign out
+                </button>
+              </div>
+            </>
+          ) : (
+            <>
+              <p>Sign in or create an account so your pinned subjects, custom images, and playlists stay synced to your own profile.</p>
+              <Link className="pill-btn accent" to="/login">
+                Sign in / Create account
+              </Link>
+            </>
+          )}
+        </div>
+
+        <div className="card-box">
+          <h3>Your Library layout</h3>
+          <p>Customize Liked Episodes and pin your active subjects right beneath it in the left sidebar.</p>
+          <div className="row wrap" style={{ marginBottom: 16 }}>
+            <button
+              className={`chip ${!lib.likedHidden ? 'on' : ''}`}
+              onClick={() => lib.set({ likedHidden: !lib.likedHidden })}
+            >
+              {lib.likedHidden ? 'Show Liked Episodes' : 'Hide Liked Episodes'}
+            </button>
+            {!lib.likedHidden && (
+              <button
+                className={`chip ${lib.likedPosition === 'bottom' ? 'on' : ''}`}
+                onClick={() => lib.set({ likedPosition: lib.likedPosition === 'bottom' ? 'top' : 'bottom' })}
+              >
+                {lib.likedPosition === 'bottom' ? 'Liked Episodes: at bottom (click to move to top)' : 'Send Liked Episodes to bottom'}
+              </button>
+            )}
+          </div>
+          <div className="field" style={{ marginBottom: 0 }}>
+            <label>Pinned subjects</label>
+            <div className="row wrap">
+              {subjects
+                .filter((s) => lib.visibleSubjects.includes(s.id))
+                .map((s) => {
+                  const pinned = lib.pinnedSubjects.includes(s.id);
+                  return (
+                    <button key={s.id} className={`chip ${pinned ? 'on accent' : ''}`} onClick={() => lib.togglePinSubject(s.id)}>
+                      <Pin size={13} fill={pinned ? 'currentColor' : 'none'} /> {s.short}
+                    </button>
+                  );
+                })}
+            </div>
+          </div>
+        </div>
 
         <div className="card-box">
           <h3>Your subjects</h3>

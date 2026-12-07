@@ -1,11 +1,12 @@
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
-import { MoreHorizontal, Shuffle, PlusCircle, CheckCircle2, ListMusic, FileQuestion } from 'lucide-react';
+import { MoreHorizontal, Shuffle, PlusCircle, CheckCircle2, ListMusic, FileQuestion, Pencil } from 'lucide-react';
 import { playlistMap, subjectMap, topicMap } from '../data/catalog';
 import { useLibrary } from '../store/library';
+import { CREATOR_USERNAME, useAuth } from '../store/auth';
 import { usePlayer, playContext, toggleShuffle } from '../store/player';
 import { useUI } from '../store/ui';
 import { Page } from '../components/Page';
-import { PlaylistCover } from '../components/Cover';
+import { PlaylistCover, openEditCoverModal } from '../components/Cover';
 import { PlayFab } from '../components/Cards';
 import { TrackTable } from '../components/TrackTable';
 import { QuestionBank, ProgressBar } from '../components/QuestionBank';
@@ -20,8 +21,10 @@ export function PlaylistPage() {
   const p = playlistMap.get(id);
   const saved = useLibrary((s) => !!s.savedPlaylists[id]);
   const toggleSave = useLibrary((s) => s.toggleSavePlaylist);
+  const customCover = useLibrary((s) => s.customCovers[`playlist:${id}`]);
   const shuffle = usePlayer((s) => s.shuffle);
   const openMenu = useUI((s) => s.openMenu);
+  const creator = useAuth((a) => a.profiles[CREATOR_USERNAME]);
   if (!p) return <NotFound />;
   const subj = subjectMap.get(p.subjectId)!;
   const topic = topicMap.get(p.topic)!;
@@ -51,7 +54,7 @@ export function PlaylistPage() {
         </span>
       </div>
       <div className="hero">
-        <PlaylistCover id={p.id} size="100%" />
+        <PlaylistCover id={p.id} size={172} editable />
         <div style={{ minWidth: 0 }}>
           <div className="kind">
             Subtopic Playlist {subtopicIndex > 0 ? `#${subtopicIndex}` : ''} {p.level === 'AHL' && <span className="badge-ahl">HL only</span>}
@@ -59,6 +62,10 @@ export function PlaylistPage() {
           <h1 className={p.title.length > 22 ? 'long' : ''}>{p.title}</h1>
           {p.description && <div className="desc">{p.description}</div>}
           <div className="meta">
+            <Link to={`/u/${CREATOR_USERNAME}`} className="creator-link">
+              {creator?.displayName ?? 'YaBoiPolygon'}
+            </Link>
+            <span className="dot" />
             <b>
               <Link to={`/subject/${subj.id}`}>{subj.short}</Link>
             </b>
@@ -91,6 +98,9 @@ export function PlaylistPage() {
         </button>
         <button className={`big-icon ${saved ? 'on' : ''}`} onClick={() => toggleSave(p.id)} aria-label="Pin to Your Library" title={saved ? 'Unpin from Your Library' : 'Pin to Your Library'}>
           {saved ? <CheckCircle2 size={32} /> : <PlusCircle size={32} />}
+        </button>
+        <button className="pill-btn ghost" onClick={() => openEditCoverModal(`playlist:${p.id}`, p.title, customCover)}>
+          <Pencil size={14} /> Edit image
         </button>
         <button className="big-icon" onClick={(e) => openMenu(e, playlistMenu(p.id, nav))} aria-label="More options">
           <MoreHorizontal size={32} />
