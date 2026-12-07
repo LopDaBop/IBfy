@@ -11,6 +11,7 @@ import { fmtLong, wordsToSeconds } from '../lib/util';
 export function TourBanner() {
   const nav = useNavigate();
   const dismiss = useLibrary((s) => s.set);
+  const tourDismissed = useLibrary((s) => s.tourDismissed);
   const progress = useLibrary((s) => s.progress);
   const p = playlistMap.get('ibfy-welcome');
   if (!p) return null;
@@ -18,6 +19,29 @@ export function TourBanner() {
   const done = p.tracks.filter((t) => progress[t.id]?.done).length;
   const mins = p.tracks.reduce((a, t) => a + wordsToSeconds(t.words), 0);
   const play = () => playContext({ kind: 'playlist', id: p.id, title: p.title }, ids);
+
+  if (tourDismissed) {
+    return (
+      <div className="pad" style={{ marginBottom: 16 }}>
+        <div className="tour-mini" onClick={() => nav(`/playlist/${p.id}`)}>
+          <span>
+            <b>IBfy Tour:</b> Learn how IBfy works ({p.tracks.length} episodes · {fmtLong(mins)})
+          </span>
+          <button
+            className="pill-btn dark"
+            style={{ height: 28, fontSize: 12 }}
+            onClick={(e) => {
+              e.stopPropagation();
+              dismiss({ tourDismissed: false });
+            }}
+          >
+            Expand tour
+          </button>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <section className="tour" onClick={() => nav(`/playlist/${p.id}`)}>
       <PlaylistCover id={p.id} size={120} />
@@ -29,8 +53,8 @@ export function TourBanner() {
       <PlayFab kind="playlist" id={p.id} onPlay={play} />
       <button
         className="icon-btn bg tour-x"
-        aria-label="Hide the tour"
-        title="Hide (you can bring it back in Settings)"
+        aria-label="Minimize the tour"
+        title="Minimize tour"
         onClick={(e) => {
           e.stopPropagation();
           dismiss({ tourDismissed: true });

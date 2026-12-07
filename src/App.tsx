@@ -1,11 +1,12 @@
 import { useEffect } from 'react';
-import { NavLink, Route, Routes, useLocation } from 'react-router-dom';
+import { NavLink, Route, Routes } from 'react-router-dom';
 import { Home as HomeIcon, Library, Search as SearchIcon, Upload } from 'lucide-react';
 import { TopBar } from './components/TopBar';
 import { Sidebar } from './components/Sidebar';
 import { PlayerBar } from './components/PlayerBar';
 import { RightPanel } from './components/RightPanel';
 import { Overlays } from './components/Overlays';
+import { Logo } from './components/Logo';
 import { useShortcuts } from './components/Shortcuts';
 import { Home } from './pages/Home';
 import { Search } from './pages/Search';
@@ -17,11 +18,12 @@ import { MorePage, PapersPage } from './pages/PracticePages';
 import { LyricsPage } from './pages/LyricsPage';
 import { ImportPage } from './pages/ImportPage';
 import { Onboarding, Settings, Wrapped } from './pages/Settings';
-import { AuthPage } from './pages/AuthPage';
+import { AuthGate, AuthPage } from './pages/AuthPage';
 import { ProfilePage, PublicPlaylistPage } from './pages/ProfilePage';
 import { NotFound } from './pages/NotFound';
 import { useLibrary } from './store/library';
 import { useAuth } from './store/auth';
+import { useUI } from './store/ui';
 import { usePaperFiles } from './store/paperFiles';
 import { restore } from './store/player';
 
@@ -36,7 +38,10 @@ function MobileLibrary() {
 
 export function App() {
   const onboarded = useLibrary((s) => s.onboarded);
-  const loc = useLocation();
+  const authReady = useAuth((a) => a.ready);
+  const user = useAuth((a) => a.user);
+  const guestMode = useAuth((a) => a.guestMode);
+  const subjectPickerOpen = useUI((u) => u.subjectPickerOpen);
   useShortcuts();
   useEffect(() => {
     usePaperFiles.getState().load();
@@ -45,6 +50,36 @@ export function App() {
       .init()
       .then(() => restore());
   }, []);
+
+  if (!authReady) {
+    return (
+      <div className="auth-gate">
+        <div className="auth-brand" style={{ opacity: 0.9 }}>
+          <Logo />
+          <span>IBfy</span>
+        </div>
+      </div>
+    );
+  }
+
+  if (!user && !guestMode) {
+    return (
+      <>
+        <AuthGate />
+        <Overlays />
+      </>
+    );
+  }
+
+  if (!onboarded || subjectPickerOpen) {
+    return (
+      <>
+        <Onboarding canCancel={onboarded && subjectPickerOpen} />
+        <Overlays />
+      </>
+    );
+  }
+
   return (
     <div className="app">
       <TopBar />
@@ -95,7 +130,6 @@ export function App() {
         </NavLink>
       </nav>
       <Overlays />
-      {!onboarded && loc.pathname === '/' && <Onboarding />}
     </div>
   );
 }

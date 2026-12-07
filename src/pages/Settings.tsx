@@ -1,9 +1,10 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Check, Pin } from 'lucide-react';
+import { ArrowRight, Check, Pin, Search, Sparkles, X } from 'lucide-react';
 import { groupNames, subjects, subjectTracks, allTracks, playlistMap, topicMap } from '../data/catalog';
 import { useLibrary } from '../store/library';
 import { useAuth } from '../store/auth';
+import { useUI } from '../store/ui';
 import { englishVoices, usePlayer, setRate } from '../store/player';
 import { toast } from '../store/ui';
 import { Page } from '../components/Page';
@@ -11,54 +12,147 @@ import { SubjectCover } from '../components/Cover';
 import { Logo } from '../components/Logo';
 import { fmtLong, plural } from '../lib/util';
 
-function SubjectPicker({ selected, onToggle }: { selected: string[]; onToggle: (id: string) => void }) {
+function SubjectPicker({
+  selected,
+  onToggle,
+  filterQuery = '',
+  onlyReady = false,
+}: {
+  selected: string[];
+  onToggle: (id: string) => void;
+  filterQuery?: string;
+  onlyReady?: boolean;
+}) {
+  const needle = filterQuery.trim().toLowerCase();
   const groups = groupNames;
   return (
-    <div className="bubbles">
-      {groups.map((g) => (
-        <div key={g} style={{ display: 'contents' }}>
-          <div className="group-title">{g}</div>
-          {subjects
-            .filter((s) => s.groupName === g)
-            .map((s) => {
-              const on = selected.includes(s.id);
-              return (
-                <div key={s.id} className={`bubble ${on ? '' : 'off'}`} onClick={() => onToggle(s.id)}>
-                  <div className="ring">
-                    <SubjectCover id={s.id} size={120} />
-                    {on && (
-                      <span className="check">
-                        <Check size={18} strokeWidth={3} />
+    <div className="pick-groups">
+      {groups.map((g) => {
+        const items = subjects.filter(
+          (s) =>
+            s.groupName === g &&
+            (!onlyReady || s.topics.length > 0) &&
+            (!needle || s.name.toLowerCase().includes(needle) || s.short.toLowerCase().includes(needle)),
+        );
+        if (!items.length) return null;
+        return (
+          <section key={g} className="pick-group">
+            <div className="pick-group-title">{g}</div>
+            <div className="pick-grid">
+              {items.map((s) => {
+                const on = selected.includes(s.id);
+                const ready = s.topics.length > 0;
+                return (
+                  <button
+                    key={s.id}
+                    type="button"
+                    className={`pick-card ${on ? 'on' : ''}`}
+                    style={on ? ({ '--pick-color': s.color } as React.CSSProperties) : undefined}
+                    onClick={() => onToggle(s.id)}
+                  >
+                    <SubjectCover id={s.id} size={52} />
+                    <div className="pick-meta">
+                      <div className="pick-name">{s.short}</div>
+                      <div className="pick-sub">{s.name !== s.short ? s.name : ready ? `${plural(s.topics.length, 'topic')}` : 'IB Subject'}</div>
+                      <span className={`pick-pill ${ready ? 'ready' : ''}`}>
+                        {ready ? `${plural(s.topics.length, 'topic')} ready` : 'Coming soon'}
                       </span>
-                    )}
-                  </div>
-                  <span>{s.short}</span>
-                  {s.topics.length > 0 ? <span className="tag">Full playlists</span> : <span className="muted small">Coming soon</span>}
-                </div>
-              );
-            })}
-        </div>
-      ))}
+                    </div>
+                    <span className="pick-check">{on && <Check size={15} strokeWidth={3} />}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </section>
+        );
+      })}
     </div>
   );
 }
 
-export function Onboarding() {
+export function Onboarding({ canCancel = false }: { canCancel?: boolean }) {
+  const nav = useNavigate();
   const lib = useLibrary();
+  const auth = useAuth();
+  const closeSubjectPicker = useUI((s) => s.closeSubjectPicker);
   const [sel, setSel] = useState<string[]>(lib.visibleSubjects);
-  const toggle = (id: string) => setSel(sel.includes(id) ? sel.filter((x) => x !== id) : [...sel, id]);
+  const [query, setQuery] = useState('');
+  const [onlyReady, setOnlyReady] = useState(false);
+
+  const toggle = (id: string) => setSel((cur) => (cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id]));
+  const readyIds = useMemo(() => subjects.filter((s) => s.topics.length > 0).map((s) => s.id), []);
+
+  const done = () => {
+    lib.setOnboarded(sel);
+    closeSubjectPicker();
+    nav('/');
+  };
+
   return (
-    <div className="onboard">
-      <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 24 }}>
-        <Logo className="" />
+    <div className="onboard-v2">
+      <div className="onboard-inner">
+        <header className="onboard-head">
+          <div className="onboard-brand">
+            <Logo />
+            <span>IBfy</span>
+          </div>
+          <div className="onboard-kicker">
+            <Sparkles size={13} />
+            {auth.user ? `Personalizing for @${auth.user.username}` : 'Guest preview (not saved to account)'}
+          </div>
+          <h1>{canCancel ? 'Reselect your IB subjects' : 'Choose your IB subjects'}</h1>
+          <p>
+            Pick the subjects you take. They appear right on your Home page and in Your Library, and you can reselect them anytime.
+          </p>
+
+          <div className="onboard-controls">
+            <div className="onboard-search">
+              <Search size={16} />
+              <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search subjects (e.g. Chemistry, Physics, Math...)" />
+              {query && (
+                <button type="button" className="icon-btn" onClick={() => setQuery('')} aria-label="Clear">
+                  <X size={15} />
+                </button>
+              )}
+            </div>
+            <div className="row wrap">
+              <button type="button" className={`chip ${!onlyReady ? 'on' : ''}`} onClick={() => setOnlyReady(false)}>
+                All subjects
+              </button>
+              <button type="button" className={`chip ${onlyReady ? 'on accent' : ''}`} onClick={() => setOnlyReady(true)}>
+                Full audio &amp; banks ({readyIds.length})
+              </button>
+              <button type="button" className="chip" onClick={() => setSel(readyIds)}>
+                Select HL bundle
+              </button>
+              {sel.length > 0 && (
+                <button type="button" className="chip" onClick={() => setSel([])}>
+                  Clear
+                </button>
+              )}
+            </div>
+          </div>
+        </header>
+
+        <SubjectPicker selected={sel} onToggle={toggle} filterQuery={query} onlyReady={onlyReady} />
       </div>
-      <h1>Choose your IB subjects</h1>
-      <p>They become folders in Your Library. You can hide or show any of them later.</p>
-      <SubjectPicker selected={sel} onToggle={toggle} />
-      <div className="onboard-bar">
-        <button className="pill-btn white" style={{ height: 48, padding: '0 40px', fontSize: 16 }} onClick={() => lib.setOnboarded(sel)}>
-          Done · {plural(sel.length, 'subject')}
-        </button>
+
+      <div className="onboard-bar-v2">
+        <div className="onboard-bar-inner">
+          <div className="onboard-count">
+            <b>{plural(sel.length, 'subject')}</b> selected
+          </div>
+          <div className="row" style={{ gap: 10 }}>
+            {canCancel && (
+              <button type="button" className="pill-btn outline" style={{ height: 44 }} onClick={closeSubjectPicker}>
+                Cancel
+              </button>
+            )}
+            <button type="button" className="pill-btn white" style={{ height: 44, padding: '0 26px', fontSize: 15 }} onClick={done}>
+              {canCancel ? 'Save subjects' : 'Continue to IBfy'} <ArrowRight size={16} />
+            </button>
+          </div>
+        </div>
       </div>
     </div>
   );
@@ -162,10 +256,13 @@ export function Settings() {
 
         <div className="card-box">
           <h3>Your subjects</h3>
-          <p>Tap to show or hide a subject in Your Library. Hidden subjects are still searchable.</p>
-          <div className="onboard" style={{ position: 'static', background: 'none', padding: 0, overflow: 'visible' }}>
-            <SubjectPicker selected={lib.visibleSubjects} onToggle={(id) => lib.toggleSubject(id)} />
+          <p>Tap to show or hide a subject, or open the full subject selector.</p>
+          <div style={{ marginBottom: 16 }}>
+            <button className="pill-btn white" onClick={() => useUI.getState().openSubjectPicker()}>
+              Reselect subjects
+            </button>
           </div>
+          <SubjectPicker selected={lib.visibleSubjects} onToggle={(id) => lib.toggleSubject(id)} />
         </div>
 
         <div className="card-box">

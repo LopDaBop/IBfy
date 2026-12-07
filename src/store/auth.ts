@@ -46,6 +46,24 @@ const ACCOUNTS_KEY = 'ibfy-local-accounts-v1';
 const PROFILES_KEY = 'ibfy-profiles-v1';
 const PUBLIC_PL_KEY = 'ibfy-public-playlists-v1';
 const SESSION_KEY = 'ibfy-session-v1';
+const GUEST_KEY = 'ibfy-guest-mode';
+
+function readGuestMode(): boolean {
+  try {
+    return sessionStorage.getItem(GUEST_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function writeGuestMode(on: boolean) {
+  try {
+    if (on) sessionStorage.setItem(GUEST_KEY, '1');
+    else sessionStorage.removeItem(GUEST_KEY);
+  } catch {
+    /* ignore */
+  }
+}
 
 function readJson<T>(key: string, fallback: T): T {
   try {
@@ -102,10 +120,13 @@ function loadInitialPublicPlaylists(): Record<string, PublicPlaylistSummary> {
 export interface AuthState {
   ready: boolean;
   cloud: boolean;
+  guestMode: boolean;
   user: UserProfile | null;
   profiles: Record<string, UserProfile>; // keyed by lowercase username
   publicPlaylists: Record<string, PublicPlaylistSummary>; // keyed by playlist id
   init: () => Promise<void>;
+  enterGuestMode: () => void;
+  leaveGuestMode: () => void;
   login: (email: string, password: string) => Promise<void>;
   register: (opts: { email: string; username: string; displayName: string; password: string }) => Promise<void>;
   logout: () => Promise<void>;
@@ -151,9 +172,20 @@ function mapRowPlaylist(row: Record<string, any>): PublicPlaylistSummary {
 export const useAuth = create<AuthState>()((set, get) => ({
   ready: false,
   cloud: isCloudEnabled,
+  guestMode: readGuestMode(),
   user: null,
   profiles: loadInitialProfiles(),
   publicPlaylists: loadInitialPublicPlaylists(),
+
+  enterGuestMode: () => {
+    writeGuestMode(true);
+    set({ guestMode: true });
+  },
+
+  leaveGuestMode: () => {
+    writeGuestMode(false);
+    set({ guestMode: false });
+  },
 
   refreshDirectory: async () => {
     if (!supabase) return;
@@ -235,6 +267,8 @@ export const useAuth = create<AuthState>()((set, get) => ({
     if (supabase) {
       const { data, error } = await supabase.auth.signInWithPassword({ email, password });
       if (error) throw new Error(error.message);
+      writeGuestMode(false);
+      set({ guestMode: false });
       if (data.user) await hydrateCloudUser(data.user.id, data.user.email ?? undefined);
       return;
     }
@@ -249,9 +283,10 @@ export const useAuth = create<AuthState>()((set, get) => ({
     const prof = profiles[cred.username];
     if (!prof) throw new Error('Profile missing for this account');
     writeJson(SESSION_KEY, prof.id);
+    writeGuestMode(false);
     switchLibraryNamespace(`u_${prof.id}`);
     await switchImportsNamespace(`u_${prof.id}`);
-    set({ user: prof, profiles });
+    set({ user: prof, profiles, guestMode: false });
     restore();
   },
 
@@ -276,6 +311,8 @@ export const useAuth = create<AuthState>()((set, get) => ({
       if (!data.session) {
         throw new Error('Account created! Check your email to confirm your address, then sign in.');
       }
+      writeGuestMode(false);
+      set({ guestMode: false });
       if (data.user) await hydrateCloudUser(data.user.id, data.user.email ?? undefined);
       return;
     }
@@ -308,16 +345,18 @@ export const useAuth = create<AuthState>()((set, get) => ({
     profiles[username] = profile;
     writeJson(PROFILES_KEY, profiles);
     writeJson(SESSION_KEY, profile.id);
+    writeGuestMode(false);
     switchLibraryNamespace(`u_${profile.id}`);
     await switchImportsNamespace(`u_${profile.id}`);
-    set({ user: profile, profiles });
+    set({ user: profile, profiles, guestMode: false });
     restore();
   },
 
   logout: async () => {
     if (supabase) await supabase.auth.signOut();
     writeJson(SESSION_KEY, null);
-    set({ user: null });
+    writeGuestMode(false);
+    set({ user: null, guestMode: false });
     switchLibraryNamespace('guest');
     await switchImportsNamespace('guest');
     restore();

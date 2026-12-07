@@ -14,11 +14,14 @@ interface UIState {
   menu: { x: number; y: number; items: MenuItem[] } | null;
   toast: { text: string; id: number } | null;
   modal: ReactNode | null;
+  subjectPickerOpen: boolean;
   openMenu: (e: { clientX: number; clientY: number; preventDefault?: () => void; stopPropagation?: () => void }, items: MenuItem[]) => void;
   closeMenu: () => void;
   showToast: (text: string) => void;
   openModal: (n: ReactNode) => void;
   closeModal: () => void;
+  openSubjectPicker: () => void;
+  closeSubjectPicker: () => void;
 }
 
 let toastTimer: number | undefined;
@@ -27,6 +30,7 @@ export const useUI = create<UIState>()((set) => ({
   menu: null,
   toast: null,
   modal: null,
+  subjectPickerOpen: false,
   openMenu: (e, items) => {
     e.preventDefault?.();
     e.stopPropagation?.();
@@ -40,6 +44,8 @@ export const useUI = create<UIState>()((set) => ({
   },
   openModal: (modal) => set({ modal, menu: null }),
   closeModal: () => set({ modal: null }),
+  openSubjectPicker: () => set({ subjectPickerOpen: true, menu: null }),
+  closeSubjectPicker: () => set({ subjectPickerOpen: false }),
 }));
 
 export const toast = (t: string) => useUI.getState().showToast(t);

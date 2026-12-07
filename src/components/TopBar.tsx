@@ -76,7 +76,7 @@ export function TopBar() {
           <Download size={16} /> Import
         </button>
         {!user && (
-          <button className="pill-btn outline" onClick={() => nav('/login')}>
+          <button className="pill-btn outline" onClick={() => useAuth.getState().leaveGuestMode()}>
             <LogIn size={15} /> Log in
           </button>
         )}

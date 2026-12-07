@@ -278,8 +278,8 @@ export function Sidebar() {
             {label}
           </button>
         ))}
-        <button className="chip" onClick={() => nav('/settings')} title="Show or hide subjects">
-          <Eye size={14} /> Manage
+        <button className="chip" onClick={() => useUI.getState().openSubjectPicker()} title="Reselect subjects">
+          <Eye size={14} /> Reselect
         </button>
       </div>
       <div className="lib-tools">
