@@ -9,7 +9,7 @@ import { Page } from '../components/Page';
 import { PlaylistCover, openEditCoverModal } from '../components/Cover';
 import { PlayFab } from '../components/Cards';
 import { TrackTable } from '../components/TrackTable';
-import { QuestionBank, ProgressBar } from '../components/QuestionBank';
+import { QuestionBank } from '../components/QuestionBank';
 import { playlistMenu } from '../components/menus';
 import { fmtLong, plural, wordsToSeconds } from '../lib/util';
 import { NotFound } from './NotFound';
@@ -77,25 +77,23 @@ export function PlaylistPage() {
           </div>
         </div>
       </div>
-      <div className="actionbar" style={{ flexWrap: 'wrap' }}>
-        <Link to={`/topic/${topic.id}`} className="back-btn">
-          <ArrowLeft size={15} /> Back to {topic.code || topic.name}
+      <div className="actionbar">
+        <Link to={`/topic/${topic.id}`} className="back-btn" title={`Back to ${topic.code || topic.name}`}>
+          <ArrowLeft size={15} /> Back
         </Link>
         <PlayFab kind="playlist" id={p.id} onPlay={play} />
         <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle" title="Shuffle">
-          <Shuffle size={30} />
+          <Shuffle size={28} />
         </button>
         <button className={`big-icon ${saved ? 'on' : ''}`} onClick={() => toggleSave(p.id)} aria-label="Pin to Your Library" title={saved ? 'Unpin from Your Library' : 'Pin to Your Library'}>
-          {saved ? <CheckCircle2 size={32} /> : <PlusCircle size={32} />}
+          {saved ? <CheckCircle2 size={28} /> : <PlusCircle size={28} />}
         </button>
         <button className="pill-btn ghost" onClick={() => openEditCoverModal(`playlist:${p.id}`, p.title, customCover)}>
-          <Pencil size={14} /> Edit image
+          <Pencil size={14} /> <span className="hide-narrow">Edit image</span>
         </button>
         <button className="big-icon" onClick={(e) => openMenu(e, playlistMenu(p.id, nav))} aria-label="More options">
-          <MoreHorizontal size={32} />
+          <MoreHorizontal size={28} />
         </button>
-        <span className="grow" />
-        {p.questions.length > 0 && <ProgressBar questions={p.questions} />}
       </div>
       <div className="tabs">
         <button className={`chip ${tab === 'episodes' ? 'on' : ''}`} onClick={() => setParams({}, { replace: true })}>

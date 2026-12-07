@@ -278,8 +278,8 @@ export function Sidebar() {
             {label}
           </button>
         ))}
-        <button className="chip" onClick={() => nav('/settings')}>
-          <Eye size={14} /> Manage subjects
+        <button className="chip" onClick={() => nav('/settings')} title="Show or hide subjects">
+          <Eye size={14} /> Manage
         </button>
       </div>
       <div className="lib-tools">

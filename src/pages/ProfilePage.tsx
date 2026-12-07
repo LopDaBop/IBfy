@@ -332,8 +332,8 @@ export function PublicPlaylistPage() {
         </div>
       </div>
       <div className="actionbar">
-        <Link to={`/u/${pl.ownerUsername}`} className="back-btn">
-          <ArrowLeft size={15} /> Back to @{pl.ownerUsername}
+        <Link to={`/u/${pl.ownerUsername}`} className="back-btn" title={`Back to @${pl.ownerUsername}`}>
+          <ArrowLeft size={15} /> Back
         </Link>
         {tracks.length > 0 && <PlayFab kind="user" id={pl.id} onPlay={play} />}
         {tracks.length > 0 && (

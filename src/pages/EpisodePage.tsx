@@ -83,8 +83,8 @@ export function EpisodePage() {
       </div>
       <div className="actionbar" style={{ flexWrap: 'wrap' }}>
         {pl && (
-          <Link to={`/playlist/${pl.id}`} className="back-btn">
-            <ArrowLeft size={15} /> Back to {pl.title}
+          <Link to={`/playlist/${pl.id}`} className="back-btn" title={`Back to ${pl.title}`}>
+            <ArrowLeft size={15} /> Back
           </Link>
         )}
         <button className="play-fab" onClick={play} disabled={!t.available} aria-label="Play" style={{ opacity: t.available ? 1 : 0.4 }}>

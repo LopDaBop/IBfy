@@ -10,7 +10,6 @@ import { useUI } from '../store/ui';
 import { Page } from '../components/Page';
 import { SubjectCover, TopicCover, PlaylistCover, openEditCoverModal } from '../components/Cover';
 import { PlayFab } from '../components/Cards';
-import { ProgressBar } from '../components/QuestionBank';
 import { SubjectQuestionBank, TopicQuestionBank, SubjectPastPapers } from './PracticePages';
 import { playlistMenu, subjectMenu, topicMenu } from '../components/menus';
 import { fmtLong, plural, wordsToSeconds } from '../lib/util';
@@ -82,17 +81,17 @@ export function SubjectPage() {
         {tracks.length > 0 && <PlayFab kind="subject" id={s.id} onPlay={play} />}
         {tracks.length > 0 && (
           <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle" title="Shuffle">
-            <Shuffle size={30} />
+            <Shuffle size={28} />
           </button>
         )}
         <button className="pill-btn outline" onClick={() => toggleSubject(s.id)}>
           {visible ? 'In your library' : 'Add to library'}
         </button>
         <button className="pill-btn ghost" onClick={() => openEditCoverModal(`subject:${s.id}`, s.short, customCover)}>
-          <Pencil size={14} /> Edit image
+          <Pencil size={14} /> <span className="hide-narrow">Edit image</span>
         </button>
         <button className="big-icon" onClick={(e) => openMenu(e, subjectMenu(s.id, nav))} aria-label="More options">
-          <MoreHorizontal size={32} />
+          <MoreHorizontal size={28} />
         </button>
       </div>
 
@@ -263,22 +262,20 @@ export function TopicPage() {
         </div>
       </div>
 
-      <div className="actionbar" style={{ flexWrap: 'wrap' }}>
-        <Link to={`/subject/${s.id}`} className="back-btn">
-          <ArrowLeft size={15} /> Back to {s.short}
+      <div className="actionbar">
+        <Link to={`/subject/${s.id}`} className="back-btn" title={`Back to ${s.short}`}>
+          <ArrowLeft size={15} /> Back
         </Link>
         <PlayFab kind="topic" id={t.id} onPlay={play} />
         <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle" title="Shuffle">
-          <Shuffle size={30} />
+          <Shuffle size={28} />
         </button>
         <button className="pill-btn ghost" onClick={() => openEditCoverModal(`topic:${t.id}`, t.name, customCover)}>
-          <Pencil size={14} /> Edit image
+          <Pencil size={14} /> <span className="hide-narrow">Edit image</span>
         </button>
         <button className="big-icon" onClick={(e) => openMenu(e, topicMenu(t.id, nav))} aria-label="More options">
-          <MoreHorizontal size={32} />
+          <MoreHorizontal size={28} />
         </button>
-        <span className="grow" />
-        {subtopicQs.length > 0 && <ProgressBar questions={subtopicQs} />}
       </div>
 
       <div className="tabs">

@@ -138,8 +138,8 @@ export function MorePage() {
         </div>
       </div>
       <div className="actionbar" style={{ paddingBottom: 12 }}>
-        <Link to={`/subject/${s.id}`} className="back-btn">
-          <ArrowLeft size={15} /> Back to {s.short}
+        <Link to={`/subject/${s.id}`} className="back-btn" title={`Back to ${s.short}`}>
+          <ArrowLeft size={15} /> Back
         </Link>
       </div>
       <div>
@@ -462,8 +462,8 @@ export function SubjectPastPapers({ subject: s, showHero = false }: { subject: S
         )}
         <div className="actionbar" style={{ flexWrap: 'wrap', paddingTop: showHero ? 24 : 8 }}>
           {showHero && (
-            <Link to={`/subject/${s.id}`} className="back-btn">
-              <ArrowLeft size={15} /> Back to {s.short}
+            <Link to={`/subject/${s.id}`} className="back-btn" title={`Back to ${s.short}`}>
+              <ArrowLeft size={15} /> Back
             </Link>
           )}
           <button className="pill-btn accent" style={{ height: 40 }} onClick={() => fileInput.current?.click()} disabled={!!progress}>
