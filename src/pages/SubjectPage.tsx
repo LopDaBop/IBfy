@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
-import { BadgeCheck, ChevronRight, FileQuestion, FileText, Folder, ListMusic, MoreHorizontal, Pencil, Shuffle } from 'lucide-react';
+import { ArrowLeft, BadgeCheck, ChevronRight, FileQuestion, FileText, Folder, ListMusic, MoreHorizontal, Pencil, Shuffle } from 'lucide-react';
 import type { Question } from '../types';
 import { subjectMap, subjectTracks, subjectQuestions, loadMoreQuestions, topicTracks, topicQuestions } from '../data/catalog';
 import { useLibrary } from '../store/library';
@@ -238,14 +238,10 @@ export function TopicPage() {
 
   return (
     <Page color={t.color} title={`${t.code}: ${t.name}`} play={{ kind: 'topic', id: t.id, onPlay: play }}>
-      <div className="pad breadcrumb">
-        <Link to={`/subject/${s.id}`}>{s.short}</Link>
-        <span className="sep">/</span>
-        <span>
-          {topicIndex > 0 ? `${topicIndex}. ` : ''}
-          {t.code ? `${t.code}: ` : ''}
-          {t.name}
-        </span>
+      <div className="pad back-row">
+        <Link to={`/subject/${s.id}`} className="back-btn">
+          <ArrowLeft size={15} /> Back to {s.short}
+        </Link>
       </div>
       <div className="hero">
         <TopicCover id={t.id} size={172} editable />

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type DragEvent } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { ChevronDown, ChevronRight, ExternalLink, Link2, ClipboardPaste, FileText, FilePlus2, FolderPlus, Trash2, Upload, X } from 'lucide-react';
+import { ArrowLeft, ChevronDown, ChevronRight, ExternalLink, Link2, ClipboardPaste, FileText, FilePlus2, FolderPlus, Trash2, Upload, X } from 'lucide-react';
 import type { PastPaper, Question, Subject, Topic } from '../types';
 import { subjectMap, subjectQuestions, topicQuestions, loadMoreQuestions, loadPastPapers, paperKey } from '../data/catalog';
 import { useImports } from '../store/imports';
@@ -117,10 +117,10 @@ export function MorePage() {
   const initialTopic = params.get('topic');
   return (
     <Page color={darken(s.color, 0.2)} title={`${s.short} question bank`}>
-      <div className="pad breadcrumb">
-        <Link to={`/subject/${s.id}`}>{s.short}</Link>
-        <span>/</span>
-        <span>Question bank</span>
+      <div className="pad back-row">
+        <Link to={`/subject/${s.id}`} className="back-btn">
+          <ArrowLeft size={15} /> Back to {s.short}
+        </Link>
       </div>
       <div className="hero">
         <Cover size={232} color={s.color} title="Question Bank" code={s.short} glyph="?" background={`linear-gradient(135deg, ${darken(s.color, 0.1)}, #111)`} />
@@ -611,10 +611,10 @@ export function PapersPage() {
   if (!s) return <NotFound />;
   return (
     <Page color={darken(s.color, 0.35)} title={`${s.short} past papers`}>
-      <div className="pad breadcrumb">
-        <Link to={`/subject/${s.id}`}>{s.short}</Link>
-        <span>/</span>
-        <span>Past papers</span>
+      <div className="pad back-row">
+        <Link to={`/subject/${s.id}`} className="back-btn">
+          <ArrowLeft size={15} /> Back to {s.short}
+        </Link>
       </div>
       <SubjectPastPapers subject={s} showHero />
     </Page>

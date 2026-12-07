@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { Heart, MoreHorizontal, Check, FileQuestion, Upload } from 'lucide-react';
+import { ArrowLeft, Heart, MoreHorizontal, Check, FileQuestion, Upload } from 'lucide-react';
 import { playlistMap, subjectMap, topicMap, loadBuiltinTranscript } from '../data/catalog';
 import { parseTranscript } from '../data/transcript';
 import { getTrack, useImports } from '../store/imports';
@@ -53,8 +53,15 @@ export function EpisodePage() {
 
   return (
     <Page color={pl?.color ?? '#555'} title={t.title}>
+      {pl && (
+        <div className="pad back-row">
+          <Link to={`/playlist/${pl.id}`} className="back-btn">
+            <ArrowLeft size={15} /> Back to {pl.title}
+          </Link>
+        </div>
+      )}
       <div className="hero">
-        {pl ? <PlaylistCover id={pl.id} size={232} /> : <Cover size={232} color="#555" glyph="♪" />}
+        {pl ? <PlaylistCover id={pl.id} size={172} /> : <Cover size={172} color="#555" glyph="♪" />}
         <div>
           <div className="kind">Episode {t.number ? `${t.number}` : ''}</div>
           <h1 className="long">{t.title}</h1>

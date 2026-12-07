@@ -1,5 +1,5 @@
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
-import { MoreHorizontal, Shuffle, PlusCircle, CheckCircle2, ListMusic, FileQuestion, Pencil } from 'lucide-react';
+import { ArrowLeft, MoreHorizontal, Shuffle, PlusCircle, CheckCircle2, ListMusic, FileQuestion, Pencil } from 'lucide-react';
 import { playlistMap, subjectMap, topicMap } from '../data/catalog';
 import { useLibrary } from '../store/library';
 import { CREATOR_USERNAME, useAuth } from '../store/auth';
@@ -39,19 +39,10 @@ export function PlaylistPage() {
 
   return (
     <Page color={p.color} title={p.title} play={{ kind: 'playlist', id: p.id, onPlay: play }}>
-      <div className="pad breadcrumb">
-        <Link to={`/subject/${subj.id}`}>{subj.short}</Link>
-        <span className="sep">/</span>
-        <Link to={`/topic/${topic.id}`}>
-          {topicIndex > 0 ? `${topicIndex}. ` : ''}
-          {topic.code ? `${topic.code}: ` : ''}
-          {topic.name}
+      <div className="pad back-row">
+        <Link to={`/topic/${topic.id}`} className="back-btn">
+          <ArrowLeft size={15} /> Back to {topic.code ? `${topic.code}: ` : ''}{topic.name}
         </Link>
-        <span className="sep">/</span>
-        <span>
-          {subtopicIndex > 0 ? `${subtopicIndex}. ` : ''}
-          {p.title}
-        </span>
       </div>
       <div className="hero">
         <PlaylistCover id={p.id} size={172} editable />
