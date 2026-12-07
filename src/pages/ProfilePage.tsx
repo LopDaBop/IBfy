@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { BadgeCheck, ExternalLink, Globe, Lock, Mail, Pencil, Plus, Shield, Shuffle, Trash2, Upload } from 'lucide-react';
+import { ArrowLeft, BadgeCheck, ExternalLink, Globe, Lock, Mail, Pencil, Plus, Shield, Shuffle, Trash2, Upload } from 'lucide-react';
 import type { ProfileLink, Track, UserProfile } from '../types';
 import { subjects } from '../data/catalog';
 import { getTrack } from '../store/imports';
@@ -332,6 +332,9 @@ export function PublicPlaylistPage() {
         </div>
       </div>
       <div className="actionbar">
+        <Link to={`/u/${pl.ownerUsername}`} className="back-btn">
+          <ArrowLeft size={15} /> Back to @{pl.ownerUsername}
+        </Link>
         {tracks.length > 0 && <PlayFab kind="user" id={pl.id} onPlay={play} />}
         {tracks.length > 0 && (
           <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle">

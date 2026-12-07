@@ -265,7 +265,7 @@ export function TopicPage() {
 
       <div className="actionbar" style={{ flexWrap: 'wrap' }}>
         <Link to={`/subject/${s.id}`} className="back-btn">
-          <ArrowLeft size={15} /> {s.short} topics
+          <ArrowLeft size={15} /> Back to {s.short}
         </Link>
         <PlayFab kind="topic" id={t.id} onPlay={play} />
         <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle" title="Shuffle">

@@ -79,7 +79,7 @@ export function PlaylistPage() {
       </div>
       <div className="actionbar" style={{ flexWrap: 'wrap' }}>
         <Link to={`/topic/${topic.id}`} className="back-btn">
-          <ArrowLeft size={15} /> {topic.code || topic.name}
+          <ArrowLeft size={15} /> Back to {topic.code || topic.name}
         </Link>
         <PlayFab kind="playlist" id={p.id} onPlay={play} />
         <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle" title="Shuffle">
