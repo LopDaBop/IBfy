@@ -53,13 +53,6 @@ export function EpisodePage() {
 
   return (
     <Page color={pl?.color ?? '#555'} title={t.title}>
-      {pl && (
-        <div className="pad back-row">
-          <Link to={`/playlist/${pl.id}`} className="back-btn">
-            <ArrowLeft size={15} /> Back to {pl.title}
-          </Link>
-        </div>
-      )}
       <div className="hero">
         {pl ? <PlaylistCover id={pl.id} size={172} /> : <Cover size={172} color="#555" glyph="♪" />}
         <div>
@@ -88,7 +81,12 @@ export function EpisodePage() {
           </div>
         </div>
       </div>
-      <div className="actionbar">
+      <div className="actionbar" style={{ flexWrap: 'wrap' }}>
+        {pl && (
+          <Link to={`/playlist/${pl.id}`} className="back-btn">
+            <ArrowLeft size={15} /> {pl.title}
+          </Link>
+        )}
         <button className="play-fab" onClick={play} disabled={!t.available} aria-label="Play" style={{ opacity: t.available ? 1 : 0.4 }}>
           {isCur && playing ? <Pause size={24} fill="currentColor" strokeWidth={0} /> : <Play size={24} fill="currentColor" strokeWidth={0} style={{ marginLeft: 2 }} />}
         </button>

@@ -39,11 +39,6 @@ export function PlaylistPage() {
 
   return (
     <Page color={p.color} title={p.title} play={{ kind: 'playlist', id: p.id, onPlay: play }}>
-      <div className="pad back-row">
-        <Link to={`/topic/${topic.id}`} className="back-btn">
-          <ArrowLeft size={15} /> Back to {topic.code ? `${topic.code}: ` : ''}{topic.name}
-        </Link>
-      </div>
       <div className="hero">
         <PlaylistCover id={p.id} size={172} editable />
         <div style={{ minWidth: 0 }}>
@@ -82,7 +77,10 @@ export function PlaylistPage() {
           </div>
         </div>
       </div>
-      <div className="actionbar">
+      <div className="actionbar" style={{ flexWrap: 'wrap' }}>
+        <Link to={`/topic/${topic.id}`} className="back-btn">
+          <ArrowLeft size={15} /> {topic.code || topic.name}
+        </Link>
         <PlayFab kind="playlist" id={p.id} onPlay={play} />
         <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle" title="Shuffle">
           <Shuffle size={30} />

@@ -117,13 +117,8 @@ export function MorePage() {
   const initialTopic = params.get('topic');
   return (
     <Page color={darken(s.color, 0.2)} title={`${s.short} question bank`}>
-      <div className="pad back-row">
-        <Link to={`/subject/${s.id}`} className="back-btn">
-          <ArrowLeft size={15} /> Back to {s.short}
-        </Link>
-      </div>
       <div className="hero">
-        <Cover size={232} color={s.color} title="Question Bank" code={s.short} glyph="?" background={`linear-gradient(135deg, ${darken(s.color, 0.1)}, #111)`} />
+        <Cover size={172} color={s.color} title="Question Bank" code={s.short} glyph="?" background={`linear-gradient(135deg, ${darken(s.color, 0.1)}, #111)`} />
         <div>
           <div className="kind">Subject Question Bank</div>
           <h1 className="long">{s.short} question bank</h1>
@@ -142,7 +137,12 @@ export function MorePage() {
           </div>
         </div>
       </div>
-      <div style={{ paddingTop: 16 }}>
+      <div className="actionbar" style={{ paddingBottom: 12 }}>
+        <Link to={`/subject/${s.id}`} className="back-btn">
+          <ArrowLeft size={15} /> Back to {s.short}
+        </Link>
+      </div>
+      <div>
         <SubjectQuestionBank subject={s} initialTopic={initialTopic} />
       </div>
     </Page>
@@ -461,6 +461,11 @@ export function SubjectPastPapers({ subject: s, showHero = false }: { subject: S
           </div>
         )}
         <div className="actionbar" style={{ flexWrap: 'wrap', paddingTop: showHero ? 24 : 8 }}>
+          {showHero && (
+            <Link to={`/subject/${s.id}`} className="back-btn">
+              <ArrowLeft size={15} /> Back to {s.short}
+            </Link>
+          )}
           <button className="pill-btn accent" style={{ height: 40 }} onClick={() => fileInput.current?.click()} disabled={!!progress}>
             <FilePlus2 size={16} /> Add PDFs
           </button>
@@ -611,11 +616,6 @@ export function PapersPage() {
   if (!s) return <NotFound />;
   return (
     <Page color={darken(s.color, 0.35)} title={`${s.short} past papers`}>
-      <div className="pad back-row">
-        <Link to={`/subject/${s.id}`} className="back-btn">
-          <ArrowLeft size={15} /> Back to {s.short}
-        </Link>
-      </div>
       <SubjectPastPapers subject={s} showHero />
     </Page>
   );

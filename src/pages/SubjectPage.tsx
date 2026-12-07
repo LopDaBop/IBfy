@@ -238,11 +238,6 @@ export function TopicPage() {
 
   return (
     <Page color={t.color} title={`${t.code}: ${t.name}`} play={{ kind: 'topic', id: t.id, onPlay: play }}>
-      <div className="pad back-row">
-        <Link to={`/subject/${s.id}`} className="back-btn">
-          <ArrowLeft size={15} /> Back to {s.short}
-        </Link>
-      </div>
       <div className="hero">
         <TopicCover id={t.id} size={172} editable />
         <div>
@@ -268,7 +263,10 @@ export function TopicPage() {
         </div>
       </div>
 
-      <div className="actionbar">
+      <div className="actionbar" style={{ flexWrap: 'wrap' }}>
+        <Link to={`/subject/${s.id}`} className="back-btn">
+          <ArrowLeft size={15} /> {s.short} topics
+        </Link>
         <PlayFab kind="topic" id={t.id} onPlay={play} />
         <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle" title="Shuffle">
           <Shuffle size={30} />

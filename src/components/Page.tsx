@@ -32,7 +32,7 @@ export function Page({
           {solid && play && <PlayFab {...play} size={48} />}
           <span className="title">{title}</span>
         </div>
-        <div style={{ paddingTop: 64 }}>{children}</div>
+        <div style={{ paddingTop: 32 }}>{children}</div>
       </div>
     </div>
   );
