@@ -143,6 +143,9 @@ export function subjectPlaylists(sid: string) {
 export function subjectQuestions(sid: string): Question[] {
   return subjectPlaylists(sid).flatMap((p) => p.questions);
 }
+export function topicQuestions(tid: string): Question[] {
+  return topicMap.get(tid)?.playlists.flatMap((p) => p.questions) ?? [];
+}
 
 export function hasBuiltinTranscript(trackId: string) {
   return transcriptLoaders.has(trackId);

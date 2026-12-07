@@ -75,10 +75,10 @@ export function Sidebar() {
             key: 'more' + s.id,
             kind: 'more',
             ctxId: s.id,
-            to: `/subject/${s.id}/more`,
+            to: `/subject/${s.id}?tab=questions`,
             art: <Cover size={48} color={s.color} glyph="?" background={`linear-gradient(135deg,#2b2b2b,#191919)`} />,
-            name: 'Question bank',
-            sub: `More • ${s.short}`,
+            name: 'Subject question bank',
+            sub: `All topics • ${s.short}`,
             sortName: '0',
             at: 0,
           },
@@ -86,7 +86,7 @@ export function Sidebar() {
             key: 'papers' + s.id,
             kind: 'papers',
             ctxId: s.id,
-            to: `/subject/${s.id}/papers`,
+            to: `/subject/${s.id}?tab=papers`,
             art: <Cover size={48} color={s.color} glyph="P" background={`linear-gradient(135deg,#2b2b2b,#191919)`} />,
             name: 'Past papers',
             sub: `By year • ${s.short}`,
@@ -95,29 +95,48 @@ export function Sidebar() {
           },
         );
       }
-      for (const t of s.topics)
+      s.topics.forEach((t, i) =>
         out.push({
           key: 't' + t.id,
           kind: 'topic',
           ctxId: t.id,
           to: `/topic/${t.id}`,
           art: <TopicCover id={t.id} size={48} />,
-          name: `${t.code}: ${t.name}`,
+          name: `${i + 1}. ${t.code ? `${t.code}: ` : ''}${t.name}`,
           sub: (
             <>
-              <Folder size={13} /> {plural(t.playlists.length, 'playlist')}
+              <Folder size={13} /> {plural(t.playlists.length, 'subtopic')}
             </>
           ),
           folder: { type: 'topic', id: t.id },
           menu: () => topicMenu(t.id, nav),
           sortName: t.code,
           at: 0,
-        });
+        }),
+      );
       return out;
     }
     if (folder?.type === 'topic') {
       const t = topicMap.get(folder.id);
-      return (t?.playlists ?? []).map((p) => playlistRow(p.id)!).filter(Boolean);
+      if (!t) return [];
+      if (t.playlists.length) {
+        out.push({
+          key: 'tq' + t.id,
+          kind: 'topic-questions',
+          ctxId: t.id,
+          to: `/topic/${t.id}?tab=questions`,
+          art: <Cover size={48} color={t.color} glyph="?" background={`linear-gradient(135deg,#2b2b2b,#191919)`} />,
+          name: 'Topic question bank',
+          sub: `${t.code} • Extended & subtopics`,
+          sortName: '0',
+          at: 0,
+        });
+      }
+      t.playlists.forEach((p, i) => {
+        const r = playlistRow(p.id);
+        if (r) out.push({ ...r, name: `${i + 1}. ${p.title}` });
+      });
+      return out;
     }
 
     // root

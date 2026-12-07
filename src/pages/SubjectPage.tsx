@@ -1,50 +1,55 @@
 import { useEffect, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
-import { MoreHorizontal, Shuffle, BadgeCheck, FileQuestion, FileText } from 'lucide-react';
-import { subjectMap, subjectTracks, subjectQuestions, moreBankFileCount, loadMoreQuestions, topicTracks } from '../data/catalog';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { BadgeCheck, ChevronRight, FileQuestion, FileText, Folder, ListMusic, MoreHorizontal, Pause, Play, Shuffle } from 'lucide-react';
+import type { Question } from '../types';
+import { subjectMap, subjectTracks, subjectQuestions, loadMoreQuestions, topicTracks, topicQuestions } from '../data/catalog';
 import { useLibrary } from '../store/library';
-import { playContext, toggleShuffle, usePlayer } from '../store/player';
+import { playContext, togglePlay, toggleShuffle, usePlayer } from '../store/player';
 import { useUI } from '../store/ui';
 import { Page } from '../components/Page';
-import { SubjectCover, TopicCover, PlaylistCover, Cover } from '../components/Cover';
-import { Card, PlayFab, Shelf } from '../components/Cards';
-import { TrackTable } from '../components/TrackTable';
-import { subjectMenu } from '../components/menus';
-import { darken, plural } from '../lib/util';
+import { SubjectCover, TopicCover, PlaylistCover } from '../components/Cover';
+import { PlayFab } from '../components/Cards';
+import { EqBars } from '../components/TrackTable';
+import { ProgressBar } from '../components/QuestionBank';
+import { SubjectQuestionBank, TopicQuestionBank, SubjectPastPapers } from './PracticePages';
+import { playlistMenu, subjectMenu, topicMenu } from '../components/menus';
+import { fmtLong, plural, wordsToSeconds } from '../lib/util';
 import { NotFound } from './NotFound';
 
 export function SubjectPage() {
   const { id = '' } = useParams();
+  const [params, setParams] = useSearchParams();
   const nav = useNavigate();
   const s = subjectMap.get(id);
   const visible = useLibrary((x) => x.visibleSubjects.includes(id));
   const toggleSubject = useLibrary((x) => x.toggleSubject);
   const progress = useLibrary((x) => x.progress);
   const shuffle = usePlayer((x) => x.shuffle);
+  const ctxPlaying = usePlayer((x) => x.playing);
+  const activeCtx = usePlayer((x) => x.context);
   const openMenu = useUI((x) => x.openMenu);
-  const [moreCount, setMoreCount] = useState(0);
+  const [moreQs, setMoreQs] = useState<Question[]>([]);
+
   useEffect(() => {
-    if (s) loadMoreQuestions(s.id).then((q) => setMoreCount(q.length));
+    setMoreQs([]);
+    if (s) loadMoreQuestions(s.id).then(setMoreQs);
   }, [s]);
+
   if (!s) return <NotFound />;
+  const tabParam = params.get('tab');
+  const tab = tabParam === 'questions' ? 'questions' : tabParam === 'papers' ? 'papers' : 'topics';
   const tracks = subjectTracks(s.id);
   const avail = tracks.filter((t) => t.available);
   const ctx = { kind: 'subject' as const, id: s.id, title: s.short };
-  const play = () => playContext(ctx, tracks.map((t) => t.id), undefined, { shuffle: true });
-  // "Popular": in-progress first, then the first episode of each playlist
-  const popular = [
-    ...avail.filter((t) => progress[t.id] && !progress[t.id].done).sort((a, b) => progress[b.id].at - progress[a.id].at),
-    ...s.topics.flatMap((t) => t.playlists.map((p) => p.tracks.find((x) => x.available)).filter(Boolean) as typeof avail),
-  ]
-    .filter((t, i, arr) => arr.findIndex((x) => x.id === t.id) === i)
-    .slice(0, 5);
+  const play = () => playContext(ctx, tracks.map((t) => t.id));
   const questions = subjectQuestions(s.id);
   const playlists = s.topics.flatMap((t) => t.playlists);
+  const totalQuestions = questions.length + moreQs.length;
 
   return (
-    <Page color={s.color} title={s.short} play={{ kind: 'subject', id: s.id, onPlay: play }}>
-      <div className="hero" style={{ minHeight: 320 }}>
-        <SubjectCover id={s.id} size={232} />
+    <Page color={s.color} title={s.short} play={tracks.length ? { kind: 'subject', id: s.id, onPlay: play } : undefined}>
+      <div className="hero" style={{ minHeight: 240 }}>
+        <SubjectCover id={s.id} size="100%" />
         <div>
           <div className="kind">
             <BadgeCheck size={22} fill="#4cb3ff" color="#fff" /> IB Diploma · {s.groupName}
@@ -56,22 +61,23 @@ export function SubjectPage() {
               <>
                 {plural(s.topics.length, 'topic')}
                 <span className="dot" />
-                {plural(playlists.length, 'playlist')}
+                {plural(playlists.length, 'subtopic')}
                 <span className="dot" />
                 {plural(avail.length, 'episode')} ready
                 <span className="dot" />
-                {questions.length + moreCount} questions
+                {totalQuestions} questions
               </>
             ) : (
-              'No playlists yet'
+              'No topics yet'
             )}
           </div>
         </div>
       </div>
+
       <div className="actionbar">
         {tracks.length > 0 && <PlayFab kind="subject" id={s.id} onPlay={play} />}
         {tracks.length > 0 && (
-          <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle">
+          <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle" title="Shuffle">
             <Shuffle size={30} />
           </button>
         )}
@@ -83,105 +89,178 @@ export function SubjectPage() {
         </button>
       </div>
 
-      {!s.topics.length && (
-        <div className="empty">
-          <h2>Nothing here yet</h2>
-          <p>
-            {s.name} is set up as an empty folder so the library has every IB subject. Add playlists under <code>src/content/{s.id}/</code>, or import your own
-            transcripts.
-          </p>
-          <Link to="/import" className="pill-btn white" style={{ marginTop: 16 }}>
-            Import a transcript
-          </Link>
-        </div>
+      <div className="tabs">
+        <button className={`chip ${tab === 'topics' ? 'on' : ''}`} onClick={() => setParams({}, { replace: true })}>
+          <Folder size={14} /> Topics · {s.topics.length}
+        </button>
+        {(s.topics.length > 0 || totalQuestions > 0) && (
+          <button className={`chip ${tab === 'questions' ? 'on' : ''}`} onClick={() => setParams({ tab: 'questions' }, { replace: true })}>
+            <FileQuestion size={14} /> Question bank · {totalQuestions}
+          </button>
+        )}
+        <button className={`chip ${tab === 'papers' ? 'on' : ''}`} onClick={() => setParams({ tab: 'papers' }, { replace: true })}>
+          <FileText size={14} /> Past papers
+        </button>
+      </div>
+
+      {tab === 'topics' && (
+        <>
+          {!s.topics.length ? (
+            <div className="empty">
+              <h2>Nothing here yet</h2>
+              <p>
+                {s.name} is set up as an empty folder so the library has every IB subject. Add topics and playlists under <code>src/content/{s.id}/</code>, or import
+                your own transcripts.
+              </p>
+              <Link to="/import" className="pill-btn white" style={{ marginTop: 16 }}>
+                Import a transcript
+              </Link>
+            </div>
+          ) : (
+            <div className="ft">
+              <div className="ft-head">
+                <div style={{ textAlign: 'right' }}>#</div>
+                <div>Topic folder</div>
+                <div>Subtopics</div>
+                <div>Question bank</div>
+                <div>Listening</div>
+                <div />
+              </div>
+              {s.topics.map((t, i) => {
+                const tTracks = topicTracks(t.id);
+                const tAvail = tTracks.filter((x) => x.available);
+                const tDone = tAvail.filter((x) => progress[x.id]?.done).length;
+                const tDur = tAvail.reduce((a, x) => a + wordsToSeconds(x.words), 0);
+                const tMoreCount = moreQs.filter((q) => q.topic === t.id).length;
+                const tQCount = topicQuestions(t.id).length + tMoreCount;
+                const isCur = activeCtx?.kind === 'topic' && activeCtx.id === t.id;
+                const startTopic = () => {
+                  if (isCur) togglePlay();
+                  else playContext({ kind: 'topic', id: t.id, title: t.name }, tTracks.map((x) => x.id));
+                };
+                return (
+                  <div
+                    key={t.id}
+                    className={`ft-row ${isCur ? 'current' : ''}`}
+                    onClick={() => nav(`/topic/${t.id}`)}
+                    onContextMenu={(e) => openMenu(e, topicMenu(t.id, nav))}
+                  >
+                    <div className="num">
+                      <span className="n">{isCur && ctxPlaying ? <EqBars /> : i + 1}</span>
+                      <button
+                        className="play"
+                        aria-label={`Play ${t.name}`}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          startTopic();
+                        }}
+                      >
+                        {isCur && ctxPlaying ? <Pause size={16} fill="currentColor" /> : <Play size={16} fill="currentColor" />}
+                      </button>
+                    </div>
+                    <div className="ft-main">
+                      <div className="ft-thumb">
+                        <TopicCover id={t.id} size={48} />
+                        <span className="ft-folder-badge" title="Topic folder">
+                          <Folder size={11} />
+                        </span>
+                      </div>
+                      <div className="ft-text">
+                        <div className="ft-title-row">
+                          {t.code && <span className="ft-code">{t.code}</span>}
+                          <span className="ft-title">{t.name}</span>
+                        </div>
+                        {t.description && <div className="ft-desc">{t.description}</div>}
+                        <div className="ft-mobile-sub">
+                          <span>{plural(t.playlists.length, 'subtopic')}</span>
+                          <span>·</span>
+                          <span>{plural(tQCount, 'question')}</span>
+                          <span>·</span>
+                          <span>{plural(tAvail.length, 'episode')}</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="ft-col-meta">
+                      <b>{plural(t.playlists.length, 'subtopic')}</b>
+                      <div className="muted small">
+                        {plural(tTracks.length, 'episode')}
+                        {tDur > 0 ? ` · ${fmtLong(tDur)}` : ''}
+                      </div>
+                    </div>
+                    <div className="ft-col-q">
+                      <b>{plural(tQCount, 'question')}</b>
+                      <div className="muted small">{tMoreCount > 0 ? `${tMoreCount} extended` : 'Topic bank'}</div>
+                    </div>
+                    <div className="ft-col-prog">
+                      <span className="small">
+                        {tDone > 0 ? `${tDone} / ${tAvail.length} played` : `${tAvail.length} / ${tTracks.length} ready`}
+                      </span>
+                      <span className="progress-mini">
+                        <div style={{ width: `${tAvail.length ? (tDone / tAvail.length) * 100 : 0}%` }} />
+                      </span>
+                    </div>
+                    <div className="ft-go">
+                      <ChevronRight size={18} />
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          )}
+        </>
       )}
 
-      {popular.length > 0 && (
-        <section className="section">
-          <div className="section-head">
-            <h2>Popular</h2>
-          </div>
-          <TrackTable tracks={popular} context={{ kind: 'subject', id: s.id + ':popular', title: s.short }} showArt />
-        </section>
-      )}
-
-      {s.topics.length > 0 && (
-        <Shelf title="Topics" grid>
-          {s.topics.map((t) => (
-            <Card
-              key={t.id}
-              to={`/topic/${t.id}`}
-              art={<TopicCover id={t.id} size="100%" />}
-              title={t.name}
-              subtitle={`${t.code} · ${plural(t.playlists.length, 'playlist')}`}
-              kind="topic"
-              id={t.id}
-              onPlay={() => playContext({ kind: 'topic', id: t.id, title: t.name }, topicTracks(t.id).map((x) => x.id))}
-            />
-          ))}
-        </Shelf>
-      )}
-
-      {s.topics.length > 0 && (
-        <Shelf title="Practice">
-          <Card
-            to={`/subject/${s.id}/more`}
-            art={<Cover size="100%" color={s.color} title="Question Bank" code={s.short} glyph="?" background={`linear-gradient(135deg, ${darken(s.color, 0.1)}, #111)`} />}
-            title="Question bank"
-            subtitle={`${questions.length + moreCount} questions, easy to exam-hard`}
-          />
-          <Card
-            to={`/subject/${s.id}/papers`}
-            art={<Cover size="100%" color={s.color} title="Past Papers" code={s.short} glyph="P1" background={`linear-gradient(135deg, #333, ${darken(s.color, 0.3)})`} />}
-            title="Past papers"
-            subtitle="Every session, newest first"
-          />
-          <Card
-            to={`/import?tab=questions&subject=${s.id}`}
-            art={<Cover size="100%" color="#444" title="Import Questions" code={s.short} glyph="+" />}
-            title="Add your own questions"
-            subtitle="Import a question bank (JSON, YAML or CSV)"
-          />
-        </Shelf>
-      )}
-
-      {s.topics.map((t) => (
-        <Shelf key={t.id} title={`${t.code}: ${t.name}`} to={`/topic/${t.id}`}>
-          {t.playlists.slice(0, 8).map((p) => (
-            <Card
-              key={p.id}
-              to={`/playlist/${p.id}`}
-              art={<PlaylistCover id={p.id} size="100%" />}
-              title={p.title}
-              subtitle={p.description}
-              kind="playlist"
-              id={p.id}
-              onPlay={() => playContext({ kind: 'playlist', id: p.id, title: p.title }, p.tracks.map((x) => x.id))}
-            />
-          ))}
-        </Shelf>
-      ))}
+      {tab === 'questions' && <SubjectQuestionBank subject={s} initialTopic={params.get('topic')} />}
+      {tab === 'papers' && <SubjectPastPapers subject={s} />}
     </Page>
   );
 }
 
 export function TopicPage() {
   const { id = '' } = useParams();
+  const [params, setParams] = useSearchParams();
   const nav = useNavigate();
   const shuffle = usePlayer((x) => x.shuffle);
+  const ctxPlaying = usePlayer((x) => x.playing);
+  const activeCtx = usePlayer((x) => x.context);
+  const progress = useLibrary((x) => x.progress);
+  const openMenu = useUI((x) => x.openMenu);
   const t = [...subjectMap.values()].flatMap((s) => s.topics).find((x) => x.id === id);
+  const [topicMoreCount, setTopicMoreCount] = useState(0);
+
+  useEffect(() => {
+    setTopicMoreCount(0);
+    if (t) loadMoreQuestions(t.subjectId).then((qs) => setTopicMoreCount(qs.filter((q) => q.topic === t.id).length));
+  }, [t]);
+
   if (!t) return <NotFound />;
   const s = subjectMap.get(t.subjectId)!;
+  const topicIndex = s.topics.findIndex((x) => x.id === t.id) + 1;
+  const tab = params.get('tab') === 'questions' ? 'questions' : 'subtopics';
   const tracks = topicTracks(t.id);
+  const avail = tracks.filter((x) => x.available);
   const ctx = { kind: 'topic' as const, id: t.id, title: t.name };
   const play = () => playContext(ctx, tracks.map((x) => x.id));
-  const qn = t.playlists.reduce((a, p) => a + p.questions.length, 0);
+  const subtopicQs = topicQuestions(t.id);
+  const totalTopicQs = subtopicQs.length + topicMoreCount;
+
   return (
-    <Page color={t.color} title={t.name} play={{ kind: 'topic', id: t.id, onPlay: play }}>
+    <Page color={t.color} title={`${t.code}: ${t.name}`} play={{ kind: 'topic', id: t.id, onPlay: play }}>
+      <div className="pad breadcrumb">
+        <Link to={`/subject/${s.id}`}>{s.short}</Link>
+        <span className="sep">/</span>
+        <span>
+          {topicIndex > 0 ? `${topicIndex}. ` : ''}
+          {t.code ? `${t.code}: ` : ''}
+          {t.name}
+        </span>
+      </div>
       <div className="hero">
-        <TopicCover id={t.id} size={232} />
+        <TopicCover id={t.id} size="100%" />
         <div>
-          <div className="kind">Topic folder</div>
+          <div className="kind">
+            Topic {topicIndex > 0 ? `#${topicIndex}` : ''} · {t.code}
+          </div>
           <h1 className={t.name.length > 18 ? 'long' : ''}>{t.name}</h1>
           {t.description && <div className="desc">{t.description}</div>}
           <div className="meta">
@@ -189,43 +268,129 @@ export function TopicPage() {
               <Link to={`/subject/${s.id}`}>{s.short}</Link>
             </b>
             <span className="dot" />
-            {t.code}
+            {plural(t.playlists.length, 'subtopic')}
             <span className="dot" />
-            {plural(t.playlists.length, 'playlist')}
+            {plural(avail.length, 'episode')} ready
             <span className="dot" />
-            {plural(tracks.length, 'episode')}
-            <span className="dot" />
-            {plural(qn, 'question')}
+            {plural(totalTopicQs, 'question')}
           </div>
         </div>
       </div>
+
       <div className="actionbar">
         <PlayFab kind="topic" id={t.id} onPlay={play} />
-        <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle">
+        <button className={`big-icon ${shuffle ? 'on' : ''}`} onClick={toggleShuffle} aria-label="Shuffle" title="Shuffle">
           <Shuffle size={30} />
         </button>
-        <Link className="pill-btn outline" to={`/subject/${s.id}/more?topic=${t.id}`}>
-          <FileQuestion size={16} /> Topic question bank
-        </Link>
-        <Link className="pill-btn outline" to={`/subject/${s.id}/papers`}>
-          <FileText size={16} /> Past papers
-        </Link>
+        <button className="big-icon" onClick={(e) => openMenu(e, topicMenu(t.id, nav))} aria-label="More options">
+          <MoreHorizontal size={32} />
+        </button>
+        <span className="grow" />
+        {subtopicQs.length > 0 && <ProgressBar questions={subtopicQs} />}
       </div>
-      <Shelf title="Playlists" grid>
-        {t.playlists.map((p) => (
-          <Card
-            key={p.id}
-            to={`/playlist/${p.id}`}
-            art={<PlaylistCover id={p.id} size="100%" />}
-            title={p.title}
-            subtitle={`${p.syllabus ?? ''}${p.syllabus ? ' · ' : ''}${plural(p.tracks.length, 'episode')} · ${plural(p.questions.length, 'question')}`}
-            kind="playlist"
-            id={p.id}
-            onPlay={() => playContext({ kind: 'playlist', id: p.id, title: p.title }, p.tracks.map((x) => x.id))}
-          />
-        ))}
-      </Shelf>
-      {!t.playlists.length && <div className="empty">No playlists in this topic yet.</div>}
+
+      <div className="tabs">
+        <button className={`chip ${tab === 'subtopics' ? 'on' : ''}`} onClick={() => setParams({}, { replace: true })}>
+          <ListMusic size={14} /> Subtopics · {t.playlists.length}
+        </button>
+        <button className={`chip ${tab === 'questions' ? 'on' : ''}`} onClick={() => setParams({ tab: 'questions' }, { replace: true })}>
+          <FileQuestion size={14} /> Topic question bank · {totalTopicQs}
+        </button>
+      </div>
+
+      {tab === 'subtopics' ? (
+        !t.playlists.length ? (
+          <div className="empty">No subtopics in this topic yet.</div>
+        ) : (
+          <div className="ft">
+            <div className="ft-head">
+              <div style={{ textAlign: 'right' }}>#</div>
+              <div>Subtopic playlist</div>
+              <div>Episodes</div>
+              <div>Mini bank</div>
+              <div>Listening</div>
+              <div />
+            </div>
+            {t.playlists.map((p, i) => {
+              const pAvail = p.tracks.filter((x) => x.available);
+              const pDone = pAvail.filter((x) => progress[x.id]?.done).length;
+              const pDur = pAvail.reduce((a, x) => a + wordsToSeconds(x.words), 0);
+              const isCur = activeCtx?.kind === 'playlist' && activeCtx.id === p.id;
+              const startPlaylist = () => {
+                if (isCur) togglePlay();
+                else playContext({ kind: 'playlist', id: p.id, title: p.title }, p.tracks.map((x) => x.id));
+              };
+              return (
+                <div
+                  key={p.id}
+                  className={`ft-row ${isCur ? 'current' : ''}`}
+                  onClick={() => nav(`/playlist/${p.id}`)}
+                  onContextMenu={(e) => openMenu(e, playlistMenu(p.id, nav))}
+                >
+                  <div className="num">
+                    <span className="n">{isCur && ctxPlaying ? <EqBars /> : i + 1}</span>
+                    <button
+                      className="play"
+                      aria-label={`Play ${p.title}`}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        startPlaylist();
+                      }}
+                    >
+                      {isCur && ctxPlaying ? <Pause size={16} fill="currentColor" /> : <Play size={16} fill="currentColor" />}
+                    </button>
+                  </div>
+                  <div className="ft-main">
+                    <div className="ft-thumb">
+                      <PlaylistCover id={p.id} size={48} />
+                    </div>
+                    <div className="ft-text">
+                      <div className="ft-title-row">
+                        {p.syllabus && <span className="ft-code">{p.syllabus}</span>}
+                        {p.level === 'AHL' && <span className="badge-ahl">HL only</span>}
+                        <span className="ft-title">{p.title}</span>
+                      </div>
+                      {p.description && <div className="ft-desc">{p.description}</div>}
+                      <div className="ft-mobile-sub">
+                        <span>{plural(p.tracks.length, 'episode')}</span>
+                        <span>·</span>
+                        <span>{plural(p.questions.length, 'question')}</span>
+                        {pDur > 0 && (
+                          <>
+                            <span>·</span>
+                            <span>{fmtLong(pDur)}</span>
+                          </>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                  <div className="ft-col-meta">
+                    <b>{plural(p.tracks.length, 'episode')}</b>
+                    <div className="muted small">{pDur > 0 ? `about ${fmtLong(pDur)}` : 'Transcripts pending'}</div>
+                  </div>
+                  <div className="ft-col-q">
+                    <b>{plural(p.questions.length, 'question')}</b>
+                    <div className="muted small">Subtopic bank</div>
+                  </div>
+                  <div className="ft-col-prog">
+                    <span className="small">
+                      {pDone > 0 ? `${pDone} / ${pAvail.length} played` : `${pAvail.length} / ${p.tracks.length} ready`}
+                    </span>
+                    <span className="progress-mini">
+                      <div style={{ width: `${pAvail.length ? (pDone / pAvail.length) * 100 : 0}%` }} />
+                    </span>
+                  </div>
+                  <div className="ft-go">
+                    <ChevronRight size={18} />
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )
+      ) : (
+        <TopicQuestionBank topic={t} />
+      )}
     </Page>
   );
 }

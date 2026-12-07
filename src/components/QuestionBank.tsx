@@ -197,11 +197,13 @@ export function QuestionBank({
   questions,
   showSource,
   topics,
+  subtopics,
   emptyText = 'No questions here yet.',
 }: {
   questions: Question[];
   showSource?: boolean;
   topics?: { id: string; label: string }[];
+  subtopics?: { id: string; label: string }[];
   emptyText?: string;
 }) {
   const qs = useLibrary((s) => s.questions);
@@ -209,6 +211,7 @@ export function QuestionBank({
   const [paper, setPaper] = useState<string>('all');
   const [status, setStatus] = useState<string>('all');
   const [topic, setTopic] = useState<string>('all');
+  const [subtopic, setSubtopic] = useState<string>('all');
   const [text, setText] = useState('');
   const [limit, setLimit] = useState(PAGE);
   const [practice, setPractice] = useState<Question[] | null>(null);
@@ -223,6 +226,7 @@ export function QuestionBank({
         (diff === 'all' || q.difficulty === diff) &&
         (paper === 'all' || String(q.paper) === paper) &&
         (topic === 'all' || q.topic === topic) &&
+        (subtopic === 'all' || q.playlistId === subtopic) &&
         (status === 'all' || (status === 'new' ? !qs[q.id] : qs[q.id]?.s === status)) &&
         (!text || (q.question + ' ' + (q.syllabus ?? '')).toLowerCase().includes(text.toLowerCase())),
     );
@@ -230,7 +234,7 @@ export function QuestionBank({
     else if (order === 'shuffle') r = shuffle(r);
     return r;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [questions, diff, paper, status, topic, text, order, seed, order === 'shuffle' ? null : qs]);
+  }, [questions, diff, paper, status, topic, subtopic, text, order, seed, order === 'shuffle' ? null : qs]);
 
   if (practice) return <Practice questions={practice} onExit={() => setPractice(null)} />;
   if (!questions.length) return <div className="empty">{emptyText}</div>;
@@ -293,6 +297,16 @@ export function QuestionBank({
             {topics.map((t) => (
               <option key={t.id} value={t.id}>
                 {t.label}
+              </option>
+            ))}
+          </select>
+        )}
+        {subtopics && subtopics.length > 1 && (
+          <select className="chip" value={subtopic} onChange={(e) => (setSubtopic(e.target.value), setLimit(PAGE))} aria-label="Filter by subtopic" style={{ border: 0, maxWidth: 260 }}>
+            <option value="all">All subtopics</option>
+            {subtopics.map((p) => (
+              <option key={p.id} value={p.id}>
+                {p.label}
               </option>
             ))}
           </select>

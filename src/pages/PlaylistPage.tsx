@@ -1,6 +1,6 @@
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { MoreHorizontal, Shuffle, PlusCircle, CheckCircle2, ListMusic, FileQuestion } from 'lucide-react';
-import { playlistMap, subjectMap, subjects, topicMap } from '../data/catalog';
+import { playlistMap, subjectMap, topicMap } from '../data/catalog';
 import { useLibrary } from '../store/library';
 import { usePlayer, playContext, toggleShuffle } from '../store/player';
 import { useUI } from '../store/ui';
@@ -25,8 +25,9 @@ export function PlaylistPage() {
   if (!p) return <NotFound />;
   const subj = subjectMap.get(p.subjectId)!;
   const topic = topicMap.get(p.topic)!;
+  const topicIndex = subj.topics.findIndex((x) => x.id === topic.id) + 1;
+  const subtopicIndex = topic.playlists.findIndex((x) => x.id === p.id) + 1;
   const tab = params.get('tab') === 'questions' ? 'questions' : 'episodes';
-  const listed = subjects.includes(subj);
   const ids = p.tracks.map((t) => t.id);
   const available = p.tracks.filter((t) => t.available);
   const total = available.reduce((a, t) => a + wordsToSeconds(t.words), 0);
@@ -35,11 +36,25 @@ export function PlaylistPage() {
 
   return (
     <Page color={p.color} title={p.title} play={{ kind: 'playlist', id: p.id, onPlay: play }}>
+      <div className="pad breadcrumb">
+        <Link to={`/subject/${subj.id}`}>{subj.short}</Link>
+        <span className="sep">/</span>
+        <Link to={`/topic/${topic.id}`}>
+          {topicIndex > 0 ? `${topicIndex}. ` : ''}
+          {topic.code ? `${topic.code}: ` : ''}
+          {topic.name}
+        </Link>
+        <span className="sep">/</span>
+        <span>
+          {subtopicIndex > 0 ? `${subtopicIndex}. ` : ''}
+          {p.title}
+        </span>
+      </div>
       <div className="hero">
-        <PlaylistCover id={p.id} size={232} />
+        <PlaylistCover id={p.id} size="100%" />
         <div style={{ minWidth: 0 }}>
           <div className="kind">
-            Playlist {p.level === 'AHL' && <span className="badge-ahl">HL only</span>}
+            Subtopic Playlist {subtopicIndex > 0 ? `#${subtopicIndex}` : ''} {p.level === 'AHL' && <span className="badge-ahl">HL only</span>}
           </div>
           <h1 className={p.title.length > 22 ? 'long' : ''}>{p.title}</h1>
           {p.description && <div className="desc">{p.description}</div>}
@@ -89,18 +104,8 @@ export function PlaylistPage() {
         </button>
         {p.questions.length > 0 && (
           <button className={`chip ${tab === 'questions' ? 'on' : ''}`} onClick={() => setParams({ tab: 'questions' }, { replace: true })}>
-            <FileQuestion size={14} /> Question bank · {p.questions.length}
+            <FileQuestion size={14} /> Mini question bank · {p.questions.length}
           </button>
-        )}
-        {listed && (
-          <>
-            <Link className="chip" to={`/subject/${subj.id}/more`}>
-              More questions
-            </Link>
-            <Link className="chip" to={`/subject/${subj.id}/papers`}>
-              Past papers
-            </Link>
-          </>
         )}
       </div>
       {tab === 'episodes' ? (
@@ -113,7 +118,7 @@ export function PlaylistPage() {
           )}
         </>
       ) : (
-        <QuestionBank questions={p.questions} emptyText="This playlist doesn't have questions yet." />
+        <QuestionBank questions={p.questions} emptyText="This subtopic doesn't have questions yet." />
       )}
     </Page>
   );

@@ -57,6 +57,12 @@ function transcriptStats(): Plugin {
 export default defineConfig({
   base: './',
   plugins: [react(), yamlPlugin(), transcriptStats()],
+  resolve: {
+    alias: [
+      // Ensure rehype-katex shares root katex so katex/contrib/mhchem (\ce, \pu) registers on it.
+      { find: /^katex$/, replacement: path.resolve(import.meta.dirname, 'node_modules/katex/dist/katex.mjs') },
+    ],
+  },
   server: { port: 5173 },
   build: { chunkSizeWarningLimit: 4000 },
 });

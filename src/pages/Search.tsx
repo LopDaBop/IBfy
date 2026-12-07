@@ -53,20 +53,20 @@ export function Search() {
               </h2>
             </div>
             <div className="tiles">
-              {s.topics.map((t) => (
+              {s.topics.map((t, i) => (
                 <div key={t.id} className="tile" style={{ background: t.color, fontSize: 20 }} onClick={() => nav(`/topic/${t.id}`)}>
-                  {t.name}
+                  {i + 1}. {t.name}
                   <div style={{ fontSize: 13, fontWeight: 600, opacity: 0.85, marginTop: 4 }}>{t.code}</div>
                   <div className="tile-art" style={{ background: darken(t.color, 0.4), fontSize: 36 }}>
                     {s.symbol}
                   </div>
                 </div>
               ))}
-              <div className="tile" style={{ background: '#333', fontSize: 20 }} onClick={() => nav(`/subject/${s.id}/more`)}>
+              <div className="tile" style={{ background: '#333', fontSize: 20 }} onClick={() => nav(`/subject/${s.id}?tab=questions`)}>
                 Question bank
                 <div className="tile-art">?</div>
               </div>
-              <div className="tile" style={{ background: '#535353', fontSize: 20 }} onClick={() => nav(`/subject/${s.id}/papers`)}>
+              <div className="tile" style={{ background: '#535353', fontSize: 20 }} onClick={() => nav(`/subject/${s.id}?tab=papers`)}>
                 Past papers
                 <div className="tile-art">P1</div>
               </div>

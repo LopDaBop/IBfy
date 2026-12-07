@@ -220,45 +220,43 @@ export function Home() {
       </Shelf>
 
       {(chip === 'all' || chip === 'practice') && mySubjects.length > 0 && (
-        <Shelf title="Practice makes points" sub="Question banks with worked explanations">
+        <Shelf title="Practice & Past Papers" sub="Subject-wide question banks and full past paper archives">
           {mySubjects.flatMap((s) => [
             <Card
               key={s.id + 'q'}
-              to={`/subject/${s.id}/more`}
+              to={`/subject/${s.id}?tab=questions`}
               art={<Cover size="100%" color={s.color} title="Question Bank" code={s.short} glyph="?" background={`linear-gradient(135deg, ${darken(s.color, 0.1)}, #111)`} />}
               title={`${s.short} question bank`}
-              subtitle="Easy to exam-hard"
+              subtitle="Full subject bank, easy to exam-hard"
             />,
             <Card
               key={s.id + 'p'}
-              to={`/subject/${s.id}/papers`}
+              to={`/subject/${s.id}?tab=papers`}
               art={<Cover size="100%" color={s.color} title="Past Papers" code={s.short} glyph="P1" background={`linear-gradient(135deg, #333, ${darken(s.color, 0.3)})`} />}
               title={`${s.short} past papers`}
-              subtitle="Newest first"
+              subtitle="Every session, newest first"
             />,
           ])}
         </Shelf>
       )}
 
       {chip !== 'practice' &&
-        mySubjects.flatMap((s) =>
-          s.topics.slice(0, 6).map((t) => (
-            <Shelf key={t.id} title={`${s.short} · ${t.name}`} to={`/topic/${t.id}`}>
-              {t.playlists.slice(0, 8).map((p) => (
-                <Card
-                  key={p.id}
-                  to={`/playlist/${p.id}`}
-                  art={<PlaylistCover id={p.id} size="100%" />}
-                  title={p.title}
-                  subtitle={p.description}
-                  kind="playlist"
-                  id={p.id}
-                  onPlay={() => playContext({ kind: 'playlist', id: p.id, title: p.title }, p.tracks.map((x) => x.id))}
-                />
-              ))}
-            </Shelf>
-          )),
-        )}
+        mySubjects.map((s) => (
+          <Shelf key={s.id} title={`${s.short} topics`} sub="Open a topic folder to browse its subtopic playlists and topic question bank" to={`/subject/${s.id}`} grid>
+            {s.topics.map((t, i) => (
+              <Card
+                key={t.id}
+                to={`/topic/${t.id}`}
+                art={<TopicCover id={t.id} size="100%" />}
+                title={`${i + 1}. ${t.name}`}
+                subtitle={`${t.code} · ${plural(t.playlists.length, 'subtopic')}`}
+                kind="topic"
+                id={t.id}
+                onPlay={() => playContext({ kind: 'topic', id: t.id, title: t.name }, topicTracks(t.id).map((x) => x.id))}
+              />
+            ))}
+          </Shelf>
+        ))}
 
       {allPlaylists.length === 0 && (
         <div className="empty">

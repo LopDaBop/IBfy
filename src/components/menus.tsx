@@ -101,6 +101,7 @@ export function topicMenu(id: string, nav: NavigateFunction): MenuItem[] {
   return [
     { label: 'Play topic', icon: <Disc3 size={16} />, onClick: () => playContext({ kind: 'topic', id, title: t.name }, topicTracks(id).map((x) => x.id)) },
     { label: 'Add to queue', icon: <ListEnd size={16} />, onClick: () => (addToQueue(topicTracks(id).map((x) => x.id)), toast('Added to queue')) },
+    { label: 'Topic question bank', icon: <FileQuestion size={16} />, onClick: () => nav(`/topic/${id}?tab=questions`) },
     { label: 'Go to subject', icon: <Disc3 size={16} />, onClick: () => nav(`/subject/${t.subjectId}`) },
     { label: 'Copy link', icon: <Share2 size={16} />, onClick: () => copyLink(`/topic/${id}`) },
   ];
@@ -121,8 +122,8 @@ export function subjectMenu(id: string, nav: NavigateFunction): MenuItem[] {
         toast(visible ? `${s.short} hidden from Your Library` : `${s.short} added to Your Library`);
       },
     },
-    { label: 'Question bank', icon: <FileQuestion size={16} />, onClick: () => nav(`/subject/${id}/more`) },
-    { label: 'Past papers', icon: <Disc3 size={16} />, onClick: () => nav(`/subject/${id}/papers`) },
+    { label: 'Question bank', icon: <FileQuestion size={16} />, onClick: () => nav(`/subject/${id}?tab=questions`) },
+    { label: 'Past papers', icon: <Disc3 size={16} />, onClick: () => nav(`/subject/${id}?tab=papers`) },
     { label: 'Copy link', icon: <Share2 size={16} />, onClick: () => copyLink(`/subject/${id}`) },
   ];
 }

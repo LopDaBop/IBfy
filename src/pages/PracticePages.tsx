@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type DragEvent } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { ChevronDown, ChevronRight, ExternalLink, Link2, ClipboardPaste, FileText, FilePlus2, FolderPlus, Trash2, Upload, X } from 'lucide-react';
-import type { PastPaper, Question } from '../types';
-import { subjectMap, subjectQuestions, loadMoreQuestions, loadPastPapers, paperKey } from '../data/catalog';
+import type { PastPaper, Question, Subject, Topic } from '../types';
+import { subjectMap, subjectQuestions, topicQuestions, loadMoreQuestions, loadPastPapers, paperKey } from '../data/catalog';
 import { useImports } from '../store/imports';
 import { usePaperFiles, paperFileUrl, filesFromDataTransfer, filesFromList, type PaperFile, type ImportReport, type IncomingFile } from '../store/paperFiles';
 import { useLibrary } from '../store/library';
@@ -13,55 +13,80 @@ import { QuestionBank } from '../components/QuestionBank';
 import { darken, plural } from '../lib/util';
 import { NotFound } from './NotFound';
 
-export function MorePage() {
-  const { id = '' } = useParams();
-  const [params] = useSearchParams();
-  const s = subjectMap.get(id);
+export function SubjectQuestionBank({ subject, initialTopic = null }: { subject: Subject; initialTopic?: string | null }) {
   const banks = useImports((x) => x.banks);
   const [more, setMore] = useState<Question[] | null>(null);
   const [scope, setScope] = useState<'all' | 'more' | 'playlists' | 'imported'>('all');
   useEffect(() => {
     setMore(null);
-    if (s) loadMoreQuestions(s.id).then(setMore);
-  }, [s]);
+    loadMoreQuestions(subject.id).then(setMore);
+  }, [subject.id]);
   const imported = useMemo(
     () =>
       Object.values(banks)
-        .filter((b) => b.subjectId === id)
-        .flatMap((b) => b.questions.map((q) => ({ ...q, subjectId: id, source: b.name }))),
-    [banks, id],
+        .filter((b) => b.subjectId === subject.id)
+        .flatMap((b) => b.questions.map((q) => ({ ...q, subjectId: subject.id, source: b.name }))),
+    [banks, subject.id],
   );
-  if (!s) return <NotFound />;
-  const fromPlaylists = subjectQuestions(s.id);
+  const fromPlaylists = subjectQuestions(subject.id);
   const all = scope === 'more' ? more ?? [] : scope === 'playlists' ? fromPlaylists : scope === 'imported' ? imported : [...(more ?? []), ...imported, ...fromPlaylists];
-  const topics = s.topics.map((t) => ({ id: t.id, label: `${t.code}: ${t.name}` }));
-  const initialTopic = params.get('topic');
+  const topics = subject.topics.map((t, i) => ({ id: t.id, label: `${i + 1}. ${t.code}: ${t.name}` }));
+
   return (
-    <Page color={darken(s.color, 0.2)} title={`${s.short} question bank`}>
-      <div className="hero">
-        <Cover size={232} color={s.color} title="Question Bank" code={s.short} glyph="?" background={`linear-gradient(135deg, ${darken(s.color, 0.1)}, #111)`} />
-        <div>
-          <div className="kind">More</div>
-          <h1 className="long">{s.short} question bank</h1>
-          <div className="desc">
-            Every question for {s.short} in one place: exam-style extended questions, plus every playlist's attached bank and anything you import. Filter by topic,
-            difficulty and paper, or start a practice session that puts your weak spots first.
-          </div>
-          <div className="meta">
-            <b>{plural((more?.length ?? 0) + fromPlaylists.length + imported.length, 'question')}</b>
-            <span className="dot" />
-            <Link to={`/subject/${s.id}/papers`}>Past papers</Link>
-            <span className="dot" />
-            <Link to={`/import?tab=questions&subject=${s.id}`}>Import more</Link>
-          </div>
-        </div>
-      </div>
-      <div className="tabs" style={{ paddingTop: 24 }}>
+    <>
+      <div className="tabs">
         {(
           [
-            ['all', 'Everything'],
-            ['more', `Exam-style · ${more?.length ?? '…'}`],
-            ['playlists', `From playlists · ${fromPlaylists.length}`],
+            ['all', `All questions · ${(more?.length ?? 0) + fromPlaylists.length + imported.length}`],
+            ['more', `Extended & cross-topic · ${more?.length ?? '…'}`],
+            ['playlists', `From subtopics · ${fromPlaylists.length}`],
+            ...(imported.length ? [['imported', `Imported · ${imported.length}`]] : []),
+          ] as [typeof scope, string][]
+        ).map(([k, l]) => (
+          <button key={k} className={`chip ${scope === k ? 'on accent' : ''}`} onClick={() => setScope(k)}>
+            {l}
+          </button>
+        ))}
+        <Link className="chip" to={`/import?tab=questions&subject=${subject.id}`}>
+          + Import questions
+        </Link>
+      </div>
+      {more === null ? (
+        <p className="pad muted">Loading questions…</p>
+      ) : (
+        <TopicScopedBank key={scope + (initialTopic ?? '')} questions={all} topics={topics} initialTopic={initialTopic} />
+      )}
+    </>
+  );
+}
+
+export function TopicQuestionBank({ topic }: { topic: Topic }) {
+  const banks = useImports((x) => x.banks);
+  const [more, setMore] = useState<Question[] | null>(null);
+  const [scope, setScope] = useState<'all' | 'more' | 'subtopics' | 'imported'>('all');
+  useEffect(() => {
+    setMore(null);
+    loadMoreQuestions(topic.subjectId).then((qs) => setMore(qs.filter((q) => q.topic === topic.id)));
+  }, [topic.id, topic.subjectId]);
+  const imported = useMemo(
+    () =>
+      Object.values(banks)
+        .filter((b) => b.subjectId === topic.subjectId)
+        .flatMap((b) => b.questions.filter((q) => q.topic === topic.id).map((q) => ({ ...q, subjectId: topic.subjectId, source: b.name }))),
+    [banks, topic.id, topic.subjectId],
+  );
+  const fromSubtopics = topicQuestions(topic.id);
+  const all = scope === 'more' ? more ?? [] : scope === 'subtopics' ? fromSubtopics : scope === 'imported' ? imported : [...(more ?? []), ...imported, ...fromSubtopics];
+  const subtopics = topic.playlists.map((p, i) => ({ id: p.id, label: `${i + 1}. ${p.title}` }));
+
+  return (
+    <>
+      <div className="tabs">
+        {(
+          [
+            ['all', `All topic questions · ${(more?.length ?? 0) + fromSubtopics.length + imported.length}`],
+            ['more', `Extended topic bank · ${more?.length ?? '…'}`],
+            ['subtopics', `From subtopics · ${fromSubtopics.length}`],
             ...(imported.length ? [['imported', `Imported · ${imported.length}`]] : []),
           ] as [typeof scope, string][]
         ).map(([k, l]) => (
@@ -73,8 +98,53 @@ export function MorePage() {
       {more === null ? (
         <p className="pad muted">Loading questions…</p>
       ) : (
-        <TopicScopedBank key={scope + (initialTopic ?? '')} questions={all} topics={topics} initialTopic={initialTopic} />
+        <QuestionBank key={scope} questions={all} showSource subtopics={subtopics} emptyText="No questions for this topic yet." />
       )}
+    </>
+  );
+}
+
+export function MorePage() {
+  const { id = '' } = useParams();
+  const [params] = useSearchParams();
+  const s = subjectMap.get(id);
+  const [moreCount, setMoreCount] = useState(0);
+  useEffect(() => {
+    if (s) loadMoreQuestions(s.id).then((q) => setMoreCount(q.length));
+  }, [s]);
+  if (!s) return <NotFound />;
+  const fromPlaylists = subjectQuestions(s.id);
+  const initialTopic = params.get('topic');
+  return (
+    <Page color={darken(s.color, 0.2)} title={`${s.short} question bank`}>
+      <div className="pad breadcrumb">
+        <Link to={`/subject/${s.id}`}>{s.short}</Link>
+        <span>/</span>
+        <span>Question bank</span>
+      </div>
+      <div className="hero">
+        <Cover size={232} color={s.color} title="Question Bank" code={s.short} glyph="?" background={`linear-gradient(135deg, ${darken(s.color, 0.1)}, #111)`} />
+        <div>
+          <div className="kind">Subject Question Bank</div>
+          <h1 className="long">{s.short} question bank</h1>
+          <div className="desc">
+            Every question for {s.short} in one place: exam-style extended questions, plus every subtopic's bank and anything you import. Filter by topic,
+            difficulty and paper, or start a practice session that puts your weak spots first.
+          </div>
+          <div className="meta">
+            <b>{plural(moreCount + fromPlaylists.length, 'question')}</b>
+            <span className="dot" />
+            <Link to={`/subject/${s.id}`}>All topics</Link>
+            <span className="dot" />
+            <Link to={`/subject/${s.id}?tab=papers`}>Past papers</Link>
+            <span className="dot" />
+            <Link to={`/import?tab=questions&subject=${s.id}`}>Import more</Link>
+          </div>
+        </div>
+      </div>
+      <div style={{ paddingTop: 16 }}>
+        <SubjectQuestionBank subject={s} initialTopic={initialTopic} />
+      </div>
     </Page>
   );
 }
@@ -267,9 +337,8 @@ function ImportReportView({ report, here }: { report: ImportReport; here: string
   );
 }
 
-export function PapersPage() {
-  const { id = '' } = useParams();
-  const s = subjectMap.get(id);
+export function SubjectPastPapers({ subject: s, showHero = false }: { subject: Subject; showHero?: boolean }) {
+  const id = s.id;
   const links = useLibrary((x) => x.paperLinks);
   const setLink = useLibrary((x) => x.setPaperLink);
   const openModal = useUI((x) => x.openModal);
@@ -288,8 +357,8 @@ export function PapersPage() {
   const fileInput = useRef<HTMLInputElement>(null);
   const folderInput = useRef<HTMLInputElement>(null);
   useEffect(() => {
-    if (s) loadPastPapers(s.id).then(setPapers);
-  }, [s]);
+    loadPastPapers(s.id).then(setPapers);
+  }, [s.id]);
 
   const files = useMemo(() => Object.values(allFiles).filter((f) => f.subjectId === id), [allFiles, id]);
   const fileFor = useMemo(() => {
@@ -308,7 +377,6 @@ export function PapersPage() {
   }, [papers, files]);
   const others = files.filter((f) => !f.key).sort((a, b) => a.path.localeCompare(b.path));
 
-  if (!s) return <NotFound />;
   const years = [...new Set(rows.map((p) => p.year))];
   const url = (p: PastPaper) => links[p.key]?.url ?? p.url;
   const ms = (p: PastPaper) => links[p.key]?.ms ?? p.markscheme;
@@ -357,7 +425,7 @@ export function PapersPage() {
   };
 
   return (
-    <Page color={darken(s.color, 0.35)} title={`${s.short} past papers`}>
+    <>
       <div {...dragProps} className={`papers-drop ${dragging ? 'over' : ''}`}>
         {dragging && (
           <div className="drop-overlay">
@@ -366,31 +434,33 @@ export function PapersPage() {
             <span>IBfy reads the names and files each paper under the right year</span>
           </div>
         )}
-        <div className="hero">
-          <Cover size={232} color={s.color} title="Past Papers" code={s.short} glyph="P1" background={`linear-gradient(135deg, #333, ${darken(s.color, 0.3)})`} />
-          <div>
-            <div className="kind">Archive</div>
-            <h1 className="long">{s.short} past papers</h1>
-            <div className="desc">
-              Every exam session, newest first. Drop in the PDFs you have (single files, whole folders or .zip files) and IBfy reads the file names and
-              files each paper and markscheme under the right year, session and time zone. They open right here and are saved only on this device.
-            </div>
-            <div className="meta">
-              <b>{years.length} years</b>
-              <span className="dot" />
-              {plural(rows.length, 'paper')}
-              <span className="dot" />
-              {available} available
-              {files.length > 0 && (
-                <>
-                  <span className="dot" />
-                  {plural(files.length, 'file')} on this device ({fmtSize(totalSize)})
-                </>
-              )}
+        {showHero && (
+          <div className="hero">
+            <Cover size={232} color={s.color} title="Past Papers" code={s.short} glyph="P1" background={`linear-gradient(135deg, #333, ${darken(s.color, 0.3)})`} />
+            <div>
+              <div className="kind">Archive</div>
+              <h1 className="long">{s.short} past papers</h1>
+              <div className="desc">
+                Every exam session, newest first. Drop in the PDFs you have (single files, whole folders or .zip files) and IBfy reads the file names and
+                files each paper and markscheme under the right year, session and time zone. They open right here and are saved only on this device.
+              </div>
+              <div className="meta">
+                <b>{years.length} years</b>
+                <span className="dot" />
+                {plural(rows.length, 'paper')}
+                <span className="dot" />
+                {available} available
+                {files.length > 0 && (
+                  <>
+                    <span className="dot" />
+                    {plural(files.length, 'file')} on this device ({fmtSize(totalSize)})
+                  </>
+                )}
+              </div>
             </div>
           </div>
-        </div>
-        <div className="actionbar" style={{ flexWrap: 'wrap' }}>
+        )}
+        <div className="actionbar" style={{ flexWrap: 'wrap', paddingTop: showHero ? 24 : 8 }}>
           <button className="pill-btn accent" style={{ height: 40 }} onClick={() => fileInput.current?.click()} disabled={!!progress}>
             <FilePlus2 size={16} /> Add PDFs
           </button>
@@ -406,6 +476,10 @@ export function PapersPage() {
             Only show available
           </button>
           <span className="grow" />
+          <span className="muted small hide-sm">
+            {years.length} years · {available} / {rows.length} available
+            {files.length > 0 ? ` · ${plural(files.length, 'file')} (${fmtSize(totalSize)})` : ''}
+          </span>
           <button className="pill-btn ghost" onClick={() => setOpen(Object.fromEntries(years.map((y) => [y, !Object.values(open).some(Boolean)])))}>
             {Object.values(open).some(Boolean) ? 'Collapse all' : 'Expand all'}
           </button>
@@ -527,6 +601,22 @@ export function PapersPage() {
         </div>
       </div>
       {viewer && <PdfViewer {...viewer} onClose={() => setViewer(null)} />}
+    </>
+  );
+}
+
+export function PapersPage() {
+  const { id = '' } = useParams();
+  const s = subjectMap.get(id);
+  if (!s) return <NotFound />;
+  return (
+    <Page color={darken(s.color, 0.35)} title={`${s.short} past papers`}>
+      <div className="pad breadcrumb">
+        <Link to={`/subject/${s.id}`}>{s.short}</Link>
+        <span>/</span>
+        <span>Past papers</span>
+      </div>
+      <SubjectPastPapers subject={s} showHero />
     </Page>
   );
 }
